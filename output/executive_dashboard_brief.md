@@ -1,14 +1,14 @@
 # Executive Dashboard Brief
 
-Generated: 2026-11-28 04:34:07
+Generated: 2026-11-29 03:31:04
 
 ## Executive Snapshot
 
 - Total articles reviewed: 74
-- High-confidence signals: 40
-- Institutional-grade signals: 14
+- High-confidence signals: 39
+- Institutional-grade signals: 15
 - Opportunities: 51
-- Distress signals: 15
+- Distress signals: 13
 - Recommended executive focus: Review Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil... and related high-confidence project signals.
 
 ## Top 5 Things to Review Today
@@ -46,10 +46,10 @@ Generated: 2026-11-28 04:34:07
 ## Opportunity / Distress Watch
 
 - JV / Partnership Gap: JV / Partnership Gap may create a pricing, capital, partnership, or pipeline opening in California. Action: Add to executive opportunity review.
-- Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in California. Action: Add to executive opportunity review.
 - Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in New York City / New York. Action: Add to executive opportunity review.
 - Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in Other / Unknown. Action: Add to executive opportunity review.
-- Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in New York City / New York. Action: Add to executive opportunity review.
+- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
+- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Denver / Colorado. Action: Add to executive opportunity review.
 
 ## Development Lifecycle Watch
 

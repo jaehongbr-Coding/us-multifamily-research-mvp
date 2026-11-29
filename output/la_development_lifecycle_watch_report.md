@@ -1,14 +1,14 @@
 # LA Development Lifecycle Watch Report
 
-Generated: 2026-11-28 04:34:41
+Generated: 2026-11-29 03:31:24
 
-- Total LA lifecycle watch items: 45
+- Total LA lifecycle watch items: 43
 
 ## LA Lifecycle Stage Distribution
 
 - Unknown Stage: 28
 - Site Acquisition / Site Control: 7
-- Refinancing / Recapitalization: 6
+- Refinancing / Recapitalization: 4
 - Building Permit / Construction Permit: 2
 - Early Site Signal: 2
 
@@ -34,7 +34,7 @@ Generated: 2026-11-28 04:34:41
 
 ## Orange County Lifecycle Watch
 
-- Marcus & Millichap Capital Corporation Arranges Refinancing for Multifamily Property in Vista California: Refinancing / Recapitalization, Review acquisition / JV timing, opportunity 91.
+- None detected.
 
 ## Inland Empire Lifecycle Watch
 
@@ -51,24 +51,24 @@ Generated: 2026-11-28 04:34:41
 
 ## Recommended LA Lifecycle Follow-up Actions
 
-- Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: Refinancing - California - Marcus & Millichap Capital Corporation Arranges Refinancing for Multifamily Property in Vi....
 - Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil....
 - Monitor lifecycle status for repeated confirmation: Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California.
 - Monitor lifecycle status for repeated confirmation: Disposition / Exit - California - Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara....
-- Monitor lifecycle status for repeated confirmation: Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara University.
-- Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: Marcus & Millichap Capital Corporation Arranges Refinancing for Multifamily Property in Vista California.
 - Monitor permit status, financing, and construction-start readiness: New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco.
+- Monitor lifecycle status for repeated confirmation: Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara University.
 - Monitor lifecycle status for repeated confirmation: Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey.
+- Monitor lifecycle status for repeated confirmation: OC Investor Group Buys Two Apartment Properties in Venice.
+- Monitor lifecycle status for repeated confirmation: New look for Metro joint development at 675 S. Crenshaw Blvd..
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 77
-- Newly detected projects: 9
+- Lifecycle transitions analyzed: 78
+- Newly detected projects: 6
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 44
+- LA lifecycle transition watch items: 42
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -77,9 +77,9 @@ Generated: 2026-11-28 04:34:41
 ## Persistent Asset Memory Summary
 
 - Raw project references: 632
-- Canonical projects: 141
+- Canonical projects: 139
 - Duplicate project clusters: 103
-- Persistent assets tracked: 141
-- LA persistent asset watch items: 94
+- Persistent assets tracked: 139
+- LA persistent asset watch items: 90
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

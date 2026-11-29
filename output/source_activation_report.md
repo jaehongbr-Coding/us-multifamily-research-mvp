@@ -1,6 +1,6 @@
 # Source Activation Report
 
-Generated: 2026-11-28 04:34:09
+Generated: 2026-11-29 03:31:05
 
 - Total sources evaluated: 163
 - Working sources: 21
@@ -14,7 +14,7 @@ Generated: 2026-11-28 04:34:09
 
 ## Strongest Signal-Generating Sources
 
-- Yield PRO (Tier 1): Working, RSS, score 97, 9 saved article(s).
+- Yield PRO (Tier 1): Working, RSS, score 94, 9 saved article(s).
 - Multifamily Dive (Tier 1): Working, RSS, score 90, 5 saved article(s).
 - Connect CRE (Tier 1): Working, RSS, score 87, 4 saved article(s).
 - Commercial Observer (Tier 1): Working, RSS, score 85, 4 saved article(s).
@@ -32,7 +32,7 @@ Generated: 2026-11-28 04:34:09
 
 ## Highest Institutional-Value Sources
 
-- Yield PRO (Tier 1): Working, RSS, score 97, 9 saved article(s).
+- Yield PRO (Tier 1): Working, RSS, score 94, 9 saved article(s).
 - Multifamily Dive (Tier 1): Working, RSS, score 90, 5 saved article(s).
 - Connect CRE (Tier 1): Working, RSS, score 87, 4 saved article(s).
 - Commercial Observer (Tier 1): Working, RSS, score 85, 4 saved article(s).
@@ -43,7 +43,7 @@ Generated: 2026-11-28 04:34:09
 
 ## California / LA Focused Sources
 
-- Yield PRO (Tier 1): Working, RSS, score 97, 9 saved article(s).
+- Yield PRO (Tier 1): Working, RSS, score 94, 9 saved article(s).
 - Connect CRE Atlanta (Tier 2): Working, RSS, score 79, 4 saved article(s).
 - Urbanize LA (Tier 2): Working, RSS, score 73, 7 saved article(s).
 - Connect CRE Orange County (Tier 2): Working, RSS, score 69, 1 saved article(s).
@@ -80,7 +80,7 @@ Generated: 2026-11-28 04:34:09
 
 ## RSS-Ready Sources
 
-- Yield PRO (Tier 1): Working, RSS, score 97, 9 saved article(s).
+- Yield PRO (Tier 1): Working, RSS, score 94, 9 saved article(s).
 - Multifamily Dive (Tier 1): Working, RSS, score 90, 5 saved article(s).
 - Connect CRE (Tier 1): Working, RSS, score 87, 4 saved article(s).
 - Commercial Observer (Tier 1): Working, RSS, score 85, 4 saved article(s).
@@ -104,7 +104,7 @@ Generated: 2026-11-28 04:34:09
 
 | Rank | Source | Tier | Status | Score | Saved | Signal Density |
 | ---: | --- | --- | --- | ---: | ---: | ---: |
-| 1 | Yield PRO | Tier 1 | Working | 97 | 9 | 100 |
+| 1 | Yield PRO | Tier 1 | Working | 94 | 9 | 100 |
 | 2 | Multifamily Dive | Tier 1 | Working | 90 | 5 | 100 |
 | 3 | Connect CRE | Tier 1 | Working | 87 | 4 | 90 |
 | 4 | Commercial Observer | Tier 1 | Working | 85 | 4 | 82 |

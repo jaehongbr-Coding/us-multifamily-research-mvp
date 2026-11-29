@@ -1,52 +1,52 @@
 # Regional Intelligence Report
 
-Generated: 2026-11-28 04:34:14
+Generated: 2026-11-29 03:31:09
 
 ## Top 5 Markets By Relevance
 
-- California: Core Watch Market, 17 article(s), average relevance 86.1.
-- Los Angeles: Core Watch Market, 10 article(s), average relevance 95.6.
-- National / Other: General Monitoring, 29 article(s), average relevance 71.8.
-- Florida: Strategic Watch Market, 8 article(s), average relevance 85.1.
+- California: Core Watch Market, 15 article(s), average relevance 87.3.
+- Los Angeles: Core Watch Market, 10 article(s), average relevance 93.5.
+- National / Other: General Monitoring, 30 article(s), average relevance 71.3.
+- Florida: Strategic Watch Market, 7 article(s), average relevance 87.1.
 - Texas: Strategic Watch Market, 6 article(s), average relevance 86.2.
 
 ## LA / California Focus
 
-- California: 17 article(s), 10 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
+- California: 15 article(s), 9 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
 - Los Angeles: 10 article(s), 6 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
 
 ## Sun Belt / Texas / Southeast
 
-- Florida: 8 article(s), 6 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
-- Texas: 6 article(s), 4 market signal(s), Strategic Watch Market. Monitor supply pipeline and concessions.
-- Southeast: 8 article(s), 3 market signal(s), Strategic Watch Market. Monitor supply pipeline and concessions.
-- Dallas: 3 article(s), 2 market signal(s), Strategic Watch Market. Monitor supply pipeline and concessions.
+- Florida: 7 article(s), 5 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
+- Texas: 6 article(s), 4 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
+- Southeast: 9 article(s), 4 market signal(s), Strategic Watch Market. Monitor supply pipeline and concessions.
+- Dallas: 3 article(s), 2 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
+- Sun Belt: 1 article(s), 1 market signal(s), Strategic Watch Market. Monitor supply pipeline and concessions.
 
 ## Coastal Markets
 
-- New York: 8 article(s), 2 market signal(s), General Monitoring. Review development underwriting assumptions.
+- New York: 7 article(s), 1 market signal(s), General Monitoring. Review development underwriting assumptions.
 - Seattle: 1 article(s), 0 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
 
 ## National Market Signals
 
-- National / Other: 29 article(s), 9 market signal(s), General Monitoring. Monitor supply pipeline and concessions.
+- National / Other: 30 article(s), 10 market signal(s), General Monitoring. Monitor supply pipeline and concessions.
 
 ## Deal / Project Intelligence
 
 Market-level deal and project signals are available in `deal_pipeline_report.md`.
 - California: JV / Partnership, GP partnership reference.
 - Florida: Refinancing, Capital market signal.
-- California: Refinancing, Capital market signal.
 - California: Disposition / Exit, Capital market signal.
 
 ## Relationship Graph Intelligence
 
 Market-level relationship edges are available in `relationship_graph_report.md`.
 - California: Blackstone -> California (JV / Partnership).
-- California: Marcus & Millichap -> California (Financing Relationship).
 - San Francisco / California: Berkadia -> San Francisco / California (Acquisition / Buyer).
 - San Francisco / California: Berkadia -> Southern California (Acquisition / Buyer).
 - Atlanta / Georgia: CBRE -> Atlanta (Acquisition / Buyer).
+- Atlanta / Georgia: CBRE -> Atlanta / Georgia (Acquisition / Buyer).
 
 ## Canonical Deal Summary
 
@@ -71,7 +71,8 @@ Opportunity deduplication is available in `opportunity_deduplication_report.md`.
 - California: Track LA / California entitlement and zoning updates
 - Los Angeles: Track LA / California entitlement and zoning updates
 - Florida: Review development underwriting assumptions
-- Texas: Monitor supply pipeline and concessions
+- Texas: Review development underwriting assumptions
 - Southeast: Monitor supply pipeline and concessions
-- Dallas: Monitor supply pipeline and concessions
+- Dallas: Review development underwriting assumptions
+- Sun Belt: Monitor supply pipeline and concessions
 - Seattle: Review development underwriting assumptions

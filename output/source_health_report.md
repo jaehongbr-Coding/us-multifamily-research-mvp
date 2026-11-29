@@ -1,6 +1,6 @@
 # Source Health Report
 
-Generated: 2026-11-28 04:34:09
+Generated: 2026-11-29 03:31:05
 
 - Total sources attempted: 163
 - Working sources: 22
@@ -73,7 +73,7 @@ Developer / GP source coverage is available in `gp_source_coverage_report.md`.
 Validated source activation scoring is available in `source_activation_report.md`.
 - Working activated sources: 21
 - Failed critical sources: 11
-- Highest quality source this run: Yield PRO (97).
+- Highest quality source this run: Yield PRO (94).
 
 ## Recommended Source Improvement Actions
 

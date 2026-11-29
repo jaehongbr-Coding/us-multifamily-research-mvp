@@ -1,6 +1,6 @@
 # 한국어 주간 전략 메모
 
-- 생성 시각: 2026-11-28 04:34:07
+- 생성 시각: 2026-11-29 03:31:04
 - 참고 원문 파일: `weekly_strategy_memo.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -15,7 +15,7 @@
 - Selective Capital Re-entry: 기타 / 미확인, 아파트, 점수 100 (Tier 1 Executive Attention)
 - Supply Pressure: 기타 / 미확인, 아파트, 점수 100 (Tier 2 Strategic Review)
 - Developer Strategy Shift: 기타 / 미확인, 아파트, 점수 98 (Tier 2 Strategic Review)
-- Policy / Entitlement Watch: 기타 / 미확인, 아파트, 점수 75 (Tier 3 Monitoring)
+- Policy / Entitlement Watch: 기타 / 미확인, 아파트, 점수 97 (Tier 3 Monitoring)
 
 ## 자본시장 / GP 동향
 
@@ -25,11 +25,11 @@
 
 ## 지역 / 섹터 관찰
 
-- California: California, 일반 주거, 점수 83 (Active Watch Window; Actively source opportunities)
 - Florida: Florida, 일반 주거, 점수 77 (Selective Entry Window; Monitor refinancing and distress pipeline)
 - Seattle: Seattle, 일반 주거, 점수 72 (Selective Entry Window; Monitor refinancing and distress pipeline)
 - National / Other: 전국 / 기타, 일반 주거, 점수 66 (Selective Entry Window; Monitor refinancing and distress pipeline)
 - New York: New York, 일반 주거, 점수 52 (Early Signal / Prepare; Prepare GP conversations)
+- California: California, 일반 주거, 점수 50 (Early Signal / Prepare; Prepare GP conversations)
 
 ## 우미 전략 시사점
 

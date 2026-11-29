@@ -1,6 +1,6 @@
 # Entitlement Intelligence Report
 
-Generated: 2026-11-28 04:34:37
+Generated: 2026-11-29 03:31:22
 
 - Total entitlement signals detected: 10
 
@@ -77,8 +77,8 @@ Generated: 2026-11-28 04:34:37
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 77
-- LA lifecycle watch items: 45
-- Stage mix: Refinancing / Recapitalization: 16, Unknown Stage: 45, Delivery / Opening: 4, Building Permit / Construction Permit: 2, Site Acquisition / Site Control: 7
+- Lifecycle records: 78
+- LA lifecycle watch items: 43
+- Stage mix: Refinancing / Recapitalization: 14, Unknown Stage: 45, Delivery / Opening: 7, Building Permit / Construction Permit: 2, Site Acquisition / Site Control: 7
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

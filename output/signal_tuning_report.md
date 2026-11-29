@@ -1,12 +1,12 @@
 # Signal Tuning Report
 
-Generated: 2026-11-28 04:34:07
+Generated: 2026-11-29 03:31:04
 
 ## Top Strategic Relevance Articles
 
 - 85 / richness 90: Craig Ranch Apartment Owner Lands $38M Financing (Connect CRE Texas, Dallas / Texas) - sponsor expansion; large-scale refinance tied to strategy
 - 84 / richness 85: Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamily High-Rise (REBusiness Online, Florida) - multi-phase development; large-scale refinance tied to strategy
-- 72 / richness 85: Skylight Real Estate Partners Joint Ventur Secures $305M for Tribeca Development (Yield PRO, New York City / New York) - JV or partnership activity
+- 70 / richness 85: Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community (Yield PRO, Denver / Colorado) - institutional acquisition behavior
 - 70 / richness 85: Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California (REBusiness Online, San Francisco / California) - institutional acquisition behavior
 - 70 / richness 85: Greystone Lends $26M for Chicago-Area Multifamily Acquisition (Commercial Observer, Other / Unknown) - institutional acquisition behavior
 - 70 / richness 85: TMG Arranges Sale of 71-Unit Apartment Building in Waco (REBusiness Online, Dallas / Texas) - institutional acquisition behavior
@@ -35,12 +35,13 @@ Generated: 2026-11-28 04:34:07
 
 ## Potential Parsing Integrity Issues
 
+- suspicious_duplicate: Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more (Urbanize LA) - source-feed signal bleed suspected
 - low_value_promotional: AI, Automation & the Future of Multifamily Finance (Multifamily Executive) - promotional/event keyword: whitepaper
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 27
-- Development / sponsor behavior articles: 31
+- Financing-oriented articles: 25
+- Development / sponsor behavior articles: 34
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

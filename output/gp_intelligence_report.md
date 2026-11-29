@@ -1,38 +1,37 @@
 # GP / Developer Intelligence Report
 
-Generated: 2026-11-28 04:34:14
+Generated: 2026-11-29 03:31:09
 
 ## Top Institutional Signals
 
-- Marcus & Millichap: acquisition; disposition / exit; refinancing; operational technology / AI adoption, California, sources: Core Multifamily News, strength 100. competitive pressure indicator; track refinancing pipeline.
 - Affinius Capital: refinancing; JV / partnership; operational technology / AI adoption, New York City / New York, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
 - CBRE: acquisition; disposition / exit; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. competitive pressure indicator; track refinancing pipeline.
+- Fannie Mae: acquisition; disposition / exit; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 97. competitive pressure indicator; track refinancing pipeline.
+- Marcus & Millichap: acquisition; disposition / exit; operational technology / AI adoption, California, sources: Core Multifamily News, strength 96. competitive pressure indicator; review LA / California development activity.
 - Blackstone: JV / partnership; market expansion; operational technology / AI adoption, California, sources: Site / Parcel Source Expansion, strength 95. potential JV partnership signal; monitor JV activity.
-- Fannie Mae: acquisition; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 89. competitive pressure indicator; track refinancing pipeline.
 - IPA: disposition / exit; operational technology / AI adoption, Los Angeles / California, sources: Core Multifamily News; Regional / California / LA Sources, strength 85. competitive pressure indicator; track construction innovation strategy.
-- Millichap Capital Corporation: refinancing; operational technology / AI adoption, California, sources: Core Multifamily News, strength 83. competitive pressure indicator; track refinancing pipeline.
 - Giles Capital Group: refinancing; JV / partnership; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 - Greystone: acquisition; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 73. competitive pressure indicator; track refinancing pipeline.
 - Hines: acquisition; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
+- JV: refinancing; JV / partnership; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 
 ## Major GP Strategic Movements
 
-- Marcus & Millichap: acquisition; disposition / exit; refinancing; operational technology / AI adoption, California, sources: Core Multifamily News, strength 100. competitive pressure indicator; track refinancing pipeline.
 - Affinius Capital: refinancing; JV / partnership; operational technology / AI adoption, New York City / New York, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
 - CBRE: acquisition; disposition / exit; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. competitive pressure indicator; track refinancing pipeline.
+- Fannie Mae: acquisition; disposition / exit; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 97. competitive pressure indicator; track refinancing pipeline.
+- Marcus & Millichap: acquisition; disposition / exit; operational technology / AI adoption, California, sources: Core Multifamily News, strength 96. competitive pressure indicator; review LA / California development activity.
 - Blackstone: JV / partnership; market expansion; operational technology / AI adoption, California, sources: Site / Parcel Source Expansion, strength 95. potential JV partnership signal; monitor JV activity.
-- Fannie Mae: acquisition; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 89. competitive pressure indicator; track refinancing pipeline.
 - IPA: disposition / exit; operational technology / AI adoption, Los Angeles / California, sources: Core Multifamily News; Regional / California / LA Sources, strength 85. competitive pressure indicator; track construction innovation strategy.
-- Millichap Capital Corporation: refinancing; operational technology / AI adoption, California, sources: Core Multifamily News, strength 83. competitive pressure indicator; track refinancing pipeline.
 - Giles Capital Group: refinancing; JV / partnership; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 - Greystone: acquisition; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 73. competitive pressure indicator; track refinancing pipeline.
 - Hines: acquisition; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
+- JV: refinancing; JV / partnership; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 
 ## California / LA Developer Activity
 
-- Marcus & Millichap: acquisition; disposition / exit; refinancing; operational technology / AI adoption, California, sources: Core Multifamily News, strength 100. competitive pressure indicator; track refinancing pipeline.
+- Marcus & Millichap: acquisition; disposition / exit; operational technology / AI adoption, California, sources: Core Multifamily News, strength 96. competitive pressure indicator; review LA / California development activity.
 - Blackstone: JV / partnership; market expansion; operational technology / AI adoption, California, sources: Site / Parcel Source Expansion, strength 95. potential JV partnership signal; monitor JV activity.
-- Millichap Capital Corporation: refinancing; operational technology / AI adoption, California, sources: Core Multifamily News, strength 83. competitive pressure indicator; track refinancing pipeline.
 
 ## Sun Belt Expansion Watch
 
@@ -40,29 +39,29 @@ Generated: 2026-11-28 04:34:14
 
 ## BTR / Modular / Innovation Watch
 
-- Marcus & Millichap: acquisition; disposition / exit; refinancing; operational technology / AI adoption, California, sources: Core Multifamily News, strength 100. competitive pressure indicator; track refinancing pipeline.
 - Affinius Capital: refinancing; JV / partnership; operational technology / AI adoption, New York City / New York, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
 - CBRE: acquisition; disposition / exit; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. competitive pressure indicator; track refinancing pipeline.
+- Fannie Mae: acquisition; disposition / exit; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 97. competitive pressure indicator; track refinancing pipeline.
+- Marcus & Millichap: acquisition; disposition / exit; operational technology / AI adoption, California, sources: Core Multifamily News, strength 96. competitive pressure indicator; review LA / California development activity.
 - Blackstone: JV / partnership; market expansion; operational technology / AI adoption, California, sources: Site / Parcel Source Expansion, strength 95. potential JV partnership signal; monitor JV activity.
-- Fannie Mae: acquisition; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 89. competitive pressure indicator; track refinancing pipeline.
 - IPA: disposition / exit; operational technology / AI adoption, Los Angeles / California, sources: Core Multifamily News; Regional / California / LA Sources, strength 85. competitive pressure indicator; track construction innovation strategy.
-- Millichap Capital Corporation: refinancing; operational technology / AI adoption, California, sources: Core Multifamily News, strength 83. competitive pressure indicator; track refinancing pipeline.
 - Giles Capital Group: refinancing; JV / partnership; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 - Greystone: acquisition; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 73. competitive pressure indicator; track refinancing pipeline.
 - Hines: acquisition; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
+- JV: refinancing; JV / partnership; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 
 ## Distressed / Refinancing Watch
 
-- Marcus & Millichap: acquisition; disposition / exit; refinancing; operational technology / AI adoption, California, sources: Core Multifamily News, strength 100. competitive pressure indicator; track refinancing pipeline.
 - Affinius Capital: refinancing; JV / partnership; operational technology / AI adoption, New York City / New York, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
 - CBRE: acquisition; disposition / exit; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. competitive pressure indicator; track refinancing pipeline.
-- Fannie Mae: acquisition; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 89. competitive pressure indicator; track refinancing pipeline.
-- Millichap Capital Corporation: refinancing; operational technology / AI adoption, California, sources: Core Multifamily News, strength 83. competitive pressure indicator; track refinancing pipeline.
+- Fannie Mae: acquisition; disposition / exit; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 97. competitive pressure indicator; track refinancing pipeline.
 - Giles Capital Group: refinancing; JV / partnership; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 - Greystone: acquisition; refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 73. competitive pressure indicator; track refinancing pipeline.
 - JV: refinancing; JV / partnership; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 - Slate Property Group: refinancing; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. competitive pressure indicator; track refinancing pipeline.
 - Tishman Speyer: acquisition; refinancing; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. competitive pressure indicator; track refinancing pipeline.
+- Dwight Capital: refinancing; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News, strength 70. competitive pressure indicator; track refinancing pipeline.
+- RXR: refinancing, Miami / Florida, sources: Core Multifamily News, strength 63. capital market sentiment indicator; track refinancing pipeline.
 
 ## Potential Partnership Signals
 
@@ -71,7 +70,6 @@ Generated: 2026-11-28 04:34:14
 - Giles Capital Group: refinancing; JV / partnership; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 - Hines: acquisition; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 - JV: refinancing; JV / partnership; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
-- Skylight Real Estate Partners: refinancing; JV / partnership; operational technology / AI adoption, New York City / New York, sources: Core Multifamily News, strength 66. potential JV partnership signal; monitor JV activity.
 
 ## Institutional Relationship Layer
 
@@ -87,8 +85,8 @@ Deal and project extraction is available in `deal_pipeline_report.md`.
 - Blackstone: JV / Partnership, California, GP partnership reference.
 - Berkadia: Acquisition, San Francisco / California, Pricing benchmark.
 - CBRE: Acquisition, Atlanta / Georgia, Pricing benchmark.
+- Fannie Mae: Acquisition, Denver / Colorado, Pricing benchmark.
 - Affinius Capital: Construction Financing, Other / Unknown, Capital market signal.
-- Affinius Capital: Construction Financing, New York City / New York, Capital market signal.
 
 ## Relationship Graph Context
 
@@ -107,11 +105,11 @@ Developer and GP relationship edges are available in `relationship_graph_report.
 
 ## Recommended Executive Follow-Up
 
-- Marcus & Millichap: track refinancing pipeline
 - Affinius Capital: monitor JV activity
 - CBRE: track refinancing pipeline
-- Blackstone: monitor JV activity
 - Fannie Mae: track refinancing pipeline
+- Marcus & Millichap: review LA / California development activity
+- Blackstone: monitor JV activity
 - IPA: track construction innovation strategy
-- Millichap Capital Corporation: track refinancing pipeline
 - Giles Capital Group: monitor JV activity
+- Greystone: track refinancing pipeline

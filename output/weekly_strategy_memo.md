@@ -1,10 +1,10 @@
 # US Multifamily Weekly Strategy Memo
 
-Generated: 2026-11-28 04:34:09
+Generated: 2026-11-29 03:31:05
 
 - Total articles reviewed: 74
 - High-priority article count: 44
-- Market-signal article count: 32
+- Market-signal article count: 33
 - Strategy-briefing article count: 48
 - LLM prompt pack: llm_prompt_pack.md
 
@@ -12,7 +12,7 @@ Generated: 2026-11-28 04:34:09
 
 - The most common strategic theme is Developer Strategy, suggesting this should be the first weekly review lens.
 - The most common market focus is Other / Unknown, based on the current strategy-briefing article set.
-- The memo includes 27 Must Read article(s) and 36 high-Woomi-relevance article(s).
+- The memo includes 27 Must Read article(s) and 37 high-Woomi-relevance article(s).
 - The most common numeric market signal is Supply / Starts Signal, based on market-signal articles.
 - Repeated decision-use labels include Track Developer Strategy, Track Financing Conditions, Track Institutional Capital Flow.
 
@@ -143,136 +143,136 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Key Themes This Week
 
-- Developer Strategy: 29 article(s). Top example: Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamily High-Rise.
-- Financing Risk: 22 article(s). Top example: Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamily High-Rise.
-- Institutional Flow: 17 article(s). Top example: Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California.
-- Supply Pressure: 4 article(s). Top example: Culver City adopts parking maximums for new development.
-- Regulation Risk: 3 article(s). Top example: 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle.
+- Developer Strategy: 31 article(s). Top example: Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community.
+- Financing Risk: 20 article(s). Top example: Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community.
+- Institutional Flow: 15 article(s). Top example: Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community.
+- Supply Pressure: 4 article(s). Top example: Multifamily Built-for-Rent Share Rises.
+- Regulation Risk: 4 article(s). Top example: Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more.
 - Rent Growth / Demand: 2 article(s). Top example: Report: L.A. permits 12,700 homes through third quarter of 2026.
 
 ## Financing & Capital Markets
 
-- Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamily High-Rise (REBusiness Online, Site / Parcel Source Expansion, score 80, Review): Monitor financing conditions because the article includes developer, financing, loan and $285m, $285 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/walker-dunlop-arranges-285m-loan-for-refinancing-of-downtown-fort-lauderdale-multifamily-high-rise/)
-- Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near University of Wisconsin-Madison (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes construction, development, joint venture and $75.5m, $75.5 million, 240 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/affinius-capital-provides-75-5m-construction-loan-for-student-housing-project-near-university-of-wisconsin-madison/)
+- Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, development and $75m, $75 million, $48 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/white-stone-station/)
+- Craig Ranch Apartment Owner Lands $38M Financing (Connect CRE Texas, Site / Parcel Source Expansion, score 86, Must Read): Monitor financing conditions because the article includes apartment, apartments, financing and $38m, $35 million, $208 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/craig-ranch-apartment-owner-lands-38m-financing/)
+- Greystone Lends $26M for Chicago-Area Multifamily Acquisition (Commercial Observer, Core Multifamily News, score 95, Must Read): Monitor financing conditions because the article includes acquisition, apartment, debt and $26m, $26 million, $32.3 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/11/greystone-chicagoillinois-apartments/)
 - Olympia Multifamily Community Refinanced with $30M Bridge Loan (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, bridge loan and $30m, $30.3, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/olympia-multifamily-community-refinanced-with-30m-bridge-loan/)
 - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project (Connect CRE South Florida, Site / Parcel Source Expansion, score 98, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $96m, $96 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/joint-venture-lands-96m-construction-loan-for-404-unit-coconut-creek-project/)
 - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture (Connect CRE South Florida, Site / Parcel Source Expansion, score 87, Must Read): Monitor financing conditions because the article includes apartment, apartments, financing and 40%, $38.4m, $38.4 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/jv-closes-on-38-4m-refi-for-fort-lauderdale-mixed-use-venture/)
 - Affinius Capital Originates $76M Construction Loan for Wisconsin Student Housing (Commercial Observer, Core Multifamily News, score 79, Review): Monitor financing conditions because the article includes construction, debt, financing and $76m, $75.5 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/11/affinius-capital-76m-construction-lwisconsin-student-housing/)
-- 90 Affordable Apartment Homes coming to West Lubbock Texas (Yield PRO, Core Multifamily News, score 77, Review): Monitor financing conditions because the article includes apartment, construction, development and 30%, 60%, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/reserves-at-santa-fe/)
 - SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower (Connect CRE South Florida, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $345m, $345 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/scale-lending-provides-345m-construction-loan-for-namdars-brickell-tower/)
-- Developer Fernmoor Secures $85M in Financing for North Jersey Developments (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, cbre, debt and $85m, $85 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/mi-place-at-plainfield-station/)
+- 90 Affordable Apartment Homes coming to West Lubbock Texas (Yield PRO, Core Multifamily News, score 77, Review): Monitor financing conditions because the article includes apartment, construction, development and 30%, 60%, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/reserves-at-santa-fe/)
 - Affinius Provides Construction Loan for Three-Building Gowanus Multifamily (Connect CRE Apartments, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $135, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/affinius-provides-construction-loan-for-three-building-gowanus-multifamily/)
 
 ## Supply / Demand Signals
 
-- Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamily High-Rise (REBusiness Online, Site / Parcel Source Expansion, score 80, Review): Monitor financing conditions because the article includes developer, financing, loan and $285m, $285 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/walker-dunlop-arranges-285m-loan-for-refinancing-of-downtown-fort-lauderdale-multifamily-high-rise/)
-- Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://rebusinessonline.com/berkadia-negotiates-12-6m-sale-of-multifamily-property-in-canoga-park-california/)
-- Brixton Capital and UAG Advance Joint Growth Strategy Toward 50,000 Units Under Management (Yield PRO, Core Multifamily News, score 59, Monitor): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://yieldpro.com/2026/11/allura-apartments/)
-- Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near University of Wisconsin-Madison (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes construction, development, joint venture and $75.5m, $75.5 million, 240 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/affinius-capital-provides-75-5m-construction-loan-for-student-housing-project-near-university-of-wisconsin-madison/)
+- Craig Ranch Apartment Owner Lands $38M Financing (Connect CRE Texas, Site / Parcel Source Expansion, score 86, Must Read): Monitor financing conditions because the article includes apartment, apartments, financing and $38m, $35 million, $208 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/craig-ranch-apartment-owner-lands-38m-financing/)
+- Fairstead Closes $17M Affordable Housing Transaction in Oklahoma (Connect CRE, Core Multifamily News, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://www.connectcre.com/stories/fairstead-closes-17m-affordable-housing-transaction-in-oklahoma/)
+- CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://rebusinessonline.com/cbre-brokers-14-9m-sale-of-apartment-building-in-fair-lawn-new-jersey/)
 - HTG Opens Doors to 101-Unit Houston Mixed-Income Housing Project (Connect CRE Apartments, Site / Parcel Source Expansion, score 93, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Houston / Texas. [Link](https://www.connectcre.com/stories/htg-opens-doors-to-101-unit-houston-mixed-income-housing-project/)
-- New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco (SF YIMBY, Regional / California / LA Sources, score 54, Monitor): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in San Francisco / California. [Link](https://sfyimby.com/2026/11/new-building-permits-for-portion-of-california-pacific-medical-center-redevelopment-san-francisco.html)
 - OC Investor Group Buys Two Apartment Properties in Venice (Connect CRE, Core Multifamily News, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://www.connectcre.com/stories/oc-investor-group-buys-two-apartment-properties-in-venice/)
 - Optimus Properties Buys South Pasadena Mixed-Use Asset for $6.45M (Connect CRE California, Regional / California / LA Sources, score 80, Review): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://www.connectcre.com/stories/optimus-properties-buys-south-pasadena-mixed-use-asset-for-6-45m/)
+- Space Craft Breaks Ground on Luxury Multifamily Project in Charlotte (Yield PRO, Core Multifamily News, score 81, Review): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Sun Belt. [Link](https://yieldpro.com/2026/11/davidson-street/)
+- New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco (SF YIMBY, Regional / California / LA Sources, score 54, Monitor): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in San Francisco / California. [Link](https://sfyimby.com/2026/11/new-building-permits-for-portion-of-california-pacific-medical-center-redevelopment-san-francisco.html)
 - DC Area Among Top Ten Markets for New Apartment Construction (Connect CRE Apartments, Site / Parcel Source Expansion, score 77, Review): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Washington DC. [Link](https://www.connectcre.com/stories/dc-area-among-top-ten-markets-for-new-apartment-construction/)
-- RXR Supplies $140M Construction Loan for Miami Rental Development (Commercial Observer, Core Multifamily News, score 87, Must Read): Monitor financing conditions because the article includes construction, development, financing and $140m, $140 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/11/rxr-aventura-mall-spoke-group-p6/)
+- Announcing Grand Opening of Luxury Multifamily Graduate and Family Housing Complex on University of Idaho Moscow Campus (Yield PRO, Core Multifamily News, score 59, Monitor): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://yieldpro.com/2026/11/theophilus-residence-building-redevelopment/)
 
 ## Policy & Regulation Watch
 
+- Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more (Urbanize LA, Regional / California / LA Sources, score 79, Review): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://la.urbanize.city/post/netflix-buys-radford-studio-center-d-line-extensions-track-2027-debut-and-more)
+- Report: L.A. permits 12,700 homes through third quarter of 2026 (Urbanize LA, Regional / California / LA Sources, score 87, Must Read): Monitor financing conditions because the article includes absorption, construction, development and 12,700 homes, 5,705 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://la.urbanize.city/post/report-la-permits-12700-homes-through-third-quarter-2026)
 - 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor regulation risk because the article may affect entitlement, zoning, rent rules, affordability requirements, or permitting strategy. [Link](https://la.urbanize.city/post/10-condos-planned-2254-s-wellesley-ave-sawtelle)
 - Culver City adopts parking maximums for new development (Urbanize LA, Regional / California / LA Sources, score 99, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://la.urbanize.city/post/culver-city-adopts-parking-maximums-new-development)
-- Report: L.A. permits 12,700 homes through third quarter of 2026 (Urbanize LA, Regional / California / LA Sources, score 87, Must Read): Monitor financing conditions because the article includes absorption, construction, development and 12,700 homes, 5,705 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://la.urbanize.city/post/report-la-permits-12700-homes-through-third-quarter-2026)
 
 ## Institutional Flow / Deals
 
-- Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://rebusinessonline.com/berkadia-negotiates-12-6m-sale-of-multifamily-property-in-canoga-park-california/)
-- TMG Arranges Sale of 71-Unit Apartment Building in Waco (REBusiness Online, Site / Parcel Source Expansion, score 89, Must Read): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://rebusinessonline.com/tmg-arranges-sale-of-71-unit-apartment-building-in-waco/)
-- Brixton Capital and UAG Advance Joint Growth Strategy Toward 50,000 Units Under Management (Yield PRO, Core Multifamily News, score 59, Monitor): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://yieldpro.com/2026/11/allura-apartments/)
-- Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near University of Wisconsin-Madison (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes construction, development, joint venture and $75.5m, $75.5 million, 240 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/affinius-capital-provides-75-5m-construction-loan-for-student-housing-project-near-university-of-wisconsin-madison/)
+- Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, development and $75m, $75 million, $48 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/white-stone-station/)
+- Greystone Lends $26M for Chicago-Area Multifamily Acquisition (Commercial Observer, Core Multifamily News, score 95, Must Read): Monitor financing conditions because the article includes acquisition, apartment, debt and $26m, $26 million, $32.3 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/11/greystone-chicagoillinois-apartments/)
+- Fairstead Closes $17M Affordable Housing Transaction in Oklahoma (Connect CRE, Core Multifamily News, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://www.connectcre.com/stories/fairstead-closes-17m-affordable-housing-transaction-in-oklahoma/)
+- CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://rebusinessonline.com/cbre-brokers-14-9m-sale-of-apartment-building-in-fair-lawn-new-jersey/)
 - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project (Connect CRE South Florida, Site / Parcel Source Expansion, score 98, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $96m, $96 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/joint-venture-lands-96m-construction-loan-for-404-unit-coconut-creek-project/)
 - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture (Connect CRE South Florida, Site / Parcel Source Expansion, score 87, Must Read): Monitor financing conditions because the article includes apartment, apartments, financing and 40%, $38.4m, $38.4 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/jv-closes-on-38-4m-refi-for-fort-lauderdale-mixed-use-venture/)
 - Affinius Capital Originates $76M Construction Loan for Wisconsin Student Housing (Commercial Observer, Core Multifamily News, score 79, Review): Monitor financing conditions because the article includes construction, debt, financing and $76m, $75.5 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/11/affinius-capital-76m-construction-lwisconsin-student-housing/)
-- Marcus & Millichap Capital Corporation Arranges Refinancing for Multifamily Property in Vista California (Yield PRO, Core Multifamily News, score 78, Review): Monitor financing conditions because the article includes capital markets, financing, loan and 65%, $8,520,000, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/vista-del-mar/)
-- 725 Houston Apartments Sit Vacant As Fercan Kalkan Fights Foreclosure (Bisnow, Core Multifamily News, score 97, Must Read): Monitor financing conditions because the article includes apartment, apartments, debt and $1b, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.bisnow.com/news/houston/multifamily/725-houston-apartments-sit-vacant-as-fercan-kalkan-fights-foreclosure)
 - Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara University (Yield PRO, Core Multifamily News, score 78, Review): Monitor financing conditions because the article includes financing, multifamily, sale and $6.13 million, $360,588, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/monroe-street-apartments/)
+- Apartment sales plummeted 43% in October (Multifamily Dive, Core Multifamily News, score 55, Monitor): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://www.multifamilydive.com/news/apartment-sales-multifamily-prices-treasury-rates/875764/)
+- Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://rebusinessonline.com/berkadia-negotiates-12-6m-sale-of-multifamily-property-in-canoga-park-california/)
 
 ## Developer Strategy / Innovation
 
-- Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamily High-Rise (REBusiness Online, Site / Parcel Source Expansion, score 80, Review): Monitor financing conditions because the article includes developer, financing, loan and $285m, $285 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/walker-dunlop-arranges-285m-loan-for-refinancing-of-downtown-fort-lauderdale-multifamily-high-rise/)
-- Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near University of Wisconsin-Madison (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes construction, development, joint venture and $75.5m, $75.5 million, 240 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/affinius-capital-provides-75-5m-construction-loan-for-student-housing-project-near-university-of-wisconsin-madison/)
+- Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, development and $75m, $75 million, $48 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/white-stone-station/)
 - HTG Opens Doors to 101-Unit Houston Mixed-Income Housing Project (Connect CRE Apartments, Site / Parcel Source Expansion, score 93, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Houston / Texas. [Link](https://www.connectcre.com/stories/htg-opens-doors-to-101-unit-houston-mixed-income-housing-project/)
 - Olympia Multifamily Community Refinanced with $30M Bridge Loan (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, bridge loan and $30m, $30.3, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/olympia-multifamily-community-refinanced-with-30m-bridge-loan/)
-- New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco (SF YIMBY, Regional / California / LA Sources, score 54, Monitor): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in San Francisco / California. [Link](https://sfyimby.com/2026/11/new-building-permits-for-portion-of-california-pacific-medical-center-redevelopment-san-francisco.html)
 - OC Investor Group Buys Two Apartment Properties in Venice (Connect CRE, Core Multifamily News, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://www.connectcre.com/stories/oc-investor-group-buys-two-apartment-properties-in-venice/)
 - Optimus Properties Buys South Pasadena Mixed-Use Asset for $6.45M (Connect CRE California, Regional / California / LA Sources, score 80, Review): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://www.connectcre.com/stories/optimus-properties-buys-south-pasadena-mixed-use-asset-for-6-45m/)
-- 90 Affordable Apartment Homes coming to West Lubbock Texas (Yield PRO, Core Multifamily News, score 77, Review): Monitor financing conditions because the article includes apartment, construction, development and 30%, 60%, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/reserves-at-santa-fe/)
-- Preliminary Permits Filed For 300 Lake Street, San Francisco (SF YIMBY, Regional / California / LA Sources, score 82, Review): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://sfyimby.com/2026/11/preliminary-permits-filed-for-300-lake-street-san-francisco.html)
+- Space Craft Breaks Ground on Luxury Multifamily Project in Charlotte (Yield PRO, Core Multifamily News, score 81, Review): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Sun Belt. [Link](https://yieldpro.com/2026/11/davidson-street/)
+- New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco (SF YIMBY, Regional / California / LA Sources, score 54, Monitor): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in San Francisco / California. [Link](https://sfyimby.com/2026/11/new-building-permits-for-portion-of-california-pacific-medical-center-redevelopment-san-francisco.html)
 - DC Area Among Top Ten Markets for New Apartment Construction (Connect CRE Apartments, Site / Parcel Source Expansion, score 77, Review): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Washington DC. [Link](https://www.connectcre.com/stories/dc-area-among-top-ten-markets-for-new-apartment-construction/)
+- SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower (Connect CRE South Florida, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $345m, $345 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/scale-lending-provides-345m-construction-loan-for-namdars-brickell-tower/)
+- Announcing Grand Opening of Luxury Multifamily Graduate and Family Housing Complex on University of Idaho Moscow Campus (Yield PRO, Core Multifamily News, score 59, Monitor): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://yieldpro.com/2026/11/theophilus-residence-building-redevelopment/)
 
 ## Implications for Woomi / US Residential Developer Strategy
 
 - Use conservative underwriting if financing or cap-rate signals remain frequent.
 - Monitor supply pressure closely if starts, deliveries, or pipeline signals keep appearing.
-- Prioritize Los Angeles and California tracking because those market-focus labels appeared repeatedly.
 - Track institutional flow because deal and capital-market signals appeared multiple times.
 
 ## Recommended Follow-up Actions
 
-- Track source for follow-up: Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamily High-Rise (REBusiness Online)
-- Read full article: Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California (REBusiness Online)
-- Read full article: TMG Arranges Sale of 71-Unit Apartment Building in Waco (REBusiness Online)
-- Add to weekly strategy memo: Brixton Capital and UAG Advance Joint Growth Strategy Toward 50,000 Units Under Management (Yield PRO)
-- Read full article: Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near University of Wisconsin-Madison (REBusiness Online)
+- Read full article: Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community (Yield PRO)
+- Read full article: Craig Ranch Apartment Owner Lands $38M Financing (Connect CRE Texas)
+- Read full article: Greystone Lends $26M for Chicago-Area Multifamily Acquisition (Commercial Observer)
+- Read full article: Fairstead Closes $17M Affordable Housing Transaction in Oklahoma (Connect CRE)
+- Read full article: CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey (REBusiness Online)
 - Read full article: HTG Opens Doors to 101-Unit Houston Mixed-Income Housing Project (Connect CRE Apartments)
 - Read full article: Olympia Multifamily Community Refinanced with $30M Bridge Loan (Connect CRE)
-- Add to weekly strategy memo: New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco (SF YIMBY)
 - Read full article: Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project (Connect CRE South Florida)
 - Read full article: JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture (Connect CRE South Florida)
 - Add to weekly strategy memo: Affinius Capital Originates $76M Construction Loan for Wisconsin Student Housing (Commercial Observer)
 - Read full article: OC Investor Group Buys Two Apartment Properties in Venice (Connect CRE)
 - Add to weekly strategy memo: Optimus Properties Buys South Pasadena Mixed-Use Asset for $6.45M (Connect CRE California)
-- Track source for follow-up: 90 Affordable Apartment Homes coming to West Lubbock Texas (Yield PRO)
-- Track source for follow-up: Preliminary Permits Filed For 300 Lake Street, San Francisco (SF YIMBY)
+- Add to weekly strategy memo: Space Craft Breaks Ground on Luxury Multifamily Project in Charlotte (Yield PRO)
+- Add to weekly strategy memo: New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco (SF YIMBY)
 - Track source for follow-up: DC Area Among Top Ten Markets for New Apartment Construction (Connect CRE Apartments)
 - Read full article: SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower (Connect CRE South Florida)
-- Read full article: Developer Fernmoor Secures $85M in Financing for North Jersey Developments (Yield PRO)
+- Add to weekly strategy memo: Announcing Grand Opening of Luxury Multifamily Graduate and Family Housing Complex on University of Idaho Moscow Campus (Yield PRO)
+- Track source for follow-up: 90 Affordable Apartment Homes coming to West Lubbock Texas (Yield PRO)
 - Read full article: Affinius Provides Construction Loan for Three-Building Gowanus Multifamily (Connect CRE Apartments)
 - Read full article: RXR Supplies $140M Construction Loan for Miami Rental Development (Commercial Observer)
 - Read full article: Affinius Provides $135M Construction Loan for Brooklyn Multifamily (Commercial Observer)
 - Track source for follow-up: Affinius Capital Provides $135M Construction Loan for Brooklyn Multifamily Project (REBusiness Online)
-- Track source for follow-up: Marcus & Millichap Capital Corporation Arranges Refinancing for Multifamily Property in Vista California (Yield PRO)
+- Read full article: Developer Fernmoor Secures $85M in Financing for North Jersey Developments (Yield PRO)
 - Add to weekly strategy memo: Santa Clara Apartment Trade Comes in at $360K per Unit (Connect CRE California)
-- Read full article: 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle (Urbanize LA)
-- Read full article: Culver City adopts parking maximums for new development (Urbanize LA)
 - Track source for follow-up: 3 apartment projects start construction (Multifamily Dive)
-- Read full article: 725 Houston Apartments Sit Vacant As Fercan Kalkan Fights Foreclosure (Bisnow)
 - Add to weekly strategy memo: Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara University (Yield PRO)
-- Add to weekly strategy memo: Marcus & Millichap Tampa Office Brokers Sale of Multifamily Property in Rockledge Florida (Yield PRO)
 - Read full article: Space Craft Adding to Charlotte Multifamily Holdings (Connect CRE Apartments)
-- Read full article: New look for Metro joint development at 675 S. Crenshaw Blvd. (Urbanize LA)
 - Track source for follow-up: Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily)
 - Track source for follow-up: Multifamily Built-for-Rent Share Rises (NAHB Eye on Housing - Multifamily)
-- Read full article: Report: L.A. ranks fifth nationally for new apartment construction (Urbanize LA)
+- Read full article: New look for Metro joint development at 675 S. Crenshaw Blvd. (Urbanize LA)
 - Add to weekly strategy memo: Apartment sales plummeted 43% in October (Multifamily Dive)
+- Read full article: Report: L.A. ranks fifth nationally for new apartment construction (Urbanize LA)
 - Track source for follow-up: Columbus Realty Begins Leasing 1,150-Unit Multifamily Project in Frisco (REBusiness Online)
-- Read full article: Craig Ranch Apartment Owner Lands $38M Financing (Connect CRE Texas)
-- Read full article: Greystone Lends $26M for Chicago-Area Multifamily Acquisition (Commercial Observer)
+- Add to weekly strategy memo: Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more (Urbanize LA)
+- Track source for follow-up: Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamily High-Rise (REBusiness Online)
+- Read full article: Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California (REBusiness Online)
+- Read full article: TMG Arranges Sale of 71-Unit Apartment Building in Waco (REBusiness Online)
 - Read full article: Tishman Speyer Adds Dania Beach Rental Asset to Florida Holdings (Connect CRE South Florida)
-- Read full article: Fairstead Closes $17M Affordable Housing Transaction in Oklahoma (Connect CRE)
-- Read full article: CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey (REBusiness Online)
-- Add to weekly strategy memo: Skylight Real Estate Partners Joint Ventur Secures $305M for Tribeca Development (Yield PRO)
 - Read full article: Report: L.A. permits 12,700 homes through third quarter of 2026 (Urbanize LA)
+- Read full article: Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near University of Wisconsin-Madison (REBusiness Online)
+- Add to weekly strategy memo: Brixton Capital and UAG Advance Joint Growth Strategy Toward 50,000 Units Under Management (Yield PRO)
+- Track source for follow-up: Preliminary Permits Filed For 300 Lake Street, San Francisco (SF YIMBY)
 - Read full article: Coastal Commission upholds approval of project at 1410 S. Main St. in Venice (Urbanize LA)
 - Track source for follow-up: Eastwind to Build Westlake Multifamily Community (Connect CRE South Florida)
-- Read full article: Affordable housing commences work at 2201 E. 1st St. in Boyle Heights (Urbanize LA)
+- Read full article: 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle (Urbanize LA)
+- Read full article: Culver City adopts parking maximums for new development (Urbanize LA)
+- Read full article: 725 Houston Apartments Sit Vacant As Fercan Kalkan Fights Foreclosure (Bisnow)
 - Track source for follow-up: AI, Automation & the Future of Multifamily Finance (Multifamily Executive)
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 77
-- LA lifecycle watch items: 45
-- Stage mix: Refinancing / Recapitalization: 16, Unknown Stage: 45, Delivery / Opening: 4, Building Permit / Construction Permit: 2, Site Acquisition / Site Control: 7
+- Lifecycle records: 78
+- LA lifecycle watch items: 43
+- Stage mix: Refinancing / Recapitalization: 14, Unknown Stage: 45, Delivery / Opening: 7, Building Permit / Construction Permit: 2, Site Acquisition / Site Control: 7
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -280,11 +280,11 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 77
-- Newly detected projects: 9
+- Lifecycle transitions analyzed: 78
+- Newly detected projects: 6
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 44
+- LA lifecycle transition watch items: 42
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -293,10 +293,10 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 ## Persistent Asset Memory Summary
 
 - Raw project references: 632
-- Canonical projects: 141
+- Canonical projects: 139
 - Duplicate project clusters: 103
-- Persistent assets tracked: 141
-- LA persistent asset watch items: 94
+- Persistent assets tracked: 139
+- LA persistent asset watch items: 90
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -304,11 +304,11 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 141
-- Institutional-grade signals: 14
-- High-confidence signals: 40
-- Weak/noisy signals: 82
-- High-confidence watchlist items: 40
+- Signals evaluated: 139
+- Institutional-grade signals: 15
+- High-confidence signals: 39
+- Weak/noisy signals: 83
+- High-confidence watchlist items: 39
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 
 

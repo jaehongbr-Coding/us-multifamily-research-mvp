@@ -1,31 +1,31 @@
 # Deal & Project Pipeline Report
 
-Generated: 2026-11-28 04:34:14
+Generated: 2026-11-29 03:31:09
 
 - Total deal/project signals found: 56
-- High deal intelligence count: 5
+- High deal intelligence count: 6
 
 ## Top 10 Deal / Project Signals
 
 - JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 88. GP partnership reference.
 - Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California: Acquisition, San Francisco / California, score 85. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
+- Acquisition - Denver / Colorado - Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community: Acquisition, Denver / Colorado, score 85. Pricing benchmark.
 - Construction Financing - Other / Unknown - Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near Univer...: Construction Financing, Other / Unknown, score 85. Capital market signal.
 - Construction Financing - New York City / New York - Affinius Provides $135M Construction Loan for Brooklyn Multifamily: Construction Financing, New York City / New York, score 82. Capital market signal.
 - Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture: Refinancing, Miami / Florida, score 78. Capital market signal.
 - Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil...: Refinancing, Florida, score 78. Capital market signal.
 - Acquisition - Atlanta / Georgia - Hines Pays $237.8M for Buckhead Rental Community: Acquisition, Atlanta / Georgia, score 77. Pricing benchmark.
 - Construction Financing - New York City / New York - Affinius Provides Construction Loan for Three-Building Gowanus Multifamily: Construction Financing, New York City / New York, score 77. Capital market signal.
-- Refinancing - California - Marcus & Millichap Capital Corporation Arranges Refinancing for Multifamily Property in Vi...: Refinancing, California, score 77. Capital market signal.
 
 ## California / LA Deal Watch
 
 - JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 88. GP partnership reference.
 - Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California: Acquisition, San Francisco / California, score 85. Pricing benchmark.
-- Refinancing - California - Marcus & Millichap Capital Corporation Arranges Refinancing for Multifamily Property in Vi...: Refinancing, California, score 77. Capital market signal.
 - Acquisition - Los Angeles / California - OC Investor Group Buys Two Apartment Properties in Venice: Acquisition, Los Angeles / California, score 75. Pricing benchmark.
 - Disposition / Exit - California - Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara...: Disposition / Exit, California, score 73. Capital market signal.
 - Entitlement / Permitting - Los Angeles / California - Report: L.A. permits 12,700 homes through third quarter of 2026: Entitlement / Permitting, Los Angeles / California, score 60. Entitlement / zoning watch.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: Acquisition, Los Angeles / California, score 58. Pricing benchmark.
 - Acquisition - Los Angeles / California - Optimus Properties Buys South Pasadena Mixed-Use Asset for $6.45M: Acquisition, Los Angeles / California, score 58. Pricing benchmark.
 - Entitlement / Permitting - Los Angeles / California - 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle: Entitlement / Permitting, Los Angeles / California, score 55. Entitlement / zoning watch.
 - Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: Entitlement / Permitting, Los Angeles / California, score 55. Entitlement / zoning watch.
@@ -36,23 +36,23 @@ Generated: 2026-11-28 04:34:14
 - JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 88. GP partnership reference.
 - Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California: Acquisition, San Francisco / California, score 85. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
+- Acquisition - Denver / Colorado - Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community: Acquisition, Denver / Colorado, score 85. Pricing benchmark.
 - Construction Financing - Other / Unknown - Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near Univer...: Construction Financing, Other / Unknown, score 85. Capital market signal.
 - Construction Financing - New York City / New York - Affinius Provides $135M Construction Loan for Brooklyn Multifamily: Construction Financing, New York City / New York, score 82. Capital market signal.
 - Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil...: Refinancing, Florida, score 78. Capital market signal.
 - Acquisition - Atlanta / Georgia - Hines Pays $237.8M for Buckhead Rental Community: Acquisition, Atlanta / Georgia, score 77. Pricing benchmark.
 - Construction Financing - New York City / New York - Affinius Provides Construction Loan for Three-Building Gowanus Multifamily: Construction Financing, New York City / New York, score 77. Capital market signal.
-- Refinancing - California - Marcus & Millichap Capital Corporation Arranges Refinancing for Multifamily Property in Vi...: Refinancing, California, score 77. Capital market signal.
 - Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey: Acquisition, Other / Unknown, score 75. Pricing benchmark.
 
 ## Financing / Refinancing Signals
 
 - Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
+- Acquisition - Denver / Colorado - Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community: Acquisition, Denver / Colorado, score 85. Pricing benchmark.
 - Construction Financing - Other / Unknown - Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near Univer...: Construction Financing, Other / Unknown, score 85. Capital market signal.
 - Construction Financing - New York City / New York - Affinius Provides $135M Construction Loan for Brooklyn Multifamily: Construction Financing, New York City / New York, score 82. Capital market signal.
 - Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture: Refinancing, Miami / Florida, score 78. Capital market signal.
 - Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil...: Refinancing, Florida, score 78. Capital market signal.
 - Construction Financing - New York City / New York - Affinius Provides Construction Loan for Three-Building Gowanus Multifamily: Construction Financing, New York City / New York, score 77. Capital market signal.
-- Refinancing - California - Marcus & Millichap Capital Corporation Arranges Refinancing for Multifamily Property in Vi...: Refinancing, California, score 77. Capital market signal.
 - Acquisition - Other / Unknown - Greystone Lends $26M for Chicago-Area Multifamily Acquisition: Acquisition, Other / Unknown, score 73. Pricing benchmark.
 - Disposition / Exit - California - Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara...: Disposition / Exit, California, score 73. Capital market signal.
 - Construction Financing - Miami / Florida - RXR Supplies $140M Construction Loan for Miami Rental Development: Construction Financing, Miami / Florida, score 72. Capital market signal.
@@ -65,10 +65,10 @@ Generated: 2026-11-28 04:34:14
 - Acquisition - Los Angeles / California - OC Investor Group Buys Two Apartment Properties in Venice: Acquisition, Los Angeles / California, score 75. Pricing benchmark.
 - Refinancing - Dallas / Texas - Craig Ranch Apartment Owner Lands $38M Financing: Refinancing, Dallas / Texas, score 70. Capital market signal.
 - Acquisition - Other / Unknown - Fairstead Closes $17M Affordable Housing Transaction in Oklahoma: Acquisition, Other / Unknown, score 65. Pricing benchmark.
-- General Project Signal - Los Angeles / California - Affordable housing commences work at 2201 E. 1st St. in Boyle Heights: General Project Signal, Los Angeles / California, score 65. Underwriting benchmark.
 - General Project Signal - Houston / Texas - HTG Opens Doors to 101-Unit Houston Mixed-Income Housing Project: General Project Signal, Houston / Texas, score 63. Underwriting benchmark.
 - Entitlement / Permitting - Los Angeles / California - Report: L.A. permits 12,700 homes through third quarter of 2026: Entitlement / Permitting, Los Angeles / California, score 60. Entitlement / zoning watch.
 - General Project Signal - Dallas / Texas - Columbus Realty Begins Leasing 1,150-Unit Multifamily Project in Frisco: General Project Signal, Dallas / Texas, score 56. Underwriting benchmark.
+- Entitlement / Permitting - Los Angeles / California - 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle: Entitlement / Permitting, Los Angeles / California, score 55. Entitlement / zoning watch.
 
 ## BTR / Modular / Innovation Signals
 
@@ -78,22 +78,24 @@ Generated: 2026-11-28 04:34:14
 
 - Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California: Acquisition, San Francisco / California, score 85. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
+- Acquisition - Denver / Colorado - Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community: Acquisition, Denver / Colorado, score 85. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - Hines Pays $237.8M for Buckhead Rental Community: Acquisition, Atlanta / Georgia, score 77. Pricing benchmark.
 - Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey: Acquisition, Other / Unknown, score 75. Pricing benchmark.
 - Acquisition - Los Angeles / California - OC Investor Group Buys Two Apartment Properties in Venice: Acquisition, Los Angeles / California, score 75. Pricing benchmark.
 - Acquisition - Other / Unknown - Greystone Lends $26M for Chicago-Area Multifamily Acquisition: Acquisition, Other / Unknown, score 73. Pricing benchmark.
 - Acquisition - Other / Unknown - Fairstead Closes $17M Affordable Housing Transaction in Oklahoma: Acquisition, Other / Unknown, score 65. Pricing benchmark.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: Acquisition, Los Angeles / California, score 58. Pricing benchmark.
 - Acquisition - Los Angeles / California - Optimus Properties Buys South Pasadena Mixed-Use Asset for $6.45M: Acquisition, Los Angeles / California, score 58. Pricing benchmark.
 
 ## Deal / Project Signals By Residential Sector
 
-- Apartment: 25 deal/project signal(s)
-- Multifamily: 14 deal/project signal(s)
+- Apartment: 26 deal/project signal(s)
+- Multifamily: 13 deal/project signal(s)
 - Affordable Housing: 6 deal/project signal(s)
-- Student Housing: 4 deal/project signal(s)
+- Student Housing: 5 deal/project signal(s)
 - Mixed-Use Residential: 3 deal/project signal(s)
-- General Residential: 2 deal/project signal(s)
 - Workforce Housing: 1 deal/project signal(s)
+- General Residential: 1 deal/project signal(s)
 - Office-to-Residential Conversion: 1 deal/project signal(s)
 
 ## Canonical Deal Summary
@@ -123,8 +125,8 @@ Developer, lender, capital partner, market, and deal edges are available in `rel
 - GP partnership reference: read `American Campus Communities Expands Partnership with UC Irvine` from Connect CRE Orange County. Canonical market: California.
 - Pricing benchmark: read `Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California` from REBusiness Online. Canonical market: California.
 - Pricing benchmark: read `ORIX Acquires Buckhead Apartments for $83M` from Connect CRE Atlanta. Canonical market: Los Angeles.
+- Pricing benchmark: read `Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community` from Yield PRO. Canonical market: Denver / Colorado.
 - Capital market signal: read `Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near University of Wisconsin-Madison` from REBusiness Online. Canonical market: Other / Unknown.
 - Capital market signal: read `Affinius Provides $135M Construction Loan for Brooklyn Multifamily` from Commercial Observer. Canonical market: New York.
 - Capital market signal: read `JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture` from Connect CRE South Florida. Canonical market: Sun Belt.
 - Capital market signal: read `Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamily High-Rise` from REBusiness Online. Canonical market: Florida.
-- Pricing benchmark: read `Hines Pays $237.8M for Buckhead Rental Community` from Connect CRE Atlanta. Canonical market: Los Angeles.

@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-11-28 04:34:41
+Generated: 2026-11-29 03:31:24
 
 - Total raw project references: 632
-- Total canonical projects: 141
+- Total canonical projects: 139
 - Duplicate project clusters: 103
 - High-confidence project identities: 632
 - Low-confidence identities needing review: 0
-- LA / California project references: 392
+- LA / California project references: 379
 
 ## Top Repeated Projects
 
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 45 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 45 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 45 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 45 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 45 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 45 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 45 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 45 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 45 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 45 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

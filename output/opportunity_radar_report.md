@@ -1,31 +1,31 @@
 # Opportunity Radar Report
 
-Generated: 2026-11-28 04:34:37
+Generated: 2026-11-29 03:31:22
 
 - Total opportunities detected: 51
 
 ## Top 10 Opportunities
 
 - JV / Partnership Gap in California: JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine, score 90. Add to executive opportunity review.
-- Refinancing Gap in California: Refinancing - California - Marcus & Millichap Capital Corporation Arranges Refinancing for Multifamily Property in Vi..., score 90. Add to executive opportunity review.
 - Construction Financing Gap in New York City / New York: Construction Financing - New York City / New York - Affinius Provides $135M Construction Loan for Brooklyn Multifamily, score 88. Add to executive opportunity review.
 - Construction Financing Gap in Other / Unknown: Construction Financing - Other / Unknown - Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near Univer..., score 88. Add to executive opportunity review.
-- Construction Financing Gap in New York City / New York: Construction Financing - New York City / New York - Affinius Provides Construction Loan for Three-Building Gowanus Multifamily, score 87. Add to executive opportunity review.
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M, score 86. Add to executive opportunity review.
+- Acquisition Opportunity in Denver / Colorado: Acquisition - Denver / Colorado - Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community, score 86. Add to executive opportunity review.
 - Acquisition Opportunity in San Francisco / California: Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California, score 86. Add to executive opportunity review.
-- LA / California Entitlement Opportunity in California: Disposition / Exit - California - Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara..., score 86. Add to executive opportunity review.
+- Construction Financing Gap in New York City / New York: Construction Financing - New York City / New York - Affinius Provides Construction Loan for Three-Building Gowanus Multifamily, score 86. Add to executive opportunity review.
 - Construction Financing Gap in New York City / New York: Construction Financing - New York City / New York - Affinius Capital Provides $135M Construction Loan for Brooklyn Multifamily Project, score 85. Add to executive opportunity review.
 - Acquisition Opportunity in Other / Unknown: Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey, score 84. Add to executive opportunity review.
+- Construction Financing Gap in Other / Unknown: Construction Financing - Other / Unknown - Affinius Capital Originates $76M Construction Loan for Wisconsin Student Housing, score 84. Add to executive opportunity review.
 
 ## LA / California Opportunities
 
 - JV / Partnership Gap in California: JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine, score 90. Add to executive opportunity review.
-- Refinancing Gap in California: Refinancing - California - Marcus & Millichap Capital Corporation Arranges Refinancing for Multifamily Property in Vi..., score 90. Add to executive opportunity review.
-- LA / California Entitlement Opportunity in California: Disposition / Exit - California - Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara..., score 86. Add to executive opportunity review.
+- LA / California Entitlement Opportunity in California: Disposition / Exit - California - Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara..., score 84. Add to executive opportunity review.
 
 ## Acquisition / Recapitalization Opportunities
 
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M, score 86. Add to executive opportunity review.
+- Acquisition Opportunity in Denver / Colorado: Acquisition - Denver / Colorado - Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community, score 86. Add to executive opportunity review.
 - Acquisition Opportunity in San Francisco / California: Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California, score 86. Add to executive opportunity review.
 - Acquisition Opportunity in Other / Unknown: Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey, score 84. Add to executive opportunity review.
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - Hines Pays $237.8M for Buckhead Rental Community, score 82. Add to executive opportunity review.
@@ -33,12 +33,10 @@ Generated: 2026-11-28 04:34:37
 - Acquisition Opportunity in Miami / Florida: Acquisition - Miami / Florida - Tishman Speyer Adds Dania Beach Rental Asset to Florida Holdings, score 76. Research owner, basis, pricing, and transaction history.
 - Acquisition Opportunity in Los Angeles / California: Acquisition - Los Angeles / California - OC Investor Group Buys Two Apartment Properties in Venice, score 63. Research owner, basis, pricing, and transaction history.
 - Acquisition Opportunity in Other / Unknown: Acquisition - Other / Unknown - Fairstead Closes $17M Affordable Housing Transaction in Oklahoma, score 61. Research owner, basis, pricing, and transaction history.
-- Acquisition Opportunity in Los Angeles / California: Acquisition - Los Angeles / California - Optimus Properties Buys South Pasadena Mixed-Use Asset for $6.45M, score 58. Research owner, basis, pricing, and transaction history.
-- Acquisition Opportunity in Dallas / Texas: Acquisition - Dallas / Texas - TMG Arranges Sale of 71-Unit Apartment Building in Waco, score 57. Research owner, basis, pricing, and transaction history.
+- Acquisition Opportunity in Los Angeles / California: Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more, score 59. Research owner, basis, pricing, and transaction history.
 
 ## Distressed / Rescue Capital Opportunities
 
-- Refinancing Gap in California: Refinancing - California - Marcus & Millichap Capital Corporation Arranges Refinancing for Multifamily Property in Vi..., score 90. Add to executive opportunity review.
 - Refinancing Gap in Florida: Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil..., score 83. Add to executive opportunity review.
 - Refinancing Gap in Miami / Florida: Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture, score 67. Track debt stack, maturity, lender, and recapitalization details.
 - Refinancing Gap in Dallas / Texas: Refinancing - Dallas / Texas - Craig Ranch Apartment Owner Lands $38M Financing, score 65. Track debt stack, maturity, lender, and recapitalization details.
@@ -58,8 +56,8 @@ Generated: 2026-11-28 04:34:37
 
 - Refinancing Gap in Miami / Florida: Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture, score 67. Track debt stack, maturity, lender, and recapitalization details.
 - Acquisition Opportunity in Other / Unknown: Acquisition - Other / Unknown - Fairstead Closes $17M Affordable Housing Transaction in Oklahoma, score 61. Research owner, basis, pricing, and transaction history.
-- Affordable / Workforce Housing Opportunity in Los Angeles / California: General Project Signal - Los Angeles / California - Affordable housing commences work at 2201 E. 1st St. in Boyle Heights, score 61. Monitor for repeated signals.
 - LA / California Entitlement Opportunity in Los Angeles / California: Entitlement / Permitting - Los Angeles / California - Report: L.A. permits 12,700 homes through third quarter of 2026, score 60. Review entitlement, zoning, permitting, and local sponsor context.
+- Acquisition Opportunity in Los Angeles / California: Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more, score 59. Research owner, basis, pricing, and transaction history.
 - Affordable / Workforce Housing Opportunity in Houston / Texas: General Project Signal - Houston / Texas - HTG Opens Doors to 101-Unit Houston Mixed-Income Housing Project, score 59. Monitor for repeated signals.
 - Affordable / Workforce Housing Opportunity in Los Angeles / California: General Project Signal - Los Angeles / California - New look for Metro joint development at 675 S. Crenshaw Blvd., score 58. Monitor for repeated signals.
 - LA / California Entitlement Opportunity in Los Angeles / California: Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice, score 58. Review entitlement, zoning, permitting, and local sponsor context.
@@ -68,8 +66,7 @@ Generated: 2026-11-28 04:34:37
 
 - JV / Partnership Gap in California: JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine, score 90. Add to executive opportunity review.
 - GP Capability Partnership Opportunity in Other / Unknown: General Project Signal - Other / Unknown - Developer Fernmoor Secures $85M in Financing for North Jersey Developments, score 81. Add to executive opportunity review.
-- GP Capability Partnership Opportunity in Tampa / Florida: Disposition / Exit - Tampa / Florida - Marcus & Millichap Tampa Office Brokers Sale of Multifamily Property in Rockledge Florida, score 80. Add to executive opportunity review.
-- GP Capability Partnership Opportunity in Other / Unknown: General Project Signal - Other / Unknown - FHFA keeps loan caps unchanged at $176B in 2027, score 76. Map GP, capital partner, and relationship history.
+- GP Capability Partnership Opportunity in Other / Unknown: General Project Signal - Other / Unknown - FHFA keeps loan caps unchanged at $176B in 2027, score 78. Map GP, capital partner, and relationship history.
 - GP Capability Partnership Opportunity in Other / Unknown: Disposition / Exit - Other / Unknown - Institutional Property Advisors Brokers Sale of Multifamily Property in Portland Adjacent..., score 68. Map GP, capital partner, and relationship history.
 - JV / Partnership Gap in Atlanta / Georgia: JV / Partnership - Atlanta / Georgia - Morehouse, Spelman Debut $147M Student Housing Project, score 56. Map GP, capital partner, and relationship history.
 
@@ -96,18 +93,18 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 ## Recommended Executive Follow-up
 
 - Add to executive opportunity review: JV / Partnership Gap in California.
-- Add to executive opportunity review: Refinancing Gap in California.
 - Add to executive opportunity review: Construction Financing Gap in New York City / New York.
 - Add to executive opportunity review: Construction Financing Gap in Other / Unknown.
-- Add to executive opportunity review: Construction Financing Gap in New York City / New York.
+- Add to executive opportunity review: Acquisition Opportunity in Atlanta / Georgia.
+- Add to executive opportunity review: Acquisition Opportunity in Denver / Colorado.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 77
-- LA lifecycle watch items: 45
-- Stage mix: Refinancing / Recapitalization: 16, Unknown Stage: 45, Delivery / Opening: 4, Building Permit / Construction Permit: 2, Site Acquisition / Site Control: 7
+- Lifecycle records: 78
+- LA lifecycle watch items: 43
+- Stage mix: Refinancing / Recapitalization: 14, Unknown Stage: 45, Delivery / Opening: 7, Building Permit / Construction Permit: 2, Site Acquisition / Site Control: 7
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -115,11 +112,11 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 77
-- Newly detected projects: 9
+- Lifecycle transitions analyzed: 78
+- Newly detected projects: 6
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 44
+- LA lifecycle transition watch items: 42
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -128,10 +125,10 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 ## Persistent Asset Memory Summary
 
 - Raw project references: 632
-- Canonical projects: 141
+- Canonical projects: 139
 - Duplicate project clusters: 103
-- Persistent assets tracked: 141
-- LA persistent asset watch items: 94
+- Persistent assets tracked: 139
+- LA persistent asset watch items: 90
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -139,10 +136,10 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 141
-- Institutional-grade signals: 14
-- High-confidence signals: 40
-- Weak/noisy signals: 82
-- High-confidence watchlist items: 40
+- Signals evaluated: 139
+- Institutional-grade signals: 15
+- High-confidence signals: 39
+- Weak/noisy signals: 83
+- High-confidence watchlist items: 39
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

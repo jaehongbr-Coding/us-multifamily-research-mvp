@@ -1,8 +1,8 @@
 # LA Lifecycle Transition Watch Report
 
-Generated: 2026-11-29 03:31:24
+Generated: 2026-11-30 03:59:16
 
-- Total LA lifecycle transition watch items: 42
+- Total LA lifecycle transition watch items: 36
 
 ## LA Projects Moving Forward
 
@@ -43,10 +43,10 @@ Generated: 2026-11-29 03:31:24
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 632
+- Raw project references: 631
 - Canonical projects: 139
 - Duplicate project clusters: 103
 - Persistent assets tracked: 139
-- LA persistent asset watch items: 90
+- LA persistent asset watch items: 80
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

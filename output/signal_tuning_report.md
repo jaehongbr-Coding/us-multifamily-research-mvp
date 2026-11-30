@@ -1,19 +1,19 @@
 # Signal Tuning Report
 
-Generated: 2026-11-29 03:31:04
+Generated: 2026-11-30 03:58:52
 
 ## Top Strategic Relevance Articles
 
+- 89 / richness 90: Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in Georgia (Yield PRO, Georgia) - JV or partnership activity; development continuation
 - 85 / richness 90: Craig Ranch Apartment Owner Lands $38M Financing (Connect CRE Texas, Dallas / Texas) - sponsor expansion; large-scale refinance tied to strategy
+- 84 / richness 100: RXR Takes Minority Stake in Multifamily Property in Lower Manhattan Financial District as Part of Recapitalization (Yield PRO, New York City / New York) - institutional acquisition behavior; large-scale refinance tied to strategy
 - 84 / richness 85: Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamily High-Rise (REBusiness Online, Florida) - multi-phase development; large-scale refinance tied to strategy
+- 72 / richness 45: Barings' IRES Takeover Could Reshape Dublin's Rental Housing Market (Bisnow, National) - platform or fund activity; institutional acquisition behavior; lease-up or absorption behavior; limited article: title/lead-based review needed; classification confidence penalty
 - 70 / richness 85: Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community (Yield PRO, Denver / Colorado) - institutional acquisition behavior
 - 70 / richness 85: Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California (REBusiness Online, San Francisco / California) - institutional acquisition behavior
 - 70 / richness 85: Greystone Lends $26M for Chicago-Area Multifamily Acquisition (Commercial Observer, Other / Unknown) - institutional acquisition behavior
 - 70 / richness 85: TMG Arranges Sale of 71-Unit Apartment Building in Waco (REBusiness Online, Dallas / Texas) - institutional acquisition behavior
 - 70 / richness 85: Tishman Speyer Adds Dania Beach Rental Asset to Florida Holdings (Connect CRE South Florida, Miami / Florida) - institutional acquisition behavior
-- 70 / richness 75: Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near University of Wisconsin-Madison (REBusiness Online, Other / Unknown) - JV or partnership activity
-- 70 / richness 75: Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project (Connect CRE South Florida, Miami / Florida) - JV or partnership activity
-- 70 / richness 75: JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture (Connect CRE South Florida, Miami / Florida) - JV or partnership activity; large-scale refinance tied to strategy; classification confidence penalty
 
 ## Low Quality Evidence Candidates
 
@@ -40,8 +40,8 @@ Generated: 2026-11-29 03:31:04
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 25
-- Development / sponsor behavior articles: 34
+- Financing-oriented articles: 26
+- Development / sponsor behavior articles: 35
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

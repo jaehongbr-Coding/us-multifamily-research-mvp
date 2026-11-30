@@ -1,14 +1,14 @@
 # Executive Dashboard Brief
 
-Generated: 2026-11-29 03:31:04
+Generated: 2026-11-30 03:58:52
 
 ## Executive Snapshot
 
-- Total articles reviewed: 74
-- High-confidence signals: 39
-- Institutional-grade signals: 15
-- Opportunities: 51
-- Distress signals: 13
+- Total articles reviewed: 73
+- High-confidence signals: 43
+- Institutional-grade signals: 19
+- Opportunities: 52
+- Distress signals: 15
 - Recommended executive focus: Review Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil... and related high-confidence project signals.
 
 ## Top 5 Things to Review Today
@@ -32,8 +32,8 @@ Generated: 2026-11-29 03:31:04
 - Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
 - Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
 - Entitlement / Permitting - Los Angeles / California - 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
 - Acquisition - Other / Unknown - Fairstead Closes $17M Affordable Housing Transaction in Oklahoma: Benchmark density bonus use Action: Track entitlement docket, density bonus use, and affordability requirement.
+- General Project Signal - Los Angeles / California - New look for Metro joint development at 675 S. Crenshaw Blvd.: Monitor only Action: Monitor asset for repeated local confirmation.
 
 ## GP / Capital Partner Watch
 
@@ -41,23 +41,23 @@ Generated: 2026-11-29 03:31:04
 - Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
 - Arcus Real Estate Capital: Fading Action: Track capital flow pattern and related relationships.
 - Blackstone: Institutional-backed regional expansion Action: Track JV and capital partner activity.
-- Hines: California / LA strategic positioning Action: Track JV and capital partner activity.
+- IPA: California / LA strategic positioning Action: Track JV and capital partner activity.
 
 ## Opportunity / Distress Watch
 
 - JV / Partnership Gap: JV / Partnership Gap may create a pricing, capital, partnership, or pipeline opening in California. Action: Add to executive opportunity review.
+- Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in Georgia. Action: Add to executive opportunity review.
 - Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in New York City / New York. Action: Add to executive opportunity review.
 - Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in Other / Unknown. Action: Add to executive opportunity review.
 - Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
-- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Denver / Colorado. Action: Add to executive opportunity review.
 
 ## Development Lifecycle Watch
 
 - Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
 - Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
 - Entitlement / Permitting - Los Angeles / California - 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
 - Acquisition - Other / Unknown - Fairstead Closes $17M Affordable Housing Transaction in Oklahoma: Benchmark density bonus use Action: Track entitlement docket, density bonus use, and affordability requirement.
+- General Project Signal - Los Angeles / California - New look for Metro joint development at 675 S. Crenshaw Blvd.: Monitor only Action: Monitor asset for repeated local confirmation.
 
 ## Capital Flow Watch
 
@@ -67,7 +67,7 @@ Generated: 2026-11-29 03:31:04
 
 ## Source Health Notes
 
-- Critical source validation warnings: 15 source(s) failed validation. Action: Review failed critical feeds and manual-review queue.
+- Critical source validation warnings: 16 source(s) failed validation. Action: Review failed critical feeds and manual-review queue.
 
 ## Recommended Management Actions
 

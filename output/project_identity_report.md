@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-11-29 03:31:24
+Generated: 2026-11-30 03:59:16
 
-- Total raw project references: 632
+- Total raw project references: 631
 - Total canonical projects: 139
 - Duplicate project clusters: 103
-- High-confidence project identities: 632
+- High-confidence project identities: 631
 - Low-confidence identities needing review: 0
-- LA / California project references: 379
+- LA / California project references: 334
 
 ## Top Repeated Projects
 
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: 46 occurrence(s), confidence 80.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

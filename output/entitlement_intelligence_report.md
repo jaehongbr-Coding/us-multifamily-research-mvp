@@ -1,8 +1,8 @@
 # Entitlement Intelligence Report
 
-Generated: 2026-11-29 03:31:22
+Generated: 2026-11-30 03:59:13
 
-- Total entitlement signals detected: 10
+- Total entitlement signals detected: 9
 
 ## Top Entitlement Opportunities
 
@@ -10,12 +10,11 @@ Generated: 2026-11-29 03:31:22
 - Building Permit / Construction Permit in Los Angeles: Permitted, entitlement_opportunity_score 45. Track construction-ready pipeline and comparable sponsor execution.
 - Office-to-Residential Conversion in Los Angeles: Unknown Stage, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
 - Office-to-Residential Conversion in New York: Unknown Stage, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
+- Office-to-Residential Conversion in San Francisco: Early Planning, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
 - CEQA / Environmental Review in Los Angeles: Under Review, entitlement_opportunity_score 30. Monitor CEQA timeline, appeals, and environmental review milestones.
 - Entitlement Approval in Los Angeles: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Los Angeles: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in Los Angeles: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Unknown: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in San Francisco: Early Planning, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 
 ## Top Entitlement Risks
 
@@ -25,19 +24,16 @@ Generated: 2026-11-29 03:31:22
 - Office-to-Residential Conversion in New York: Unknown Stage, entitlement_risk_score 28. Review office conversion feasibility, policy support, and local sponsor activity.
 - Entitlement Approval in Los Angeles: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Los Angeles: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in Los Angeles: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Unknown: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
 - Building Permit / Construction Permit in Los Angeles: Permitted, entitlement_risk_score 20. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in San Francisco: Early Planning, entitlement_risk_score 20. Track construction-ready pipeline and comparable sponsor execution.
+- Office-to-Residential Conversion in San Francisco: Early Planning, entitlement_risk_score 20. Review office conversion feasibility, policy support, and local sponsor activity.
 
 ## Planning / Approval Signals
 
 - Building Permit / Construction Permit in Los Angeles: Permitted, entitlement_opportunity_score 45. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Los Angeles: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Los Angeles: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in Los Angeles: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Unknown: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in San Francisco: Early Planning, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 
 ## Density Bonus / TOC Signals
 
@@ -55,6 +51,7 @@ Generated: 2026-11-29 03:31:22
 
 - Office-to-Residential Conversion in Los Angeles: Unknown Stage, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
 - Office-to-Residential Conversion in New York: Unknown Stage, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
+- Office-to-Residential Conversion in San Francisco: Early Planning, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
 
 ## Implications for Woomi / Woomi Global
 
@@ -69,7 +66,7 @@ Generated: 2026-11-29 03:31:22
 - Track construction-ready pipeline and comparable sponsor execution: Building Permit / Construction Permit in Los Angeles.
 - Review office conversion feasibility, policy support, and local sponsor activity: Office-to-Residential Conversion in Los Angeles.
 - Review office conversion feasibility, policy support, and local sponsor activity: Office-to-Residential Conversion in New York.
-- Track construction-ready pipeline and comparable sponsor execution: Entitlement Approval in Los Angeles.
+- Review office conversion feasibility, policy support, and local sponsor activity: Office-to-Residential Conversion in San Francisco.
 - Track construction-ready pipeline and comparable sponsor execution: Entitlement Approval in Los Angeles.
 - Track construction-ready pipeline and comparable sponsor execution: Entitlement Approval in Los Angeles.
 
@@ -78,7 +75,7 @@ Generated: 2026-11-29 03:31:22
 ## Development Lifecycle Intelligence Summary
 
 - Lifecycle records: 78
-- LA lifecycle watch items: 43
-- Stage mix: Refinancing / Recapitalization: 14, Unknown Stage: 45, Delivery / Opening: 7, Building Permit / Construction Permit: 2, Site Acquisition / Site Control: 7
+- LA lifecycle watch items: 37
+- Stage mix: Refinancing / Recapitalization: 14, Unknown Stage: 42, Delivery / Opening: 9, Vertical Construction: 2, Building Permit / Construction Permit: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

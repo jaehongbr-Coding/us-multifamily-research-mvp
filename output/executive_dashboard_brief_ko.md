@@ -1,14 +1,14 @@
 # 한국어 경영진 대시보드 브리핑
 
-- 생성 시각: 2026-11-29 03:31:04
+- 생성 시각: 2026-11-30 03:58:52
 - 참고 원문 파일: `executive_dashboard_brief.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 오늘의 핵심 브리핑
 
 경영진 대시보드 기준 핵심 신호 38건을 요약했습니다. 본 리포트는 유료 API 없이 규칙 기반으로 작성되며, 우미 / 우미글로벌의 미국 주거 개발 전략 관점에서 우선순위와 후속 조치를 빠르게 확인하기 위한 자료입니다.
-- 저장 기사 수: 74
-- 높은 신뢰도 신호: 39
+- 저장 기사 수: 73
+- 높은 신뢰도 신호: 43
 - 대시보드 카드: 38
 - 최우선 카드: Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital
 - 추천 경영진 포커스: Review Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil... and related high-confidence project signals.
@@ -26,8 +26,8 @@
 - Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey: Los Angeles, 아파트, 점수 100 (Monitor asset for repeated local confirmation)
 - Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California: Los Angeles, 멀티패밀리, 점수 100 (Monitor asset for repeated local confirmation)
 - Entitlement / Permitting - Los Angeles / California - 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle: Los Angeles, 아파트, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: Los Angeles, 어포더블 하우징, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
 - Acquisition - Other / Unknown - Fairstead Closes $17M Affordable Housing Transaction in Oklahoma: Los Angeles, 어포더블 하우징, 점수 99 (Track entitlement docket, density bonus use, and affordability requirement)
+- General Project Signal - Los Angeles / California - New look for Metro joint development at 675 S. Crenshaw Blvd.: Los Angeles, 어포더블 하우징, 점수 98 (Monitor asset for repeated local confirmation)
 
 ## GP / Capital Partner Watch
 
@@ -35,15 +35,15 @@
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Track capital flow pattern and related relationships)
 - Arcus Real Estate Capital: Arcus Real Estate Capital, BTR / 단독주택 임대, 점수 100 (Track capital flow pattern and related relationships)
 - Blackstone: California, 학생주택, 점수 76 (Track JV and capital partner activity)
-- Hines: Atlanta / Georgia, 아파트, 점수 73 (Track JV and capital partner activity)
+- IPA: Georgia, 아파트, 점수 76 (Track JV and capital partner activity)
 
 ## Opportunity / Distress Watch
 
 - JV / Partnership Gap: California, 학생주택, 점수 90 (Add to executive opportunity review)
+- Construction Financing Gap: Georgia, 아파트, 점수 88 (Add to executive opportunity review)
 - Construction Financing Gap: New York City / New York, 멀티패밀리, 점수 88 (Add to executive opportunity review)
 - Construction Financing Gap: 기타 / 미확인, 학생주택, 점수 88 (Add to executive opportunity review)
 - Acquisition Opportunity: Atlanta / Georgia, 아파트, 점수 86 (Add to executive opportunity review)
-- Acquisition Opportunity: Denver / Colorado, 아파트, 점수 86 (Add to executive opportunity review)
 
 ## 추천 경영진 액션
 

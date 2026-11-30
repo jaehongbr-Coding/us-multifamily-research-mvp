@@ -1,10 +1,10 @@
 # Market Entry Window Report
 
-Generated: 2026-11-29 03:31:22
+Generated: 2026-11-30 03:59:13
 
 ## Top Market Entry Windows
 
-- Florida: score 77, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
+- Florida: score 78, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
 - Seattle: score 72, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
 - National / Other: score 66, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
 - New York: score 52, Early Signal / Prepare, posture: Prepare GP conversations.
@@ -20,7 +20,7 @@ Generated: 2026-11-29 03:31:22
 
 ## Sun Belt Entry Window
 
-- Florida: score 77, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
+- Florida: score 78, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
 - Sun Belt: score 39, Monitor Only, posture: Prepare GP conversations.
 - Texas: score 31, Monitor Only, posture: Monitor only.
 
@@ -66,8 +66,8 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 ## Development Lifecycle Intelligence Summary
 
 - Lifecycle records: 78
-- LA lifecycle watch items: 43
-- Stage mix: Refinancing / Recapitalization: 14, Unknown Stage: 45, Delivery / Opening: 7, Building Permit / Construction Permit: 2, Site Acquisition / Site Control: 7
+- LA lifecycle watch items: 37
+- Stage mix: Refinancing / Recapitalization: 14, Unknown Stage: 42, Delivery / Opening: 9, Vertical Construction: 2, Building Permit / Construction Permit: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -76,9 +76,9 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 ## Lifecycle Transition Summary
 
 - Lifecycle transitions analyzed: 78
-- Newly detected projects: 6
+- Newly detected projects: 9
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 42
+- LA lifecycle transition watch items: 36
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 

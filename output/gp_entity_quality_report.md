@@ -1,14 +1,14 @@
 # GP / Capital Entity Quality Report
 
-Generated: 2026-11-29 03:31:09
+Generated: 2026-11-30 03:58:58
 
 ## Summary
 
-- Total GP/Capital articles: 40
-- Participant not identified: 14
-- Dictionary match: 19
+- Total GP/Capital articles: 41
+- Participant not identified: 13
+- Dictionary match: 21
 - Title fallback / headline extraction: 5
-- Low confidence or unresolved: 14
+- Low confidence or unresolved: 13
 
 ## Representative Resolved Samples
 
@@ -30,8 +30,8 @@ Generated: 2026-11-29 03:31:09
 - Craig Ranch Apartment Owner Lands $38M Financing | Connect CRE Texas | No institution name detected in dictionary, title, summary, or source text.
 - Optimus Properties Buys South Pasadena Mixed-Use Asset for $6.45M | Connect CRE California | No institution name detected in dictionary, title, summary, or source text.
 - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more | Urbanize LA | No institution name detected in dictionary, title, summary, or source text.
-- 90 Affordable Apartment Homes coming to West Lubbock Texas | Yield PRO | No institution name detected in dictionary, title, summary, or source text.
 - Eastwind to Build Westlake Multifamily Community | Connect CRE South Florida | No institution name detected in dictionary, title, summary, or source text.
 - Santa Clara Apartment Trade Comes in at $360K per Unit | Connect CRE California | No institution name detected in dictionary, title, summary, or source text.
+- Barings' IRES Takeover Could Reshape Dublin's Rental Housing Market | Bisnow | No institution name detected in dictionary, title, summary, or source text.
 - Perimeter Center Rental Community Goes for $120M | Connect CRE Atlanta | No institution name detected in dictionary, title, summary, or source text.
 - A Brooklyn apartment building sat vacant for years. A revolving loan program aims to bring it back to life. | Multifamily Dive | No institution name detected in dictionary, title, summary, or source text.

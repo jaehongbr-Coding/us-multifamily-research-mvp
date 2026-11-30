@@ -1,6 +1,6 @@
 # 한국어 LA / California 인허가 Watch
 
-- 생성 시각: 2026-11-29 03:31:04
+- 생성 시각: 2026-11-30 03:58:52
 - 참고 원문 파일: `la_entitlement_watch_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -8,10 +8,9 @@
 
 - AI, Automation & the Future of Multifamily Finance: Los Angeles, 멀티패밀리, 점수 52 (Under Review; Review CEQA status, appeal risk, and approval timeline)
 - Office-to-Residential Conversion - Los Angeles / California - Culver City adopts parking maximums for new development: Los Angeles, 멀티패밀리, 점수 47 (Unknown Stage; Track local planning docket, sponsor, submarket, and entitlement precedent)
+- Office-to-Residential Conversion - San Francisco / California - Office-to-Housing Conversion Proposed For 372-398 Hayes Street, San Francisco: San Francisco, 아파트, 점수 45 (Early Planning; Track local planning docket, sponsor, submarket, and entitlement precedent)
 - Entitlement / Permitting - Los Angeles / California - Report: L.A. permits 12,700 homes through third quarter of 2026: Los Angeles, 어포더블 하우징, 점수 42 (Unknown Stage; Track local planning docket, sponsor, submarket, and entitlement precedent)
 - Entitlement / Permitting - Los Angeles / California - 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle: Los Angeles, 아파트, 점수 42 (Unknown Stage; Track local planning docket, sponsor, submarket, and entitlement precedent)
-- Entitlement / Permitting - Los Angeles / California - Coastal Commission upholds approval of project at 1410 S. Main St. in Venice: Los Angeles, 어포더블 하우징, 점수 42 (Unknown Stage; Track local planning docket, sponsor, submarket, and entitlement precedent)
-- Entitlement / Permitting - San Francisco / California - Preliminary Permits Filed For 300 Lake Street, San Francisco: San Francisco, 아파트, 점수 40 (Early Planning; Track local planning docket, sponsor, submarket, and entitlement precedent)
 - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco: Los Angeles, 일반 주거, 점수 36 (Permitted; Monitor construction-ready pipeline and sponsor execution)
 
 ## Density Bonus / TOC

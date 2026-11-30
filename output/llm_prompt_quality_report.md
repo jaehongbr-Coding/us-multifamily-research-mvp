@@ -1,9 +1,9 @@
 # LLM Prompt Quality Report
 
-Generated: 2026-11-29 03:31:09
+Generated: 2026-11-30 03:58:57
 
 - Total prompts reviewed: 48
-- Average prompt quality score: 91.7
+- Average prompt quality score: 92.0
 - Excellent prompts: 37
 - Good prompts: 11
 - Needs Improvement prompts: 0
@@ -11,22 +11,22 @@ Generated: 2026-11-29 03:31:09
 
 ## Top 5 Strongest Prompts
 
-- 98 (Excellent): Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community
-- 98 (Excellent): Craig Ranch Apartment Owner Lands $38M Financing
-- 98 (Excellent): HTG Opens Doors to 101-Unit Houston Mixed-Income Housing Project
-- 98 (Excellent): Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project
-- 98 (Excellent): JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture
+- 98 (Excellent): Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in Georgia
+- 98 (Excellent): RXR Takes Minority Stake in Multifamily Property in Lower Manhattan Financial District as Part of Recapitalization
+- 98 (Excellent): Waterton Secures 33-Building Multifamily Property in Franklin Tennessee
+- 98 (Excellent): Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamily High-Rise
+- 98 (Excellent): Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California
 
 ## Top 5 Weakest Prompts
 
 - 74 (Good): Declining Conditions for Multifamily Missing Middle - Missing: missing extracted numbers; missing market focus; missing market signal
 - 74 (Good): AI, Automation & the Future of Multifamily Finance - Missing: missing extracted numbers; missing market focus; missing market signal
-- 82 (Good): 3 apartment projects start construction - Missing: missing extracted numbers; missing market signal
-- 82 (Good): Report: L.A. ranks fifth nationally for new apartment construction - Missing: missing extracted numbers; missing market signal
 - 82 (Good): TMG Arranges Sale of 71-Unit Apartment Building in Waco - Missing: missing extracted numbers; missing market signal
+- 82 (Good): Berkadia Negotiates Student Housing Property Sale Near University of Kansas Campus - Missing: missing extracted numbers; missing market signal
+- 82 (Good): 3 apartment projects start construction - Missing: missing extracted numbers; missing market signal
 
 ## Common Missing Context Issues
 
-- missing market signal: 15
-- missing market focus: 12
+- missing market signal: 14
 - missing extracted numbers: 11
+- missing market focus: 11

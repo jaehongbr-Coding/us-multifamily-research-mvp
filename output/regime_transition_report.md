@@ -1,13 +1,13 @@
 # Regime Transition Report
 
-Generated: 2026-11-29 03:31:24
+Generated: 2026-11-30 03:59:17
 
 ## Summary
 
 - Current primary regime: Developer Strategy Shift
 - Previous primary regime: Developer Strategy Shift
 - Regime changed: No
-- Consecutive runs in current regime: 2
+- Consecutive runs in current regime: 3
 - Confidence direction: stable
 - Market signals direction: stable
 - Transition label: Persistent Regime
@@ -16,11 +16,11 @@ Generated: 2026-11-29 03:31:24
 
 | Run Timestamp | Primary Regime | Secondary Regime | Confidence | Market Signals | Top Strategic Angle | Top Market Focus | Top Market Signal |
 | --- | --- | --- | --- | ---: | --- | --- | --- |
-| 2026-11-25 05:15:51 | Developer Strategy Shift | Financing Stress | Medium | 30 | Developer Strategy | Other / Unknown | Rent Growth Signal |
 | 2026-11-26 04:43:16 | Developer Strategy Shift | Financing Stress | High | 33 | Developer Strategy | Other / Unknown | Supply / Starts Signal |
 | 2026-11-27 04:49:02 | Financing Stress | Selective Capital Re-entry | High | 34 | Developer Strategy | Other / Unknown | Supply / Starts Signal |
 | 2026-11-28 04:34:07 | Developer Strategy Shift | Financing Stress | High | 32 | Developer Strategy | Other / Unknown | Supply / Starts Signal |
 | 2026-11-29 03:31:04 | Developer Strategy Shift | Financing Stress | High | 33 | Developer Strategy | Other / Unknown | Supply / Starts Signal |
+| 2026-11-30 03:58:52 | Developer Strategy Shift | Financing Stress | High | 34 | Developer Strategy | Other / Unknown | Supply / Starts Signal |
 
 ## Historical Persistence Summary
 

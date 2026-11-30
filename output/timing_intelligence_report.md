@@ -1,8 +1,8 @@
 # Timing Intelligence Report
 
-Generated: 2026-11-29 03:31:22
+Generated: 2026-11-30 03:59:13
 
-- Total timing signals detected: 39
+- Total timing signals detected: 44
 
 ## Top Timing Signals
 
@@ -28,6 +28,8 @@ Generated: 2026-11-29 03:31:22
 
 - Construction Start in Other / Unknown: 2026, score 70, Weekly monitoring. Monitor delivery, lease-up, concession, and supply pipeline timing.
 - Construction Completion / Delivery in Other / Unknown: No explicit timing reference, score 63, Monthly monitoring. Monitor delivery, lease-up, concession, and supply pipeline timing.
+- Construction Start in Georgia: No explicit timing reference, score 59, Monthly monitoring. Monitor delivery, lease-up, concession, and supply pipeline timing.
+- Construction Completion / Delivery in New York City / New York: No explicit timing reference, score 53, Monthly monitoring. Monitor delivery, lease-up, concession, and supply pipeline timing.
 - Construction Start in Other / Unknown: No explicit timing reference, score 50, Monthly monitoring. Monitor delivery, lease-up, concession, and supply pipeline timing.
 
 ## Entitlement / Permitting Timing Watch
@@ -35,8 +37,6 @@ Generated: 2026-11-29 03:31:22
 - Entitlement / Permitting in Los Angeles / California: 2026, score 83, Weekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Other / Unknown: in 2025, score 78, Weekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Los Angeles / California: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
-- Entitlement / Permitting in Los Angeles / California: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
-- Entitlement / Permitting in San Francisco / California: No explicit timing reference, score 57, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in San Francisco / California: No explicit timing reference, score 44, Monitor Only monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 
 ## Acquisition / Capital Re-entry Timing Watch
@@ -50,7 +50,7 @@ Generated: 2026-11-29 03:31:22
 - Acquisition Window in San Francisco / California: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Other / Unknown: No explicit timing reference, score 65, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Dallas / Texas: No explicit timing reference, score 62, Monthly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
-- Acquisition Window in Miami / Florida: No explicit timing reference, score 60, Monthly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
+- Recapitalization Timing in New York City / New York: No explicit timing reference, score 61, Monthly monitoring. Prepare sponsor, lender, and rescue-capital watchlist.
 
 ## LA / California Timing Signals
 
@@ -62,8 +62,8 @@ Generated: 2026-11-29 03:31:22
 
 ## Recommended Monitoring Cadence
 
-- Monthly: 21 timing signal(s)
-- Biweekly: 14 timing signal(s)
+- Monthly: 27 timing signal(s)
+- Biweekly: 13 timing signal(s)
 - Weekly: 3 timing signal(s)
 - Monitor Only: 1 timing signal(s)
 
@@ -78,8 +78,8 @@ Generated: 2026-11-29 03:31:22
 ## Development Lifecycle Intelligence Summary
 
 - Lifecycle records: 78
-- LA lifecycle watch items: 43
-- Stage mix: Refinancing / Recapitalization: 14, Unknown Stage: 45, Delivery / Opening: 7, Building Permit / Construction Permit: 2, Site Acquisition / Site Control: 7
+- LA lifecycle watch items: 37
+- Stage mix: Refinancing / Recapitalization: 14, Unknown Stage: 42, Delivery / Opening: 9, Vertical Construction: 2, Building Permit / Construction Permit: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -88,9 +88,9 @@ Generated: 2026-11-29 03:31:22
 ## Lifecycle Transition Summary
 
 - Lifecycle transitions analyzed: 78
-- Newly detected projects: 6
+- Newly detected projects: 9
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 42
+- LA lifecycle transition watch items: 36
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 

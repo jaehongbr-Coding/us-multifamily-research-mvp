@@ -1,6 +1,6 @@
 # 한국어 LA 개발 단계 Watch
 
-- 생성 시각: 2026-11-29 03:31:04
+- 생성 시각: 2026-11-30 03:58:52
 - 참고 원문 파일: `la_development_lifecycle_watch_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -8,14 +8,14 @@
 
 - Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil...: Los Angeles, 멀티패밀리, 점수 100 (Refinancing / Recapitalization; Review lender exposure, sponsor stress, and possible JV or rescue-capital angle)
 - Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California: Southern California, 멀티패밀리, 점수 100 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
-- Disposition / Exit - California - Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara...: Los Angeles, 멀티패밀리, 점수 94 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
 - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco: California, 일반 주거, 점수 91 (Building Permit / Construction Permit; Monitor permit status, financing, and construction-start readiness)
-- Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara University: Los Angeles, 멀티패밀리, 점수 89 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
 - Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey: Los Angeles, 아파트, 점수 89 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
 - OC Investor Group Buys Two Apartment Properties in Venice: Los Angeles, 아파트, 점수 89 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
 - New look for Metro joint development at 675 S. Crenshaw Blvd.: Los Angeles, 어포더블 하우징, 점수 88 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
 - Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: California, 일반 주거, 점수 86 (Building Permit / Construction Permit; Monitor permit status, financing, and construction-start readiness)
-- Preliminary Permits Filed For 300 Lake Street, San Francisco: Los Angeles, 아파트, 점수 86 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
+- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Los Angeles, 아파트, 점수 84 (Refinancing / Recapitalization; Review lender exposure, sponsor stress, and possible JV or rescue-capital angle)
+- Refinancing - Dallas / Texas - Craig Ranch Apartment Owner Lands $38M Financing: Los Angeles, 아파트, 점수 83 (Refinancing / Recapitalization; Review lender exposure, sponsor stress, and possible JV or rescue-capital angle)
+- Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture: Los Angeles, 워크포스 하우징, 점수 82 (Refinancing / Recapitalization; Review lender exposure, sponsor stress, and possible JV or rescue-capital angle)
 
 ## 진행 / 정체 / 재등장 신호
 
@@ -28,7 +28,7 @@
 - Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California: Southern California, 멀티패밀리, 점수 50 (Unknown Transition; Unknown)
 - New look for Metro joint development at 675 S. Crenshaw Blvd.: Los Angeles, 어포더블 하우징, 점수 49 (Same Stage Persistence; Stable)
 - Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey: Los Angeles, 아파트, 점수 49 (Unknown Transition; Unknown)
-- Disposition / Exit - California - Marcus & Millichap Palo Alto Office Brokers Sale of Multifamily Property Near Santa Clara...: Los Angeles, 멀티패밀리, 점수 49 (Unknown Transition; Unknown)
+- 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle: Los Angeles, 아파트, 점수 48 (Same Stage Persistence; Stable)
 
 ## 인허가 / 착공 / 리스업 타이밍
 

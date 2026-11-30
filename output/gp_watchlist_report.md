@@ -1,23 +1,23 @@
 # Emerging GP Ranking & Watchlist Report
 
-Generated: 2026-11-29 03:31:09
+Generated: 2026-11-30 03:58:58
 
-- GP/developer candidates reviewed: 20
+- GP/developer candidates reviewed: 22
 - Tier 1 Strategic GPs: 0
-- Tier 2 High Potential GPs: 3
+- Tier 2 High Potential GPs: 5
 
 ## Top Emerging GPs
 
 - Blackstone: 76 (Tier 2 High Potential GP), California, Institutional-backed regional expansion.
+- IPA: 76 (Tier 2 High Potential GP), Georgia, California / LA strategic positioning.
+- Kennedy Wilson: 76 (Tier 2 High Potential GP), Georgia, California / LA strategic positioning.
 - Hines: 73 (Tier 2 High Potential GP), Atlanta / Georgia, California / LA strategic positioning.
 - CBRE: 71 (Tier 2 High Potential GP), Other / Unknown, California / LA strategic positioning.
-- Marcus & Millichap: 65 (Tier 3 Monitoring GP), California, Institutional-backed regional expansion.
 - Affinius Capital: 64 (Tier 3 Monitoring GP), New York City / New York, Distressed opportunity positioning.
 - Giles Capital Group: 64 (Tier 3 Monitoring GP), Miami / Florida, Distressed opportunity positioning.
+- Santander Bank: 63 (Tier 3 Monitoring GP), Georgia, Distressed opportunity positioning.
+- Berkadia: 61 (Tier 3 Monitoring GP), San Francisco / California, California / LA strategic positioning.
 - OC Investor Group: 61 (Tier 3 Monitoring GP), Los Angeles / California, California / LA strategic positioning.
-- JV: 61 (Tier 3 Monitoring GP), Miami / Florida, Distressed opportunity positioning.
-- Berkadia: 60 (Tier 3 Monitoring GP), San Francisco / California, California / LA strategic positioning.
-- Fannie Mae: 60 (Tier 3 Monitoring GP), Other / Unknown, Selective residential growth.
 
 ## Tier 1 Strategic GP
 
@@ -26,20 +26,22 @@ Generated: 2026-11-29 03:31:09
 ## Tier 2 High Potential GP
 
 - Blackstone: score 76, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
+- IPA: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- Kennedy Wilson: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
 - Hines: score 73, Tier 2 High Potential GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
 - CBRE: score 71, Tier 2 High Potential GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## California / LA GP Activity
 
 - Blackstone: score 76, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
+- IPA: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- Kennedy Wilson: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
 - Hines: score 73, Tier 2 High Potential GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
 - CBRE: score 71, Tier 2 High Potential GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- Marcus & Millichap: score 65, Tier 3 Monitoring GP, California, Capital market and pricing discovery reference. Review LA / California development activity.
+- Berkadia: score 61, Tier 3 Monitoring GP, San Francisco / California, Capital market and pricing discovery reference. Review LA / California development activity.
 - OC Investor Group: score 61, Tier 3 Monitoring GP, Los Angeles / California, Capital market and pricing discovery reference. Review LA / California development activity.
-- Berkadia: score 60, Tier 3 Monitoring GP, San Francisco / California, Capital market and pricing discovery reference. Review LA / California development activity.
-- IPA: score 57, Tier 3 Monitoring GP, Los Angeles / California, Capital market and pricing discovery reference. Review LA / California development activity.
 - Tishman Speyer: score 57, Tier 3 Monitoring GP, Miami / Florida, Capital market and pricing discovery reference. Review LA / California development activity.
-- Walker & Dunlop: score 57, Tier 3 Monitoring GP, Florida, Capital market and pricing discovery reference. Review LA / California development activity.
+- Walker & Dunlop: score 56, Tier 3 Monitoring GP, Florida, Capital market and pricing discovery reference. Review LA / California development activity.
 
 ## BTR / SFR GP Activity
 
@@ -62,27 +64,28 @@ Generated: 2026-11-29 03:31:09
 ## Institutional Capital Magnet
 
 - Blackstone: score 76, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
+- IPA: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- Kennedy Wilson: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
 - Hines: score 73, Tier 2 High Potential GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
 - CBRE: score 71, Tier 2 High Potential GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- Marcus & Millichap: score 65, Tier 3 Monitoring GP, California, Capital market and pricing discovery reference. Review LA / California development activity.
 - Affinius Capital: score 64, Tier 3 Monitoring GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
 - Giles Capital Group: score 64, Tier 3 Monitoring GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
+- Santander Bank: score 63, Tier 3 Monitoring GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- Berkadia: score 61, Tier 3 Monitoring GP, San Francisco / California, Capital market and pricing discovery reference. Review LA / California development activity.
 - OC Investor Group: score 61, Tier 3 Monitoring GP, Los Angeles / California, Capital market and pricing discovery reference. Review LA / California development activity.
-- JV: score 61, Tier 3 Monitoring GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
-- Berkadia: score 60, Tier 3 Monitoring GP, San Francisco / California, Capital market and pricing discovery reference. Review LA / California development activity.
-- Fannie Mae: score 60, Tier 3 Monitoring GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## Potential Woomi Partnership Candidates
 
 - Blackstone: score 76, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
+- IPA: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- Kennedy Wilson: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
 - Hines: score 73, Tier 2 High Potential GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
 - CBRE: score 71, Tier 2 High Potential GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
 - Affinius Capital: score 64, Tier 3 Monitoring GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
 - Giles Capital Group: score 64, Tier 3 Monitoring GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
+- Santander Bank: score 63, Tier 3 Monitoring GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
 - JV: score 61, Tier 3 Monitoring GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
 - Fannie Mae: score 60, Tier 3 Monitoring GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- Greystone: score 56, Tier 3 Monitoring GP, Other / Unknown, Capital market and pricing discovery reference. Review institutional pricing and capital flow signals.
-- Freddie Mac: score 53, Emerging Watchlist, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## GP Source Expansion Summary
 
@@ -112,30 +115,30 @@ Market entry window scoring is available in `market_entry_window_report.md`.
 ## Recommended Management Meeting Targets
 
 - Blackstone: Track JV and capital partner activity (Medium confidence).
+- IPA: Track JV and capital partner activity (Medium confidence).
+- Kennedy Wilson: Track JV and capital partner activity (Medium confidence).
 - Hines: Track JV and capital partner activity (Medium confidence).
 - CBRE: Track JV and capital partner activity (High confidence).
-- Affinius Capital: Track JV and capital partner activity (Medium confidence).
-- Giles Capital Group: Track JV and capital partner activity (Medium confidence).
 
 ## Recommended Strategic Follow-up Actions
 
 - Blackstone: Track JV and capital partner activity.
+- IPA: Track JV and capital partner activity.
+- Kennedy Wilson: Track JV and capital partner activity.
 - Hines: Track JV and capital partner activity.
 - CBRE: Track JV and capital partner activity.
-- Marcus & Millichap: Review LA / California development activity.
 - Affinius Capital: Track JV and capital partner activity.
 - Giles Capital Group: Track JV and capital partner activity.
-- OC Investor Group: Review LA / California development activity.
-- JV: Track JV and capital partner activity.
+- Santander Bank: Track JV and capital partner activity.
 
 
 
 ## Signal Quality / Confidence Summary
 
 - Signals evaluated: 139
-- Institutional-grade signals: 15
-- High-confidence signals: 39
-- Weak/noisy signals: 83
-- High-confidence watchlist items: 39
+- Institutional-grade signals: 19
+- High-confidence signals: 43
+- Weak/noisy signals: 79
+- High-confidence watchlist items: 43
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

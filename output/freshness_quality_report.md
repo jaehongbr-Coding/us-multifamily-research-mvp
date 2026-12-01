@@ -1,33 +1,33 @@
 # Freshness Quality Report
 
-Generated: 2026-11-30 03:58:53
+Generated: 2026-12-01 11:31:09
 
 ## Freshness Summary
 
-- Total articles reviewed: 73
-- fresh_0_3d: 52
-- recent_4_14d: 3
+- Total articles reviewed: 76
+- fresh_0_3d: 57
+- recent_4_14d: 2
 - stale_15_30d: 0
-- old_31d_plus: 18
+- old_31d_plus: 17
 - unknown_date: 0
 
 ## Old Articles Excluded From Representative Evidence
 
-- ORIX Acquires Buckhead Apartments for $83M (Connect CRE Atlanta, 2026-10-23): published date parsed; article age 38 day(s)
-- American Campus Communities Expands Partnership with UC Irvine (Connect CRE Orange County, 2026-11-09): published date parsed; article age 21 day(s)
-- Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily, 2026-07-27): published date parsed; article age 126 day(s)
-- Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily, 2026-08-26): published date parsed; article age 96 day(s)
-- Multifamily Missing Middle Construction: First Quarter 2026 (NAHB Eye on Housing - Multifamily, 2026-05-27): published date parsed; article age 187 day(s)
-- Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily, 2026-08-28): published date parsed; article age 94 day(s)
-- Hines Pays $237.8M for Buckhead Rental Community (Connect CRE Atlanta, 2026-10-07): published date parsed; article age 54 day(s)
-- Shorter Apartment Construction Time in 2025 (NAHB Eye on Housing - Multifamily, 2026-09-07): published date parsed; article age 84 day(s)
-- Second Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily, 2026-08-25): published date parsed; article age 97 day(s)
-- Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily, 2026-05-29): published date parsed; article age 185 day(s)
-- First Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily, 2026-05-26): published date parsed; article age 188 day(s)
-- Perimeter Center Rental Community Goes for $120M (Connect CRE Atlanta, 2026-11-03): published date parsed; article age 27 day(s)
-- Private Residential Construction Spending Increases in March (NAHB Eye on Housing - Multifamily, 2026-05-07): published date parsed; article age 207 day(s)
-- Multifamily Developer Confidence Weakens in Third Quarter (NAHB Eye on Housing - Multifamily, 2026-11-05): published date parsed; article age 25 day(s)
-- Multifamily Developer Confidence Weakens in Second Quarter (NAHB Eye on Housing - Multifamily, 2026-08-06): published date parsed; article age 116 day(s)
+- ORIX Acquires Buckhead Apartments for $83M (Connect CRE Atlanta, 2026-10-23): published date parsed; article age 39 day(s)
+- American Campus Communities Expands Partnership with UC Irvine (Connect CRE Orange County, 2026-11-09): published date parsed; article age 22 day(s)
+- Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily, 2026-07-27): published date parsed; article age 127 day(s)
+- Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily, 2026-08-26): published date parsed; article age 97 day(s)
+- Multifamily Missing Middle Construction: First Quarter 2026 (NAHB Eye on Housing - Multifamily, 2026-05-27): published date parsed; article age 188 day(s)
+- Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily, 2026-08-28): published date parsed; article age 95 day(s)
+- Hines Pays $237.8M for Buckhead Rental Community (Connect CRE Atlanta, 2026-10-07): published date parsed; article age 55 day(s)
+- Shorter Apartment Construction Time in 2025 (NAHB Eye on Housing - Multifamily, 2026-09-07): published date parsed; article age 85 day(s)
+- Second Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily, 2026-08-25): published date parsed; article age 98 day(s)
+- Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily, 2026-05-29): published date parsed; article age 186 day(s)
+- First Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily, 2026-05-26): published date parsed; article age 189 day(s)
+- Perimeter Center Rental Community Goes for $120M (Connect CRE Atlanta, 2026-11-03): published date parsed; article age 28 day(s)
+- Multifamily Developer Confidence Weakens in Third Quarter (NAHB Eye on Housing - Multifamily, 2026-11-05): published date parsed; article age 26 day(s)
+- Multifamily Developer Confidence Weakens in Second Quarter (NAHB Eye on Housing - Multifamily, 2026-08-06): published date parsed; article age 117 day(s)
+- Morehouse, Spelman Debut $147M Student Housing Project (Connect CRE Atlanta, 2026-10-21): published date parsed; article age 41 day(s)
 
 ## Old Articles Excluded From Development Activity Top Exposure
 
@@ -56,7 +56,7 @@ Generated: 2026-11-30 03:58:53
 
 ## Sources With Stale / Unknown Dates
 
-- NAHB Eye on Housing - Multifamily: 13 stale/old/unknown-date article(s)
+- NAHB Eye on Housing - Multifamily: 12 stale/old/unknown-date article(s)
 - Connect CRE Atlanta: 4 stale/old/unknown-date article(s)
 - Connect CRE Orange County: 1 stale/old/unknown-date article(s)
 

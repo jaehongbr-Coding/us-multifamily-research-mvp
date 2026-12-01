@@ -1,50 +1,51 @@
 # Lifecycle Transition Report
 
-Generated: 2026-11-30 03:59:16
+Generated: 2026-12-01 11:31:34
 
-- Total lifecycle transitions analyzed: 78
-- Newly detected projects: 9
+- Total lifecycle transitions analyzed: 82
+- Newly detected projects: 51
 - Forward progression projects: 0
-- Possible stalled projects: 1
+- Possible stalled projects: 0
 - Reappearing projects: 0
 
 ## Strongest Progression Signals
 
-- Developer Fernmoor Secures $85M in Financing for North Jersey Developments: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 72.
-- General Project Signal - Other / Unknown - Developer Fernmoor Secures $85M in Financing for North Jersey Developments: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 70.
-- Space Craft Breaks Ground on Luxury Multifamily Project in Charlotte: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 70.
-- Announcing Grand Opening of Luxury Multifamily Graduate and Family Housing Complex on University of Idaho Moscow Campus: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 69.
-- Refinancing - Seattle - Olympia Multifamily Community Refinanced with $30M Bridge Loan: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 68.
-- Construction Financing - Georgia - Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in...: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 67.
-- Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in Georgia: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
-- Construction Underway At 2372 Ellsworth Street, Southside, Berkeley: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 66.
-- Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil...: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 65.
-- Recapitalization - New York City / New York - RXR Takes Minority Stake in Multifamily Property in Lower Manhattan Financial District as...: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 65.
+- Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
+- UDR Buys Framingham Apartment Complex For $95M: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
+- New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 64.
+- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 63.
+- Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 63.
+- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 63.
+- Disposition / Exit - Florida - Equus Capital Announces the Sale of Inspira in Naples Florida: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 60.
+- Slate Furnishes $166M Loan for Astoria Rentals: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 59.
+- Construction Financing - Miami / Florida - SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 53.
+- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 52.
 
 ## Highest Stall Risk Signals
 
-- Disposition / Exit - Houston / Texas - 725 Houston Apartments Sit Vacant As Fercan Kalkan Fights Foreclosure: Distressed / Stalled -> Distressed / Stalled, Possible Stall, stall_risk_score 83.
-- Entitlement / Permitting - Los Angeles / California - 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 38.
+- Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction: No Previous Record -> Distressed / Stalled, Newly Detected Project, stall_risk_score 43.
+- Yellowstone Plans 195 Apartments at Former Maxwell Hotel in Midtown East: No Previous Record -> Distressed / Stalled, Newly Detected Project, stall_risk_score 40.
+- Office-to-Residential Conversion - San Francisco / California - Office-to-Housing Conversion Proposed For 372-398 Hayes Street, San Francisco: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 38.
 - Optimus Properties Buys South Pasadena Mixed-Use Asset for $6.45M: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 38.
-- Disposition / Exit - Miami / Florida - Eastwind to Build Westlake Multifamily Community: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 37.
 - New look for Metro joint development at 675 S. Crenshaw Blvd.: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
-- 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 36.
 - OC Investor Group Buys Two Apartment Properties in Venice: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
-- Office-to-Residential Conversion - Los Angeles / California - Culver City adopts parking maximums for new development: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 33.
+- Office-to-Housing Conversion Proposed For 372-398 Hayes Street, San Francisco: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 36.
 - Acquisition - Los Angeles / California - OC Investor Group Buys Two Apartment Properties in Venice: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
 - General Project Signal - Los Angeles / California - New look for Metro joint development at 675 S. Crenshaw Blvd.: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
+- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
 
 ## Newly Detected Projects
 
-- Construction Financing - Georgia - Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in...: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 67.
-- Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in Georgia: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
-- Recapitalization - New York City / New York - RXR Takes Minority Stake in Multifamily Property in Lower Manhattan Financial District as...: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 65.
-- RXR Takes Minority Stake in Multifamily Property in Lower Manhattan Financial District as Part of Recapitalization: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 65.
-- Office-to-Residential Conversion - San Francisco / California - Office-to-Housing Conversion Proposed For 372-398 Hayes Street, San Francisco: No Previous Record -> Early Site Signal, Newly Detected Project, progression_score 42.
-- Disposition / Exit - Utah - Berkadia Negotiates Student Housing Property Sale Near University of Kansas Campus: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 35.
-- Disposition / Exit - Tennessee - Waterton Secures 33-Building Multifamily Property in Franklin Tennessee: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 34.
-- Office-to-Housing Conversion Proposed For 372-398 Hayes Street, San Francisco: No Previous Record -> Early Site Signal, Newly Detected Project, progression_score 34.
-- Acquisition - National - Barings' IRES Takeover Could Reshape Dublin's Rental Housing Market: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 30.
+- Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
+- UDR Buys Framingham Apartment Complex For $95M: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
+- Disposition / Exit - Florida - Equus Capital Announces the Sale of Inspira in Naples Florida: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 60.
+- Slate Furnishes $166M Loan for Astoria Rentals: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 59.
+- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 52.
+- Construction Financing - Other / Unknown - Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 50.
+- Meeting Tonight For 450 Lytton Avenue, Palo Alto: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 49.
+- Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 45.
+- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 45.
+- Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 45.
 
 ## Forward Progression Projects
 
@@ -52,7 +53,7 @@ Generated: 2026-11-30 03:59:16
 
 ## Possible Stalled Projects
 
-- Disposition / Exit - Houston / Texas - 725 Houston Apartments Sit Vacant As Fercan Kalkan Fights Foreclosure: Distressed / Stalled -> Distressed / Stalled, Possible Stall, stall_risk_score 83.
+- None detected.
 
 ## Reappearing Projects
 
@@ -61,20 +62,17 @@ Generated: 2026-11-30 03:59:16
 ## Refinancing / Recap Timing Transitions
 
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
-- Refinancing - Dallas / Texas - Craig Ranch Apartment Owner Lands $38M Financing: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
 - Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
 - Construction Financing - Miami / Florida - SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
-- Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil...: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 29.
-- Construction Financing - New York City / New York - Affinius Provides $135M Construction Loan for Brooklyn Multifamily: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 29.
-- Construction Financing - New York City / New York - Affinius Provides Construction Loan for Three-Building Gowanus Multifamily: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 29.
-- Construction Financing - Miami / Florida - RXR Supplies $140M Construction Loan for Miami Rental Development: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 29.
-- Construction Financing - New York City / New York - Affinius Capital Provides $135M Construction Loan for Brooklyn Multifamily Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 29.
-- Construction Financing - Other / Unknown - Affinius Capital Originates $76M Construction Loan for Wisconsin Student Housing: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 29.
+- Construction Financing - Other / Unknown - Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
+- Slate Furnishes $166M Loan for Astoria Rentals: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 28.
+- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 28.
+- Meeting Tonight For 450 Lytton Avenue, Palo Alto: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 28.
 
 ## Construction Start Transitions
 
-- Construction Financing - Georgia - Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in...: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 67.
-- Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in Georgia: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
+- Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
+- UDR Buys Framingham Apartment Complex For $95M: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
 - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 64.
 - Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 63.
 
@@ -86,24 +84,24 @@ Generated: 2026-11-30 03:59:16
 
 ## Recommended Transition Follow-up Actions
 
-- Use as delivery, lease-up, and underwriting benchmark: Developer Fernmoor Secures $85M in Financing for North Jersey Developments.
-- Use as delivery, lease-up, and underwriting benchmark: General Project Signal - Other / Unknown - Developer Fernmoor Secures $85M in Financing for North Jersey Developments.
-- Use as delivery, lease-up, and underwriting benchmark: Space Craft Breaks Ground on Luxury Multifamily Project in Charlotte.
-- Use as delivery, lease-up, and underwriting benchmark: Announcing Grand Opening of Luxury Multifamily Graduate and Family Housing Complex on University of Idaho Moscow Campus.
-- Use as delivery, lease-up, and underwriting benchmark: Refinancing - Seattle - Olympia Multifamily Community Refinanced with $30M Bridge Loan.
-- Monitor for another run to confirm lifecycle direction: Construction Financing - Georgia - Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in....
-- Monitor for another run to confirm lifecycle direction: Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in Georgia.
-- Use as delivery, lease-up, and underwriting benchmark: Construction Underway At 2372 Ellsworth Street, Southside, Berkeley.
+- Monitor for another run to confirm lifecycle direction: Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M.
+- Monitor for another run to confirm lifecycle direction: UDR Buys Framingham Apartment Complex For $95M.
+- Monitor for another run to confirm lifecycle direction: New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco.
+- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
+- Track maturity, lender, recapitalization need, and potential JV angle: Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture.
+- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F....
+- Use as delivery, lease-up, and underwriting benchmark: Disposition / Exit - Florida - Equus Capital Announces the Sale of Inspira in Naples Florida.
+- Track maturity, lender, recapitalization need, and potential JV angle: Slate Furnishes $166M Loan for Astoria Rentals.
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 631
-- Canonical projects: 139
-- Duplicate project clusters: 103
-- Persistent assets tracked: 139
-- LA persistent asset watch items: 80
+- Raw project references: 662
+- Canonical projects: 166
+- Duplicate project clusters: 115
+- Persistent assets tracked: 166
+- LA persistent asset watch items: 102
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -111,10 +109,10 @@ Generated: 2026-11-30 03:59:16
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 139
-- Institutional-grade signals: 19
-- High-confidence signals: 43
-- Weak/noisy signals: 79
-- High-confidence watchlist items: 43
+- Signals evaluated: 166
+- Institutional-grade signals: 15
+- High-confidence signals: 42
+- Weak/noisy signals: 101
+- High-confidence watchlist items: 42
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

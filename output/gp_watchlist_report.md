@@ -1,23 +1,23 @@
 # Emerging GP Ranking & Watchlist Report
 
-Generated: 2026-11-30 03:58:58
+Generated: 2026-12-01 11:31:19
 
-- GP/developer candidates reviewed: 22
+- GP/developer candidates reviewed: 31
 - Tier 1 Strategic GPs: 0
-- Tier 2 High Potential GPs: 5
+- Tier 2 High Potential GPs: 7
 
 ## Top Emerging GPs
 
+- CBRE: 77 (Tier 2 High Potential GP), New York City / New York, California / LA strategic positioning.
 - Blackstone: 76 (Tier 2 High Potential GP), California, Institutional-backed regional expansion.
-- IPA: 76 (Tier 2 High Potential GP), Georgia, California / LA strategic positioning.
-- Kennedy Wilson: 76 (Tier 2 High Potential GP), Georgia, California / LA strategic positioning.
+- CBRE: 75 (Tier 2 High Potential GP), New York City / New York, California / LA strategic positioning.
+- Walker & Dunlop: 75 (Tier 2 High Potential GP), New York City / New York, California / LA strategic positioning.
+- Hamilton Urban Partners: 74 (Tier 2 High Potential GP), Seattle, Institutional-backed regional expansion.
 - Hines: 73 (Tier 2 High Potential GP), Atlanta / Georgia, California / LA strategic positioning.
-- CBRE: 71 (Tier 2 High Potential GP), Other / Unknown, California / LA strategic positioning.
-- Affinius Capital: 64 (Tier 3 Monitoring GP), New York City / New York, Distressed opportunity positioning.
+- Kennedy Wilson: 71 (Tier 2 High Potential GP), Beverly Hills / California, California / LA strategic positioning.
+- JV: 65 (Tier 3 Monitoring GP), Texas, Institutional-backed regional expansion.
 - Giles Capital Group: 64 (Tier 3 Monitoring GP), Miami / Florida, Distressed opportunity positioning.
-- Santander Bank: 63 (Tier 3 Monitoring GP), Georgia, Distressed opportunity positioning.
-- Berkadia: 61 (Tier 3 Monitoring GP), San Francisco / California, California / LA strategic positioning.
-- OC Investor Group: 61 (Tier 3 Monitoring GP), Los Angeles / California, California / LA strategic positioning.
+- MMG Real Estate Advisors: 63 (Tier 3 Monitoring GP), National, Selective residential growth.
 
 ## Tier 1 Strategic GP
 
@@ -25,23 +25,25 @@ Generated: 2026-11-30 03:58:58
 
 ## Tier 2 High Potential GP
 
+- CBRE: score 77, Tier 2 High Potential GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
 - Blackstone: score 76, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
-- IPA: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- Kennedy Wilson: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- CBRE: score 75, Tier 2 High Potential GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
+- Walker & Dunlop: score 75, Tier 2 High Potential GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
+- Hamilton Urban Partners: score 74, Tier 2 High Potential GP, Seattle, Potential GP partnership candidate. Track JV and capital partner activity.
 - Hines: score 73, Tier 2 High Potential GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- CBRE: score 71, Tier 2 High Potential GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
+- Kennedy Wilson: score 71, Tier 2 High Potential GP, Beverly Hills / California, Capital market and pricing discovery reference. Review LA / California development activity.
 
 ## California / LA GP Activity
 
+- CBRE: score 77, Tier 2 High Potential GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
 - Blackstone: score 76, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
-- IPA: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- Kennedy Wilson: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- CBRE: score 75, Tier 2 High Potential GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
+- Walker & Dunlop: score 75, Tier 2 High Potential GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
 - Hines: score 73, Tier 2 High Potential GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- CBRE: score 71, Tier 2 High Potential GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- Berkadia: score 61, Tier 3 Monitoring GP, San Francisco / California, Capital market and pricing discovery reference. Review LA / California development activity.
+- Kennedy Wilson: score 71, Tier 2 High Potential GP, Beverly Hills / California, Capital market and pricing discovery reference. Review LA / California development activity.
+- Marcus & Millichap: score 62, Tier 3 Monitoring GP, Florida, Capital market and pricing discovery reference. Review LA / California development activity.
 - OC Investor Group: score 61, Tier 3 Monitoring GP, Los Angeles / California, Capital market and pricing discovery reference. Review LA / California development activity.
-- Tishman Speyer: score 57, Tier 3 Monitoring GP, Miami / Florida, Capital market and pricing discovery reference. Review LA / California development activity.
-- Walker & Dunlop: score 56, Tier 3 Monitoring GP, Florida, Capital market and pricing discovery reference. Review LA / California development activity.
+- IPA: score 58, Tier 3 Monitoring GP, Los Angeles / California, Capital market and pricing discovery reference. Review LA / California development activity.
 
 ## BTR / SFR GP Activity
 
@@ -49,13 +51,12 @@ Generated: 2026-11-30 03:58:58
 
 ## Affordable Housing GP Activity
 
-- JV: score 61, Tier 3 Monitoring GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
+- JV: score 65, Tier 3 Monitoring GP, Texas, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## Student Housing GP Activity
 
 - Blackstone: score 76, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Affinius Capital: score 64, Tier 3 Monitoring GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
-- Develop Two Student Housing Communities Near University of Kentucky Totaling 2: score 22, Low Signal, Kentucky, General developer monitoring. Monitor only.
+- Affinius Capital: score 58, Tier 3 Monitoring GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## Innovation-Oriented GP Activity
 
@@ -63,29 +64,29 @@ Generated: 2026-11-30 03:58:58
 
 ## Institutional Capital Magnet
 
+- CBRE: score 77, Tier 2 High Potential GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
 - Blackstone: score 76, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
-- IPA: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- Kennedy Wilson: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- CBRE: score 75, Tier 2 High Potential GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
+- Walker & Dunlop: score 75, Tier 2 High Potential GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
+- Hamilton Urban Partners: score 74, Tier 2 High Potential GP, Seattle, Potential GP partnership candidate. Track JV and capital partner activity.
 - Hines: score 73, Tier 2 High Potential GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- CBRE: score 71, Tier 2 High Potential GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- Affinius Capital: score 64, Tier 3 Monitoring GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
+- Kennedy Wilson: score 71, Tier 2 High Potential GP, Beverly Hills / California, Capital market and pricing discovery reference. Review LA / California development activity.
+- JV: score 65, Tier 3 Monitoring GP, Texas, Potential GP partnership candidate. Track JV and capital partner activity.
 - Giles Capital Group: score 64, Tier 3 Monitoring GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
-- Santander Bank: score 63, Tier 3 Monitoring GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- Berkadia: score 61, Tier 3 Monitoring GP, San Francisco / California, Capital market and pricing discovery reference. Review LA / California development activity.
-- OC Investor Group: score 61, Tier 3 Monitoring GP, Los Angeles / California, Capital market and pricing discovery reference. Review LA / California development activity.
+- MMG Real Estate Advisors: score 63, Tier 3 Monitoring GP, National, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## Potential Woomi Partnership Candidates
 
+- CBRE: score 77, Tier 2 High Potential GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
 - Blackstone: score 76, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
-- IPA: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- Kennedy Wilson: score 76, Tier 2 High Potential GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- CBRE: score 75, Tier 2 High Potential GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
+- Walker & Dunlop: score 75, Tier 2 High Potential GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
+- Hamilton Urban Partners: score 74, Tier 2 High Potential GP, Seattle, Potential GP partnership candidate. Track JV and capital partner activity.
 - Hines: score 73, Tier 2 High Potential GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- CBRE: score 71, Tier 2 High Potential GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- Affinius Capital: score 64, Tier 3 Monitoring GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
+- Kennedy Wilson: score 71, Tier 2 High Potential GP, Beverly Hills / California, Capital market and pricing discovery reference. Review LA / California development activity.
+- JV: score 65, Tier 3 Monitoring GP, Texas, Potential GP partnership candidate. Track JV and capital partner activity.
 - Giles Capital Group: score 64, Tier 3 Monitoring GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
-- Santander Bank: score 63, Tier 3 Monitoring GP, Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- JV: score 61, Tier 3 Monitoring GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
-- Fannie Mae: score 60, Tier 3 Monitoring GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
+- MMG Real Estate Advisors: score 63, Tier 3 Monitoring GP, National, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## GP Source Expansion Summary
 
@@ -114,31 +115,31 @@ Market entry window scoring is available in `market_entry_window_report.md`.
 
 ## Recommended Management Meeting Targets
 
-- Blackstone: Track JV and capital partner activity (Medium confidence).
-- IPA: Track JV and capital partner activity (Medium confidence).
-- Kennedy Wilson: Track JV and capital partner activity (Medium confidence).
-- Hines: Track JV and capital partner activity (Medium confidence).
 - CBRE: Track JV and capital partner activity (High confidence).
+- Blackstone: Track JV and capital partner activity (Medium confidence).
+- CBRE: Track JV and capital partner activity (Medium confidence).
+- Walker & Dunlop: Track JV and capital partner activity (Medium confidence).
+- Hamilton Urban Partners: Track JV and capital partner activity (Medium confidence).
 
 ## Recommended Strategic Follow-up Actions
 
-- Blackstone: Track JV and capital partner activity.
-- IPA: Track JV and capital partner activity.
-- Kennedy Wilson: Track JV and capital partner activity.
-- Hines: Track JV and capital partner activity.
 - CBRE: Track JV and capital partner activity.
-- Affinius Capital: Track JV and capital partner activity.
-- Giles Capital Group: Track JV and capital partner activity.
-- Santander Bank: Track JV and capital partner activity.
+- Blackstone: Track JV and capital partner activity.
+- CBRE: Track JV and capital partner activity.
+- Walker & Dunlop: Track JV and capital partner activity.
+- Hamilton Urban Partners: Track JV and capital partner activity.
+- Hines: Track JV and capital partner activity.
+- Kennedy Wilson: Review LA / California development activity.
+- JV: Track JV and capital partner activity.
 
 
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 139
-- Institutional-grade signals: 19
-- High-confidence signals: 43
-- Weak/noisy signals: 79
-- High-confidence watchlist items: 43
+- Signals evaluated: 166
+- Institutional-grade signals: 15
+- High-confidence signals: 42
+- Weak/noisy signals: 101
+- High-confidence watchlist items: 42
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

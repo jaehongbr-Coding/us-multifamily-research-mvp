@@ -1,16 +1,18 @@
 # LA Development Lifecycle Watch Report
 
-Generated: 2026-11-30 03:59:16
+Generated: 2026-12-01 11:31:34
 
-- Total LA lifecycle watch items: 37
+- Total LA lifecycle watch items: 43
 
 ## LA Lifecycle Stage Distribution
 
-- Unknown Stage: 23
-- Refinancing / Recapitalization: 4
-- Site Acquisition / Site Control: 4
-- Early Site Signal: 4
+- Unknown Stage: 26
+- Site Acquisition / Site Control: 6
+- Refinancing / Recapitalization: 3
+- Early Site Signal: 3
 - Building Permit / Construction Permit: 2
+- Distressed / Stalled: 2
+- Entitlement Under Review: 1
 
 ## Koreatown / Wilshire Lifecycle Watch
 
@@ -42,7 +44,8 @@ Generated: 2026-11-30 03:59:16
 
 ## Stalled / Distressed LA Project Watch
 
-- None detected.
+- Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction: Distressed / Stalled, Monitor stalled project opportunity, opportunity 78.
+- Yellowstone Plans 195 Apartments at Former Maxwell Hotel in Midtown East: Distressed / Stalled, Monitor stalled project opportunity, opportunity 76.
 
 ## Construction-Ready LA Project Watch
 
@@ -51,24 +54,24 @@ Generated: 2026-11-30 03:59:16
 
 ## Recommended LA Lifecycle Follow-up Actions
 
-- Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil....
-- Monitor lifecycle status for repeated confirmation: Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California.
-- Monitor permit status, financing, and construction-start readiness: New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco.
-- Monitor lifecycle status for repeated confirmation: Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey.
-- Monitor lifecycle status for repeated confirmation: OC Investor Group Buys Two Apartment Properties in Venice.
-- Monitor lifecycle status for repeated confirmation: New look for Metro joint development at 675 S. Crenshaw Blvd..
-- Monitor permit status, financing, and construction-start readiness: Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F....
-- Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
+- Monitor lifecycle status for repeated confirmation: East Village Mixed-Use Multifamily Secures $203M Construction Financing.
+- Monitor lifecycle status for repeated confirmation: Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals.
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego.
+- Monitor lifecycle status for repeated confirmation: Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing.
+- Monitor lifecycle status for repeated confirmation: Acquisition - Beverly Hills / California - Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M.
+- Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: Slate Furnishes $166M Loan for Astoria Rentals.
+- Monitor lifecycle status for repeated confirmation: Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego.
+- Monitor lifecycle status for repeated confirmation: Construction Financing - Other / Unknown - Willow Valley Lands $259M Construction Financing for Lancaster Pennsylvania Multifamily Se....
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 78
-- Newly detected projects: 9
+- Lifecycle transitions analyzed: 82
+- Newly detected projects: 51
 - Forward progression projects: 0
-- Possible stalled projects: 1
-- LA lifecycle transition watch items: 36
+- Possible stalled projects: 0
+- LA lifecycle transition watch items: 41
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -76,10 +79,10 @@ Generated: 2026-11-30 03:59:16
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 631
-- Canonical projects: 139
-- Duplicate project clusters: 103
-- Persistent assets tracked: 139
-- LA persistent asset watch items: 80
+- Raw project references: 662
+- Canonical projects: 166
+- Duplicate project clusters: 115
+- Persistent assets tracked: 166
+- LA persistent asset watch items: 102
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

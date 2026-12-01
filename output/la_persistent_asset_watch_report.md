@@ -1,20 +1,21 @@
 # LA Persistent Asset Watch Report
 
-Generated: 2026-11-30 03:59:16
+Generated: 2026-12-01 11:31:34
 
-- Total LA persistent asset watch items: 80
+- Total LA persistent asset watch items: 102
 
 ## Priority LA Asset Watch Items
 
-- Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California: Southern California, Unknown Stage, Track repeat project updates.
-- Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey: Los Angeles, Unknown Stage, Track repeat project updates.
-- Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil...: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
+- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Los Angeles, Unknown Stage, Track repeat project updates.
+- Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego: California, Unknown Stage, Track repeat project updates.
+- Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing: Los Angeles, Unknown Stage, Track repeat project updates.
+- Acquisition - Beverly Hills / California - Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M: California, Unknown Stage, Track repeat project updates.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: Los Angeles, Early Site Signal, Track repeat project updates.
-- General Project Signal - Atlanta / Georgia - Space Craft Adding to Charlotte Multifamily Holdings: Los Angeles, Unknown Stage, Track repeat project updates.
-- General Project Signal - Dallas / Texas - Columbus Realty Begins Leasing 1,150-Unit Multifamily Project in Frisco: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
+- Disposition / Exit - Los Angeles / California - L.A. City Council considers Measure ULA tax cut pilot for new housing developments: Los Angeles, Unknown Stage, Track repeat project updates.
+- Entitlement / Permitting - New York - Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home: Los Angeles, Unknown Stage, Track repeat project updates.
 - Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: California, Building Permit / Construction Permit, Track repeat project updates.
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
+- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: California, Building Permit / Construction Permit, Track repeat project updates.
+- Entitlement / Permitting - New York - Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home: Los Angeles, Entitlement Under Review, Track repeat project updates.
 
 ## Koreatown / Wilshire Persistent Assets
 
@@ -39,6 +40,7 @@ Generated: 2026-11-30 03:59:16
 ## Stalled / Delayed LA Asset Watch
 
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
+- Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction: Los Angeles, Distressed / Stalled, Track repeat project updates.
 
 ## Construction / Delivery Transition Watch
 
@@ -46,11 +48,11 @@ Generated: 2026-11-30 03:59:16
 
 ## Recommended Local Follow-up Actions
 
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - San Francisco / California - Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Other / Unknown - CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing.
 - Monitor for repeated project updates: General Project Signal - Los Angeles / California - New look for Metro joint development at 675 S. Crenshaw Blvd..
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil....
-- Monitor for repeated project updates: Entitlement / Permitting - Los Angeles / California - 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Beverly Hills / California - Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M.
+- Monitor for repeated project updates: Construction Financing - Other / Unknown - Willow Valley Lands $259M Construction Financing for Lancaster Pennsylvania Multifamily Se....
+- Monitor for repeated project updates: Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more.
-- Monitor for repeated project updates: Acquisition - Other / Unknown - Fairstead Closes $17M Affordable Housing Transaction in Oklahoma.

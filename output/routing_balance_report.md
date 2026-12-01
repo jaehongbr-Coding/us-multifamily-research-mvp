@@ -1,20 +1,21 @@
 # Routing Balance Report
 
-- Market Intelligence count: 10
-- Development Activity count: 59
-- GP / Capital Activity count: 3
+- Market Intelligence count: 12
+- Development Activity count: 58
+- GP / Capital Activity count: 5
 - Excluded count: 1
-- Rent/Demand candidate count: 4
+- Rent/Demand candidate count: 5
 - Project anchor article count: 52
-- Development-excluded transaction article count: 3
+- Development-excluded transaction article count: 6
 - Low-value promotional excluded count: 1
-- Site / Parcel positive candidates count: 2
-- Site / Parcel excluded transaction count: 0
+- Site / Parcel positive candidates count: 3
+- Site / Parcel excluded transaction count: 1
 - Source missing count: 0
 - Market missing count: 0
-- Stage missing count: 55
+- Stage missing count: 64
 
 ## Rent/Demand Titles
+- Multifamily Absorption Rate Jumps to Three-Year High
 - Multifamily Absorption Rate Remains Below 50%
 - Rent Prices Continue to Rise, While Absorption Remains Low
 - Multifamily Developer Confidence Weakens in Third Quarter
@@ -25,19 +26,20 @@
 
 ## Site / Parcel Included Examples
 - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project | Development Activity | site/parcel signal with project anchor: to build
-- Eastwind to Build Westlake Multifamily Community | Development Activity | site/parcel signal with project anchor: parcel
+- JV Building $128M San Antonio Affordable Housing Venture | Development Activity | site/parcel signal with project anchor: acres + development/site signal
+- Tishman Speyer Buys Second Multifamily Asset in South Florida | Development Activity | site/parcel signal with project anchor: ground lease
 
 ## Site / Parcel Excluded Transaction Examples
-- None
+- KeyCorp Invests in MMG Real Estate Advisors to Build Investment Sales, Financing Platform | Development Activity | operating-asset transaction guard
 
 ## Sample Validation
-- Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 318-unit; project/asset term: development; project financing tied to anchor: acquisition financing)
-- Developer Fernmoor Secures $85M in Financing for North Jersey Developments | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 218-unit; address/street: 450 west westfield avenue; project/asset term: development)
-- Fairstead Closes $17M Affordable Housing Transaction in Oklahoma | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 200-unit; project/asset term: project)
-- OC Investor Group Buys Two Apartment Properties in Venice | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 40 units; address/street: 1400 and 1500 venice blvd; project/asset term: community)
-- Olympia Multifamily Community Refinanced with $30M Bridge Loan | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 128-unit; project/asset term: development)
+- Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 27 apartment; address/street: 2470 c st; project/asset term: apartments)
+- UDR Buys Framingham Apartment Complex For $95M | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 258-unit; address/street: 59 fountain st)
+- L.A. Multifamily Investment Sales Rise in 2026 as Apartment Construction Slows | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 33-story; execution milestone: construction start)
+- Slate Furnishes $166M Loan for Astoria Rentals | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 335-unit; address/street: 19 steinway st; project/asset term: development; project financing tied to anchor: construction loan)
+- Developer retools plan for mixed-use project at 10003 Washington Blvd. in Palms | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (unit/site count: 207-unit; address/street: 10003 washington blvd; project/asset term: project)
+- L.A. City Council considers Measure ULA tax cut pilot for new housing developments | GP / Capital Activity | rent_demand=No | transaction or financing article excluded from Development Activity
+- $191m student housing complex starts work at UC Irvine | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (site/parcel signal: site; project/asset term: project)
 - New look for Metro joint development at 675 S. Crenshaw Blvd. | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (address/street: 675 s. crenshaw blvd; site/parcel signal: site; project/asset term: development)
-- 10 condos planned at 2254 S. Wellesley Ave. in Sawtelle | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (unit/site count: 10-unit; address/street: 2254 s. wellesley ave; project/asset term: project)
-- Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near University of Wisconsin-Madison | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (project/asset term: project; project financing tied to anchor: construction loan)
-- CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 43-unit; project/asset term: community)
-- Berkadia Negotiates $12.6M Sale of Multifamily Property in Canoga Park, California | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (project/asset term: multifamily property)
+- Highgates to Develop $68M Apartment Community in Southeast Louisville | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 384-unit; project/asset term: development; project financing tied to anchor: construction financing)
+- Kidder Mathews Arranges $5.7M Sale of 39-Unit Apartment Portfolio in Seattle | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 39-unit; address/street: 39 units at 625-627 fourth ave; project/asset term: apartments)

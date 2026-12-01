@@ -1,22 +1,22 @@
 # GP Routing Quality Report
 
-Generated: 2026-11-30 03:58:52
+Generated: 2026-12-01 11:31:08
 
 ## Summary
-- Total GP / Capital candidates: 41
-- Selected GP / Capital articles: 22
-- Debt Financing count: 6
-- Refinancing count: 2
-- Construction Financing count: 8
-- Acquisition Financing count: 1
-- Equity Transaction count: 1
-- Operator Activity count: 2
-- Other / Unknown market count: 29
+- Total GP / Capital candidates: 48
+- Selected GP / Capital articles: 24
+- Debt Financing count: 7
+- Refinancing count: 0
+- Construction Financing count: 9
+- Acquisition Financing count: 0
+- Equity Transaction count: 0
+- Operator Activity count: 0
+- Other / Unknown market count: 30
 
 ## Routing Regression Summary
-- Market Intelligence routed articles: 10
-- Development Activity routed articles: 59
-- GP / Capital Activity routed articles: 3
+- Market Intelligence routed articles: 12
+- Development Activity routed articles: 58
+- GP / Capital Activity routed articles: 5
 - Market-protected research / macro / supply articles: 3
 - Approval / Entitlement development rows: 0
 - Site / Parcel development rows: 0
@@ -24,50 +24,46 @@ Generated: 2026-11-30 03:58:52
 - Routing rule: approval / entitlement wording takes priority over Site / Parcel when both appear.
 
 ## Activity Type Distribution
-- disposition_exit: 10
-- construction_financing: 8
-- acquisition: 7
-- debt_financing: 6
-- joint_venture: 3
-- refinancing: 2
-- asset_management_operator_activity: 2
-- acquisition_financing: 1
-- equity_transaction: 1
-- recapitalization: 1
+- disposition_exit: 16
+- acquisition: 9
+- construction_financing: 9
+- debt_financing: 7
+- joint_venture: 6
+- private_equity_activity: 1
 
 ## Excluded from GP / Capital with Reason
 - No obvious GP / Capital keyword article was excluded.
 
 ## Top Unresolved Market Extraction Examples
-- Developer Fernmoor Secures $85M in Financing for North Jersey Developments | Yield PRO | no city, state, or market keyword detected
-- Fairstead Closes $17M Affordable Housing Transaction in Oklahoma | Connect CRE | no city, state, or market keyword detected
-- Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near University of Wisconsin-Madison | REBusiness Online | no city, state, or market keyword detected
-- CBRE Brokers $14.9M Sale of Apartment Building in Fair Lawn, New Jersey | REBusiness Online | no city, state, or market keyword detected
-- Greystone Lends $26M for Chicago-Area Multifamily Acquisition | Commercial Observer | no city, state, or market keyword detected
+- Marcus & Millichap Brokers $13.5M Sale of Metro Boston Apartment Building | REBusiness Online | no city, state, or market keyword detected
+- KeyCorp Invests in MMG Real Estate Advisors to Build Investment Sales, Financing Platform | Connect CRE | used broad market bucket: National
+- Willow Valley Lands $259M Construction Financing for Lancaster Pennsylvania Multifamily Senior Development | Yield PRO | no city, state, or market keyword detected
+- 2026 Apartment Reappraisals Cut Values by a Third | Commercial Observer | used broad market bucket: National
 - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
+- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin | Yield PRO | no city, state, or market keyword detected
 - Declining Conditions for Multifamily Missing Middle | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 - Multifamily Missing Middle Falls Back | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 - Multifamily Missing Middle Construction: First Quarter 2026 | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
-- Affinius Capital Originates $76M Construction Loan for Wisconsin Student Housing | Commercial Observer | no city, state, or market keyword detected
+- Multifamily Absorption Rate Jumps to Three-Year High | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 - Multifamily Absorption Rate Remains Below 50% | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 - Shorter Apartment Construction Time in 2025 | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
+- Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property | REBusiness Online | no city, state, or market keyword detected
 - AI, Automation & the Future of Multifamily Finance | Multifamily Executive | no city, state, or market keyword detected
-- Multifamily Built-for-Rent Share Rises | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
-- Second Quarter 2026 Multifamily Construction Data | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
+- $3B Mixed-Use District Proposed Around Baltimore’s Camden Yards | Commercial Observer | no city, state, or market keyword detected
 
 ## Sample Selected GP / Capital Articles
-- Wolff Company Pays $75M for Milwaukee Area Luxury Multifamily Apartment Community | acquisition_financing | Denver / Colorado | Yield PRO
-- Developer Fernmoor Secures $85M in Financing for North Jersey Developments | debt_financing | Other / Unknown | Yield PRO
-- Olympia Multifamily Community Refinanced with $30M Bridge Loan | refinancing | Seattle | Connect CRE
-- Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near University of Wisconsin-Madison | construction_financing | Other / Unknown | REBusiness Online
-- Affinius Provides Construction Loan for Three-Building Gowanus Multifamily | construction_financing | New York City / New York | Connect CRE Apartments
-- SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower | construction_financing | Miami / Florida | Connect CRE South Florida
+- UDR Buys Framingham Apartment Complex For $95M | acquisition | Colorado | Bisnow
+- Slate Furnishes $166M Loan for Astoria Rentals | construction_financing | New York City / New York | Connect CRE
+- L.A. City Council considers Measure ULA tax cut pilot for new housing developments | debt_financing | Los Angeles / California | Urbanize LA
+- Highgates to Develop $68M Apartment Community in Southeast Louisville | construction_financing | Louisville / Kentucky | REBusiness Online
+- ACRE, NORD Secure Construction Financing for Waterfront Development | construction_financing | New York | Connect CRE Apartments
 - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project | construction_financing | Miami / Florida | Connect CRE South Florida
-- Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in Georgia | construction_financing | Georgia | Yield PRO
-- RXR Supplies $140M Construction Loan for Miami Rental Development | construction_financing | Miami / Florida | Commercial Observer
+- Yellowstone Plans 195 Apartments at Former Maxwell Hotel in Midtown East | private_equity_activity | New York City / New York | Commercial Observer
+- KeyCorp Invests in MMG Real Estate Advisors to Build Investment Sales, Financing Platform | joint_venture | National | Connect CRE
+- JV Building $128M San Antonio Affordable Housing Venture | joint_venture | Texas | Connect CRE
+- S. Florida Apartment Developers Form Joint Venture | joint_venture | Miami / Florida | Connect CRE South Florida
 - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture | joint_venture | Miami / Florida | Connect CRE South Florida
-- Affinius Provides $135M Construction Loan for Brooklyn Multifamily | asset_management_operator_activity | New York City / New York | Commercial Observer
-- Tishman Speyer Adds Dania Beach Rental Asset to Florida Holdings | acquisition | Miami / Florida | Connect CRE South Florida
-- Affinius Capital Provides $135M Construction Loan for Brooklyn Multifamily Project | construction_financing | New York City / New York | REBusiness Online
-- Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamily High-Rise | refinancing | Florida | REBusiness Online
-- Optimus Properties Buys South Pasadena Mixed-Use Asset for $6.45M | acquisition | Los Angeles / California | Connect CRE California
+- Willow Valley Lands $259M Construction Financing for Lancaster Pennsylvania Multifamily Senior Development | construction_financing | Other / Unknown | Yield PRO
+- East Village Mixed-Use Multifamily Secures $203M Construction Financing | construction_financing | New York City / New York | Yield PRO
+- RXR Lends $140M for Aventura Highrise Apartment Project | construction_financing | Miami / Florida | Connect CRE South Florida
+- 2026 Apartment Reappraisals Cut Values by a Third | debt_financing | National | Commercial Observer

@@ -1,39 +1,38 @@
 # Distress Watchlist Report
 
-Generated: 2026-11-30 03:59:13
+Generated: 2026-12-01 11:31:32
 
-- Total distress signals: 15
+- Total distress signals: 12
 
 ## Top Distress Watch Items
 
-- construction loan gap in Other / Unknown: Construction Financing - Other / Unknown - Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near Univer..., score 67. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Affinius Provides $135M Construction Loan for Brooklyn Multifamily, score 66. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Georgia: Construction Financing - Georgia - Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in..., score 65. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- refinancing stress in Florida: Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil..., score 65. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Other / Unknown: Construction Financing - Other / Unknown - Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin, score 65. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - refinancing stress in Miami / Florida: Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture, score 65. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Affinius Provides Construction Loan for Three-Building Gowanus Multifamily, score 64. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- bridge loan stress in Seattle: Refinancing - Seattle - Olympia Multifamily Community Refinanced with $30M Bridge Loan, score 63. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - RXR Supplies $140M Construction Loan for Miami Rental Development, score 63. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Affinius Capital Provides $135M Construction Loan for Brooklyn Multifamily Project, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- refinancing stress in Dallas / Texas: Refinancing - Dallas / Texas - Craig Ranch Apartment Owner Lands $38M Financing, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in New York: Construction Financing - New York - ACRE, NORD Secure Construction Financing for Waterfront Development, score 64. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals, score 64. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in New York City / New York: Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- foreclosure in Dallas / Texas: Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction, score 61. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower, score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project, score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - RXR Lends $140M for Aventura Highrise Apartment Project, score 59. Monitor for repeated distress signals.
+- construction loan gap in Louisville / Kentucky: Construction Financing - Louisville / Kentucky - Highgates to Develop $68M Apartment Community in Southeast Louisville, score 58. Monitor for repeated distress signals.
 
 ## Refinancing Stress Watch
 
-- refinancing stress in Florida: Refinancing - Florida - Walker & Dunlop Arranges $285M Loan for Refinancing of Downtown Fort Lauderdale Multifamil..., score 65. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - refinancing stress in Miami / Florida: Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture, score 65. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- refinancing stress in Dallas / Texas: Refinancing - Dallas / Texas - Craig Ranch Apartment Owner Lands $38M Financing, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 
 ## Construction Financing Gap Watch
 
-- construction loan gap in Other / Unknown: Construction Financing - Other / Unknown - Affinius Capital Provides $75.5M Construction Loan for Student Housing Project Near Univer..., score 67. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Affinius Provides $135M Construction Loan for Brooklyn Multifamily, score 66. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Georgia: Construction Financing - Georgia - Shimuzu Joint Venture Secures $90M Construction Loan for New Luxury Multifamily Project in..., score 65. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Affinius Provides Construction Loan for Three-Building Gowanus Multifamily, score 64. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - RXR Supplies $140M Construction Loan for Miami Rental Development, score 63. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Affinius Capital Provides $135M Construction Loan for Brooklyn Multifamily Project, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Other / Unknown: Construction Financing - Other / Unknown - Affinius Capital Originates $76M Construction Loan for Wisconsin Student Housing, score 61. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Other / Unknown: Construction Financing - Other / Unknown - Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin, score 65. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in New York: Construction Financing - New York - ACRE, NORD Secure Construction Financing for Waterfront Development, score 64. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals, score 64. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in New York City / New York: Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower, score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project, score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - RXR Lends $140M for Aventura Highrise Apartment Project, score 59. Monitor for repeated distress signals.
+- construction loan gap in Louisville / Kentucky: Construction Financing - Louisville / Kentucky - Highgates to Develop $68M Apartment Community in Southeast Louisville, score 58. Monitor for repeated distress signals.
+- construction loan gap in Other / Unknown: Construction Financing - Other / Unknown - Willow Valley Lands $259M Construction Financing for Lancaster Pennsylvania Multifamily Se..., score 56. Monitor for repeated distress signals.
+- construction loan gap in Other / Unknown: Construction Financing - Other / Unknown - Meeting Tonight For 450 Lytton Avenue, Palo Alto, score 47. Monitor for repeated distress signals.
 
 ## Stalled Project Watch
 
@@ -41,7 +40,7 @@ Generated: 2026-11-30 03:59:13
 
 ## Distressed Seller / Sponsor Watch
 
-- foreclosure in Houston / Texas: Disposition / Exit - Houston / Texas - 725 Houston Apartments Sit Vacant As Fercan Kalkan Fights Foreclosure, score 61. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- foreclosure in Dallas / Texas: Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction, score 61. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 
 ## Timing / Market Entry Window Summary
 
@@ -55,14 +54,12 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Market Concentration of Distress Signals
 
-- New York City / New York: 4 distress signal(s)
 - Miami / Florida: 4 distress signal(s)
-- Other / Unknown: 2 distress signal(s)
-- Georgia: 1 distress signal(s)
-- Florida: 1 distress signal(s)
-- Seattle: 1 distress signal(s)
+- Other / Unknown: 3 distress signal(s)
+- New York City / New York: 2 distress signal(s)
+- New York: 1 distress signal(s)
 - Dallas / Texas: 1 distress signal(s)
-- Houston / Texas: 1 distress signal(s)
+- Louisville / Kentucky: 1 distress signal(s)
 
 ## Implications for Woomi / Woomi Global
 
@@ -71,18 +68,18 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 ## Recommended Next Actions
 
 - Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in Other / Unknown.
-- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in New York City / New York.
-- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in Georgia.
-- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: refinancing stress in Florida.
 - Track debt maturity, lender exposure, sponsor stress, and recapitalization options: refinancing stress in Miami / Florida.
+- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in New York.
+- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in New York City / New York.
+- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in New York City / New York.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 78
-- LA lifecycle watch items: 37
-- Stage mix: Refinancing / Recapitalization: 14, Unknown Stage: 42, Delivery / Opening: 9, Vertical Construction: 2, Building Permit / Construction Permit: 2
+- Lifecycle records: 82
+- LA lifecycle watch items: 43
+- Stage mix: Refinancing / Recapitalization: 7, Site Acquisition / Site Control: 10, Unknown Stage: 53, Vertical Construction: 2, Building Permit / Construction Permit: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -90,11 +87,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 78
-- Newly detected projects: 9
+- Lifecycle transitions analyzed: 82
+- Newly detected projects: 51
 - Forward progression projects: 0
-- Possible stalled projects: 1
-- LA lifecycle transition watch items: 36
+- Possible stalled projects: 0
+- LA lifecycle transition watch items: 41
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -102,11 +99,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 631
-- Canonical projects: 139
-- Duplicate project clusters: 103
-- Persistent assets tracked: 139
-- LA persistent asset watch items: 80
+- Raw project references: 662
+- Canonical projects: 166
+- Duplicate project clusters: 115
+- Persistent assets tracked: 166
+- LA persistent asset watch items: 102
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -114,10 +111,10 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 139
-- Institutional-grade signals: 19
-- High-confidence signals: 43
-- Weak/noisy signals: 79
-- High-confidence watchlist items: 43
+- Signals evaluated: 166
+- Institutional-grade signals: 15
+- High-confidence signals: 42
+- Weak/noisy signals: 101
+- High-confidence watchlist items: 42
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-11-30 03:59:16
+Generated: 2026-12-01 11:31:34
 
-- Total raw project references: 631
-- Total canonical projects: 139
-- Duplicate project clusters: 103
-- High-confidence project identities: 631
+- Total raw project references: 662
+- Total canonical projects: 166
+- Duplicate project clusters: 115
+- High-confidence project identities: 662
 - Low-confidence identities needing review: 0
-- LA / California project references: 334
+- LA / California project references: 389
 
 ## Top Repeated Projects
 
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: 41 occurrence(s), confidence 80.
+- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
+- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
+- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
+- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
+- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
+- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
+- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
+- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
+- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
+- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

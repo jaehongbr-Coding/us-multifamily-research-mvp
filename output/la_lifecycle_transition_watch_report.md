@@ -1,8 +1,8 @@
 # LA Lifecycle Transition Watch Report
 
-Generated: 2026-12-01 11:31:34
+Generated: 2026-12-02 18:01:27
 
-- Total LA lifecycle transition watch items: 41
+- Total LA lifecycle transition watch items: 44
 
 ## LA Projects Moving Forward
 
@@ -10,42 +10,47 @@ Generated: 2026-12-01 11:31:34
 
 ## LA Projects With Stall Risk
 
-- None detected.
+- Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction: Distressed / Stalled -> Distressed / Stalled, Stalled project opportunity watch.
 
 ## LA Permit / Construction Start Watch
 
-- New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco: Building Permit / Construction Permit -> Building Permit / Construction Permit, Permit issuance watch.
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: Building Permit / Construction Permit -> Building Permit / Construction Permit, Permit issuance watch.
+- None detected.
 
 ## LA Refinancing / Recap Timing Watch
 
+- Slate Furnishes $166M Loan for Astoria Rentals: Refinancing / Recapitalization -> Refinancing / Recapitalization, Refinancing / recap timing watch.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Refinancing / recap timing watch.
-- Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture: Refinancing / Recapitalization -> Refinancing / Recapitalization, Refinancing / recap timing watch.
-- Slate Furnishes $166M Loan for Astoria Rentals: No Previous Record -> Refinancing / Recapitalization, Refinancing / recap timing watch.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: No Previous Record -> Refinancing / Recapitalization, Refinancing / recap timing watch.
+- LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: No Previous Record -> Refinancing / Recapitalization, Refinancing / recap timing watch.
+- Construction Financing - Other / Unknown - LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: No Previous Record -> Refinancing / Recapitalization, Refinancing / recap timing watch.
+- Construction Financing - Miami / Florida - Lefferts Lands $60M Construction Loan for Miami Beach Condo: No Previous Record -> Refinancing / Recapitalization, Refinancing / recap timing watch.
+- JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project: No Previous Record -> Refinancing / Recapitalization, Refinancing / recap timing watch.
 
 ## LA Delivery / Lease-Up Benchmarks
 
-- None detected.
+- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: No Previous Record -> Delivery / Opening, Delivery / lease-up benchmark.
+- 304-Unit Charlotte Rental Community Trades for $114.7M: No Previous Record -> Delivery / Opening, Delivery / lease-up benchmark.
+- NYC To Lose 80,000 Rent-Stabilized Units As Tax Breaks Expire, Report Finds: No Previous Record -> Stabilized / Operating, Delivery / lease-up benchmark.
 
 ## Recommended LA Transition Follow-up Actions
 
-- Monitor for another run to confirm lifecycle direction: New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco.
-- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
-- Track maturity, lender, recapitalization need, and potential JV angle: Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture.
-- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F....
+- Use as delivery, lease-up, and underwriting benchmark: Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments.
 - Track maturity, lender, recapitalization need, and potential JV angle: Slate Furnishes $166M Loan for Astoria Rentals.
-- Monitor for another run to confirm lifecycle direction: New look for Metro joint development at 675 S. Crenshaw Blvd..
-- Monitor for another run to confirm lifecycle direction: Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M.
-- Monitor for another run to confirm lifecycle direction: JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine.
+- Use as delivery, lease-up, and underwriting benchmark: 304-Unit Charlotte Rental Community Trades for $114.7M.
+- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
+- Track maturity, lender, recapitalization need, and potential JV angle: Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property.
+- Track maturity, lender, recapitalization need, and potential JV angle: LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower.
+- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Other / Unknown - LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower.
+- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Lefferts Lands $60M Construction Loan for Miami Beach Condo.
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 662
-- Canonical projects: 166
-- Duplicate project clusters: 115
-- Persistent assets tracked: 166
-- LA persistent asset watch items: 102
+- Raw project references: 587
+- Canonical projects: 148
+- Duplicate project clusters: 99
+- Persistent assets tracked: 148
+- LA persistent asset watch items: 108
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

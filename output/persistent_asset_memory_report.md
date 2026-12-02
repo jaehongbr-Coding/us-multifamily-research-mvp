@@ -1,63 +1,63 @@
 # Persistent Asset Memory Report
 
-Generated: 2026-12-01 11:31:34
+Generated: 2026-12-02 18:01:27
 
-- Total persistent assets tracked: 166
-- Newly detected assets: 150
+- Total persistent assets tracked: 148
+- Newly detected assets: 135
 - Progressing assets: 0
 - Possible stalled assets: 3
 
 ## Highest Priority Asset Watch Items
 
+- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Priority Asset Watch, Delivery / Opening, score 93.
+- Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet: Priority Asset Watch, Site Acquisition / Site Control, score 92.
 - Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Priority Asset Watch, Unknown Stage, score 92.
-- Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing: Priority Asset Watch, Unknown Stage, score 90.
-- Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego: Priority Asset Watch, Unknown Stage, score 89.
-- Acquisition - Beverly Hills / California - Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M: Priority Asset Watch, Unknown Stage, score 86.
-- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Priority Asset Watch, Refinancing / Recapitalization, score 85.
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: Priority Asset Watch, Building Permit / Construction Permit, score 85.
-- Entitlement / Permitting - New York - Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home: Priority Asset Watch, Unknown Stage, score 84.
-- Disposition / Exit - Los Angeles / California - L.A. City Council considers Measure ULA tax cut pilot for new housing developments: Priority Asset Watch, Unknown Stage, score 82.
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: Priority Asset Watch, Building Permit / Construction Permit, score 80.
-- Construction Financing - New York - ACRE, NORD Secure Construction Financing for Waterfront Development: Priority Asset Watch, Site Acquisition / Site Control, score 78.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Priority Asset Watch, Refinancing / Recapitalization, score 91.
+- Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion: Priority Asset Watch, Site Acquisition / Site Control, score 88.
+- Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: Priority Asset Watch, Unknown Stage, score 88.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Priority Asset Watch, Unknown Stage, score 85.
+- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Priority Asset Watch, Refinancing / Recapitalization, score 84.
+- General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta: Priority Asset Watch, Unknown Stage, score 84.
+- General Project Signal - Atlanta / Georgia - 304-Unit Charlotte Rental Community Trades for $114.7M: Priority Asset Watch, Unknown Stage, score 80.
 
 ## Assets With Repeated Financing Signals
 
+- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Priority Asset Watch, Delivery / Opening, score 93.
 - Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Priority Asset Watch, Unknown Stage, score 92.
-- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Priority Asset Watch, Refinancing / Recapitalization, score 85.
-- Construction Financing - Other / Unknown - Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: Priority Asset Watch, Refinancing / Recapitalization, score 75.
-- Office-to-Residential Conversion - New York City / New York - Yellowstone Plans 195 Apartments at Former Maxwell Hotel in Midtown East: Strategic Asset Watch, Unknown Stage, score 70.
-- General Project Signal - Other / Unknown - FHFA keeps loan caps unchanged at $176B in 2027: Strategic Asset Watch, Unknown Stage, score 70.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: Strategic Asset Watch, Refinancing / Recapitalization, score 64.
-- Acquisition - Sun Belt - United Fidelity Bank fails amid multifamily loan concentration: Strategic Asset Watch, Unknown Stage, score 59.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: Strategic Asset Watch, Unknown Stage, score 58.
-- Slate Furnishes $166M Loan for Astoria Rentals: Strategic Asset Watch, Unknown Stage, score 56.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: Strategic Asset Watch, Site Acquisition / Site Control, score 55.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Priority Asset Watch, Refinancing / Recapitalization, score 91.
+- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Priority Asset Watch, Refinancing / Recapitalization, score 84.
+- General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta: Priority Asset Watch, Unknown Stage, score 84.
+- Construction Financing - Other / Unknown - JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project: Priority Asset Watch, Unknown Stage, score 79.
+- Office-to-Residential Conversion - National - $340M Construction Loan Secured For Wanamaker Building Redevelopment: Priority Asset Watch, Refinancing / Recapitalization, score 78.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Strategic Asset Watch, Refinancing / Recapitalization, score 74.
+- Office-to-Residential Conversion - Washington DC - TF Cornerstone Closes $340M Loan to Convert Philadelphia’s Historic Wanamaker Building: Strategic Asset Watch, Unknown Stage, score 72.
+- General Project Signal - Other / Unknown - FHFA keeps loan caps unchanged at $176B in 2027: Strategic Asset Watch, Unknown Stage, score 71.
 
 ## Assets With Repeated Entitlement Signals
 
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: Priority Asset Watch, Building Permit / Construction Permit, score 85.
-- Entitlement / Permitting - New York - Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home: Priority Asset Watch, Unknown Stage, score 84.
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: Priority Asset Watch, Building Permit / Construction Permit, score 80.
-- Entitlement / Permitting - New York - Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home: Priority Asset Watch, Entitlement Under Review, score 78.
-- Office-to-Residential Conversion - New York City / New York - Yellowstone Plans 195 Apartments at Former Maxwell Hotel in Midtown East: Strategic Asset Watch, Unknown Stage, score 70.
-- Office-to-Residential Conversion - New York City / New York - Yellowstone Plans 195 Apartments at Former Maxwell Hotel in Midtown East: Strategic Asset Watch, Distressed / Stalled, score 68.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: Strategic Asset Watch, Refinancing / Recapitalization, score 64.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: Strategic Asset Watch, Unknown Stage, score 58.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: Strategic Asset Watch, Site Acquisition / Site Control, score 55.
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: General Asset Monitoring, Unknown Stage, score 48.
+- Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion: Priority Asset Watch, Site Acquisition / Site Control, score 88.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Priority Asset Watch, Unknown Stage, score 85.
+- Office-to-Residential Conversion - National - $340M Construction Loan Secured For Wanamaker Building Redevelopment: Priority Asset Watch, Refinancing / Recapitalization, score 78.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Strategic Asset Watch, Refinancing / Recapitalization, score 74.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Strategic Asset Watch, Site Acquisition / Site Control, score 73.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Strategic Asset Watch, Unknown Stage, score 70.
+- Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Strategic Asset Watch, Unknown Stage, score 70.
+- General Project Signal - Other / Unknown - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025: Strategic Asset Watch, Vertical Construction, score 66.
+- Office-to-Residential Conversion - National - $340M Construction Loan Secured For Wanamaker Building Redevelopment: Strategic Asset Watch, Refinancing / Recapitalization, score 64.
+- NYC To Lose 80,000 Rent-Stabilized Units As Tax Breaks Expire, Report Finds: Strategic Asset Watch, Stabilized / Operating, score 64.
 
 ## Recurring Asset Signals
 
+- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Priority Asset Watch, Delivery / Opening, score 93.
+- Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet: Priority Asset Watch, Site Acquisition / Site Control, score 92.
 - Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Priority Asset Watch, Unknown Stage, score 92.
-- Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing: Priority Asset Watch, Unknown Stage, score 90.
-- Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego: Priority Asset Watch, Unknown Stage, score 89.
-- Acquisition - Beverly Hills / California - Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M: Priority Asset Watch, Unknown Stage, score 86.
-- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Priority Asset Watch, Refinancing / Recapitalization, score 85.
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: Priority Asset Watch, Building Permit / Construction Permit, score 85.
-- Entitlement / Permitting - New York - Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home: Priority Asset Watch, Unknown Stage, score 84.
-- Disposition / Exit - Los Angeles / California - L.A. City Council considers Measure ULA tax cut pilot for new housing developments: Priority Asset Watch, Unknown Stage, score 82.
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: Priority Asset Watch, Building Permit / Construction Permit, score 80.
-- Construction Financing - New York - ACRE, NORD Secure Construction Financing for Waterfront Development: Priority Asset Watch, Site Acquisition / Site Control, score 78.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Priority Asset Watch, Refinancing / Recapitalization, score 91.
+- Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion: Priority Asset Watch, Site Acquisition / Site Control, score 88.
+- Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: Priority Asset Watch, Unknown Stage, score 88.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Priority Asset Watch, Unknown Stage, score 85.
+- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Priority Asset Watch, Refinancing / Recapitalization, score 84.
+- General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta: Priority Asset Watch, Unknown Stage, score 84.
+- General Project Signal - Atlanta / Georgia - 304-Unit Charlotte Rental Community Trades for $114.7M: Priority Asset Watch, Unknown Stage, score 80.
 
 ## Implications for Woomi / Woomi Global
 
@@ -66,23 +66,23 @@ Generated: 2026-12-01 11:31:34
 
 ## Recommended Asset Memory Follow-up
 
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Beverly Hills / California - Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F....
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Entitlement / Permitting - New York - Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - Los Angeles / California - L.A. City Council considers Measure ULA tax cut pilot for new housing developments.
 
 
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 166
-- Institutional-grade signals: 15
-- High-confidence signals: 42
-- Weak/noisy signals: 101
-- High-confidence watchlist items: 42
+- Signals evaluated: 148
+- Institutional-grade signals: 11
+- High-confidence signals: 37
+- Weak/noisy signals: 90
+- High-confidence watchlist items: 37
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

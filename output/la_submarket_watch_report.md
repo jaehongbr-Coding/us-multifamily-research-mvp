@@ -1,27 +1,25 @@
 # LA / Southern California Submarket Watch Report
 
-Generated: 2026-12-01 11:31:32
+Generated: 2026-12-02 18:01:25
 
-- Total LA / Southern California submarkets detected: 8
+- Total LA / Southern California submarkets detected: 6
 
 ## Top LA / Southern California Submarkets
 
 - Los Angeles: opportunity 100, risk 44, Monitor only.
 - Irvine: opportunity 94, risk 30, Orange County suburban apartment watch.
-- Venice: opportunity 62, risk 30, Monitor only.
-- Pasadena: opportunity 60, risk 30, Pasadena entitlement precedent watch.
-- Downtown Los Angeles: opportunity 12, risk 30, DTLA adaptive reuse watch.
+- Burbank: opportunity 70, risk 30, Monitor only.
+- Wilshire: opportunity 67, risk 55, Koreatown multifamily watch.
+- California: opportunity 35, risk 45, Monitor only.
 - Orange County: opportunity 12, risk 30, Orange County suburban apartment watch.
-- Wilshire: opportunity 12, risk 30, Koreatown multifamily watch.
-- California: opportunity 8, risk 20, Monitor only.
 
 ## Koreatown / Wilshire Watch
 
-- Wilshire: opportunity 12, risk 30, Koreatown multifamily watch.
+- Wilshire: opportunity 67, risk 55, Koreatown multifamily watch.
 
 ## DTLA / Adaptive Reuse Watch
 
-- Downtown Los Angeles: opportunity 12, risk 30, DTLA adaptive reuse watch.
+- None detected.
 
 ## Hollywood / Transit-Oriented Watch
 
@@ -29,7 +27,7 @@ Generated: 2026-12-01 11:31:32
 
 ## Pasadena / Entitlement Precedent Watch
 
-- Pasadena: opportunity 60, risk 30, Pasadena entitlement precedent watch.
+- None detected.
 
 ## Long Beach / Mixed-Use Watch
 
@@ -50,18 +48,16 @@ Generated: 2026-12-01 11:31:32
 
 ## LA CEQA / Entitlement Risk Watch
 
-- None detected.
+- Wilshire: opportunity 67, risk 55, Koreatown multifamily watch.
 
 ## Recommended Local Follow-up Actions
 
 - Track local planning docket and entitlement precedent: Los Angeles / Monitor only.
 - Review potential acquisition pipeline: Irvine / Orange County suburban apartment watch.
-- Review potential acquisition pipeline: Venice / Monitor only.
-- Review potential acquisition pipeline: Pasadena / Pasadena entitlement precedent watch.
-- Monitor only: Downtown Los Angeles / DTLA adaptive reuse watch.
+- Review potential acquisition pipeline: Burbank / Monitor only.
+- Track local planning docket and entitlement precedent: Wilshire / Koreatown multifamily watch.
+- Track local planning docket and entitlement precedent: California / Monitor only.
 - Monitor only: Orange County / Orange County suburban apartment watch.
-- Monitor only: Wilshire / Koreatown multifamily watch.
-- Monitor only: California / Monitor only.
 
 ## Asset / Parcel Intelligence Reference
 
@@ -71,8 +67,8 @@ Asset / parcel-level site clues are available in `asset_parcel_intelligence_repo
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 82
-- LA lifecycle watch items: 43
-- Stage mix: Refinancing / Recapitalization: 7, Site Acquisition / Site Control: 10, Unknown Stage: 53, Vertical Construction: 2, Building Permit / Construction Permit: 2
+- Lifecycle records: 70
+- LA lifecycle watch items: 47
+- Stage mix: Refinancing / Recapitalization: 10, Delivery / Opening: 2, Site Acquisition / Site Control: 7, Unknown Stage: 47, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

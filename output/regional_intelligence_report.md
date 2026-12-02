@@ -1,55 +1,54 @@
 # Regional Intelligence Report
 
-Generated: 2026-12-01 11:31:19
+Generated: 2026-12-02 18:01:13
 
 ## Top 5 Markets By Relevance
 
-- California: Core Watch Market, 16 article(s), average relevance 87.0.
-- Los Angeles: Core Watch Market, 11 article(s), average relevance 93.3.
-- National / Other: General Monitoring, 30 article(s), average relevance 70.7.
-- New York: General Monitoring, 9 article(s), average relevance 88.1.
-- Florida: Strategic Watch Market, 9 article(s), average relevance 79.4.
+- California: Core Watch Market, 14 article(s), average relevance 96.4.
+- Los Angeles: Core Watch Market, 11 article(s), average relevance 96.4.
+- National / Other: General Monitoring, 29 article(s), average relevance 70.0.
+- New York: General Monitoring, 7 article(s), average relevance 84.3.
+- Southeast: Strategic Watch Market, 7 article(s), average relevance 78.0.
 
 ## LA / California Focus
 
-- California: 16 article(s), 9 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
-- Los Angeles: 11 article(s), 7 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
+- California: 14 article(s), 8 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
+- Los Angeles: 11 article(s), 8 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
 
 ## Sun Belt / Texas / Southeast
 
-- Florida: 9 article(s), 6 market signal(s), Strategic Watch Market. Track institutional capital activity.
-- Southeast: 7 article(s), 2 market signal(s), Strategic Watch Market. Watch GP / developer partnership opportunities.
+- Southeast: 7 article(s), 3 market signal(s), Strategic Watch Market. Monitor only.
+- Florida: 5 article(s), 1 market signal(s), Strategic Watch Market. Track institutional capital activity.
 - Texas: 4 article(s), 1 market signal(s), Strategic Watch Market. Monitor supply pipeline and concessions.
-- Dallas: 1 article(s), 0 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
-- Sun Belt: 1 article(s), 0 market signal(s), General Monitoring. Monitor only.
+- Dallas: 2 article(s), 1 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
+- Arizona: 1 article(s), 0 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
 - Austin: 1 article(s), 0 market signal(s), General Monitoring. Monitor only.
 
 ## Coastal Markets
 
-- New York: 9 article(s), 5 market signal(s), General Monitoring. Track institutional capital activity.
-- Seattle: 3 article(s), 2 market signal(s), Strategic Watch Market. Monitor supply pipeline and concessions.
+- New York: 7 article(s), 4 market signal(s), General Monitoring. Track institutional capital activity.
 
 ## National Market Signals
 
-- National / Other: 30 article(s), 8 market signal(s), General Monitoring. Review development underwriting assumptions.
+- National / Other: 29 article(s), 8 market signal(s), General Monitoring. Monitor supply pipeline and concessions.
 
 ## Deal / Project Intelligence
 
 Market-level deal and project signals are available in `deal_pipeline_report.md`.
 - California: JV / Partnership, GP partnership reference.
-- New York: Construction Financing, Capital market signal.
-- California: Disposition / Exit, Capital market signal.
-- Florida: Disposition / Exit, Underwriting benchmark.
-- California: General Project Signal, Entitlement / zoning watch.
+- California: Refinancing, Capital market signal.
+- California: Acquisition, Pricing benchmark.
+- California: Entitlement / Permitting, Entitlement / zoning watch.
+- California: Office-to-Residential Conversion, Capital market signal.
 
 ## Relationship Graph Intelligence
 
 Market-level relationship edges are available in `relationship_graph_report.md`.
 - California: Blackstone -> California (JV / Partnership).
-- Colorado: UDR -> Colorado (Acquisition / Buyer).
-- New York City / New York: Walker & Dunlop -> New York City / New York (Financing Relationship).
-- New York City / New York: Walker & Dunlop -> Queens (Financing Relationship).
-- Atlanta / Georgia: CBRE -> Atlanta (Acquisition / Buyer).
+- California: Alliance Residential -> California (Financing Relationship).
+- California: Alliance Residential -> San Diego (Financing Relationship).
+- New York City / New York: JLL -> New York City / New York (Financing Relationship).
+- New York City / New York: JLL -> Queens (Financing Relationship).
 
 ## Canonical Deal Summary
 
@@ -74,8 +73,8 @@ Opportunity deduplication is available in `opportunity_deduplication_report.md`.
 
 - California: Track LA / California entitlement and zoning updates
 - Los Angeles: Track LA / California entitlement and zoning updates
+- Southeast: Monitor only
 - Florida: Track institutional capital activity
-- Southeast: Watch GP / developer partnership opportunities
 - Texas: Monitor supply pipeline and concessions
-- Seattle: Monitor supply pipeline and concessions
 - Dallas: Review development underwriting assumptions
+- Arizona: Review development underwriting assumptions

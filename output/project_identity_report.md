@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-01 11:31:34
+Generated: 2026-12-02 18:01:27
 
-- Total raw project references: 662
-- Total canonical projects: 166
-- Duplicate project clusters: 115
-- High-confidence project identities: 662
+- Total raw project references: 587
+- Total canonical projects: 148
+- Duplicate project clusters: 99
+- High-confidence project identities: 587
 - Low-confidence identities needing review: 0
-- LA / California project references: 389
+- LA / California project references: 393
 
 ## Top Repeated Projects
 
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
-- General Project Signal - Other / Unknown - Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property: 43 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

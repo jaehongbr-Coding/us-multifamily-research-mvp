@@ -1,32 +1,32 @@
 # LLM Prompt Quality Report
 
-Generated: 2026-12-01 11:31:18
+Generated: 2026-12-02 18:01:12
 
-- Total prompts reviewed: 52
-- Average prompt quality score: 91.7
-- Excellent prompts: 41
-- Good prompts: 11
+- Total prompts reviewed: 44
+- Average prompt quality score: 90.4
+- Excellent prompts: 32
+- Good prompts: 12
 - Needs Improvement prompts: 0
 - Poor prompts: 0
 
 ## Top 5 Strongest Prompts
 
-- 98 (Excellent): David Brecher Buys Queens Apartment Building for $32M
-- 98 (Excellent): Kidder Mathews Arranges $5.7M Sale of 39-Unit Apartment Portfolio in Seattle
-- 98 (Excellent): Hamilton Urban Partners Acquires Two Seattle Apartment Buildings for $5.75M
-- 98 (Excellent): L.A. Multifamily Investment Sales Rise in 2026 as Apartment Construction Slows
-- 98 (Excellent): East Village Mixed-Use Multifamily Secures $203M Construction Financing
+- 98 (Excellent): Helaba Provides $155M Construction Takeout Loan for San Diego Apartments
+- 98 (Excellent): Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M
+- 98 (Excellent): Atlas Capital Buys Rockefeller’s 16 Dupont Street in Brooklyn’s Greenpoint for $350M
+- 98 (Excellent): 304-Unit Charlotte Rental Community Trades for $114.7M
+- 98 (Excellent): The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion
 
 ## Top 5 Weakest Prompts
 
 - 74 (Good): Declining Conditions for Multifamily Missing Middle - Missing: missing extracted numbers; missing market focus; missing market signal
 - 74 (Good): AI, Automation & the Future of Multifamily Finance - Missing: missing extracted numbers; missing market focus; missing market signal
-- 82 (Good): KeyCorp Invests in MMG Real Estate Advisors to Build Investment Sales, Financing Platform - Missing: missing extracted numbers; missing market signal
-- 82 (Good): S. Florida Apartment Developers Form Joint Venture - Missing: missing extracted numbers; missing market signal
-- 82 (Good): Berkadia Arranges Sale of 294-Unit Richmond Multifamily Community to Illinois Firm - Missing: missing extracted numbers; missing market signal
+- 82 (Good): Equus Capital Partners Sells 304-Unit Ispira Apartments in Naples, Florida - Missing: missing extracted numbers; missing market signal
+- 82 (Good): MMG Real Estate Arranges Sale of 120-Unit Apartment Complex in San Antonio - Missing: missing extracted numbers; missing market signal
+- 82 (Good): BAAJA permitting bill passes the House, heads to Trump’s desk - Missing: missing extracted numbers; missing market signal
 
 ## Common Missing Context Issues
 
 - missing market signal: 20
-- missing market focus: 12
-- missing extracted numbers: 9
+- missing extracted numbers: 11
+- missing market focus: 11

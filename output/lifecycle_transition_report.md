@@ -1,51 +1,51 @@
 # Lifecycle Transition Report
 
-Generated: 2026-12-01 11:31:34
+Generated: 2026-12-02 18:01:27
 
-- Total lifecycle transitions analyzed: 82
-- Newly detected projects: 51
+- Total lifecycle transitions analyzed: 70
+- Newly detected projects: 45
 - Forward progression projects: 0
-- Possible stalled projects: 0
+- Possible stalled projects: 1
 - Reappearing projects: 0
 
 ## Strongest Progression Signals
 
-- Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
-- UDR Buys Framingham Apartment Complex For $95M: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
-- New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 64.
+- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 75.
+- Concrete Rising For 2442 Haste Street, Southside, Berkeley: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 65.
+- Slate Furnishes $166M Loan for Astoria Rentals: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 64.
+- 304-Unit Charlotte Rental Community Trades for $114.7M: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 64.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 63.
-- Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 63.
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 63.
-- Disposition / Exit - Florida - Equus Capital Announces the Sale of Inspira in Naples Florida: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 60.
-- Slate Furnishes $166M Loan for Astoria Rentals: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 59.
-- Construction Financing - Miami / Florida - SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 53.
-- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 52.
+- General Project Signal - Other / Unknown - Concrete Rising For 2442 Haste Street, Southside, Berkeley: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 63.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 60.
+- LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 59.
+- Construction Financing - Other / Unknown - LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 57.
+- Construction Financing - Miami / Florida - Lefferts Lands $60M Construction Loan for Miami Beach Condo: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 57.
 
 ## Highest Stall Risk Signals
 
-- Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction: No Previous Record -> Distressed / Stalled, Newly Detected Project, stall_risk_score 43.
-- Yellowstone Plans 195 Apartments at Former Maxwell Hotel in Midtown East: No Previous Record -> Distressed / Stalled, Newly Detected Project, stall_risk_score 40.
-- Office-to-Residential Conversion - San Francisco / California - Office-to-Housing Conversion Proposed For 372-398 Hayes Street, San Francisco: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 38.
-- Optimus Properties Buys South Pasadena Mixed-Use Asset for $6.45M: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 38.
-- New look for Metro joint development at 675 S. Crenshaw Blvd.: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
-- OC Investor Group Buys Two Apartment Properties in Venice: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
-- Office-to-Housing Conversion Proposed For 372-398 Hayes Street, San Francisco: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 36.
-- Acquisition - Los Angeles / California - OC Investor Group Buys Two Apartment Properties in Venice: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
-- General Project Signal - Los Angeles / California - New look for Metro joint development at 675 S. Crenshaw Blvd.: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
-- Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
+- Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction: Distressed / Stalled -> Distressed / Stalled, Possible Stall, stall_risk_score 83.
+- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 34.
+- Construction Financing - Miami / Florida - RXR Lends $140M for Aventura Highrise Apartment Project: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 34.
+- Disposition / Exit - Los Angeles / California - L.A. City Council considers Measure ULA tax cut pilot for new housing developments: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
+- Acquisition - Los Angeles / California - San Fernando Valley Multifamily Property Trades for $450K per Unit: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
+- General Project Signal - California - $191m student housing complex starts work at UC Irvine: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
+- Entitlement / Permitting - Other / Unknown - Mixed-Use Proposal By Hillsdale Caltrain Station, San Mateo: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
+- JV / Partnership - Miami / Florida - S. Florida Apartment Developers Form Joint Venture: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
+- Development Start - Other / Unknown - Multifamily Built-for-Rent Share Rises: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
+- General Project Signal - Other / Unknown - Multifamily Absorption Rate Jumps to Three-Year High: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
 
 ## Newly Detected Projects
 
-- Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
-- UDR Buys Framingham Apartment Complex For $95M: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
-- Disposition / Exit - Florida - Equus Capital Announces the Sale of Inspira in Naples Florida: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 60.
-- Slate Furnishes $166M Loan for Astoria Rentals: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 59.
-- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 52.
-- Construction Financing - Other / Unknown - Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 50.
-- Meeting Tonight For 450 Lytton Avenue, Palo Alto: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 49.
-- Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 45.
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 45.
-- Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 45.
+- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 75.
+- Concrete Rising For 2442 Haste Street, Southside, Berkeley: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 65.
+- 304-Unit Charlotte Rental Community Trades for $114.7M: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 64.
+- General Project Signal - Other / Unknown - Concrete Rising For 2442 Haste Street, Southside, Berkeley: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 63.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 60.
+- LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 59.
+- Construction Financing - Other / Unknown - LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 57.
+- Construction Financing - Miami / Florida - Lefferts Lands $60M Construction Loan for Miami Beach Condo: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 57.
+- Office-to-Residential Conversion - National - $340M Construction Loan Secured For Wanamaker Building Redevelopment: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 52.
+- JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 51.
 
 ## Forward Progression Projects
 
@@ -53,7 +53,7 @@ Generated: 2026-12-01 11:31:34
 
 ## Possible Stalled Projects
 
-- None detected.
+- Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction: Distressed / Stalled -> Distressed / Stalled, Possible Stall, stall_risk_score 83.
 
 ## Reappearing Projects
 
@@ -62,19 +62,20 @@ Generated: 2026-12-01 11:31:34
 ## Refinancing / Recap Timing Transitions
 
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
-- Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
-- Construction Financing - Miami / Florida - SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
-- Construction Financing - Other / Unknown - Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
-- Slate Furnishes $166M Loan for Astoria Rentals: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 28.
-- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 28.
-- Meeting Tonight For 450 Lytton Avenue, Palo Alto: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 28.
+- Construction Financing - Other / Unknown - LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
+- Construction Financing - Miami / Florida - Lefferts Lands $60M Construction Loan for Miami Beach Condo: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
+- Office-to-Residential Conversion - National - $340M Construction Loan Secured For Wanamaker Building Redevelopment: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
+- Construction Financing - Other / Unknown - JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
+- Slate Furnishes $166M Loan for Astoria Rentals: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 28.
+- JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 28.
+- $340M Construction Loan Secured For Wanamaker Building Redevelopment: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 28.
+- LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 27.
 
 ## Construction Start Transitions
 
-- Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
-- UDR Buys Framingham Apartment Complex For $95M: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
-- New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 64.
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 63.
+- Concrete Rising For 2442 Haste Street, Southside, Berkeley: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 65.
+- General Project Signal - Other / Unknown - Concrete Rising For 2442 Haste Street, Southside, Berkeley: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 63.
 
 ## Implications for Woomi / Woomi Global
 
@@ -84,24 +85,24 @@ Generated: 2026-12-01 11:31:34
 
 ## Recommended Transition Follow-up Actions
 
-- Monitor for another run to confirm lifecycle direction: Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M.
-- Monitor for another run to confirm lifecycle direction: UDR Buys Framingham Apartment Complex For $95M.
-- Monitor for another run to confirm lifecycle direction: New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco.
-- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
-- Track maturity, lender, recapitalization need, and potential JV angle: Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture.
-- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F....
-- Use as delivery, lease-up, and underwriting benchmark: Disposition / Exit - Florida - Equus Capital Announces the Sale of Inspira in Naples Florida.
+- Use as delivery, lease-up, and underwriting benchmark: Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments.
+- Monitor for another run to confirm lifecycle direction: Concrete Rising For 2442 Haste Street, Southside, Berkeley.
 - Track maturity, lender, recapitalization need, and potential JV angle: Slate Furnishes $166M Loan for Astoria Rentals.
+- Use as delivery, lease-up, and underwriting benchmark: 304-Unit Charlotte Rental Community Trades for $114.7M.
+- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
+- Monitor for another run to confirm lifecycle direction: General Project Signal - Other / Unknown - Concrete Rising For 2442 Haste Street, Southside, Berkeley.
+- Track maturity, lender, recapitalization need, and potential JV angle: Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property.
+- Track maturity, lender, recapitalization need, and potential JV angle: LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower.
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 662
-- Canonical projects: 166
-- Duplicate project clusters: 115
-- Persistent assets tracked: 166
-- LA persistent asset watch items: 102
+- Raw project references: 587
+- Canonical projects: 148
+- Duplicate project clusters: 99
+- Persistent assets tracked: 148
+- LA persistent asset watch items: 108
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -109,10 +110,10 @@ Generated: 2026-12-01 11:31:34
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 166
-- Institutional-grade signals: 15
-- High-confidence signals: 42
-- Weak/noisy signals: 101
-- High-confidence watchlist items: 42
+- Signals evaluated: 148
+- Institutional-grade signals: 11
+- High-confidence signals: 37
+- Weak/noisy signals: 90
+- High-confidence watchlist items: 37
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

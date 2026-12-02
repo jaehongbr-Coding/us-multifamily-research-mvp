@@ -216,6 +216,7 @@
 20261129-033104-e2c9c6c2,2026-11-29,Construction financing still selective,8,8,Broadly Confirmed,New York City / New York,construction loan,fading,,4,0,0.375
 20261130-035852-50d05d6c,2026-11-30,Construction financing still selective,9,9,Broadly Confirmed,New York City / New York,construction loan,expanding,,5,0,0.333
 20261201-113108-b240fd7e,2026-12-01,Construction financing still selective,10,10,Broadly Confirmed,Miami / Florida,construction loan,expanding,,6,2,0.3
+20261202-180105-b46f87bc,2026-12-02,Construction financing still selective,8,8,Broadly Confirmed,Miami / Florida,construction loan,fading,,6,2,0.25
 20260519-021700-3e3a74df,2026-05-19,Institutional recap over expansion,2,2,Early Signal,New York,refinancing,newly emerging,,2,1,0.5
 20260520-040606-6613d3b9,2026-05-20,Institutional recap over expansion,4,4,Moderate Signal,New York,refinancing,expanding,,4,1,0.25
 20260520-051844-b14f8dba,2026-05-20,Institutional recap over expansion,4,4,Moderate Signal,New York,refinancing,stable,,4,1,0.25
@@ -433,6 +434,7 @@
 20261129-033104-e2c9c6c2,2026-11-29,Institutional recap over expansion,2,2,Early Signal,Miami / Florida,refinancing,fading,,2,1,0.5
 20261130-035852-50d05d6c,2026-11-30,Institutional recap over expansion,3,3,Moderate Signal,Miami / Florida,refinancing,expanding,,3,1,0.333
 20261201-113108-b240fd7e,2026-12-01,Institutional recap over expansion,1,1,Source-Concentrated,Miami / Florida,refinancing,fading,,1,0,1.0
+20261202-180105-b46f87bc,2026-12-02,Institutional recap over expansion,1,1,Source-Concentrated,New York City / New York,refinancing,stable,,1,2,1.0
 20260519-021700-3e3a74df,2026-05-19,JV / partnership activity observed,7,7,Broadly Confirmed,New York,,newly emerging,,6,1,0.286
 20260520-040606-6613d3b9,2026-05-20,JV / partnership activity observed,6,6,Broadly Confirmed,New York,,fading,,5,3,0.333
 20260520-051844-b14f8dba,2026-05-20,JV / partnership activity observed,6,6,Broadly Confirmed,New York,,stable,,5,3,0.333
@@ -650,6 +652,7 @@
 20261129-033104-e2c9c6c2,2026-11-29,JV / partnership activity observed,6,6,Broadly Confirmed,Miami / Florida,,fading,,5,0,0.333
 20261130-035852-50d05d6c,2026-11-30,JV / partnership activity observed,7,7,Broadly Confirmed,Miami / Florida,,expanding,,6,0,0.286
 20261201-113108-b240fd7e,2026-12-01,JV / partnership activity observed,9,9,Broadly Confirmed,Miami / Florida,,expanding,,5,1,0.333
+20261202-180105-b46f87bc,2026-12-02,JV / partnership activity observed,7,7,Broadly Confirmed,California,,fading,,5,0,0.286
 20260519-021700-3e3a74df,2026-05-19,LA entitlement precedent accumulation,10,10,Broadly Confirmed,Los Angeles,,newly emerging,,5,0,0.3
 20260520-040606-6613d3b9,2026-05-20,LA entitlement precedent accumulation,8,8,Broadly Confirmed,Los Angeles,,fading,,5,0,0.25
 20260520-051844-b14f8dba,2026-05-20,LA entitlement precedent accumulation,8,8,Broadly Confirmed,Los Angeles,,stable,,5,0,0.25
@@ -867,6 +870,7 @@
 20261129-033104-e2c9c6c2,2026-11-29,LA entitlement precedent accumulation,8,8,Moderate Signal,Los Angeles / California,,expanding,,3,0,0.625
 20261130-035852-50d05d6c,2026-11-30,LA entitlement precedent accumulation,6,6,Moderate Signal,Los Angeles / California,,fading,,3,0,0.667
 20261201-113108-b240fd7e,2026-12-01,LA entitlement precedent accumulation,6,6,Broadly Confirmed,Los Angeles / California,,stable,,4,0,0.333
+20261202-180105-b46f87bc,2026-12-02,LA entitlement precedent accumulation,9,9,Broadly Confirmed,Los Angeles / California,,expanding,,5,1,0.444
 20260519-021700-3e3a74df,2026-05-19,Refinancing pressure unresolved,5,5,Broadly Confirmed,New York,bridge loan,newly emerging,,4,3,0.4
 20260520-040606-6613d3b9,2026-05-20,Refinancing pressure unresolved,7,7,Broadly Confirmed,New York,refinancing,expanding,,6,3,0.286
 20260520-051844-b14f8dba,2026-05-20,Refinancing pressure unresolved,7,7,Broadly Confirmed,New York,refinancing,stable,,6,3,0.286
@@ -1084,6 +1088,7 @@
 20261129-033104-e2c9c6c2,2026-11-29,Refinancing pressure unresolved,3,3,Moderate Signal,Seattle,refinancing,fading,,3,2,0.333
 20261130-035852-50d05d6c,2026-11-30,Refinancing pressure unresolved,4,4,Moderate Signal,Seattle,refinancing,expanding,,4,2,0.25
 20261201-113108-b240fd7e,2026-12-01,Refinancing pressure unresolved,1,1,Source-Concentrated,Miami / Florida,refinancing,fading,,1,0,1.0
+20261202-180105-b46f87bc,2026-12-02,Refinancing pressure unresolved,2,2,Source-Concentrated,California,bridge loan,expanding,,1,3,1.0
 20260519-021700-3e3a74df,2026-05-19,Sun Belt lease-up pressure watch,2,2,Early Signal,National,,newly emerging,,2,0,0.5
 20260520-040606-6613d3b9,2026-05-20,Sun Belt lease-up pressure watch,2,2,Early Signal,National,,stable,,2,0,0.5
 20260520-051844-b14f8dba,2026-05-20,Sun Belt lease-up pressure watch,2,2,Early Signal,National,,stable,,2,0,0.5
@@ -1301,3 +1306,4 @@
 20261129-033104-e2c9c6c2,2026-11-29,Sun Belt lease-up pressure watch,3,3,Moderate Signal,Los Angeles / California,,stable,,2,0,0.667
 20261130-035852-50d05d6c,2026-11-30,Sun Belt lease-up pressure watch,3,3,Moderate Signal,Los Angeles / California,,stable,,2,0,0.667
 20261201-113108-b240fd7e,2026-12-01,Sun Belt lease-up pressure watch,3,3,Source-Concentrated,,,stable,,1,0,1.0
+20261202-180105-b46f87bc,2026-12-02,Sun Belt lease-up pressure watch,5,5,Moderate Signal,Los Angeles / California,,expanding,,3,0,0.6

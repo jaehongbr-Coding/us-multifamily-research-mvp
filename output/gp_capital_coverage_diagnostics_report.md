@@ -1,36 +1,36 @@
 # GP / Capital Coverage Diagnostics
 
-Generated: 2026-12-01 11:31:08
+Generated: 2026-12-02 18:01:05
 
 ## Summary
 
-- GP / Capital candidate articles: 48
-- Selected GP / Capital articles: 24
-- Excluded by repeat penalty: 8
-- Excluded by integrity issue: 1
+- GP / Capital candidate articles: 41
+- Selected GP / Capital articles: 25
+- Excluded by repeat penalty: 7
+- Excluded by integrity issue: 0
 
 ## Top Candidate Sources
 
-- Yield PRO: 9 candidate(s), 3 selected, activities: disposition_exit:6; construction_financing:3.
-- Connect CRE Apartments: 6 candidate(s), 4 selected, activities: acquisition:3; disposition_exit:2; construction_financing:1.
-- Connect CRE South Florida: 5 candidate(s), 4 selected, activities: construction_financing:3; joint_venture:2.
-- Commercial Observer: 5 candidate(s), 2 selected, activities: disposition_exit:3; private_equity_activity:1; debt_financing:1.
-- REBusiness Online: 4 candidate(s), 2 selected, activities: disposition_exit:2; construction_financing:1; debt_financing:1.
-- Connect CRE Atlanta: 4 candidate(s), 0 selected, activities: acquisition:2; disposition_exit:1; joint_venture:1.
-- Connect CRE: 3 candidate(s), 3 selected, activities: joint_venture:2; construction_financing:1.
-- Bisnow: 2 candidate(s), 2 selected, activities: acquisition:1; debt_financing:1.
-- Multifamily Dive: 2 candidate(s), 2 selected, activities: debt_financing:1; disposition_exit:1.
-- Connect CRE California: 2 candidate(s), 1 selected, activities: disposition_exit:1; acquisition:1.
+- Yield PRO: 6 candidate(s), 6 selected, activities: debt_financing:3; refinancing:2; asset_management_operator_activity:1.
+- Connect CRE Apartments: 6 candidate(s), 3 selected, activities: disposition_exit:4; capital_raise:1; construction_financing:1.
+- REBusiness Online: 6 candidate(s), 2 selected, activities: disposition_exit:3; construction_financing:1; debt_financing:1; acquisition:1.
+- Commercial Observer: 5 candidate(s), 4 selected, activities: construction_financing:2; joint_venture:2; disposition_exit:1.
+- Multifamily Dive: 4 candidate(s), 2 selected, activities: acquisition:2; debt_financing:1; disposition_exit:1.
+- Connect CRE South Florida: 3 candidate(s), 3 selected, activities: construction_financing:2; joint_venture:1.
+- Connect CRE Atlanta: 3 candidate(s), 0 selected, activities: acquisition:1; disposition_exit:1; joint_venture:1.
+- Bisnow: 2 candidate(s), 2 selected, activities: construction_financing:1; acquisition:1.
+- Connect CRE: 1 candidate(s), 1 selected, activities: construction_financing:1.
+- Connect CRE Texas: 1 candidate(s), 1 selected, activities: acquisition:1.
 
 ## Focus Source Coverage
 
-- Commercial Observer: status OK, articles 6, candidates 5, selected 2.
+- Commercial Observer: status OK, articles 5, candidates 5, selected 4.
 - Bisnow: status OK, articles 3, candidates 2, selected 2.
-- Connect CRE: status OK, articles 3, candidates 3, selected 3.
-- Connect CRE Apartments: status OK, articles 6, candidates 6, selected 4.
-- Connect CRE Texas: status OK, articles 1, candidates 0, selected 0.
-- Connect CRE South Florida: status OK, articles 5, candidates 5, selected 4.
-- REBusiness Online: status OK, articles 4, candidates 4, selected 2.
+- Connect CRE: status OK, articles 2, candidates 1, selected 1.
+- Connect CRE Apartments: status OK, articles 8, candidates 6, selected 3.
+- Connect CRE Texas: status OK, articles 1, candidates 1, selected 1.
+- Connect CRE South Florida: status OK, articles 3, candidates 3, selected 3.
+- REBusiness Online: status OK, articles 6, candidates 6, selected 2.
 - The Real Deal: status OK, articles 0, candidates 0, selected 0.
 - GlobeSt: status Failed, articles 0, candidates 0, selected 0.
 

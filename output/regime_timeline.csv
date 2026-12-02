@@ -1,7 +1,7 @@
 ﻿run_id,run_date,cluster_title,persistence_label,trend_direction,consecutive_run_count,7d_presence,30d_presence,average_article_count,average_confidence,article_count,retained_count,source_diversity,lender_diversity,dominant_market,confidence_label,regime_shift_signal,synthesis_participation
-20261201-113108-b240fd7e,2026-12-01,Construction financing still selective,Building,accelerating,36,8,31,5.06,3.26,10,10,6,2,Miami / Florida,Broadly Confirmed,Construction financing still selective signal is accelerating versus prior runs.,
-20261201-113108-b240fd7e,2026-12-01,Institutional recap over expansion,Weakening,weakening,9,8,28,2.84,2.68,1,1,1,0,Miami / Florida,Source-Concentrated,Institutional recap over expansion visibility is weakening versus prior runs.,
-20261201-113108-b240fd7e,2026-12-01,JV / partnership activity observed,Building,accelerating,217,8,31,6.39,3.81,9,9,5,1,Miami / Florida,Broadly Confirmed,JV / partnership activity observed signal is accelerating versus prior runs.,
-20261201-113108-b240fd7e,2026-12-01,LA entitlement precedent accumulation,Persistent,stable,217,8,31,7.32,2.77,6,6,4,0,Los Angeles / California,Broadly Confirmed,steady visibility,
-20261201-113108-b240fd7e,2026-12-01,Refinancing pressure unresolved,Weakening,weakening,9,8,28,3.32,2.84,1,1,1,0,Miami / Florida,Source-Concentrated,Refinancing pressure unresolved visibility is weakening versus prior runs.,
-20261201-113108-b240fd7e,2026-12-01,Sun Belt lease-up pressure watch,Peaking,stable,217,8,31,2.74,2.68,3,3,1,0,,Source-Concentrated,"Signal visibility remains elevated, but confirmation breadth is narrowing.",
+20261202-180105-b46f87bc,2026-12-02,Construction financing still selective,Weakening,weakening,37,8,31,5.03,3.26,8,8,6,2,Miami / Florida,Broadly Confirmed,Construction financing still selective visibility is weakening versus prior runs.,
+20261202-180105-b46f87bc,2026-12-02,Institutional recap over expansion,Building,stable,10,8,28,2.77,2.65,1,1,1,2,New York City / New York,Source-Concentrated,steady visibility,
+20261202-180105-b46f87bc,2026-12-02,JV / partnership activity observed,Weakening,weakening,218,8,31,6.45,3.81,7,7,5,0,California,Broadly Confirmed,JV / partnership activity observed visibility is weakening versus prior runs.,
+20261202-180105-b46f87bc,2026-12-02,LA entitlement precedent accumulation,Building,stable,218,8,31,7.26,2.84,9,9,5,1,Los Angeles / California,Broadly Confirmed,steady visibility,
+20261202-180105-b46f87bc,2026-12-02,Refinancing pressure unresolved,Building,stable,10,8,28,3.26,2.81,2,2,1,3,California,Source-Concentrated,steady visibility,
+20261202-180105-b46f87bc,2026-12-02,Sun Belt lease-up pressure watch,Building,stable,218,8,31,2.81,2.68,5,5,3,0,Los Angeles / California,Moderate Signal,steady visibility,

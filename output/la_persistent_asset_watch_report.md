@@ -1,21 +1,21 @@
 # LA Persistent Asset Watch Report
 
-Generated: 2026-12-01 11:31:34
+Generated: 2026-12-02 18:01:27
 
-- Total LA persistent asset watch items: 102
+- Total LA persistent asset watch items: 108
 
 ## Priority LA Asset Watch Items
 
+- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Los Angeles, Delivery / Opening, Track repeat project updates.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
 - Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Los Angeles, Unknown Stage, Track repeat project updates.
-- Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego: California, Unknown Stage, Track repeat project updates.
-- Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing: Los Angeles, Unknown Stage, Track repeat project updates.
-- Acquisition - Beverly Hills / California - Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M: California, Unknown Stage, Track repeat project updates.
+- Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: California, Unknown Stage, Track repeat project updates.
+- Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
+- General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta: Los Angeles, Unknown Stage, Track repeat project updates.
+- Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion: California, Site Acquisition / Site Control, Track repeat project updates.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
-- Disposition / Exit - Los Angeles / California - L.A. City Council considers Measure ULA tax cut pilot for new housing developments: Los Angeles, Unknown Stage, Track repeat project updates.
-- Entitlement / Permitting - New York - Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home: Los Angeles, Unknown Stage, Track repeat project updates.
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: California, Building Permit / Construction Permit, Track repeat project updates.
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: California, Building Permit / Construction Permit, Track repeat project updates.
-- Entitlement / Permitting - New York - Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home: Los Angeles, Entitlement Under Review, Track repeat project updates.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Los Angeles, Unknown Stage, Track repeat project updates.
+- General Project Signal - Atlanta / Georgia - 304-Unit Charlotte Rental Community Trades for $114.7M: Los Angeles, Unknown Stage, Track repeat project updates.
 
 ## Koreatown / Wilshire Persistent Assets
 
@@ -39,20 +39,22 @@ Generated: 2026-12-01 11:31:34
 
 ## Stalled / Delayed LA Asset Watch
 
-- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
-- Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction: Los Angeles, Distressed / Stalled, Track repeat project updates.
+- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Los Angeles, Delivery / Opening, Track repeat project updates.
+- Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
+- Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion: California, Site Acquisition / Site Control, Track repeat project updates.
 
 ## Construction / Delivery Transition Watch
 
-- None detected.
+- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Los Angeles, Delivery / Opening, Track repeat project updates.
+- General Project Signal - Atlanta / Georgia - 304-Unit Charlotte Rental Community Trades for $114.7M: Los Angeles, Delivery / Opening, Track repeat project updates.
 
 ## Recommended Local Follow-up Actions
 
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing.
-- Monitor for repeated project updates: General Project Signal - Los Angeles / California - New look for Metro joint development at 675 S. Crenshaw Blvd..
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Beverly Hills / California - Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M.
-- Monitor for repeated project updates: Construction Financing - Other / Unknown - Willow Valley Lands $259M Construction Financing for Lancaster Pennsylvania Multifamily Se....
-- Monitor for repeated project updates: Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M.
+- Monitor for repeated project updates: Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento.
+- Monitor for repeated project updates: Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle.
+- Monitor for repeated project updates: Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet.

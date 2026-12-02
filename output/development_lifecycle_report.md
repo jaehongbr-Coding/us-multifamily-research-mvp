@@ -1,76 +1,76 @@
 # Development Lifecycle Report
 
-Generated: 2026-12-01 11:31:34
+Generated: 2026-12-02 18:01:27
 
-- Total lifecycle records: 82
+- Total lifecycle records: 70
 
 ## Lifecycle Stage Distribution
 
-- Unknown Stage: 53
-- Site Acquisition / Site Control: 10
-- Refinancing / Recapitalization: 7
-- Early Site Signal: 4
+- Unknown Stage: 47
+- Refinancing / Recapitalization: 10
+- Site Acquisition / Site Control: 7
+- Delivery / Opening: 2
 - Vertical Construction: 2
-- Building Permit / Construction Permit: 2
-- Distressed / Stalled: 2
-- Entitlement Under Review: 1
-- Delivery / Opening: 1
+- Distressed / Stalled: 1
+- Stabilized / Operating: 1
 
 ## Top Development Timing Opportunities
 
-- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: Refinancing / Recapitalization, Unknown, lifecycle_opportunity_score 100.
-- Construction Financing - New York - ACRE, NORD Secure Construction Financing for Waterfront Development: Site Acquisition / Site Control, New York, lifecycle_opportunity_score 100.
-- ACRE, NORD Secure Construction Financing for Waterfront Development: Site Acquisition / Site Control, New York, lifecycle_opportunity_score 100.
-- East Village Mixed-Use Multifamily Secures $203M Construction Financing: Site Acquisition / Site Control, Manhattan, lifecycle_opportunity_score 100.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Refinancing / Recapitalization, Queens, lifecycle_opportunity_score 100.
+- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Delivery / Opening, San Diego, lifecycle_opportunity_score 100.
+- Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: Site Acquisition / Site Control, Burbank, lifecycle_opportunity_score 100.
 - Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Unknown Stage, Queens, lifecycle_opportunity_score 99.
-- Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego: Unknown Stage, San Diego, lifecycle_opportunity_score 98.
-- Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing: Unknown Stage, Manhattan, lifecycle_opportunity_score 97.
-- Acquisition - Beverly Hills / California - Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M: Unknown Stage, Beverly Hills, lifecycle_opportunity_score 96.
-- Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M: Vertical Construction, Colorado, lifecycle_opportunity_score 95.
-- Slate Furnishes $166M Loan for Astoria Rentals: Refinancing / Recapitalization, New York, lifecycle_opportunity_score 93.
+- Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: Unknown Stage, California, lifecycle_opportunity_score 97.
+- Office-to-Residential Conversion - National - $340M Construction Loan Secured For Wanamaker Building Redevelopment: Refinancing / Recapitalization, America, lifecycle_opportunity_score 96.
+- JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project: Refinancing / Recapitalization, Los Angeles, lifecycle_opportunity_score 92.
+- Slate Furnishes $166M Loan for Astoria Rentals: Refinancing / Recapitalization, New York, lifecycle_opportunity_score 92.
+- General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta: Unknown Stage, Atlanta, lifecycle_opportunity_score 92.
+- LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: Refinancing / Recapitalization, Jersey City, lifecycle_opportunity_score 89.
 
 ## Top Lifecycle Risks
 
 - Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction: Distressed / Stalled, Dallas, lifecycle_risk_score 93.
-- Yellowstone Plans 195 Apartments at Former Maxwell Hotel in Midtown East: Distressed / Stalled, Manhattan, lifecycle_risk_score 71.
-- Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 61.
-- Construction Financing - Miami / Florida - SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 60.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 57.
-- Construction Financing - Louisville / Kentucky - Highgates to Develop $68M Apartment Community in Southeast Louisville: Unknown Stage, Louisville, lifecycle_risk_score 53.
-- Construction Financing - Other / Unknown - Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 50.
-- Meeting Tonight For 450 Lytton Avenue, Palo Alto: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 47.
-- Construction Financing - Other / Unknown - Meeting Tonight For 450 Lytton Avenue, Palo Alto: Unknown Stage, Unknown, lifecycle_risk_score 46.
+- Construction Financing - Other / Unknown - LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 57.
+- Construction Financing - Other / Unknown - JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 52.
+- Construction Financing - Miami / Florida - Lefferts Lands $60M Construction Loan for Miami Beach Condo: Refinancing / Recapitalization, Miami, lifecycle_risk_score 52.
+- Office-to-Residential Conversion - National - $340M Construction Loan Secured For Wanamaker Building Redevelopment: Refinancing / Recapitalization, America, lifecycle_risk_score 51.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Refinancing / Recapitalization, Queens, lifecycle_risk_score 49.
 - Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Unknown Stage, Queens, lifecycle_risk_score 45.
+- JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project: Refinancing / Recapitalization, Los Angeles, lifecycle_risk_score 43.
+- Slate Furnishes $166M Loan for Astoria Rentals: Refinancing / Recapitalization, New York, lifecycle_risk_score 43.
 
 ## Projects Under Entitlement / Planning
 
-- Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home: Entitlement Under Review, New York, lifecycle_opportunity_score 79.
+- None detected.
 
 ## Construction-Ready / Construction-Start Signals
 
-- Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M: Vertical Construction, Colorado, lifecycle_opportunity_score 95.
-- New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco: Building Permit / Construction Permit, Unknown, lifecycle_opportunity_score 91.
-- UDR Buys Framingham Apartment Complex For $95M: Vertical Construction, Unknown, lifecycle_opportunity_score 90.
-- Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F...: Building Permit / Construction Permit, California, lifecycle_opportunity_score 86.
+- Concrete Rising For 2442 Haste Street, Southside, Berkeley: Vertical Construction, Unknown, lifecycle_opportunity_score 82.
+- General Project Signal - Other / Unknown - Concrete Rising For 2442 Haste Street, Southside, Berkeley: Vertical Construction, Unknown, lifecycle_opportunity_score 66.
 
 ## Delivery / Lease-Up Signals
 
-- Disposition / Exit - Florida - Equus Capital Announces the Sale of Inspira in Naples Florida: Delivery / Opening, Florida, lifecycle_opportunity_score 41.
+- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Delivery / Opening, San Diego, lifecycle_opportunity_score 100.
+- 304-Unit Charlotte Rental Community Trades for $114.7M: Delivery / Opening, Atlanta, lifecycle_opportunity_score 73.
+- NYC To Lose 80,000 Rent-Stabilized Units As Tax Breaks Expire, Report Finds: Stabilized / Operating, Los Angeles, lifecycle_opportunity_score 47.
 
 ## Distressed / Stalled Lifecycle Signals
 
 - Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction: Distressed / Stalled, Dallas, lifecycle_risk_score 93.
-- Yellowstone Plans 195 Apartments at Former Maxwell Hotel in Midtown East: Distressed / Stalled, Manhattan, lifecycle_risk_score 71.
 
 ## Refinancing / Recapitalization Lifecycle Signals
 
-- Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 61.
-- Construction Financing - Miami / Florida - SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 60.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 57.
-- Construction Financing - Other / Unknown - Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 50.
-- Meeting Tonight For 450 Lytton Avenue, Palo Alto: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 47.
+- Construction Financing - Other / Unknown - LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 57.
+- Construction Financing - Other / Unknown - JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 52.
+- Construction Financing - Miami / Florida - Lefferts Lands $60M Construction Loan for Miami Beach Condo: Refinancing / Recapitalization, Miami, lifecycle_risk_score 52.
+- Office-to-Residential Conversion - National - $340M Construction Loan Secured For Wanamaker Building Redevelopment: Refinancing / Recapitalization, America, lifecycle_risk_score 51.
+- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Refinancing / Recapitalization, Queens, lifecycle_risk_score 49.
+- JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project: Refinancing / Recapitalization, Los Angeles, lifecycle_risk_score 43.
 - Slate Furnishes $166M Loan for Astoria Rentals: Refinancing / Recapitalization, New York, lifecycle_risk_score 43.
-- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 42.
+- $340M Construction Loan Secured For Wanamaker Building Redevelopment: Refinancing / Recapitalization, Other / Unknown, lifecycle_risk_score 42.
+- LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: Refinancing / Recapitalization, Jersey City, lifecycle_risk_score 39.
 
 ## Implications for Woomi / Woomi Global
 
@@ -79,24 +79,24 @@ Generated: 2026-12-01 11:31:34
 
 ## Recommended Lifecycle Follow-up Actions
 
-- Track lender, maturity, debt terms, and recapitalization need: Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin.
-- Monitor lifecycle signal for repeated confirmation: Construction Financing - New York - ACRE, NORD Secure Construction Financing for Waterfront Development.
-- Monitor lifecycle signal for repeated confirmation: ACRE, NORD Secure Construction Financing for Waterfront Development.
-- Monitor lifecycle signal for repeated confirmation: East Village Mixed-Use Multifamily Secures $203M Construction Financing.
+- Track lender, maturity, debt terms, and recapitalization need: Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property.
+- Benchmark delivery, lease-up, occupancy, and rent assumptions: Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments.
+- Monitor lifecycle signal for repeated confirmation: Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M.
 - Monitor lifecycle signal for repeated confirmation: Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals.
-- Monitor lifecycle signal for repeated confirmation: Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego.
-- Monitor lifecycle signal for repeated confirmation: Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing.
-- Monitor lifecycle signal for repeated confirmation: Acquisition - Beverly Hills / California - Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M.
+- Monitor lifecycle signal for repeated confirmation: Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M.
+- Track lender, maturity, debt terms, and recapitalization need: Office-to-Residential Conversion - National - $340M Construction Loan Secured For Wanamaker Building Redevelopment.
+- Track lender, maturity, debt terms, and recapitalization need: JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project.
+- Track lender, maturity, debt terms, and recapitalization need: Slate Furnishes $166M Loan for Astoria Rentals.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 82
-- Newly detected projects: 51
+- Lifecycle transitions analyzed: 70
+- Newly detected projects: 45
 - Forward progression projects: 0
-- Possible stalled projects: 0
-- LA lifecycle transition watch items: 41
+- Possible stalled projects: 1
+- LA lifecycle transition watch items: 44
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -104,11 +104,11 @@ Generated: 2026-12-01 11:31:34
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 662
-- Canonical projects: 166
-- Duplicate project clusters: 115
-- Persistent assets tracked: 166
-- LA persistent asset watch items: 102
+- Raw project references: 587
+- Canonical projects: 148
+- Duplicate project clusters: 99
+- Persistent assets tracked: 148
+- LA persistent asset watch items: 108
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -116,10 +116,10 @@ Generated: 2026-12-01 11:31:34
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 166
-- Institutional-grade signals: 15
-- High-confidence signals: 42
-- Weak/noisy signals: 101
-- High-confidence watchlist items: 42
+- Signals evaluated: 148
+- Institutional-grade signals: 11
+- High-confidence signals: 37
+- Weak/noisy signals: 90
+- High-confidence watchlist items: 37
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

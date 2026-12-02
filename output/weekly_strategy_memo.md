@@ -1,19 +1,19 @@
 # US Multifamily Weekly Strategy Memo
 
-Generated: 2026-12-01 11:31:09
+Generated: 2026-12-02 18:01:07
 
-- Total articles reviewed: 76
-- High-priority article count: 45
-- Market-signal article count: 32
-- Strategy-briefing article count: 52
+- Total articles reviewed: 69
+- High-priority article count: 40
+- Market-signal article count: 25
+- Strategy-briefing article count: 44
 - LLM prompt pack: llm_prompt_pack.md
 
 ## Executive Takeaways
 
 - The most common strategic theme is Developer Strategy, suggesting this should be the first weekly review lens.
 - The most common market focus is Other / Unknown, based on the current strategy-briefing article set.
-- The memo includes 29 Must Read article(s) and 41 high-Woomi-relevance article(s).
-- The most common numeric market signal is Supply / Starts Signal, based on market-signal articles.
+- The memo includes 26 Must Read article(s) and 33 high-Woomi-relevance article(s).
+- The most common numeric market signal is Rent Growth Signal, based on market-signal articles.
 - Repeated decision-use labels include Track Developer Strategy, Track Institutional Capital Flow, Track Financing Conditions.
 
 ## Trend Alert Summary
@@ -143,139 +143,136 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Key Themes This Week
 
-- Developer Strategy: 32 article(s). Top example: Hamilton Urban Partners Acquires Two Seattle Apartment Buildings for $5.75M.
-- Institutional Flow: 21 article(s). Top example: KeyCorp Invests in MMG Real Estate Advisors to Build Investment Sales, Financing Platform.
-- Financing Risk: 20 article(s). Top example: KeyCorp Invests in MMG Real Estate Advisors to Build Investment Sales, Financing Platform.
-- Supply Pressure: 4 article(s). Top example: L.A. Multifamily Investment Sales Rise in 2026 as Apartment Construction Slows.
+- Developer Strategy: 22 article(s). Top example: Helaba Provides $155M Construction Takeout Loan for San Diego Apartments.
+- Institutional Flow: 16 article(s). Top example: Helaba Provides $155M Construction Takeout Loan for San Diego Apartments.
+- Financing Risk: 15 article(s). Top example: Helaba Provides $155M Construction Takeout Loan for San Diego Apartments.
+- Regulation Risk: 7 article(s). Top example: BAAJA permitting bill passes the House, heads to Trump’s desk.
+- Supply Pressure: 7 article(s). Top example: Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet.
 - Rent Growth / Demand: 4 article(s). Top example: Multifamily Absorption Rate Jumps to Three-Year High.
-- Regulation Risk: 3 article(s). Top example: L.A. City Council considers Measure ULA tax cut pilot for new housing developments.
 
 ## Financing & Capital Markets
 
-- KeyCorp Invests in MMG Real Estate Advisors to Build Investment Sales, Financing Platform (Connect CRE, Core Multifamily News, score 91, Must Read): Monitor financing conditions because the article includes apartment, apartments, financing and no specific number, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/keycorp-invests-in-mmg-real-estate-advisors-to-build-investment-sales-financing-platform/)
-- David Brecher Buys Queens Apartment Building for $32M (Commercial Observer, Core Multifamily News, score 89, Must Read): Monitor financing conditions because the article includes apartment, loan, multifamily and $32m, $32 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/11/david-brecher-sale-83-57-118th-street-queens/)
-- East Village Mixed-Use Multifamily Secures $203M Construction Financing (Yield PRO, Core Multifamily News, score 86, Must Read): Monitor financing conditions because the article includes capital markets, construction, development and $203m, $203,500,000, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/east-village-third-ave/)
-- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin (Yield PRO, Core Multifamily News, score 81, Review): Monitor financing conditions because the article includes construction, developer, joint venture and $76m, $75.5 million, 264 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/atmosphere-wisconsin/)
-- Frisco Apartments Sell Before Foreclosure Auction (Connect CRE Apartments, Site / Parcel Source Expansion, score 81, Review): Monitor financing conditions because the article includes apartment, apartments, loan and $88.7 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/frisco-apartment-investor-sells-before-foreclosure-auction/)
-- Willow Valley Lands $259M Construction Financing for Lancaster Pennsylvania Multifamily Senior Development (Yield PRO, Core Multifamily News, score 86, Must Read): Monitor financing conditions because the article includes construction, development, financing and $259m, $259.2 million, $101.6 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/mosaic-senior-apartments/)
+- Helaba Provides $155M Construction Takeout Loan for San Diego Apartments (Commercial Observer, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $155m, $155 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/helaba-alliance-pccp-san-diego-apartments/)
+- TF Cornerstone Closes $340M Loan to Convert Philadelphia’s Historic Wanamaker Building (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $340m, $340 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/tf-cornerstone-closes-340m-loan-to-convert-philadelphias-historic-wanamaker-building/)
+- JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes construction, developer, development and $172m, $172 million, $149 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/jll-arranges-172m-construction-loan-for-northern-new-jersey-multifamily-project/)
+- JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes capital markets, development, fannie mae and $19.25m, $19.25 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/46-09-11th-street/)
+- The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes bridge loan, conversion, debt and 72.46%, $14.40m, $14.40, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/horizon-studios-conversion/)
+- Frisco Apartments Sell Before Foreclosure Auction (Connect CRE Texas, Site / Parcel Source Expansion, score 81, Review): Monitor financing conditions because the article includes apartment, apartments, loan and $88.7 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/frisco-apartment-investor-sells-before-foreclosure-auction/)
+- Merchants Capital Secures $23.8M for Affordable Housing in Atlanta (Yield PRO, Core Multifamily News, score 70, Review): Monitor financing conditions because the article includes affordable housing, construction, debt and $23.8m, $23.8 million, $14.2 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/asbury-pointe/)
 - L.A. City Council considers Measure ULA tax cut pilot for new housing developments (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor financing conditions because the article includes affordable housing, construction, development and $5 million, $10 million, $1.4 billion, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://la.urbanize.city/post/la-city-council-considers-measure-ula-tax-cut-pilot-new-housing-developments)
-- Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project (Connect CRE South Florida, Site / Parcel Source Expansion, score 98, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $96m, $96 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/joint-venture-lands-96m-construction-loan-for-404-unit-coconut-creek-project/)
-- Slate Furnishes $166M Loan for Astoria Rentals (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, capital markets and $166m, $166, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/slate-furnishes-166m-loan-for-astoria-rentals/)
-- Highgates to Develop $68M Apartment Community in Southeast Louisville (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, asking rent and $68m, $68 million, $1,399, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/highgates-to-develop-68m-apartment-community-in-southeast-louisville/)
+- Slate Furnishes $166M Loan for Astoria Rentals (Connect CRE Apartments, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, capital markets and $166m, $166, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/slate-furnishes-166m-loan-for-astoria-rentals/)
+- Martens Development Begins Construction on Mixed-Use Apartment Community in Mesa, Arizona (REBusiness Online, Site / Parcel Source Expansion, score 87, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and 387 apartments, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/martens-development-begins-construction-on-mixed-use-apartment-community-in-mesa-arizona/)
 
 ## Supply / Demand Signals
 
-- Kidder Mathews Arranges $5.7M Sale of 39-Unit Apartment Portfolio in Seattle (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Seattle. [Link](https://rebusinessonline.com/kidder-mathews-arranges-5-7m-sale-of-39-unit-apartment-portfolio-in-seattle/)
-- Hamilton Urban Partners Acquires Two Seattle Apartment Buildings for $5.75M (Connect CRE Apartments, Site / Parcel Source Expansion, score 63, Monitor): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Seattle. [Link](https://www.connectcre.com/stories/hamilton-urban-partners-buys-two-seattle-apartment-buildings-for-5-75m/)
-- Marcus & Millichap Brokers $13.5M Sale of Metro Boston Apartment Building (REBusiness Online, Site / Parcel Source Expansion, score 94, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://rebusinessonline.com/marcus-millichap-brokers-13-5m-sale-of-metro-boston-apartment-building/)
-- L.A. Multifamily Investment Sales Rise in 2026 as Apartment Construction Slows (Commercial Observer, Core Multifamily News, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://commercialobserver.com/2026/11/la-multifamily-investment-sales-rent-construction/)
+- Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M (REBusiness Online, Site / Parcel Source Expansion, score 87, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in California. [Link](https://rebusinessonline.com/citra-investors-acquires-multifamily-property-in-burbank-california-for-8-7m/)
+- Colliers Brokers $23.1M Sale of Boston Multifamily Portfolio (REBusiness Online, Site / Parcel Source Expansion, score 72, Review): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://rebusinessonline.com/colliers-brokers-23-1m-sale-of-boston-multifamily-portfolio/)
+- JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes construction, developer, development and $172m, $172 million, $149 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/jll-arranges-172m-construction-loan-for-northern-new-jersey-multifamily-project/)
+- 304-Unit Charlotte Rental Community Trades for $114.7M (Connect CRE Apartments, Site / Parcel Source Expansion, score 82, Review): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Atlanta / Georgia. [Link](https://www.connectcre.com/stories/304-unit-charlotte-rental-community-trades-for-114-7m/)
 - Multifamily Absorption Rate Jumps to Three-Year High (NAHB Eye on Housing - Multifamily, Public Agency / Housing Data, score 78, Review): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://eyeonhousing.org/2026/11/multifamily-absorption-rate-jumps-to-three-year-high/)
-- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin (Yield PRO, Core Multifamily News, score 81, Review): Monitor financing conditions because the article includes construction, developer, joint venture and $76m, $75.5 million, 264 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/atmosphere-wisconsin/)
-- HTG Opens Doors to 101-Unit Houston Mixed-Income Housing Project (Connect CRE Texas, Site / Parcel Source Expansion, score 93, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Houston / Texas. [Link](https://www.connectcre.com/stories/htg-opens-doors-to-101-unit-houston-mixed-income-housing-project/)
+- The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes bridge loan, conversion, debt and 72.46%, $14.40m, $14.40, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/horizon-studios-conversion/)
+- Sherman Oaks Luxury Apartment Property Trades for $20.5M (Connect CRE Apartments, Site / Parcel Source Expansion, score 91, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Los Angeles / California. [Link](https://www.connectcre.com/stories/sherman-oaks-luxury-apartment-property-trades-for-20-5m/)
+- Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet (Bisnow, Core Multifamily News, score 97, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Dallas / Texas. [Link](https://www.bisnow.com/news/boston/deal-sheet/crow-holdings-buys-another-development-site-in-waltham-boston-deal-sheet)
+- Report: DC Multifamily Fundamentals Rebalancing (Connect CRE Apartments, Site / Parcel Source Expansion, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Washington DC. [Link](https://www.connectcre.com/stories/report-dc-multifamily-fundamentals-rebalancing/)
 - L.A. City Council considers Measure ULA tax cut pilot for new housing developments (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor financing conditions because the article includes affordable housing, construction, development and $5 million, $10 million, $1.4 billion, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://la.urbanize.city/post/la-city-council-considers-measure-ula-tax-cut-pilot-new-housing-developments)
-- Slate Furnishes $166M Loan for Astoria Rentals (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, capital markets and $166m, $166, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/slate-furnishes-166m-loan-for-astoria-rentals/)
-- OC Investor Group Buys Two Apartment Properties in Venice (Connect CRE California, Regional / California / LA Sources, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://www.connectcre.com/stories/oc-investor-group-buys-two-apartment-properties-in-venice/)
 
 ## Policy & Regulation Watch
 
+- BAAJA permitting bill passes the House, heads to Trump’s desk (Multifamily Dive, Core Multifamily News, score 75, Review): Monitor regulation risk because the article may affect entitlement, zoning, rent rules, affordability requirements, or permitting strategy. [Link](https://www.multifamilydive.com/news/baaja-permitting-bill-pass-house-trump/876168/)
+- JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes construction, developer, development and $172m, $172 million, $149 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/jll-arranges-172m-construction-loan-for-northern-new-jersey-multifamily-project/)
+- Merchants Capital Secures $23.8M for Affordable Housing in Atlanta (Yield PRO, Core Multifamily News, score 70, Review): Monitor financing conditions because the article includes affordable housing, construction, debt and $23.8m, $23.8 million, $14.2 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/asbury-pointe/)
 - L.A. City Council considers Measure ULA tax cut pilot for new housing developments (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor financing conditions because the article includes affordable housing, construction, development and $5 million, $10 million, $1.4 billion, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://la.urbanize.city/post/la-city-council-considers-measure-ula-tax-cut-pilot-new-housing-developments)
-- Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home (Bisnow, Core Multifamily News, score 88, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in New York. [Link](https://www.bisnow.com/news/raleigh-durham/multifamily/developer-pitches-420-apartment-units-to-replace-raleigh-single-family-home)
-- Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more (Urbanize LA, Regional / California / LA Sources, score 79, Review): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://la.urbanize.city/post/netflix-buys-radford-studio-center-d-line-extensions-track-2027-debut-and-more)
+- 34 apartments take shape at 4424 Slauson Ave. in Del Rey (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Southeast. [Link](https://la.urbanize.city/post/34-apartments-take-shape-4424-slauson-ave-del-rey)
+- NYC To Lose 80,000 Rent-Stabilized Units As Tax Breaks Expire, Report Finds (Bisnow, Core Multifamily News, score 83, Review): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in New York City / New York. [Link](https://www.bisnow.com/news/new-york/multifamily/nyc-to-lose-80-000-rent-stabilized-units-as-tax-break-expires)
+- Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Los Angeles / California. [Link](https://la.urbanize.city/post/affordable-housing-rise-1723-s-corinth-ave-sawtelle)
 
 ## Institutional Flow / Deals
 
-- KeyCorp Invests in MMG Real Estate Advisors to Build Investment Sales, Financing Platform (Connect CRE, Core Multifamily News, score 91, Must Read): Monitor financing conditions because the article includes apartment, apartments, financing and no specific number, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/keycorp-invests-in-mmg-real-estate-advisors-to-build-investment-sales-financing-platform/)
-- David Brecher Buys Queens Apartment Building for $32M (Commercial Observer, Core Multifamily News, score 89, Must Read): Monitor financing conditions because the article includes apartment, loan, multifamily and $32m, $32 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/11/david-brecher-sale-83-57-118th-street-queens/)
-- Kidder Mathews Arranges $5.7M Sale of 39-Unit Apartment Portfolio in Seattle (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Seattle. [Link](https://rebusinessonline.com/kidder-mathews-arranges-5-7m-sale-of-39-unit-apartment-portfolio-in-seattle/)
-- Marcus & Millichap Brokers $13.5M Sale of Metro Boston Apartment Building (REBusiness Online, Site / Parcel Source Expansion, score 94, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://rebusinessonline.com/marcus-millichap-brokers-13-5m-sale-of-metro-boston-apartment-building/)
-- L.A. Multifamily Investment Sales Rise in 2026 as Apartment Construction Slows (Commercial Observer, Core Multifamily News, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://commercialobserver.com/2026/11/la-multifamily-investment-sales-rent-construction/)
-- East Village Mixed-Use Multifamily Secures $203M Construction Financing (Yield PRO, Core Multifamily News, score 86, Must Read): Monitor financing conditions because the article includes capital markets, construction, development and $203m, $203,500,000, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/east-village-third-ave/)
+- Helaba Provides $155M Construction Takeout Loan for San Diego Apartments (Commercial Observer, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $155m, $155 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/helaba-alliance-pccp-san-diego-apartments/)
+- Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M (REBusiness Online, Site / Parcel Source Expansion, score 87, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in California. [Link](https://rebusinessonline.com/citra-investors-acquires-multifamily-property-in-burbank-california-for-8-7m/)
+- Atlas Capital Buys Rockefeller’s 16 Dupont Street in Brooklyn’s Greenpoint for $350M (Commercial Observer, Core Multifamily News, score 67, Monitor): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://commercialobserver.com/2026/12/atlas-capital-buys-rockefeller-group-16-dupont-street/)
+- Equus Capital Partners Sells 304-Unit Ispira Apartments in Naples, Florida (REBusiness Online, Site / Parcel Source Expansion, score 74, Review): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://rebusinessonline.com/equus-capital-partners-sells-304-unit-ispira-apartments-in-naples-florida/)
+- Colliers Brokers $23.1M Sale of Boston Multifamily Portfolio (REBusiness Online, Site / Parcel Source Expansion, score 72, Review): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://rebusinessonline.com/colliers-brokers-23-1m-sale-of-boston-multifamily-portfolio/)
+- MMG Real Estate Arranges Sale of 120-Unit Apartment Complex in San Antonio (REBusiness Online, Site / Parcel Source Expansion, score 80, Review): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://rebusinessonline.com/mmg-real-estate-arranges-sale-of-120-unit-apartment-complex-in-san-antonio/)
+- JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes capital markets, development, fannie mae and $19.25m, $19.25 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/46-09-11th-street/)
+- Berkadia Brokers Sale of 294-Unit Multifamily Community in Richmond (Connect CRE Apartments, Site / Parcel Source Expansion, score 100, Must Read): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://www.connectcre.com/stories/berkadia-brokers-sale-of-294-unit-multifamily-community-in-richmond/)
 - S. Florida Apartment Developers Form Joint Venture (Connect CRE South Florida, Site / Parcel Source Expansion, score 89, Must Read): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://www.connectcre.com/stories/s-florida-apartment-developers-form-joint-venture/)
-- Berkadia Arranges Sale of 294-Unit Richmond Multifamily Community to Illinois Firm (Yield PRO, Core Multifamily News, score 98, Must Read): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://yieldpro.com/2026/11/avant-at-midlothian/)
-- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin (Yield PRO, Core Multifamily News, score 81, Review): Monitor financing conditions because the article includes construction, developer, joint venture and $76m, $75.5 million, 264 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/atmosphere-wisconsin/)
-- Tishman Speyer Buys Second Multifamily Asset in South Florida (Commercial Observer, Core Multifamily News, score 64, Monitor): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://commercialobserver.com/2026/11/tishman-speyer-dania-point-kimco-realty-meyers-group/)
+- Sherman Oaks Luxury Apartment Property Trades for $20.5M (Connect CRE Apartments, Site / Parcel Source Expansion, score 91, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Los Angeles / California. [Link](https://www.connectcre.com/stories/sherman-oaks-luxury-apartment-property-trades-for-20-5m/)
 
 ## Developer Strategy / Innovation
 
-- Hamilton Urban Partners Acquires Two Seattle Apartment Buildings for $5.75M (Connect CRE Apartments, Site / Parcel Source Expansion, score 63, Monitor): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Seattle. [Link](https://www.connectcre.com/stories/hamilton-urban-partners-buys-two-seattle-apartment-buildings-for-5-75m/)
-- L.A. Multifamily Investment Sales Rise in 2026 as Apartment Construction Slows (Commercial Observer, Core Multifamily News, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://commercialobserver.com/2026/11/la-multifamily-investment-sales-rent-construction/)
-- East Village Mixed-Use Multifamily Secures $203M Construction Financing (Yield PRO, Core Multifamily News, score 86, Must Read): Monitor financing conditions because the article includes capital markets, construction, development and $203m, $203,500,000, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/east-village-third-ave/)
+- Helaba Provides $155M Construction Takeout Loan for San Diego Apartments (Commercial Observer, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $155m, $155 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/helaba-alliance-pccp-san-diego-apartments/)
+- TF Cornerstone Closes $340M Loan to Convert Philadelphia’s Historic Wanamaker Building (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $340m, $340 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/tf-cornerstone-closes-340m-loan-to-convert-philadelphias-historic-wanamaker-building/)
+- BAAJA permitting bill passes the House, heads to Trump’s desk (Multifamily Dive, Core Multifamily News, score 75, Review): Monitor regulation risk because the article may affect entitlement, zoning, rent rules, affordability requirements, or permitting strategy. [Link](https://www.multifamilydive.com/news/baaja-permitting-bill-pass-house-trump/876168/)
+- JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes construction, developer, development and $172m, $172 million, $149 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/jll-arranges-172m-construction-loan-for-northern-new-jersey-multifamily-project/)
+- JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes capital markets, development, fannie mae and $19.25m, $19.25 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/46-09-11th-street/)
+- 304-Unit Charlotte Rental Community Trades for $114.7M (Connect CRE Apartments, Site / Parcel Source Expansion, score 82, Review): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Atlanta / Georgia. [Link](https://www.connectcre.com/stories/304-unit-charlotte-rental-community-trades-for-114-7m/)
 - S. Florida Apartment Developers Form Joint Venture (Connect CRE South Florida, Site / Parcel Source Expansion, score 89, Must Read): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://www.connectcre.com/stories/s-florida-apartment-developers-form-joint-venture/)
-- JV Building $128M San Antonio Affordable Housing Venture (Connect CRE, Core Multifamily News, score 91, Must Read): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://www.connectcre.com/stories/jv-building-128m-san-antonio-affordable-housing-venture/)
-- Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin (Yield PRO, Core Multifamily News, score 81, Review): Monitor financing conditions because the article includes construction, developer, joint venture and $76m, $75.5 million, 264 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/atmosphere-wisconsin/)
-- HTG Opens Doors to 101-Unit Houston Mixed-Income Housing Project (Connect CRE Texas, Site / Parcel Source Expansion, score 93, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Houston / Texas. [Link](https://www.connectcre.com/stories/htg-opens-doors-to-101-unit-houston-mixed-income-housing-project/)
-- San Fernando Valley Multifamily Property Trades for $450K per Unit (Connect CRE Apartments, Site / Parcel Source Expansion, score 77, Review): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://www.connectcre.com/stories/san-fernando-valley-multifamily-property-trades-for-450k-per-unit/)
-- Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M (Connect CRE Apartments, Site / Parcel Source Expansion, score 72, Review): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://www.connectcre.com/stories/kennedy-wilson-affiliate-buys-seattle-multifamily-community-for-83-25m/)
-- Willow Valley Lands $259M Construction Financing for Lancaster Pennsylvania Multifamily Senior Development (Yield PRO, Core Multifamily News, score 86, Must Read): Monitor financing conditions because the article includes construction, development, financing and $259m, $259.2 million, $101.6 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/11/mosaic-senior-apartments/)
+- The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes bridge loan, conversion, debt and 72.46%, $14.40m, $14.40, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/horizon-studios-conversion/)
+- San Fernando Valley Multifamily Property Trades for $450K per Unit (Connect CRE California, Regional / California / LA Sources, score 87, Must Read): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://www.connectcre.com/stories/san-fernando-valley-multifamily-property-trades-for-450k-per-unit/)
+- Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet (Bisnow, Core Multifamily News, score 97, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Dallas / Texas. [Link](https://www.bisnow.com/news/boston/deal-sheet/crow-holdings-buys-another-development-site-in-waltham-boston-deal-sheet)
 
 ## Implications for Woomi / US Residential Developer Strategy
 
+- Use conservative underwriting if financing or cap-rate signals remain frequent.
 - Monitor supply pressure closely if starts, deliveries, or pipeline signals keep appearing.
 - Prioritize Los Angeles and California tracking because those market-focus labels appeared repeatedly.
 - Track institutional flow because deal and capital-market signals appeared multiple times.
 
 ## Recommended Follow-up Actions
 
-- Read full article: KeyCorp Invests in MMG Real Estate Advisors to Build Investment Sales, Financing Platform (Connect CRE)
-- Read full article: David Brecher Buys Queens Apartment Building for $32M (Commercial Observer)
-- Read full article: Kidder Mathews Arranges $5.7M Sale of 39-Unit Apartment Portfolio in Seattle (REBusiness Online)
-- Add to weekly strategy memo: Hamilton Urban Partners Acquires Two Seattle Apartment Buildings for $5.75M (Connect CRE Apartments)
-- Read full article: Marcus & Millichap Brokers $13.5M Sale of Metro Boston Apartment Building (REBusiness Online)
-- Read full article: L.A. Multifamily Investment Sales Rise in 2026 as Apartment Construction Slows (Commercial Observer)
-- Read full article: East Village Mixed-Use Multifamily Secures $203M Construction Financing (Yield PRO)
+- Read full article: Helaba Provides $155M Construction Takeout Loan for San Diego Apartments (Commercial Observer)
+- Read full article: Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M (REBusiness Online)
+- Add to weekly strategy memo: Atlas Capital Buys Rockefeller’s 16 Dupont Street in Brooklyn’s Greenpoint for $350M (Commercial Observer)
+- Track source for follow-up: Equus Capital Partners Sells 304-Unit Ispira Apartments in Naples, Florida (REBusiness Online)
+- Add to weekly strategy memo: Colliers Brokers $23.1M Sale of Boston Multifamily Portfolio (REBusiness Online)
+- Read full article: TF Cornerstone Closes $340M Loan to Convert Philadelphia’s Historic Wanamaker Building (Connect CRE)
+- Track source for follow-up: MMG Real Estate Arranges Sale of 120-Unit Apartment Complex in San Antonio (REBusiness Online)
+- Track source for follow-up: BAAJA permitting bill passes the House, heads to Trump’s desk (Multifamily Dive)
+- Read full article: JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project (REBusiness Online)
+- Read full article: JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property (Yield PRO)
+- Track source for follow-up: 304-Unit Charlotte Rental Community Trades for $114.7M (Connect CRE Apartments)
+- Read full article: Berkadia Brokers Sale of 294-Unit Multifamily Community in Richmond (Connect CRE Apartments)
 - Read full article: S. Florida Apartment Developers Form Joint Venture (Connect CRE South Florida)
 - Track source for follow-up: Multifamily Absorption Rate Jumps to Three-Year High (NAHB Eye on Housing - Multifamily)
-- Read full article: JV Building $128M San Antonio Affordable Housing Venture (Connect CRE)
-- Read full article: Berkadia Arranges Sale of 294-Unit Richmond Multifamily Community to Illinois Firm (Yield PRO)
-- Add to weekly strategy memo: Developer Joint Venture Obtains $76M Construction Loan for Student Community in Wisconsin (Yield PRO)
-- Read full article: HTG Opens Doors to 101-Unit Houston Mixed-Income Housing Project (Connect CRE Texas)
-- Track source for follow-up: Frisco Apartments Sell Before Foreclosure Auction (Connect CRE Apartments)
-- Track source for follow-up: San Fernando Valley Multifamily Property Trades for $450K per Unit (Connect CRE Apartments)
-- Track source for follow-up: Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M (Connect CRE Apartments)
-- Add to weekly strategy memo: Tishman Speyer Buys Second Multifamily Asset in South Florida (Commercial Observer)
-- Read full article: Willow Valley Lands $259M Construction Financing for Lancaster Pennsylvania Multifamily Senior Development (Yield PRO)
+- Read full article: The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion (Yield PRO)
+- Read full article: Sherman Oaks Luxury Apartment Property Trades for $20.5M (Connect CRE Apartments)
+- Read full article: San Fernando Valley Multifamily Property Trades for $450K per Unit (Connect CRE California)
+- Track source for follow-up: Frisco Apartments Sell Before Foreclosure Auction (Connect CRE Texas)
+- Add to weekly strategy memo: Merchants Capital Secures $23.8M for Affordable Housing in Atlanta (Yield PRO)
+- Read full article: Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet (Bisnow)
+- Read full article: Report: DC Multifamily Fundamentals Rebalancing (Connect CRE Apartments)
 - Read full article: L.A. City Council considers Measure ULA tax cut pilot for new housing developments (Urbanize LA)
-- Read full article: Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project (Connect CRE South Florida)
-- Read full article: Slate Furnishes $166M Loan for Astoria Rentals (Connect CRE)
-- Read full article: OC Investor Group Buys Two Apartment Properties in Venice (Connect CRE California)
-- Add to weekly strategy memo: Optimus Properties Buys South Pasadena Mixed-Use Asset for $6.45M (Connect CRE California)
-- Read full article: UDR Buys Framingham Apartment Complex For $95M (Bisnow)
-- Read full article: Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home (Bisnow)
-- Read full article: Highgates to Develop $68M Apartment Community in Southeast Louisville (REBusiness Online)
-- Read full article: ACRE, NORD Secure Construction Financing for Waterfront Development (Connect CRE Apartments)
+- Read full article: Slate Furnishes $166M Loan for Astoria Rentals (Connect CRE Apartments)
+- Read full article: L.A. Multifamily Investment Activity Climbs 30% as Rents and Vacancy Hold Steady (Connect CRE Apartments)
+- Read full article: Martens Development Begins Construction on Mixed-Use Apartment Community in Mesa, Arizona (REBusiness Online)
+- Read full article: Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park (Urbanize LA)
+- Read full article: 34 apartments take shape at 4424 Slauson Ave. in Del Rey (Urbanize LA)
+- Read full article: LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower (Commercial Observer)
 - Read full article: RXR Lends $140M for Aventura Highrise Apartment Project (Connect CRE South Florida)
-- Track source for follow-up: $3B Mixed-Use District Proposed Around Baltimore’s Camden Yards (Commercial Observer)
-- Read full article: Yellowstone Plans 195 Apartments at Former Maxwell Hotel in Midtown East (Commercial Observer)
-- Add to weekly strategy memo: Dorchester Apartments Trade for $5 Million-Plus (Connect CRE Apartments)
-- Read full article: Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego (Yield PRO)
-- Add to weekly strategy memo: Marcus & Millichap Brokers $5.45M Sale of Multifamily Asset in Boston’s Dorchester Neighborhood (Yield PRO)
-- Add to weekly strategy memo: Essex Three-Twelve Closes Four-Unit Multifamily Sale in Lakeview (Yield PRO)
-- Track source for follow-up: 2026 Apartment Reappraisals Cut Values by a Third (Commercial Observer)
-- Add to weekly strategy memo: Dwight Capital Provides $52M HUD-Insured Loan for Michigan Multifamily Property (REBusiness Online)
+- Read full article: $340M Construction Loan Secured For Wanamaker Building Redevelopment (Bisnow)
+- Add to weekly strategy memo: Signed Contracts for Manhattan Apartments Worth Over $5M Jump in November: Report (Commercial Observer)
+- Track source for follow-up: Boston-Area Office Site Slated for Apartments Changes Hands (Connect CRE Apartments)
+- Track source for follow-up: NYC To Lose 80,000 Rent-Stabilized Units As Tax Breaks Expire, Report Finds (Bisnow)
+- Add to weekly strategy memo: Multifamily CMBS delinquency rate continues rise in November (Yield PRO)
+- Add to weekly strategy memo: Concrete Rising For 2442 Haste Street, Southside, Berkeley (SF YIMBY)
 - Read full article: $191m student housing complex starts work at UC Irvine (Urbanize LA)
 - Read full article: Developer retools plan for mixed-use project at 10003 Washington Blvd. in Palms (Urbanize LA)
-- Add to weekly strategy memo: Meeting Tonight For 450 Lytton Avenue, Palo Alto (SF YIMBY)
-- Track source for follow-up: Office-to-Housing Conversion Proposed For 372-398 Hayes Street, San Francisco (SF YIMBY)
-- Add to weekly strategy memo: Apartment sales plummeted 43% in October (Multifamily Dive)
-- Read full article: Marcus & Millichap Brokers Vintage Multifamily Sale in Wheat Ridge Colorado (Yield PRO)
-- Read full article: JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture (Connect CRE South Florida)
-- Add to weekly strategy memo: New Building Permits For Portion of California Pacific Medical Center Redevelopment, San Francisco (SF YIMBY)
-- Read full article: SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower (Connect CRE South Florida)
-- Track source for follow-up: 3 apartment projects start construction (Multifamily Dive)
+- Read full article: Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle (Urbanize LA)
+- Read full article: Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento (SF YIMBY)
+- Read full article: Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project (Connect CRE South Florida)
 - Track source for follow-up: Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily)
 - Track source for follow-up: Multifamily Built-for-Rent Share Rises (NAHB Eye on Housing - Multifamily)
-- Read full article: New look for Metro joint development at 675 S. Crenshaw Blvd. (Urbanize LA)
-- Read full article: Report: L.A. ranks fifth nationally for new apartment construction (Urbanize LA)
-- Add to weekly strategy memo: Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more (Urbanize LA)
+- Add to weekly strategy memo: Apartment sales plummeted 43% in October (Multifamily Dive)
 - Track source for follow-up: AI, Automation & the Future of Multifamily Finance (Multifamily Executive)
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 82
-- LA lifecycle watch items: 43
-- Stage mix: Refinancing / Recapitalization: 7, Site Acquisition / Site Control: 10, Unknown Stage: 53, Vertical Construction: 2, Building Permit / Construction Permit: 2
+- Lifecycle records: 70
+- LA lifecycle watch items: 47
+- Stage mix: Refinancing / Recapitalization: 10, Delivery / Opening: 2, Site Acquisition / Site Control: 7, Unknown Stage: 47, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -283,11 +280,11 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 82
-- Newly detected projects: 51
+- Lifecycle transitions analyzed: 70
+- Newly detected projects: 45
 - Forward progression projects: 0
-- Possible stalled projects: 0
-- LA lifecycle transition watch items: 41
+- Possible stalled projects: 1
+- LA lifecycle transition watch items: 44
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -295,11 +292,11 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 662
-- Canonical projects: 166
-- Duplicate project clusters: 115
-- Persistent assets tracked: 166
-- LA persistent asset watch items: 102
+- Raw project references: 587
+- Canonical projects: 148
+- Duplicate project clusters: 99
+- Persistent assets tracked: 148
+- LA persistent asset watch items: 108
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -307,11 +304,11 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 166
-- Institutional-grade signals: 15
-- High-confidence signals: 42
-- Weak/noisy signals: 101
-- High-confidence watchlist items: 42
+- Signals evaluated: 148
+- Institutional-grade signals: 11
+- High-confidence signals: 37
+- Weak/noisy signals: 90
+- High-confidence watchlist items: 37
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 
 
@@ -320,7 +317,7 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 ## Dashboard Summary
 
 - Dashboard cards: 38
-- Dashboard watchlist items: 97
-- Recommended focus: Review Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M and related high-confidence project signals.
+- Dashboard watchlist items: 98
+- Recommended focus: Review Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property and related high-confidence project signals.
 - Start with `executive_dashboard_brief.md`, then review `dashboard_cards.csv` and `dashboard_watchlists.csv` for future dashboard inputs.
 

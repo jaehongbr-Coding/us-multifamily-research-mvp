@@ -1,69 +1,69 @@
 # Entity Resolution Report
 
-Generated: 2026-12-01 11:31:19
+Generated: 2026-12-02 18:01:13
 
-- Total raw entities reviewed: 278
-- Total canonical entities created: 84
+- Total raw entities reviewed: 225
+- Total canonical entities created: 65
 - Possible duplicate entity groups: 10
-- Weak matches needing review: 208
+- Weak matches needing review: 167
 - Unknown entities needing review: 4
 
 ## Top Canonical Firms
 
-- Unknown: 152 occurrence(s)
-- Marcus & Millichap: 17 occurrence(s)
-- Walker & Dunlop: 12 occurrence(s)
-- CBRE: 11 occurrence(s)
-- JLL: 10 occurrence(s)
-- Kennedy Wilson: 9 occurrence(s)
-- Berkadia: 8 occurrence(s)
+- Unknown: 129 occurrence(s)
+- Fannie Mae: 14 occurrence(s)
+- JLL: 14 occurrence(s)
+- Berkadia: 9 occurrence(s)
+- CBRE: 9 occurrence(s)
 - Blackstone: 8 occurrence(s)
-- Fannie Mae: 7 occurrence(s)
-- Hines: 7 occurrence(s)
+- Merchants Capital: 7 occurrence(s)
+- Walker & Dunlop: 7 occurrence(s)
+- Alliance Residential: 6 occurrence(s)
+- PNC Bank: 6 occurrence(s)
 
 ## Top Canonical Markets
 
-- Los Angeles: 53 occurrence(s)
-- Other / Unknown: 42 occurrence(s)
-- Sun Belt: 40 occurrence(s)
-- New York: 32 occurrence(s)
+- Los Angeles: 52 occurrence(s)
+- Other / Unknown: 40 occurrence(s)
+- Sun Belt: 33 occurrence(s)
 - California: 25 occurrence(s)
-- Unknown: 18 occurrence(s)
-- Florida: 13 occurrence(s)
-- South Florida: 12 occurrence(s)
-- National: 9 occurrence(s)
-- Seattle: 9 occurrence(s)
+- New York: 23 occurrence(s)
+- Unknown: 17 occurrence(s)
+- National: 7 occurrence(s)
+- Southeast: 7 occurrence(s)
+- Washington DC: 7 occurrence(s)
+- South Florida: 6 occurrence(s)
 
 ## Possible Duplicate Entities
 
-- Berkadia: Berkadia, Disposition / Exit - Virginia - Berkadia Arranges Sale of 294-Unit Richmond Multifamily Community to Illinois Firm, berkadia
+- Berkadia: Berkadia, Disposition / Exit - Washington DC - Berkadia Brokers Sale of 294-Unit Multifamily Community in Richmond, berkadia
 - Blackstone: Blackstone, blackstone
-- CBRE: CBRE, Capital, cbre
-- California: Beverly Hills / California, California, Disposition / Exit - California - Marcus & Millichap Arranges $7.15M Sale of Golden View Apartments in San Diego, Entitlement / Permitting - San Francisco / California - New Building Permits For Portion of California Pacific Medical Center Redevelopment, San F..., General Project Signal - California - $191m student housing complex starts work at UC Irvine, JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine, Office-to-Residential Conversion - San Francisco / California - Office-to-Housing Conversion Proposed For 372-398 Hayes Street, San Francisco, San Diego, San Francisco / California
+- CBRE: CBRE, cbre
+- California: Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M, California, Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento, General Project Signal - California - $191m student housing complex starts work at UC Irvine, JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine, Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion, San Diego
 - Fannie Mae: Fannie Mae, fannie mae
-- JLL: JLL, Waterfront Development JLL Capital, jll
-- Kennedy Wilson: Acquisition - Beverly Hills / California - Kennedy Wilson Affiliate Buys Seattle Multifamily Community for $83.25M, Kennedy Wilson, kennedy wilson
-- Los Angeles: Acquisition - Atlanta / Georgia - Hines Pays $237.8M for Buckhead Rental Community, Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M, Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction, Acquisition - Los Angeles / California - Netflix buys Radford Studio Center, D Line extensions on track for 2027 debut, and more, Acquisition - Los Angeles / California - OC Investor Group Buys Two Apartment Properties in Venice, Acquisition - Los Angeles / California - Optimus Properties Buys South Pasadena Mixed-Use Asset for $6.45M, Acquisition - Los Angeles / California - San Fernando Valley Multifamily Property Trades for $450K per Unit, Atlanta / Georgia, Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project, Construction Financing - New York City / New York - East Village Mixed-Use Multifamily Secures $203M Construction Financing, Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals, Construction Financing - Other / Unknown - Willow Valley Lands $259M Construction Financing for Lancaster Pennsylvania Multifamily Se..., Dallas / Texas, Disposition / Exit - Atlanta / Georgia - Perimeter Center Rental Community Goes for $120M, Disposition / Exit - Florida - Equus Capital Announces the Sale of Inspira in Naples Florida, Disposition / Exit - Los Angeles / California - L.A. City Council considers Measure ULA tax cut pilot for new housing developments, Disposition / Exit - Los Angeles / California - L.A. Multifamily Investment Sales Rise in 2026 as Apartment Construction Slows, Disposition / Exit - Other / Unknown - Essex Three-Twelve Closes Four-Unit Multifamily Sale in Lakeview, Entitlement / Permitting - New York - Developer Pitches 420 Apartment Units To Replace Raleigh Single-Family Home, General Project Signal - Los Angeles / California - New look for Metro joint development at 675 S. Crenshaw Blvd., JV / Partnership - Atlanta / Georgia - Morehouse, Spelman Debut $147M Student Housing Project, JV / Partnership - National - KeyCorp Invests in MMG Real Estate Advisors to Build Investment Sales, Financing Platform, Los Angeles, Los Angeles / California, Office-to-Residential Conversion - New York City / New York - Yellowstone Plans 195 Apartments at Former Maxwell Hotel in Midtown East, Refinancing - Miami / Florida - JV Closes on $38.4M Refi for Fort Lauderdale Mixed-Use Venture
-- New York: Acquisition - New York City / New York - David Brecher Buys Queens Apartment Building for $32M, Construction Financing - New York - ACRE, NORD Secure Construction Financing for Waterfront Development, Manhattan, New York, New York City / New York, Office-to-Residential Conversion - New York - 3 apartment projects start construction, Queens
-- Sun Belt: Acquisition - Sun Belt - United Fidelity Bank fails amid multifamily loan concentration, Atlanta, Austin, Austin / Texas, Construction Financing - Miami / Florida - RXR Lends $140M for Aventura Highrise Apartment Project, Construction Financing - Miami / Florida - SCALE Lending Provides $345M Construction Loan for Namdar’s Brickell Tower, Dallas, Disposition / Exit - Miami / Florida - Tishman Speyer Buys Second Multifamily Asset in South Florida, JV / Partnership - Miami / Florida - S. Florida Apartment Developers Form Joint Venture, Miami / Florida, Phoenix, Raleigh, Sun Belt
+- Freddie Mac: Freddie Mac, freddie mac
+- JLL: Construction Financing - Other / Unknown - JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project, JLL, Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property, jll
+- Los Angeles: Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M, Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction, Acquisition - Los Angeles / California - San Fernando Valley Multifamily Property Trades for $450K per Unit, Acquisition - Virginia - Blackfin, IEC and Inland make late-November apartment acquisitions, Atlanta / Georgia, Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project, Construction Financing - Miami / Florida - Lefferts Lands $60M Construction Loan for Miami Beach Condo, Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals, Construction Financing - Other / Unknown - LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower, Dallas / Texas, Disposition / Exit - Atlanta / Georgia - Perimeter Center Rental Community Goes for $120M, Disposition / Exit - Los Angeles / California - L.A. City Council considers Measure ULA tax cut pilot for new housing developments, Disposition / Exit - Los Angeles / California - L.A. Multifamily Investment Activity Climbs 30% as Rents and Vacancy Hold Steady, Disposition / Exit - Los Angeles / California - Sherman Oaks Luxury Apartment Property Trades for $20.5M, Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle, Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey, General Project Signal - Arizona - Martens Development Begins Construction on Mixed-Use Apartment Community in Mesa, Arizona, General Project Signal - Atlanta / Georgia - 304-Unit Charlotte Rental Community Trades for $114.7M, General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta, JV / Partnership - Atlanta / Georgia - Morehouse, Spelman Debut $147M Student Housing Project, JV / Partnership - New York City / New York - Atlas Capital Buys Rockefeller’s 16 Dupont Street in Brooklyn’s Greenpoint for $350M, Los Angeles, Los Angeles / California, Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet, Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park, Office-to-Residential Conversion - Other / Unknown - Boston-Area Office Site Slated for Apartments Changes Hands, Office-to-Residential Conversion - Washington DC - TF Cornerstone Closes $340M Loan to Convert Philadelphia’s Historic Wanamaker Building, Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments
+- New York: Brooklyn, Disposition / Exit - New York City / New York - Signed Contracts for Manhattan Apartments Worth Over $5M Jump in November: Report, New York, New York City, New York City / New York, Queens
+- Sun Belt: Atlanta, Austin, Austin / Texas, Construction Financing - Miami / Florida - RXR Lends $140M for Aventura Highrise Apartment Project, Dallas, JV / Partnership - Miami / Florida - S. Florida Apartment Developers Form Joint Venture, Miami, Miami / Florida, Phoenix, Sun Belt
 
 ## Weak Matches Needing Manual Review
 
-- Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M -> Acquisition - Colorado - UDR Buys Framingham Apartment Complex For $95M (40, relationship_graph.csv)
-- Acquisition - Other / Unknown - Marcus & Millichap Brokers $13.5M Sale of Metro Boston Apartment Building -> Acquisition - Other / Unknown - Marcus & Millichap Brokers $13.5M Sale of Metro Boston Apartment Building (40, relationship_graph.csv)
-- Acquisition - Seattle - Hamilton Urban Partners Acquires Two Seattle Apartment Buildings for $5.75M -> Acquisition - Seattle - Hamilton Urban Partners Acquires Two Seattle Apartment Buildings for $5.75M (40, relationship_graph.csv)
-- Acquisition - Seattle - Kidder Mathews Arranges $5.7M Sale of 39-Unit Apartment Portfolio in Seattle -> Acquisition - Seattle - Kidder Mathews Arranges $5.7M Sale of 39-Unit Apartment Portfolio in Seattle (40, relationship_graph.csv)
-- Affinius Capital -> Affinius Capital (40, deal_pipeline.csv)
-- Affinius Capital -> Affinius Capital (40, gp_intelligence.csv)
-- Affinius Capital -> Affinius Capital (40, institutional_relationships.csv)
-- Affinius Capital -> Affinius Capital (40, relationship_graph.csv)
+- Acquisition - Florida - Equus Capital Partners Sells 304-Unit Ispira Apartments in Naples, Florida -> Acquisition - Florida - Equus Capital Partners Sells 304-Unit Ispira Apartments in Naples, Florida (40, relationship_graph.csv)
+- Acquisition - Other / Unknown - Colliers Brokers $23.1M Sale of Boston Multifamily Portfolio -> Acquisition - Other / Unknown - Colliers Brokers $23.1M Sale of Boston Multifamily Portfolio (40, relationship_graph.csv)
+- Acquisition - Texas - MMG Real Estate Arranges Sale of 120-Unit Apartment Complex in San Antonio -> Acquisition - Texas - MMG Real Estate Arranges Sale of 120-Unit Apartment Complex in San Antonio (40, relationship_graph.csv)
+- Alliance Residential -> Alliance Residential (40, deal_pipeline.csv)
+- Alliance Residential -> Alliance Residential (40, gp_intelligence.csv)
+- Alliance Residential -> Alliance Residential (40, institutional_relationships.csv)
+- Alliance Residential -> Alliance Residential (40, relationship_graph.csv)
+- Alterra Property Group -> Alterra Property Group (40, gp_intelligence.csv)
+- Alterra Property Group -> Alterra Property Group (40, institutional_relationships.csv)
+- America -> America (40, deal_pipeline.csv)
+- America -> America (40, relationship_graph.csv)
+- Arizona -> Arizona (40, articles.csv)
+- Arizona -> Arizona (40, deal_pipeline.csv)
 - Arizona -> Arizona (40, regional_intelligence.csv)
-- Disposition / Exit - Virginia - Berkadia Arranges Sale of 294-Unit Richmond Multifamily Community to Illinois Firm -> Berkadia (60, relationship_graph.csv)
-- Beverly Hills -> Beverly Hills (40, deal_pipeline.csv)
-- Beverly Hills -> Beverly Hills (40, relationship_graph.csv)
-- Capital -> CBRE (60, gp_intelligence.csv)
-- Capital -> CBRE (60, institutional_relationships.csv)
-- Beverly Hills / California -> California (60, articles.csv)
+- Arizona -> Arizona (40, relationship_graph.csv)
 
 ## Relationship Graph Improvement Notes
 

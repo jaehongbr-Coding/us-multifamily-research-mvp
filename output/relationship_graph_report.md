@@ -1,11 +1,11 @@
 # Developer Network & Relationship Graph Report
 
-Generated: 2026-12-02 18:01:13
+Generated: 2026-12-03 22:00:09
 
-- Total relationship edges: 99
-- Most connected developer / GP: JLL (6 edge(s))
-- Most connected lender / debt provider: fannie mae (3 edge(s))
-- Most connected market: California (6 edge(s))
+- Total relationship edges: 98
+- Most connected developer / GP: Marcus & Millichap (10 edge(s))
+- Most connected lender / debt provider: cbre (2 edge(s))
+- Most connected market: Los Angeles / California (6 edge(s))
 - Strongest relationship edge: Blackstone -> California
 - Highest Woomi relevance edge: Blackstone -> California
 
@@ -14,39 +14,35 @@ Generated: 2026-12-02 18:01:13
 - Blackstone -> California: JV / Partnership, California, score 100. Review potential JV relevance.
 - Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 100. Review potential JV relevance.
 - Blackstone -> blackstone: JV / Partnership, California, score 100. Review potential JV relevance.
-- Alliance Residential -> California: Financing Relationship, California, score 93. Track GP relationship history.
-- Alliance Residential -> Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Financing Relationship, California, score 93. Track GP relationship history.
-- Alliance Residential -> San Diego: Financing Relationship, California, score 93. Track GP relationship history.
-- JLL -> fannie mae: Financing Relationship, New York City / New York, score 93. Track GP relationship history.
-- CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 92. Track GP relationship history.
-- Walker & Dunlop -> walker & dunlop: Financing Relationship, New York City / New York, score 90. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 89. Track GP relationship history.
+- CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 93. Track GP relationship history.
+- Berkadia -> berkadia: Financing Relationship, Tampa / Florida, score 92. Track GP relationship history.
+- CBRE -> cbre: JV / Partnership, New York City / New York, score 87. Review potential JV relevance.
+- Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- CBRE -> Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition / Buyer, Atlanta / Georgia, score 83. Track GP relationship history.
 
 ## Developer / GP Relationship Map
 
 - Blackstone -> California: JV / Partnership, California, score 100. Review potential JV relevance.
 - Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 100. Review potential JV relevance.
 - Blackstone -> blackstone: JV / Partnership, California, score 100. Review potential JV relevance.
-- Alliance Residential -> California: Financing Relationship, California, score 93. Track GP relationship history.
-- Alliance Residential -> Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Financing Relationship, California, score 93. Track GP relationship history.
-- Alliance Residential -> San Diego: Financing Relationship, California, score 93. Track GP relationship history.
-- JLL -> fannie mae: Financing Relationship, New York City / New York, score 93. Track GP relationship history.
-- CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 92. Track GP relationship history.
-- Walker & Dunlop -> walker & dunlop: Financing Relationship, New York City / New York, score 90. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 89. Track GP relationship history.
+- CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 93. Track GP relationship history.
+- Berkadia -> berkadia: Financing Relationship, Tampa / Florida, score 92. Track GP relationship history.
+- CBRE -> cbre: JV / Partnership, New York City / New York, score 87. Review potential JV relevance.
+- Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- CBRE -> Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition / Buyer, Atlanta / Georgia, score 83. Track GP relationship history.
 
 ## Lender / Debt Provider Relationship Map
 
-- JLL -> fannie mae: Financing Relationship, New York City / New York, score 93. Track GP relationship history.
-- CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 92. Track GP relationship history.
-- Walker & Dunlop -> walker & dunlop: Financing Relationship, New York City / New York, score 90. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 89. Track GP relationship history.
-- PNC Bank -> jll: Financing Relationship, National, score 88. Track GP relationship history.
-- Berkadia -> berkadia: Financing Relationship, Washington DC, score 84. Track GP relationship history.
-- Merchants Capital -> freddie mac: Financing Relationship, Atlanta / Georgia, score 76. Track GP relationship history.
-- Fannie Mae -> fannie mae: Financing Relationship, Other / Unknown, score 73. Track GP relationship history.
-- Fannie Mae -> fannie mae: Financing Relationship, Other / Unknown, score 70. Track GP relationship history.
+- CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 93. Track GP relationship history.
+- Berkadia -> berkadia: Financing Relationship, Tampa / Florida, score 92. Track GP relationship history.
+- CBRE -> cbre: JV / Partnership, New York City / New York, score 87. Review potential JV relevance.
+- JLL -> jll: Financing Relationship, Colorado, score 79. Track GP relationship history.
 - Disposition / Exit - Los Angeles / California - L.A. Multifamily Investment Activity Climbs 30% as Rents and Vacancy Hold Steady -> northmarq: Financing Relationship, Los Angeles / California, score 68. Monitor lender activity.
+- Construction Financing - National - Cushman & Wakefield Arranges $243M Construction Loan for Jersey City Multifamily Project -> cushman: Financing Relationship, National, score 65. Monitor lender activity.
 
 ## Capital Partner / Institutional Flow Map
 
@@ -56,40 +52,41 @@ Generated: 2026-12-02 18:01:13
 ## Market Relationship Map
 
 - Blackstone -> California: JV / Partnership, California, score 100. Review potential JV relevance.
-- Alliance Residential -> California: Financing Relationship, California, score 93. Track GP relationship history.
-- Alliance Residential -> San Diego: Financing Relationship, California, score 93. Track GP relationship history.
-- JLL -> New York City / New York: Financing Relationship, New York City / New York, score 85. Track GP relationship history.
-- JLL -> Queens: Financing Relationship, New York City / New York, score 85. Track GP relationship history.
-- Marcus & Millichap -> California: Acquisition / Buyer, California, score 85. Track GP relationship history.
-- CBRE -> Atlanta: Acquisition / Buyer, Atlanta / Georgia, score 82. Track GP relationship history.
-- CBRE -> Atlanta / Georgia: Acquisition / Buyer, Atlanta / Georgia, score 82. Track GP relationship history.
-- Walker & Dunlop -> New York City / New York: Financing Relationship, New York City / New York, score 82. Track GP relationship history.
-- Walker & Dunlop -> Queens: Financing Relationship, New York City / New York, score 82. Track GP relationship history.
+- Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- CBRE -> Atlanta: Acquisition / Buyer, Atlanta / Georgia, score 83. Track GP relationship history.
+- CBRE -> Atlanta / Georgia: Acquisition / Buyer, Atlanta / Georgia, score 83. Track GP relationship history.
+- IPA -> Phoenix: Acquisition / Buyer, Phoenix / Arizona, score 83. Track GP relationship history.
+- IPA -> Phoenix / Arizona: Acquisition / Buyer, Phoenix / Arizona, score 83. Track GP relationship history.
+- Berkadia -> Tampa: Acquisition / Buyer, Tampa / Florida, score 82. Track GP relationship history.
+- Berkadia -> Tampa / Florida: Acquisition / Buyer, Tampa / Florida, score 82. Track GP relationship history.
+- Greystar -> Atlanta: Acquisition / Buyer, Atlanta / Georgia, score 80. Track GP relationship history.
 
 ## California / LA Relationship Signals
 
 - Blackstone -> California: JV / Partnership, California, score 100. Review potential JV relevance.
 - Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 100. Review potential JV relevance.
 - Blackstone -> blackstone: JV / Partnership, California, score 100. Review potential JV relevance.
-- Alliance Residential -> California: Financing Relationship, California, score 93. Track GP relationship history.
-- Alliance Residential -> Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Financing Relationship, California, score 93. Track GP relationship history.
-- Alliance Residential -> San Diego: Financing Relationship, California, score 93. Track GP relationship history.
-- Marcus & Millichap -> Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: Acquisition / Buyer, California, score 85. Track GP relationship history.
-- Marcus & Millichap -> California: Acquisition / Buyer, California, score 85. Track GP relationship history.
-- Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento -> California: Entitlement / Permitting, California, score 65. Track LA / California activity.
-- Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento -> Sacramento: Entitlement / Permitting, California, score 65. Track LA / California activity.
+- Marcus & Millichap -> California: Disposition / Seller, California, score 79. Track GP relationship history.
+- Marcus & Millichap -> Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: Disposition / Seller, California, score 79. Track GP relationship history.
+- JV / Partnership - California - Continuum Advisors Brokers Sale of 1,062-Unit Life Plan Community Portfolio in Metro Chica... -> California: JV / Partnership, California, score 74. Review potential JV relevance.
+- JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio -> California: JV / Partnership, California, score 71. Review potential JV relevance.
+- Construction Financing - California - 300 Venture Group Secures $360M in Financing for Luxury Napa Development -> California: Financing Relationship, California, score 58. Track LA / California activity.
+- Disposition / Exit - Los Angeles / California - L.A. Multifamily Investment Activity Climbs 30% as Rents and Vacancy Hold Steady -> Los Angeles: Disposition / Seller, Los Angeles / California, score 49. Monitor only.
+- Entitlement / Permitting - Los Angeles / California - State Parks Commission signs off on Dodger Stadium Gondola -> Los Angeles: Entitlement / Permitting, Los Angeles / California, score 46. Monitor only.
 
 ## Potential Woomi Partnership Signals
 
 - Blackstone -> California: JV / Partnership, California, score 100. Review potential JV relevance.
 - Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 100. Review potential JV relevance.
 - Blackstone -> blackstone: JV / Partnership, California, score 100. Review potential JV relevance.
-- JV / Partnership - Miami / Florida - S. Florida Apartment Developers Form Joint Venture -> Miami / Florida: JV / Partnership, Miami / Florida, score 52. Review potential JV relevance.
-- JV / Partnership - Miami / Florida - S. Florida Apartment Developers Form Joint Venture -> South Florida: JV / Partnership, Miami / Florida, score 52. Review potential JV relevance.
-- JV / Partnership - New York City / New York - Atlas Capital Buys Rockefeller’s 16 Dupont Street in Brooklyn’s Greenpoint for $350M -> Brooklyn: JV / Partnership, New York City / New York, score 50. Review potential JV relevance.
-- JV / Partnership - New York City / New York - Atlas Capital Buys Rockefeller’s 16 Dupont Street in Brooklyn’s Greenpoint for $350M -> New York City / New York: JV / Partnership, New York City / New York, score 50. Review potential JV relevance.
-- JV / Partnership - Atlanta / Georgia - Morehouse, Spelman Debut $147M Student Housing Project -> Atlanta: JV / Partnership, Atlanta / Georgia, score 47. Review potential JV relevance.
-- JV / Partnership - Atlanta / Georgia - Morehouse, Spelman Debut $147M Student Housing Project -> Atlanta / Georgia: JV / Partnership, Atlanta / Georgia, score 47. Review potential JV relevance.
+- CBRE -> cbre: JV / Partnership, New York City / New York, score 87. Review potential JV relevance.
+- Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- CBRE -> JV / Partnership - New York City / New York - Planet Fitness to Open 14,520 SF Gym in Brooklyn: JV / Partnership, New York City / New York, score 79. Review potential JV relevance.
+- CBRE -> New York City: JV / Partnership, New York City / New York, score 79. Review potential JV relevance.
+- CBRE -> New York City / New York: JV / Partnership, New York City / New York, score 79. Review potential JV relevance.
 
 ## Canonical Relationship Map
 
@@ -98,13 +95,13 @@ Generated: 2026-12-02 18:01:13
 | Blackstone | California | JV / Partnership | 100 |
 | Blackstone | California | JV / Partnership | 60 |
 | Blackstone | Blackstone | JV / Partnership | 75 |
-| Alliance Residential | California | Financing Relationship | 40 |
-| Alliance Residential | Los Angeles | Financing Relationship | 40 |
-| Alliance Residential | California | Financing Relationship | 40 |
-| JLL | Fannie Mae | Financing Relationship | 75 |
 | CBRE | CBRE | Financing Relationship | 75 |
-| Walker & Dunlop | walker & dunlop | Financing Relationship | 40 |
-| JLL | JLL | Financing Relationship | 75 |
+| Berkadia | Berkadia | Financing Relationship | 75 |
+| CBRE | CBRE | JV / Partnership | 75 |
+| Toll Brothers Apartment Living | Sun Belt | JV / Partnership | 40 |
+| Toll Brothers Apartment Living | Sun Belt | JV / Partnership | 40 |
+| Toll Brothers Apartment Living | Sun Belt | JV / Partnership | 40 |
+| CBRE | Los Angeles | Acquisition / Buyer | 60 |
 
 ## Multi-Source Confirmation Summary
 
@@ -114,11 +111,11 @@ Relationship repeat strength uses unique canonical deal/event counts instead of 
 ## Emerging GP Watchlist Reference
 
 Ranked GP watchlist signals are available in `gp_watchlist_report.md`.
-- Alliance Residential: 82 (Tier 2 High Potential GP), Potential GP partnership candidate.
-- PCCP: 82 (Tier 2 High Potential GP), Potential GP partnership candidate.
-- Bank: 79 (Tier 2 High Potential GP), Potential GP partnership candidate.
+- Valiance Capital: 78 (Tier 2 High Potential GP), Potential GP partnership candidate.
 - Blackstone: 76 (Tier 2 High Potential GP), Potential GP partnership candidate.
-- JLL: 75 (Tier 2 High Potential GP), Potential GP partnership candidate.
+- CBRE: 76 (Tier 2 High Potential GP), Potential GP partnership candidate.
+- Continuum Advisors: 76 (Tier 2 High Potential GP), Potential GP partnership candidate.
+- Greystar: 68 (Tier 3 Monitoring GP), Capital market and pricing discovery reference.
 
 ## GP Source Expansion Summary
 
@@ -141,20 +138,20 @@ Longitudinal memory is available in `historical_memory_report.md`.
 - Review potential JV relevance: Blackstone -> California (JV / Partnership).
 - Review potential JV relevance: Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine (JV / Partnership).
 - Review potential JV relevance: Blackstone -> blackstone (JV / Partnership).
-- Track GP relationship history: Alliance Residential -> California (Financing Relationship).
-- Track GP relationship history: Alliance Residential -> Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments (Financing Relationship).
-- Track GP relationship history: Alliance Residential -> San Diego (Financing Relationship).
-- Track GP relationship history: JLL -> fannie mae (Financing Relationship).
 - Track GP relationship history: CBRE -> cbre (Financing Relationship).
+- Track GP relationship history: Berkadia -> berkadia (Financing Relationship).
+- Review potential JV relevance: CBRE -> cbre (JV / Partnership).
+- Review potential JV relevance: Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M (JV / Partnership).
+- Review potential JV relevance: Toll Brothers Apartment Living -> Phoenix (JV / Partnership).
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 587
-- Canonical projects: 148
-- Duplicate project clusters: 99
-- Persistent assets tracked: 148
-- LA persistent asset watch items: 108
+- Raw project references: 580
+- Canonical projects: 144
+- Duplicate project clusters: 91
+- Persistent assets tracked: 144
+- LA persistent asset watch items: 87
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

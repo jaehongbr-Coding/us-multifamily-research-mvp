@@ -1,6 +1,6 @@
 # Site / Parcel Source Coverage Report
 
-Generated: 2026-12-02 18:01:12
+Generated: 2026-12-03 22:00:09
 
 - Total added sources attempted: 25
 - Successful sources: 7
@@ -9,7 +9,7 @@ Generated: 2026-12-02 18:01:12
 
 ## Top Site / Parcel Candidate Sources
 
-- Connect CRE Apartments: 1 candidate(s) from 10 fetched article(s).
+- REBusiness Online: 1 candidate(s) from 20 fetched article(s).
 - Connect CRE South Florida: 1 candidate(s) from 10 fetched article(s).
 
 ## Why Coverage May Still Be Thin
@@ -20,8 +20,8 @@ Generated: 2026-12-02 18:01:12
 
 ## Source Detail
 
-- REBusiness Online: no relevant articles | fetched 20 | Site / Parcel candidates 0 | No saved Site / Parcel candidates detected
-- Connect CRE Apartments: success | fetched 10 | Site / Parcel candidates 1 | Available
+- REBusiness Online: success | fetched 20 | Site / Parcel candidates 1 | Available
+- Connect CRE Apartments: no relevant articles | fetched 10 | Site / Parcel candidates 0 | No saved Site / Parcel candidates detected
 - Connect CRE Texas: no relevant articles | fetched 10 | Site / Parcel candidates 0 | No saved Site / Parcel candidates detected
 - Connect CRE South Florida: success | fetched 10 | Site / Parcel candidates 1 | Available
 - Connect CRE Phoenix: no relevant articles | fetched 10 | Site / Parcel candidates 0 | No saved Site / Parcel candidates detected

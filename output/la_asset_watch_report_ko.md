@@ -1,37 +1,37 @@
 # 한국어 LA 자산 / 프로젝트 Watch
 
-- 생성 시각: 2026-12-02 18:01:05
+- 생성 시각: 2026-12-03 22:00:00
 - 참고 원문 파일: `la_asset_watch_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## LA / Southern California 자산 Watch
 
-- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Los Angeles, 아파트, 점수 100 (Delivered / Lease-Up; Review parcel clue, entitlement path, sponsor, and comparable sites)
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Los Angeles, 아파트, 점수 100 (Unknown; Monitor asset for repeated local confirmation)
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Los Angeles, 멀티패밀리, 점수 100 (Site Search / Early Signal; Track lender, maturity, owner, and recapitalization path)
-- Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento: Los Angeles, 아파트, 점수 100 (Unknown; Review parcel clue, entitlement path, sponsor, and comparable sites)
 - Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle: Los Angeles, 어포더블 하우징, 점수 100 (Unknown; Track entitlement docket, density bonus use, and affordability requirement)
 - Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Los Angeles, 어포더블 하우징, 점수 100 (Unknown; Track entitlement docket, density bonus use, and affordability requirement)
-- Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: Los Angeles, 아파트, 점수 100 (Unknown; Review parcel clue, entitlement path, sponsor, and comparable sites)
-- General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta: Los Angeles, 어포더블 하우징, 점수 100 (Unknown; Track entitlement docket, density bonus use, and affordability requirement)
-- Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet: Los Angeles, 오피스-주거 전환, 점수 98 (Site Controlled; Monitor asset for repeated local confirmation)
-- Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion: Los Angeles, 멀티패밀리, 점수 90 (Unknown; Review parcel clue, entitlement path, sponsor, and comparable sites)
+- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: Los Angeles, 아파트, 점수 100 (Unknown; Review parcel clue, entitlement path, sponsor, and comparable sites)
+- Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Los Angeles, 아파트, 점수 100 (Permitted; Monitor asset for repeated local confirmation)
+- New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Los Angeles, 아파트, 점수 100 (Permitted; Monitor asset for repeated local confirmation)
+- Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C...: Los Angeles, 주거복합, 점수 100 (Site Controlled; Monitor asset for repeated local confirmation)
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, 아파트, 점수 96 (Unknown; Monitor asset for repeated local confirmation)
+- JV / Partnership - New York City / New York - Planet Fitness to Open 14,520 SF Gym in Brooklyn: Los Angeles, 아파트, 점수 93 (Unknown; Monitor asset for repeated local confirmation)
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Los Angeles, 오피스-주거 전환, 점수 90 (Unknown; Monitor asset for repeated local confirmation)
+- 400-Unit Mesa, AZ Apartment Community Trades for $120M: Los Angeles, 아파트, 점수 90 (Unknown; Monitor asset for repeated local confirmation)
 
 ## 프로젝트 / 부지 단서
 
-- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: San Diego, Los Angeles
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Queens, Los Angeles
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Queens, Los Angeles
-- Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento: 3258 Stockton Boulevard, Los Angeles
 - Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle: 1723 S. Corinth Ave, Los Angeles
+- Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: 4424 Slauson Ave, Los Angeles
+- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: California, Los Angeles
+- Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: 241 Dolores Street, Los Angeles
+- New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: 241 Dolores Street, Los Angeles
 
 ## 인허가 / 개발 단계
 
-- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Los Angeles, 아파트, 점수 100 (Delivery / Opening; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Los Angeles, 멀티패밀리, 점수 100 (Refinancing / Recapitalization; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Los Angeles, 아파트, 점수 99 (Unknown Stage; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
-- Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: California, 아파트, 점수 95 (Unknown Stage; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
-- Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento: California, 아파트, 점수 94 (Unknown Stage; Monitor for repeated project updates)
+- Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C...: Los Angeles, 주거복합, 점수 98 (Site Acquisition / Site Control; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
+- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: California, 아파트, 점수 96 (Unknown Stage; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
+- Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: California, 아파트, 점수 95 (Unknown Stage; Monitor for repeated project updates)
+- Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle: Los Angeles, 어포더블 하우징, 점수 94 (Unknown Stage; Monitor for repeated project updates)
+- Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Los Angeles, 어포더블 하우징, 점수 94 (Unknown Stage; Monitor for repeated project updates)
 
 ## 추천 현지 확인 사항
 

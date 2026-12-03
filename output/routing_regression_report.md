@@ -2,15 +2,15 @@
 
 ## Project-First Routing Summary
 
-- Market Intelligence count: 13
-- Development Activity count: 46
-- GP / Capital Activity count: 9
-- Project anchor article count: 40
+- Market Intelligence count: 15
+- Development Activity count: 49
+- GP / Capital Activity count: 3
+- Project anchor article count: 42
 
 ## Regression Samples
 
 - MISSING | expected Development Activity | PCCP, Alliance Residential Snap Up Garden-Style Riverside Complex
-- PASS | expected Development Activity | actual Development Activity | Lefferts Lands $60M Construction Loan for Miami Beach Condo | anchor=True | reason=development_project_anchor: project financing/capital event tied to project (unit/site count: 121-unit; project/asset term: development; project financing tied to anchor: construction loan)
+- MISSING | expected Development Activity | Alta Developers Lands $91.8M Construction Loan for Miami Apartments
 - MISSING | expected Development Activity | Partnership Breaks Ground on $147M Affordable Housing Redevelopment
 - MISSING | expected Development Activity | Basis Investment Group Secures $43M Financing for Newly Built Philadelphia MF
 - MISSING | expected Development Activity | JLL Arranges $252M Financing for Huntington Beach Seniors Project
@@ -26,6 +26,6 @@
 
 ## Result
 
-- Checked samples present in current run: 2
-- Passed expected section: 2
-- Missing sample titles: 12
+- Checked samples present in current run: 1
+- Passed expected section: 1
+- Missing sample titles: 13

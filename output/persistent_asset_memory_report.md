@@ -1,63 +1,63 @@
 # Persistent Asset Memory Report
 
-Generated: 2026-12-02 18:01:27
+Generated: 2026-12-03 22:00:23
 
-- Total persistent assets tracked: 148
-- Newly detected assets: 135
+- Total persistent assets tracked: 144
+- Newly detected assets: 131
 - Progressing assets: 0
-- Possible stalled assets: 3
+- Possible stalled assets: 4
 
 ## Highest Priority Asset Watch Items
 
-- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Priority Asset Watch, Delivery / Opening, score 93.
-- Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet: Priority Asset Watch, Site Acquisition / Site Control, score 92.
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Priority Asset Watch, Unknown Stage, score 92.
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Priority Asset Watch, Refinancing / Recapitalization, score 91.
-- Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion: Priority Asset Watch, Site Acquisition / Site Control, score 88.
-- Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: Priority Asset Watch, Unknown Stage, score 88.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Priority Asset Watch, Unknown Stage, score 85.
+- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: Priority Asset Watch, Unknown Stage, score 88.
+- JV / Partnership - California - Continuum Advisors Brokers Sale of 1,062-Unit Life Plan Community Portfolio in Metro Chica...: Priority Asset Watch, Unknown Stage, score 87.
+- Office-to-Residential Conversion - New York - Joint Venture Underway on Mixed-Use Adaptive Reuse Project in Tupper Lake, New York: Priority Asset Watch, Unknown Stage, score 86.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Priority Asset Watch, Unknown Stage, score 86.
+- Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C...: Priority Asset Watch, Site Acquisition / Site Control, score 86.
+- JV / Partnership - New York City / New York - Planet Fitness to Open 14,520 SF Gym in Brooklyn: Priority Asset Watch, Unknown Stage, score 85.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Priority Asset Watch, Refinancing / Recapitalization, score 84.
-- General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta: Priority Asset Watch, Unknown Stage, score 84.
-- General Project Signal - Atlanta / Georgia - 304-Unit Charlotte Rental Community Trades for $114.7M: Priority Asset Watch, Unknown Stage, score 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Priority Asset Watch, Unknown Stage, score 82.
+- General Project Signal - Seattle - C.E. John Breaks Ground on Portland Mixed-Use Development: Priority Asset Watch, Site Acquisition / Site Control, score 82.
+- BTR / Build-to-Rent - Atlanta / Georgia - NexMetro to Open 129-Unit Build-to-Rent Community in Northeast Georgia: Priority Asset Watch, Unknown Stage, score 80.
 
 ## Assets With Repeated Financing Signals
 
-- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Priority Asset Watch, Delivery / Opening, score 93.
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Priority Asset Watch, Unknown Stage, score 92.
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Priority Asset Watch, Refinancing / Recapitalization, score 91.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Priority Asset Watch, Refinancing / Recapitalization, score 84.
-- General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta: Priority Asset Watch, Unknown Stage, score 84.
-- Construction Financing - Other / Unknown - JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project: Priority Asset Watch, Unknown Stage, score 79.
-- Office-to-Residential Conversion - National - $340M Construction Loan Secured For Wanamaker Building Redevelopment: Priority Asset Watch, Refinancing / Recapitalization, score 78.
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Strategic Asset Watch, Refinancing / Recapitalization, score 74.
-- Office-to-Residential Conversion - Washington DC - TF Cornerstone Closes $340M Loan to Convert Philadelphia’s Historic Wanamaker Building: Strategic Asset Watch, Unknown Stage, score 72.
-- General Project Signal - Other / Unknown - FHFA keeps loan caps unchanged at $176B in 2027: Strategic Asset Watch, Unknown Stage, score 71.
+- Construction Financing - Miami / Florida - S3 Lends $125M Construction Loan for L.A. Investor’s First Miami Dev: Strategic Asset Watch, Refinancing / Recapitalization, score 72.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Strategic Asset Watch, Unknown Stage, score 71.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: Strategic Asset Watch, Vertical Construction, score 63.
+- S3 Lends $125M Construction Loan for L.A. Investor’s First Miami Dev: Strategic Asset Watch, Refinancing / Recapitalization, score 61.
+- S3 Lends $125M Construction Loan for L.A. Investor’s First Miami Dev: Strategic Asset Watch, Unknown Stage, score 55.
+- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: General Asset Monitoring, Unknown Stage, score 52.
+- Construction Financing - National - Cushman & Wakefield Arranges $243M Construction Loan for Jersey City Multifamily Project: General Asset Monitoring, Unknown Stage, score 46.
+- Construction Financing - National - Cushman & Wakefield Arranges $243M Construction Loan for Jersey City Multifamily Project: General Asset Monitoring, Unknown Stage, score 45.
+- Cushman & Wakefield Arranges $243M Construction Loan for Jersey City Multifamily Project: General Asset Monitoring, Refinancing / Recapitalization, score 39.
 
 ## Assets With Repeated Entitlement Signals
 
-- Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion: Priority Asset Watch, Site Acquisition / Site Control, score 88.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Priority Asset Watch, Unknown Stage, score 85.
-- Office-to-Residential Conversion - National - $340M Construction Loan Secured For Wanamaker Building Redevelopment: Priority Asset Watch, Refinancing / Recapitalization, score 78.
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Strategic Asset Watch, Refinancing / Recapitalization, score 74.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Strategic Asset Watch, Site Acquisition / Site Control, score 73.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Strategic Asset Watch, Unknown Stage, score 70.
-- Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Strategic Asset Watch, Unknown Stage, score 70.
-- General Project Signal - Other / Unknown - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025: Strategic Asset Watch, Vertical Construction, score 66.
-- Office-to-Residential Conversion - National - $340M Construction Loan Secured For Wanamaker Building Redevelopment: Strategic Asset Watch, Refinancing / Recapitalization, score 64.
-- NYC To Lose 80,000 Rent-Stabilized Units As Tax Breaks Expire, Report Finds: Strategic Asset Watch, Stabilized / Operating, score 64.
+- Office-to-Residential Conversion - New York - Joint Venture Underway on Mixed-Use Adaptive Reuse Project in Tupper Lake, New York: Priority Asset Watch, Unknown Stage, score 86.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Priority Asset Watch, Unknown Stage, score 82.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Strategic Asset Watch, Site Acquisition / Site Control, score 74.
+- Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Strategic Asset Watch, Unknown Stage, score 74.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Strategic Asset Watch, Unknown Stage, score 71.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: Strategic Asset Watch, Vertical Construction, score 68.
+- Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Strategic Asset Watch, Building Permit / Construction Permit, score 66.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: Strategic Asset Watch, Vertical Construction, score 63.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: Strategic Asset Watch, Unknown Stage, score 60.
+- Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Strategic Asset Watch, Unknown Stage, score 59.
 
 ## Recurring Asset Signals
 
-- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Priority Asset Watch, Delivery / Opening, score 93.
-- Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet: Priority Asset Watch, Site Acquisition / Site Control, score 92.
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Priority Asset Watch, Unknown Stage, score 92.
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Priority Asset Watch, Refinancing / Recapitalization, score 91.
-- Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion: Priority Asset Watch, Site Acquisition / Site Control, score 88.
-- Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: Priority Asset Watch, Unknown Stage, score 88.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Priority Asset Watch, Unknown Stage, score 85.
+- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: Priority Asset Watch, Unknown Stage, score 88.
+- JV / Partnership - California - Continuum Advisors Brokers Sale of 1,062-Unit Life Plan Community Portfolio in Metro Chica...: Priority Asset Watch, Unknown Stage, score 87.
+- Office-to-Residential Conversion - New York - Joint Venture Underway on Mixed-Use Adaptive Reuse Project in Tupper Lake, New York: Priority Asset Watch, Unknown Stage, score 86.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Priority Asset Watch, Unknown Stage, score 86.
+- Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C...: Priority Asset Watch, Site Acquisition / Site Control, score 86.
+- JV / Partnership - New York City / New York - Planet Fitness to Open 14,520 SF Gym in Brooklyn: Priority Asset Watch, Unknown Stage, score 85.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Priority Asset Watch, Refinancing / Recapitalization, score 84.
-- General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta: Priority Asset Watch, Unknown Stage, score 84.
-- General Project Signal - Atlanta / Georgia - 304-Unit Charlotte Rental Community Trades for $114.7M: Priority Asset Watch, Unknown Stage, score 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Priority Asset Watch, Unknown Stage, score 82.
+- General Project Signal - Seattle - C.E. John Breaks Ground on Portland Mixed-Use Development: Priority Asset Watch, Site Acquisition / Site Control, score 82.
+- BTR / Build-to-Rent - Atlanta / Georgia - NexMetro to Open 129-Unit Build-to-Rent Community in Northeast Georgia: Priority Asset Watch, Unknown Stage, score 80.
 
 ## Implications for Woomi / Woomi Global
 
@@ -66,23 +66,23 @@ Generated: 2026-12-02 18:01:27
 
 ## Recommended Asset Memory Follow-up
 
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor....
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: JV / Partnership - California - Continuum Advisors Brokers Sale of 1,062-Unit Life Plan Community Portfolio in Metro Chica....
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Office-to-Residential Conversion - New York - Joint Venture Underway on Mixed-Use Adaptive Reuse Project in Tupper Lake, New York.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C....
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: JV / Partnership - New York City / New York - Planet Fitness to Open 14,520 SF Gym in Brooklyn.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park.
 
 
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 148
-- Institutional-grade signals: 11
-- High-confidence signals: 37
-- Weak/noisy signals: 90
-- High-confidence watchlist items: 37
+- Signals evaluated: 144
+- Institutional-grade signals: 15
+- High-confidence signals: 36
+- Weak/noisy signals: 94
+- High-confidence watchlist items: 36
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

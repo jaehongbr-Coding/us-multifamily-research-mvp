@@ -1,68 +1,68 @@
 # Executive Dashboard Brief
 
-Generated: 2026-12-02 18:01:05
+Generated: 2026-12-03 22:00:00
 
 ## Executive Snapshot
 
-- Total articles reviewed: 69
-- High-confidence signals: 37
-- Institutional-grade signals: 11
-- Opportunities: 46
-- Distress signals: 10
-- Recommended executive focus: Review Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property and related high-confidence project signals.
+- Total articles reviewed: 68
+- High-confidence signals: 36
+- Institutional-grade signals: 15
+- Opportunities: 48
+- Distress signals: 6
+- Recommended executive focus: Review Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C... and related high-confidence project signals.
 
 ## Top 5 Things to Review Today
 
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital (Capital Flow, Critical): Track capital flow pattern and related relationships.
 - Alliance Residential (Capital Flow, Critical): Track capital flow pattern and related relationships.
 - Alliance Residential (Capital Flow, Critical): Track capital flow pattern and related relationships.
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals (LA Asset Watch, Critical): Monitor asset for repeated local confirmation.
-- Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento (LA Asset Watch, Critical): Review parcel clue, entitlement path, sponsor, and comparable sites.
+- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor... (LA Asset Watch, Critical): Review parcel clue, entitlement path, sponsor, and comparable sites.
+- Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle (LA Asset Watch, Critical): Track entitlement docket, density bonus use, and affordability requirement.
 
 ## Immediate Watch Items
 
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital: Fading Action: Track capital flow pattern and related relationships.
-- Alliance Residential: Increasing Action: Track capital flow pattern and related relationships.
 - Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
-- Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento: Benchmark density bonus use Action: Review parcel clue, entitlement path, sponsor, and comparable sites.
+- Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
+- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: Track local sponsor activity Action: Review parcel clue, entitlement path, sponsor, and comparable sites.
+- Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle: Benchmark density bonus use Action: Track entitlement docket, density bonus use, and affordability requirement.
 
 ## LA / California Watch
 
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
-- Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento: Benchmark density bonus use Action: Review parcel clue, entitlement path, sponsor, and comparable sites.
+- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: Track local sponsor activity Action: Review parcel clue, entitlement path, sponsor, and comparable sites.
 - Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle: Benchmark density bonus use Action: Track entitlement docket, density bonus use, and affordability requirement.
-- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Review acquisition comparables Action: Review parcel clue, entitlement path, sponsor, and comparable sites.
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Track site control precedent Action: Track lender, maturity, owner, and recapitalization path.
+- Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Watch construction-ready pipeline Action: Monitor asset for repeated local confirmation.
+- Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
+- New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Track site control precedent Action: Monitor asset for repeated local confirmation.
 
 ## GP / Capital Partner Watch
 
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital: Fading Action: Track capital flow pattern and related relationships.
-- Alliance Residential: Increasing Action: Track capital flow pattern and related relationships.
 - Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
-- Alliance Residential: Institutional-backed regional expansion Action: Track JV and capital partner activity.
-- PCCP: Institutional-backed regional expansion Action: Track JV and capital partner activity.
+- Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
+- Valiance Capital: Institutional-backed regional expansion Action: Track JV and capital partner activity.
+- Blackstone: Institutional-backed regional expansion Action: Track JV and capital partner activity.
 
 ## Opportunity / Distress Watch
 
-- Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in California. Action: Add to executive opportunity review.
 - JV / Partnership Gap: JV / Partnership Gap may create a pricing, capital, partnership, or pipeline opening in California. Action: Add to executive opportunity review.
-- Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in New York City / New York. Action: Add to executive opportunity review.
-- Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in Other / Unknown. Action: Add to executive opportunity review.
-- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in California. Action: Add to executive opportunity review.
+- LA / California Entitlement Opportunity: LA / California Entitlement Opportunity may create a pricing, capital, partnership, or pipeline opening in California. Action: Add to executive opportunity review.
+- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
+- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Tampa / Florida. Action: Add to executive opportunity review.
+- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Phoenix / Arizona. Action: Add to executive opportunity review.
 
 ## Development Lifecycle Watch
 
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
-- Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento: Benchmark density bonus use Action: Review parcel clue, entitlement path, sponsor, and comparable sites.
+- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: Track local sponsor activity Action: Review parcel clue, entitlement path, sponsor, and comparable sites.
 - Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle: Benchmark density bonus use Action: Track entitlement docket, density bonus use, and affordability requirement.
-- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Review acquisition comparables Action: Review parcel clue, entitlement path, sponsor, and comparable sites.
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Track site control precedent Action: Track lender, maturity, owner, and recapitalization path.
+- Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Watch construction-ready pipeline Action: Monitor asset for repeated local confirmation.
+- Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
+- New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Track site control precedent Action: Monitor asset for repeated local confirmation.
 
 ## Capital Flow Watch
 
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital: Fading Action: Track capital flow pattern and related relationships.
-- Alliance Residential: Increasing Action: Track capital flow pattern and related relationships.
+- Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
 - Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
 
 ## Source Health Notes
@@ -74,8 +74,8 @@ Generated: 2026-12-02 18:01:05
 - Track capital flow pattern and related relationships (capital_flow_report.md).
 - Track capital flow pattern and related relationships (capital_flow_report.md).
 - Track capital flow pattern and related relationships (capital_flow_report.md).
-- Monitor asset for repeated local confirmation (la_asset_watch_report.md).
 - Review parcel clue, entitlement path, sponsor, and comparable sites (la_asset_watch_report.md).
+- Track entitlement docket, density bonus use, and affordability requirement (la_asset_watch_report.md).
 
 
 ## Korean Report Reference

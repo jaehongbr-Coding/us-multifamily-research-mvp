@@ -1,0 +1,7 @@
+﻿run_id,run_date,cluster_title,persistence_label,trend_direction,consecutive_run_count,7d_presence,30d_presence,average_article_count,average_confidence,article_count,retained_count,source_diversity,lender_diversity,dominant_market,confidence_label,regime_shift_signal,synthesis_participation
+20261203-220000-9597fbae,2026-12-03,Construction financing still selective,Weakening,weakening,38,8,31,4.97,3.26,6,6,5,0,Miami / Florida,Broadly Confirmed,Construction financing still selective visibility is weakening versus prior runs.,
+20261203-220000-9597fbae,2026-12-03,Institutional recap over expansion,Dormant,inactive,0,7,27,2.65,2.58,0,0,0,0,,Low Confidence,steady visibility,
+20261203-220000-9597fbae,2026-12-03,JV / partnership activity observed,Building,stable,219,8,31,6.61,3.81,10,10,6,1,California,Broadly Confirmed,steady visibility,
+20261203-220000-9597fbae,2026-12-03,LA entitlement precedent accumulation,Building,weakening,219,8,31,7.16,2.87,8,8,4,0,Los Angeles / California,Moderate Signal,LA entitlement precedent accumulation visibility is weakening versus prior runs.,
+20261203-220000-9597fbae,2026-12-03,Refinancing pressure unresolved,Dormant,inactive,0,7,27,3.1,2.71,0,0,0,0,,Low Confidence,steady visibility,
+20261203-220000-9597fbae,2026-12-03,Sun Belt lease-up pressure watch,Building,accelerating,219,8,31,2.9,2.71,6,6,4,0,Los Angeles / California,Broadly Confirmed,Sun Belt lease-up pressure watch signal is accelerating versus prior runs.,

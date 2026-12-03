@@ -1,34 +1,34 @@
 # LA / Southern California Asset Watch Report
 
-Generated: 2026-12-02 18:01:26
+Generated: 2026-12-03 22:00:22
 
-- Total LA / Southern California asset watch items: 46
+- Total LA / Southern California asset watch items: 42
 
 ## Top LA Site-Level Opportunities
 
-- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Los Angeles, Refinancing / Recapitalization, la_asset_opportunity_score 100.
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Los Angeles, Refinancing / Recapitalization, la_asset_opportunity_score 100.
-- Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 100.
 - Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 100.
 - Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
-- Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
-- General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 100.
-- Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 98.
-- Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 90.
+- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Los Angeles, Construction-Ready Pipeline, la_asset_opportunity_score 100.
+- New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Los Angeles, Construction-Ready Pipeline, la_asset_opportunity_score 100.
+- Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C...: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, General Asset Signal, la_asset_opportunity_score 96.
+- JV / Partnership - New York City / New York - Planet Fitness to Open 14,520 SF Gym in Brooklyn: Los Angeles, General Asset Signal, la_asset_opportunity_score 93.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 90.
+- 400-Unit Mesa, AZ Apartment Community Trades for $120M: Los Angeles, General Asset Signal, la_asset_opportunity_score 90.
 
 ## Top LA Site-Level Risks
 
-- Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction: Los Angeles, Distressed / Stalled Asset, la_asset_risk_score 52.
-- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 51.
-- Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion: Los Angeles, Office-to-Residential Conversion, la_asset_risk_score 50.
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Los Angeles, General Asset Signal, la_asset_risk_score 48.
+- Construction Financing - California - 300 Venture Group Secures $360M in Financing for Luxury Napa Development: Los Angeles, General Asset Signal, la_asset_risk_score 55.
+- Construction Financing - Miami / Florida - S3 Lends $125M Construction Loan for L.A. Investor’s First Miami Dev: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 52.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 47.
-- Construction Financing - Other / Unknown - LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 47.
 - Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Los Angeles, Office-to-Residential Conversion, la_asset_risk_score 44.
-- Office-to-Residential Conversion - Washington DC - TF Cornerstone Closes $340M Loan to Convert Philadelphia’s Historic Wanamaker Building: Los Angeles, Office-to-Residential Conversion, la_asset_risk_score 44.
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 41.
-- General Project Signal - California - $191m student housing complex starts work at UC Irvine: Los Angeles, General Asset Signal, la_asset_risk_score 40.
+- Office-to-Residential Conversion - New York - Joint Venture Underway on Mixed-Use Adaptive Reuse Project in Tupper Lake, New York: Los Angeles, Office-to-Residential Conversion, la_asset_risk_score 43.
+- JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio: Los Angeles, General Asset Signal, la_asset_risk_score 40.
+- JV / Partnership - California - Continuum Advisors Brokers Sale of 1,062-Unit Life Plan Community Portfolio in Metro Chica...: Los Angeles, General Asset Signal, la_asset_risk_score 39.
+- Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle: Los Angeles, Affordable / Density Bonus Strategy, la_asset_risk_score 34.
+- Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Los Angeles, Entitlement Play, la_asset_risk_score 34.
+- Disposition / Exit - Los Angeles / California - Empirically, what’s going on with Measure ULA?: Los Angeles, General Asset Signal, la_asset_risk_score 34.
 
 ## Koreatown / Wilshire Site Watch
 
@@ -36,12 +36,8 @@ Generated: 2026-12-02 18:01:26
 
 ## DTLA / Office Conversion Site Watch
 
-- Office-to-Residential Conversion - Dallas / Texas - Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 98.
-- Office-to-Residential Conversion - California - The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 90.
 - Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 90.
-- Office-to-Residential Conversion - Washington DC - TF Cornerstone Closes $340M Loan to Convert Philadelphia’s Historic Wanamaker Building: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 89.
-- Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 89.
-- Office-to-Residential Conversion - Other / Unknown - Boston-Area Office Site Slated for Apartments Changes Hands: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 80.
+- Office-to-Residential Conversion - New York - Joint Venture Underway on Mixed-Use Adaptive Reuse Project in Tupper Lake, New York: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 86.
 
 ## Hollywood / TOD Site Watch
 
@@ -61,35 +57,35 @@ Generated: 2026-12-02 18:01:26
 
 ## Local Sponsor / Developer Watch
 
-- Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments: Los Angeles, Refinancing / Recapitalization, la_asset_opportunity_score 100.
-- Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
-- Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property: Los Angeles, Refinancing / Recapitalization, la_asset_opportunity_score 100.
-- Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
-- General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 100.
+- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Los Angeles, Construction-Ready Pipeline, la_asset_opportunity_score 100.
+- Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C...: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, General Asset Signal, la_asset_opportunity_score 96.
+- JV / Partnership - New York City / New York - Planet Fitness to Open 14,520 SF Gym in Brooklyn: Los Angeles, General Asset Signal, la_asset_opportunity_score 93.
+- 400-Unit Mesa, AZ Apartment Community Trades for $120M: Los Angeles, General Asset Signal, la_asset_opportunity_score 90.
 - Developer retools plan for mixed-use project at 10003 Washington Blvd. in Palms: Los Angeles, Entitlement Play, la_asset_opportunity_score 90.
 - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 90.
-- Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 89.
-- Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M: Los Angeles, General Asset Signal, la_asset_opportunity_score 86.
+- JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village Colorado: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 90.
 - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Los Angeles, General Asset Signal, la_asset_opportunity_score 80.
 
 ## Recommended LA Asset Follow-up Actions
 
-- Review parcel clue, entitlement path, sponsor, and comparable sites: Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments.
-- Monitor asset for repeated local confirmation: Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals.
-- Track lender, maturity, owner, and recapitalization path: Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property.
-- Review parcel clue, entitlement path, sponsor, and comparable sites: Entitlement / Permitting - California - Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento.
 - Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle.
 - Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey.
-- Review parcel clue, entitlement path, sponsor, and comparable sites: Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M.
-- Track entitlement docket, density bonus use, and affordability requirement: General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta.
+- Review parcel clue, entitlement path, sponsor, and comparable sites: Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor....
+- Monitor asset for repeated local confirmation: Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco.
+- Monitor asset for repeated local confirmation: New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco.
+- Monitor asset for repeated local confirmation: Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C....
+- Monitor asset for repeated local confirmation: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
+- Monitor asset for repeated local confirmation: JV / Partnership - New York City / New York - Planet Fitness to Open 14,520 SF Gym in Brooklyn.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 70
-- LA lifecycle watch items: 47
-- Stage mix: Refinancing / Recapitalization: 10, Delivery / Opening: 2, Site Acquisition / Site Control: 7, Unknown Stage: 47, Vertical Construction: 2
+- Lifecycle records: 74
+- LA lifecycle watch items: 40
+- Stage mix: Site Acquisition / Site Control: 8, Building Permit / Construction Permit: 2, Unknown Stage: 57, Refinancing / Recapitalization: 5, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -97,11 +93,11 @@ Generated: 2026-12-02 18:01:26
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 70
-- Newly detected projects: 45
+- Lifecycle transitions analyzed: 74
+- Newly detected projects: 46
 - Forward progression projects: 0
-- Possible stalled projects: 1
-- LA lifecycle transition watch items: 44
+- Possible stalled projects: 0
+- LA lifecycle transition watch items: 38
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -109,10 +105,10 @@ Generated: 2026-12-02 18:01:26
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 587
-- Canonical projects: 148
-- Duplicate project clusters: 99
-- Persistent assets tracked: 148
-- LA persistent asset watch items: 108
+- Raw project references: 580
+- Canonical projects: 144
+- Duplicate project clusters: 91
+- Persistent assets tracked: 144
+- LA persistent asset watch items: 87
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

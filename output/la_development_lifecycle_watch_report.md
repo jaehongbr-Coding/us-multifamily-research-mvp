@@ -1,17 +1,15 @@
 # LA Development Lifecycle Watch Report
 
-Generated: 2026-12-02 18:01:27
+Generated: 2026-12-03 22:00:23
 
-- Total LA lifecycle watch items: 47
+- Total LA lifecycle watch items: 40
 
 ## LA Lifecycle Stage Distribution
 
-- Unknown Stage: 29
-- Refinancing / Recapitalization: 7
+- Unknown Stage: 28
 - Site Acquisition / Site Control: 7
-- Delivery / Opening: 2
-- Distressed / Stalled: 1
-- Stabilized / Operating: 1
+- Refinancing / Recapitalization: 3
+- Building Permit / Construction Permit: 2
 
 ## Koreatown / Wilshire Lifecycle Watch
 
@@ -43,32 +41,33 @@ Generated: 2026-12-02 18:01:27
 
 ## Stalled / Distressed LA Project Watch
 
-- Acquisition - Dallas / Texas - Frisco Apartments Sell Before Foreclosure Auction: Distressed / Stalled, Monitor stalled project opportunity, opportunity 78.
+- None detected.
 
 ## Construction-Ready LA Project Watch
 
-- None detected.
+- New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Building Permit / Construction Permit, Monitor permit issuance, opportunity 98.
+- Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Building Permit / Construction Permit, Monitor permit issuance, opportunity 94.
 
 ## Recommended LA Lifecycle Follow-up Actions
 
-- Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: Refinancing - New York City / New York - JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property.
-- Monitor lifecycle status for repeated confirmation: Refinancing - California - Helaba Provides $155M Construction Takeout Loan for San Diego Apartments.
-- Monitor lifecycle status for repeated confirmation: Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M.
-- Monitor lifecycle status for repeated confirmation: Construction Financing - New York City / New York - Slate Furnishes $166M Loan for Astoria Rentals.
-- Monitor lifecycle status for repeated confirmation: Acquisition - California - Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M.
-- Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project.
-- Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: Slate Furnishes $166M Loan for Astoria Rentals.
-- Monitor lifecycle status for repeated confirmation: General Project Signal - Atlanta / Georgia - Merchants Capital Secures $23.8M for Affordable Housing in Atlanta.
+- Monitor lifecycle status for repeated confirmation: Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C....
+- Monitor permit status, financing, and construction-start readiness: New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco.
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor....
+- Monitor lifecycle status for repeated confirmation: Planet Fitness to Open 14,520 SF Gym in Brooklyn.
+- Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
+- Monitor lifecycle status for repeated confirmation: JV / Partnership - New York City / New York - Planet Fitness to Open 14,520 SF Gym in Brooklyn.
+- Monitor permit status, financing, and construction-start readiness: Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco.
+- Monitor lifecycle status for repeated confirmation: JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village Colorado.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 70
-- Newly detected projects: 45
+- Lifecycle transitions analyzed: 74
+- Newly detected projects: 46
 - Forward progression projects: 0
-- Possible stalled projects: 1
-- LA lifecycle transition watch items: 44
+- Possible stalled projects: 0
+- LA lifecycle transition watch items: 38
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -76,10 +75,10 @@ Generated: 2026-12-02 18:01:27
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 587
-- Canonical projects: 148
-- Duplicate project clusters: 99
-- Persistent assets tracked: 148
-- LA persistent asset watch items: 108
+- Raw project references: 580
+- Canonical projects: 144
+- Duplicate project clusters: 91
+- Persistent assets tracked: 144
+- LA persistent asset watch items: 87
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

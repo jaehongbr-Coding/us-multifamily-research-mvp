@@ -1,45 +1,49 @@
 # GP Routing Quality Report
 
-Generated: 2026-12-02 18:01:05
+Generated: 2026-12-03 22:00:00
 
 ## Summary
-- Total GP / Capital candidates: 41
-- Selected GP / Capital articles: 25
-- Debt Financing count: 7
-- Refinancing count: 2
-- Construction Financing count: 8
-- Acquisition Financing count: 0
+- Total GP / Capital candidates: 38
+- Selected GP / Capital articles: 23
+- Debt Financing count: 6
+- Refinancing count: 0
+- Construction Financing count: 6
+- Acquisition Financing count: 2
 - Equity Transaction count: 0
-- Operator Activity count: 1
-- Other / Unknown market count: 29
+- Operator Activity count: 0
+- Other / Unknown market count: 27
 
 ## Routing Regression Summary
-- Market Intelligence routed articles: 13
-- Development Activity routed articles: 46
-- GP / Capital Activity routed articles: 9
-- Market-protected research / macro / supply articles: 5
+- Market Intelligence routed articles: 15
+- Development Activity routed articles: 49
+- GP / Capital Activity routed articles: 3
+- Market-protected research / macro / supply articles: 6
 - Approval / Entitlement development rows: 0
 - Site / Parcel development rows: 0
 - Routing rule: market and macro context is protected unless a headline-level deal, project, sponsor, or lender event is confirmed.
 - Routing rule: approval / entitlement wording takes priority over Site / Parcel when both appear.
 
 ## Activity Type Distribution
-- disposition_exit: 11
-- construction_financing: 8
-- debt_financing: 7
-- acquisition: 6
-- joint_venture: 5
-- refinancing: 2
-- capital_raise: 1
-- asset_management_operator_activity: 1
+- disposition_exit: 10
+- joint_venture: 8
+- debt_financing: 6
+- construction_financing: 6
+- acquisition: 4
+- acquisition_financing: 2
+- platform_expansion: 1
+- none: 1
 
 ## Excluded from GP / Capital with Reason
-- No obvious GP / Capital keyword article was excluded.
+- Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton California | Yield PRO | asset strategy / development routing
+- Joint Venture Underway on Mixed-Use Adaptive Reuse Project in Tupper Lake, New York | REBusiness Online | asset strategy / development routing
 
 ## Top Unresolved Market Extraction Examples
-- $340M Construction Loan Secured For Wanamaker Building Redevelopment | Bisnow | used broad market bucket: National
-- LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower | Commercial Observer | no city, state, or market keyword detected
-- JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project | REBusiness Online | no city, state, or market keyword detected
+- Trammell Crow Residential Breaks Ground on First Phase of Braintree Project | Connect CRE | no city, state, or market keyword detected
+- Cushman & Wakefield Arranges $243M Construction Loan for Jersey City Multifamily Project | REBusiness Online | used broad market bucket: National
+- Cinnaire Secures $10M in Grants to Support Homes in Illinois, Wisconsin | Connect CRE Apartments | no city, state, or market keyword detected
+- U.S. Multifamily Rent Growth Returns, Expected To Continue In 2027 | Bisnow | used broad market bucket: National
+- Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven | Yield PRO | no city, state, or market keyword detected
+- ICON Real Estate Advisors Brokers $21M Sale of Hammel Gardens in Bergen County New Jersey | Yield PRO | no city, state, or market keyword detected
 - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 - Declining Conditions for Multifamily Missing Middle | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 - Multifamily Missing Middle Falls Back | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
@@ -47,25 +51,22 @@ Generated: 2026-12-02 18:01:05
 - Multifamily Absorption Rate Remains Below 50% | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 - Shorter Apartment Construction Time in 2025 | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 - BAAJA permitting bill passes the House, heads to Trump’s desk | Multifamily Dive | used broad market bucket: National
-- Boston-Area Office Site Slated for Apartments Changes Hands | Connect CRE Apartments | no city, state, or market keyword detected
-- Colliers Brokers $23.1M Sale of Boston Multifamily Portfolio | REBusiness Online | no city, state, or market keyword detected
 - AI, Automation & the Future of Multifamily Finance | Multifamily Executive | no city, state, or market keyword detected
 - Multifamily Built-for-Rent Share Rises | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
-- Second Quarter 2026 Multifamily Construction Data | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 
 ## Sample Selected GP / Capital Articles
-- The Oak Companies Provides $14.40M for Buena Park Hotel-to-Multifamily Conversion | refinancing | California | Yield PRO
-- JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property | refinancing | New York City / New York | Yield PRO
-- $340M Construction Loan Secured For Wanamaker Building Redevelopment | construction_financing | National | Bisnow
-- LCOR Lands $243M Construction Loan for Jersey City Multifamily Tower | construction_financing | Other / Unknown | Commercial Observer
-- Helaba Provides $155M Construction Takeout Loan for San Diego Apartments | joint_venture | California | Commercial Observer
-- TF Cornerstone Closes $340M Loan to Convert Philadelphia’s Historic Wanamaker Building | construction_financing | Washington DC | Connect CRE
-- L.A. City Council considers Measure ULA tax cut pilot for new housing developments | debt_financing | Los Angeles / California | Urbanize LA
-- JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project | construction_financing | Other / Unknown | REBusiness Online
-- L.A. Multifamily Investment Activity Climbs 30% as Rents and Vacancy Hold Steady | disposition_exit | Los Angeles / California | Connect CRE Apartments
-- Report: DC Multifamily Fundamentals Rebalancing | capital_raise | Washington DC | Connect CRE Apartments
-- Slate Furnishes $166M Loan for Astoria Rentals | construction_financing | New York City / New York | Connect CRE Apartments
+- Trammell Crow Residential Breaks Ground on First Phase of Braintree Project | platform_expansion | Other / Unknown | Connect CRE
+- 400-Unit Mesa, AZ Apartment Community Trades for $120M | joint_venture | Phoenix / Arizona | Connect CRE
+- Empirically, what’s going on with Measure ULA? | debt_financing | Los Angeles / California | Urbanize LA
+- L.A. Multifamily Investment Activity Climbs 30% as Rents and Vacancy Hold Steady | disposition_exit | Los Angeles / California | Connect CRE California
+- Cushman & Wakefield Arranges $243M Construction Loan for Jersey City Multifamily Project | construction_financing | National | REBusiness Online
+- Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio | joint_venture | California | Connect CRE
 - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project | construction_financing | Miami / Florida | Connect CRE South Florida
-- Crow Holdings Buys Another Development Site In Waltham: The Boston Deal Sheet | acquisition | Dallas / Texas | Bisnow
+- Sky Equity Secures $360M Financing for Downtown Brooklyn Highrise | construction_financing | New York City / New York | Connect CRE
+- Continuum Advisors Brokers Sale of 1,062-Unit Life Plan Community Portfolio in Metro Chicago | joint_venture | California | REBusiness Online
+- Ryan Companies Breaks Ground on Downtown Austin 232-Unit Multifamily Project | none | Austin / Texas | Connect CRE Texas
+- Lighthouse Group Closes on Financing for Austin Apartment Overhaul | acquisition_financing | Austin / Texas | Connect CRE Apartments
+- Planet Fitness to Open 14,520 SF Gym in Brooklyn | joint_venture | New York City / New York | REBusiness Online
 - S. Florida Apartment Developers Form Joint Venture | joint_venture | Miami / Florida | Connect CRE South Florida
-- Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M | acquisition | California | REBusiness Online
+- Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven | joint_venture | Other / Unknown | Yield PRO
+- S3 Lends $125M Construction Loan for L.A. Investor’s First Miami Dev | construction_financing | Miami / Florida | Commercial Observer

@@ -1,19 +1,19 @@
 # Signal Tuning Report
 
-Generated: 2026-12-02 18:01:05
+Generated: 2026-12-03 22:00:00
 
 ## Top Strategic Relevance Articles
 
-- 83 / richness 90: Helaba Provides $155M Construction Takeout Loan for San Diego Apartments (Commercial Observer, California) - JV or partnership activity; large-scale refinance tied to strategy
-- 74 / richness 75: Atlas Capital Buys Rockefeller’s 16 Dupont Street in Brooklyn’s Greenpoint for $350M (Commercial Observer, New York City / New York) - JV or partnership activity; institutional acquisition behavior; classification confidence penalty
-- 73 / richness 90: TF Cornerstone Closes $340M Loan to Convert Philadelphia’s Historic Wanamaker Building (Connect CRE, Washington DC) - JV or partnership activity
-- 70 / richness 85: Citra Investors Acquires Multifamily Property in Burbank, California for $8.7M (REBusiness Online, California) - institutional acquisition behavior
+- 86 / richness 85: Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio (Connect CRE, California) - JV or partnership activity; institutional acquisition behavior
+- 86 / richness 85: Continuum Advisors Brokers Sale of 1,062-Unit Life Plan Community Portfolio in Metro Chicago (REBusiness Online, California) - JV or partnership activity; institutional acquisition behavior
+- 83 / richness 70: Planet Fitness to Open 14,520 SF Gym in Brooklyn (REBusiness Online, New York City / New York) - JV or partnership activity; institutional acquisition behavior
+- 73 / richness 90: Joint Venture Underway on Mixed-Use Adaptive Reuse Project in Tupper Lake, New York (REBusiness Online, New York) - JV or partnership activity
+- 70 / richness 85: Hamilton Point Pays Nearly $60M Tampa-Area for Apartment Community (Connect CRE Apartments, Tampa / Florida) - institutional acquisition behavior
+- 70 / richness 85: IPA Brokers $120M Sale of Navona Apartment Community in Mesa, Arizona (REBusiness Online, Phoenix / Arizona) - institutional acquisition behavior
+- 70 / richness 85: Marcus & Millichap Brokers Sale of 248-Unit Apartment Complex in Bryan, Texas (REBusiness Online, Texas) - institutional acquisition behavior
+- 70 / richness 85: Lighthouse Group Closes on Financing for Austin Apartment Overhaul (Connect CRE Apartments, Austin / Texas) - institutional acquisition behavior
+- 70 / richness 85: JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village Colorado (Yield PRO, Colorado) - institutional acquisition behavior
 - 70 / richness 75: Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project (Connect CRE South Florida, Miami / Florida) - JV or partnership activity
-- 69 / richness 75: JLL Arranges $172M Construction Loan for Northern New Jersey Multifamily Project (REBusiness Online, Other / Unknown) - entitlement persistence
-- 67 / richness 70: MMG Real Estate Arranges Sale of 120-Unit Apartment Complex in San Antonio (REBusiness Online, Texas) - institutional acquisition behavior
-- 67 / richness 70: Equus Capital Partners Sells 304-Unit Ispira Apartments in Naples, Florida (REBusiness Online, Florida) - institutional acquisition behavior
-- 67 / richness 70: Colliers Brokers $23.1M Sale of Boston Multifamily Portfolio (REBusiness Online, Other / Unknown) - institutional acquisition behavior
-- 66 / richness 85: JLL Arranges $19.25M Refinancing for Long Island City Multifamily Property (Yield PRO, New York City / New York) - large-scale refinance tied to strategy
 
 ## Low Quality Evidence Candidates
 
@@ -31,17 +31,16 @@ Generated: 2026-12-02 18:01:05
 - 0: Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily) - confidence medium; integrity valid
 - 0: Morehouse, Spelman Debut $147M Student Housing Project (Connect CRE Atlanta) - confidence low; integrity valid
 - 0: ORIX Acquires Buckhead Apartments for $83M (Connect CRE Atlanta) - confidence high; integrity valid
-- 0: Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento (SF YIMBY) - confidence low; integrity suspicious_duplicate
+- 0: American Campus Communities Expands Partnership with UC Irvine (Connect CRE Orange County) - confidence medium; integrity valid
 
 ## Potential Parsing Integrity Issues
 
-- suspicious_duplicate: Preliminary Permits For 3258 Stockton Boulevard in Oak Park, Sacramento (SF YIMBY) - source-feed signal bleed suspected
 - low_value_promotional: AI, Automation & the Future of Multifamily Finance (Multifamily Executive) - promotional/event keyword: whitepaper
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 20
-- Development / sponsor behavior articles: 37
+- Financing-oriented articles: 22
+- Development / sponsor behavior articles: 34
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

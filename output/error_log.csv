@@ -4408,3 +4408,18 @@
 2026-12-03 22:00:00,Berkadia Source Expansion,Failed,RSS parsing issue: status=301; <unknown>:7:75: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
 2026-12-03 22:00:00,Walker & Dunlop Source Expansion,Failed,RSS parsing issue: status=301; <unknown>:2:1629: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
 2026-12-03 22:00:00,Commercial Property Executive,Failed,RSS parsing issue: status=403; <unknown>:2:1326: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,Multi-Housing News,Failed,RSS parsing issue: status=403; <unknown>:2:1326: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,GlobeSt,Failed,RSS parsing issue: status=301; <unknown>:2:1326: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,Urban Land Institute,Failed,RSS parsing issue: status=403; <unknown>:2:1326: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,NMHC News,Failed,RSS parsing issue: status=200; <unknown>:21:2: mismatched tag,Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,Walker & Dunlop Insights,Failed,RSS parsing issue: status=301; <unknown>:2:1629: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,Berkadia Research,Failed,RSS parsing issue: status=301; <unknown>:7:75: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,Hines Newsroom,Failed,RSS parsing issue: status=403; <unknown>:2:1326: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,Blackstone Real Estate,Failed,RSS parsing issue: status=403; <unknown>:2:1326: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,California YIMBY,Failed,RSS parsing issue: <urlopen error [Errno -2] Name or service not known>,Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,Connect CRE Charlotte,Failed,RSS parsing issue: status=404; <unknown>:22:51: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,Blackstone Real Estate Source Expansion,Failed,RSS parsing issue: status=403; <unknown>:2:1326: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,Hines Source Expansion,Failed,RSS parsing issue: status=403; <unknown>:2:1326: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,Berkadia Source Expansion,Failed,RSS parsing issue: status=301; <unknown>:7:75: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,Walker & Dunlop Source Expansion,Failed,RSS parsing issue: status=301; <unknown>:2:1629: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.
+2026-12-04 11:27:41,Commercial Property Executive,Failed,RSS parsing issue: status=403; <unknown>:2:1326: not well-formed (invalid token),Warning,Review or replace this source URL if it is important.

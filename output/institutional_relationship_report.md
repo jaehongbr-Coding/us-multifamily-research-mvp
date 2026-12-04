@@ -1,66 +1,67 @@
 # Institutional Relationship & Capital Flow Report
 
-Generated: 2026-12-03 22:00:09
+Generated: 2026-12-04 11:27:54
 
 ## Top Institutional Relationship Signals
 
 - Blackstone: score 100, Operational / Platform Investment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- Greystar: score 100, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 - Marcus & Millichap: score 100, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - Toll Brothers Apartment Living: score 98, Capital Outflow / Exit, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Valiance Capital: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - CBRE: score 97, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Continuum Advisors: score 97, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Greystar: score 93, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 - IPA: score 93, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
+- ICON Real Estate: score 92, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- ICON Real Estate Advisors: score 92, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Berkadia: score 91, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
-- Federal Home Loan Bank: score 90, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 
 ## Tier 1 Firm Watch
 
 - Blackstone: score 100, Operational / Platform Investment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Greystar: score 93, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
+- Greystar: score 100, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 
 ## California / LA Capital and Developer Watch
 
 - Blackstone: score 100, Operational / Platform Investment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Marcus & Millichap: score 100, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
-- Valiance Capital: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Continuum Advisors: score 97, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- Valiance Capital: score 89, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Allen Wolfsheimer 300 Venture Group: score 69, Refinancing / Recapitalization, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 
 ## Capital Inflow / Outflow Signals
 
+- Greystar: score 100, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 - Marcus & Millichap: score 100, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - Toll Brothers Apartment Living: score 98, Capital Outflow / Exit, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Valiance Capital: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - CBRE: score 97, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Continuum Advisors: score 97, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Greystar: score 93, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 - IPA: score 93, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
+- ICON Real Estate: score 92, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- ICON Real Estate Advisors: score 92, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Berkadia: score 91, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
-- Austin Apartment Overhaul M&T Realty Capital: score 87, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
-- ICON Real Estate Advisors: score 85, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- Valiance Capital: score 89, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 
 ## JV / Partnership Signals
 
 - Blackstone: score 100, Operational / Platform Investment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Toll Brothers Apartment Living: score 98, Capital Outflow / Exit, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Valiance Capital: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - CBRE: score 97, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Continuum Advisors: score 97, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- ICON Real Estate: score 92, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- ICON Real Estate Advisors: score 92, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Federal Home Loan Bank: score 90, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Giles Capital Group: score 90, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- ICON Real Estate Advisors: score 85, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- Valiance Capital: score 89, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 
 ## Competitive Benchmark Signals
 
+- Greystar: score 100, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 - Marcus & Millichap: score 100, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
-- Greystar: score 93, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 - IPA: score 93, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 - Berkadia: score 91, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 - Trammell Crow Residential: score 90, Operational / Platform Investment, GP Capability Benchmark Signal. Monitor only.
 - Austin Apartment Overhaul M&T Realty Capital: score 87, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
-- Madison Realty Capital: score 81, Operational / Platform Investment, GP Capability Benchmark Signal. Monitor only.
+- Madison Realty Capital: score 79, Operational / Platform Investment, GP Capability Benchmark Signal. Monitor only.
 - Courtesy S3 Capital: score 78, Refinancing / Recapitalization, GP Capability Benchmark Signal. Track refinancing or recapitalization pipeline.
 - RXR: score 77, Refinancing / Recapitalization, GP Capability Benchmark Signal. Track refinancing or recapitalization pipeline.
 - Millichap Capital Corporation: score 75, Refinancing / Recapitalization, GP Capability Benchmark Signal. Track refinancing or recapitalization pipeline.
@@ -74,15 +75,15 @@ Generated: 2026-12-03 22:00:09
 | Firm | Market | Source Category | Activity Type | Capital Flow | Relationship Signal | Woomi Implication |
 | --- | --- | --- | --- | --- | --- | --- |
 | Blackstone | California | Site / Parcel Source Expansion | JV / partnership; market expansion; operational technology / AI adoption | Operational / Platform Investment | Potential JV / Partnership Signal | potential JV partnership signal |
+| Greystar | Atlanta / Georgia | Core Multifamily News; Site / Parcel Source Expansion | acquisition; disposition / exit; operational technology / AI adoption | Capital Inflow | GP Capability Benchmark Signal | competitive pressure indicator |
 | Marcus & Millichap | California; Phoenix / Arizona; Texas | Core Multifamily News; Site / Parcel Source Expansion | acquisition; disposition / exit; refinancing; operational technology / AI adoption | Capital Inflow | GP Capability Benchmark Signal | competitive pressure indicator |
-| Toll Brothers Apartment Living | Phoenix / Arizona | Core Multifamily News | disposition / exit; JV / partnership; operational technology / AI adoption | Capital Outflow / Exit | Potential JV / Partnership Signal | potential JV partnership signal |
-| Valiance Capital | California | Core Multifamily News | acquisition; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
+| Toll Brothers Apartment Living | Phoenix / Arizona | Site / Parcel Source Expansion | disposition / exit; JV / partnership; operational technology / AI adoption | Capital Outflow / Exit | Potential JV / Partnership Signal | potential JV partnership signal |
 | CBRE | Atlanta / Georgia; New York City / New York | Site / Parcel Source Expansion | acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
 | Continuum Advisors | California | Site / Parcel Source Expansion | acquisition; disposition / exit; JV / partnership | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
-| Greystar | Atlanta / Georgia | Site / Parcel Source Expansion | acquisition; operational technology / AI adoption | Capital Inflow | GP Capability Benchmark Signal | competitive pressure indicator |
 | IPA | Phoenix / Arizona | Core Multifamily News; Site / Parcel Source Expansion | acquisition; disposition / exit; operational technology / AI adoption | Capital Inflow | GP Capability Benchmark Signal | competitive pressure indicator |
+| ICON Real Estate | New York; Other / Unknown | Core Multifamily News | acquisition; disposition / exit; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
+| ICON Real Estate Advisors | New York; Other / Unknown | Core Multifamily News | acquisition; disposition / exit; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
 | Berkadia | Tampa / Florida | Site / Parcel Source Expansion | acquisition; disposition / exit; operational technology / AI adoption | Capital Inflow | GP Capability Benchmark Signal | competitive pressure indicator |
-| Federal Home Loan Bank | Other / Unknown | Site / Parcel Source Expansion | refinancing; JV / partnership; operational technology / AI adoption | Refinancing / Recapitalization | Potential JV / Partnership Signal | potential JV partnership signal |
 
 ## Deal / Project Intelligence
 
@@ -105,11 +106,11 @@ Capital partner, lender, GP, and market edges are available in `relationship_gra
 ## High-Scoring GP Watchlist Reference
 
 Emerging GP watchlist rankings are available in `gp_watchlist_report.md`.
-- Valiance Capital: 78 (Tier 2 High Potential GP), Strong partnership signal.
 - Blackstone: 76 (Tier 2 High Potential GP), Strong partnership signal.
 - CBRE: 76 (Tier 2 High Potential GP), Strong partnership signal.
 - Continuum Advisors: 76 (Tier 2 High Potential GP), Strong partnership signal.
-- Greystar: 68 (Tier 3 Monitoring GP), Moderate partnership signal.
+- Valiance Capital: 76 (Tier 2 High Potential GP), Strong partnership signal.
+- Greystar: 70 (Tier 2 High Potential GP), Moderate partnership signal.
 
 ## GP Source Expansion Summary
 
@@ -145,22 +146,22 @@ Market entry window scoring is available in `market_entry_window_report.md`.
 ## Recommended Executive Follow-Up
 
 - Blackstone: Map potential GP / JV relationship and monitor partnership activity
+- Greystar: Track capital deployment and pricing signals
 - Marcus & Millichap: Review California / LA capital and developer activity
 - Toll Brothers Apartment Living: Map potential GP / JV relationship and monitor partnership activity
-- Valiance Capital: Map potential GP / JV relationship and monitor partnership activity
 - CBRE: Map potential GP / JV relationship and monitor partnership activity
 - Continuum Advisors: Map potential GP / JV relationship and monitor partnership activity
-- Greystar: Track capital deployment and pricing signals
 - IPA: Track capital deployment and pricing signals
+- ICON Real Estate: Map potential GP / JV relationship and monitor partnership activity
 
 
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 144
+- Signals evaluated: 148
 - Institutional-grade signals: 15
-- High-confidence signals: 36
-- Weak/noisy signals: 94
-- High-confidence watchlist items: 36
+- High-confidence signals: 38
+- Weak/noisy signals: 96
+- High-confidence watchlist items: 38
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

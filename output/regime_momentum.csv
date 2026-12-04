@@ -1,8 +1,8 @@
 ﻿run_date,run_id,run_timestamp,regime,previous_score,latest_score,score_change,momentum_label
-2026-12-03,20261203-220000-9597fbae,2026-12-03 22:00:00,Selective Capital Re-entry,89,89,0,Stable
-2026-12-03,20261203-220000-9597fbae,2026-12-03 22:00:00,Supply Pressure,82,79,-3,Stable
-2026-12-03,20261203-220000-9597fbae,2026-12-03 22:00:00,Policy / Entitlement Watch,67,65,-2,Stable
-2026-12-03,20261203-220000-9597fbae,2026-12-03 22:00:00,Financing Stress,81,63,-18,Fading
-2026-12-03,20261203-220000-9597fbae,2026-12-03 22:00:00,Developer Strategy Shift,59,59,0,Stable
-2026-12-03,20261203-220000-9597fbae,2026-12-03 22:00:00,Construction Cost Pressure,3,3,0,Stable
-2026-12-03,20261203-220000-9597fbae,2026-12-03 22:00:00,Stable Monitoring Environment,0,0,0,Stable
+2026-12-04,20261204-112741-2f344fa4,2026-12-04 11:27:41,Selective Capital Re-entry,89,89,0,Stable
+2026-12-04,20261204-112741-2f344fa4,2026-12-04 11:27:41,Policy / Entitlement Watch,65,65,0,Stable
+2026-12-04,20261204-112741-2f344fa4,2026-12-04 11:27:41,Financing Stress,63,63,0,Stable
+2026-12-04,20261204-112741-2f344fa4,2026-12-04 11:27:41,Developer Strategy Shift,59,59,0,Stable
+2026-12-04,20261204-112741-2f344fa4,2026-12-04 11:27:41,Supply Pressure,79,57,-22,Fading
+2026-12-04,20261204-112741-2f344fa4,2026-12-04 11:27:41,Construction Cost Pressure,3,3,0,Stable
+2026-12-04,20261204-112741-2f344fa4,2026-12-04 11:27:41,Stable Monitoring Environment,0,0,0,Stable

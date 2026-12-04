@@ -1,13 +1,13 @@
 # Regional Intelligence Report
 
-Generated: 2026-12-03 22:00:09
+Generated: 2026-12-04 11:27:54
 
 ## Top 5 Markets By Relevance
 
-- California: Core Watch Market, 13 article(s), average relevance 92.9.
+- California: Core Watch Market, 13 article(s), average relevance 91.2.
 - Los Angeles: Core Watch Market, 9 article(s), average relevance 95.1.
-- National / Other: General Monitoring, 27 article(s), average relevance 72.2.
-- Southeast: Strategic Watch Market, 8 article(s), average relevance 77.5.
+- National / Other: General Monitoring, 26 article(s), average relevance 72.5.
+- Southeast: Strategic Watch Market, 9 article(s), average relevance 80.0.
 - Florida: Strategic Watch Market, 5 article(s), average relevance 91.8.
 
 ## LA / California Focus
@@ -17,21 +17,21 @@ Generated: 2026-12-03 22:00:09
 
 ## Sun Belt / Texas / Southeast
 
-- Southeast: 8 article(s), 4 market signal(s), Strategic Watch Market. Track institutional capital activity.
+- Southeast: 9 article(s), 5 market signal(s), Strategic Watch Market. Track institutional capital activity.
 - Florida: 5 article(s), 2 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
 - Arizona: 5 article(s), 4 market signal(s), Strategic Watch Market. Track institutional capital activity.
 - Phoenix: 5 article(s), 4 market signal(s), Strategic Watch Market. Track institutional capital activity.
-- Texas: 5 article(s), 2 market signal(s), Strategic Watch Market. Monitor supply pipeline and concessions.
+- Texas: 6 article(s), 2 market signal(s), Strategic Watch Market. Monitor supply pipeline and concessions.
 - Austin: 3 article(s), 1 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
 
 ## Coastal Markets
 
-- New York: 4 article(s), 1 market signal(s), General Monitoring. Monitor supply pipeline and concessions.
+- New York: 5 article(s), 2 market signal(s), General Monitoring. Monitor supply pipeline and concessions.
 - Seattle: 1 article(s), 0 market signal(s), Strategic Watch Market. Watch GP / developer partnership opportunities.
 
 ## National Market Signals
 
-- National / Other: 27 article(s), 7 market signal(s), General Monitoring. Monitor supply pipeline and concessions.
+- National / Other: 26 article(s), 5 market signal(s), General Monitoring. Monitor supply pipeline and concessions.
 
 ## Deal / Project Intelligence
 
@@ -39,8 +39,8 @@ Market-level deal and project signals are available in `deal_pipeline_report.md`
 - California: JV / Partnership, GP partnership reference.
 - California: JV / Partnership, Pricing benchmark.
 - California: Disposition / Exit, Capital market signal.
-- California: JV / Partnership, Pricing benchmark.
 - Southeast: Entitlement / Permitting, Entitlement / zoning watch.
+- California: JV / Partnership, Pricing benchmark.
 
 ## Relationship Graph Intelligence
 
@@ -48,8 +48,8 @@ Market-level relationship edges are available in `relationship_graph_report.md`.
 - California: Blackstone -> California (JV / Partnership).
 - Phoenix / Arizona: Toll Brothers Apartment Living -> Phoenix (JV / Partnership).
 - Phoenix / Arizona: Toll Brothers Apartment Living -> Phoenix / Arizona (JV / Partnership).
-- Atlanta / Georgia: CBRE -> Atlanta (Acquisition / Buyer).
-- Atlanta / Georgia: CBRE -> Atlanta / Georgia (Acquisition / Buyer).
+- Atlanta / Georgia: Greystar -> Atlanta (Acquisition / Buyer).
+- Atlanta / Georgia: Greystar -> Atlanta / Georgia (Acquisition / Buyer).
 
 ## Canonical Deal Summary
 

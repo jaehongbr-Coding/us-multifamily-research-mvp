@@ -1,8 +1,8 @@
 # Distress Watchlist Report
 
-Generated: 2026-12-03 22:00:21
+Generated: 2026-12-04 11:28:11
 
-- Total distress signals: 6
+- Total distress signals: 7
 
 ## Top Distress Watch Items
 
@@ -11,11 +11,12 @@ Generated: 2026-12-03 22:00:21
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - RXR Lends $140M for Aventura Highrise Apartment Project, score 59. Monitor for repeated distress signals.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - S3 Lends $125M Construction Loan for L.A. Investor’s First Miami Dev, score 58. Monitor for repeated distress signals.
 - construction loan gap in National: Construction Financing - National - Cushman & Wakefield Arranges $243M Construction Loan for Jersey City Multifamily Project, score 58. Monitor for repeated distress signals.
-- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Sky Equity Secures $360M Financing for Downtown Brooklyn Highrise, score 56. Monitor for repeated distress signals.
+- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Sky Equity Secures $360M Financing for Downtown Brooklyn Highrise, score 55. Monitor for repeated distress signals.
+- refinancing stress in Other / Unknown: Refinancing - Other / Unknown - Helio Lands $85M Refinance For Palms Mixed-Use, score 55. Monitor for repeated distress signals.
 
 ## Refinancing Stress Watch
 
-- None detected.
+- refinancing stress in Other / Unknown: Refinancing - Other / Unknown - Helio Lands $85M Refinance For Palms Mixed-Use, score 55. Monitor for repeated distress signals.
 
 ## Construction Financing Gap Watch
 
@@ -24,7 +25,7 @@ Generated: 2026-12-03 22:00:21
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - RXR Lends $140M for Aventura Highrise Apartment Project, score 59. Monitor for repeated distress signals.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - S3 Lends $125M Construction Loan for L.A. Investor’s First Miami Dev, score 58. Monitor for repeated distress signals.
 - construction loan gap in National: Construction Financing - National - Cushman & Wakefield Arranges $243M Construction Loan for Jersey City Multifamily Project, score 58. Monitor for repeated distress signals.
-- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Sky Equity Secures $360M Financing for Downtown Brooklyn Highrise, score 56. Monitor for repeated distress signals.
+- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Sky Equity Secures $360M Financing for Downtown Brooklyn Highrise, score 55. Monitor for repeated distress signals.
 
 ## Stalled Project Watch
 
@@ -50,6 +51,7 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 - California: 1 distress signal(s)
 - National: 1 distress signal(s)
 - New York City / New York: 1 distress signal(s)
+- Other / Unknown: 1 distress signal(s)
 
 ## Implications for Woomi / Woomi Global
 
@@ -67,9 +69,9 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 74
-- LA lifecycle watch items: 40
-- Stage mix: Site Acquisition / Site Control: 8, Building Permit / Construction Permit: 2, Unknown Stage: 57, Refinancing / Recapitalization: 5, Vertical Construction: 2
+- Lifecycle records: 77
+- LA lifecycle watch items: 41
+- Stage mix: Site Acquisition / Site Control: 9, Unknown Stage: 58, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 6, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -77,11 +79,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 74
-- Newly detected projects: 46
+- Lifecycle transitions analyzed: 77
+- Newly detected projects: 6
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 38
+- LA lifecycle transition watch items: 39
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -89,11 +91,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 580
-- Canonical projects: 144
-- Duplicate project clusters: 91
-- Persistent assets tracked: 144
-- LA persistent asset watch items: 87
+- Raw project references: 599
+- Canonical projects: 148
+- Duplicate project clusters: 94
+- Persistent assets tracked: 148
+- LA persistent asset watch items: 88
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -101,10 +103,10 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 144
+- Signals evaluated: 148
 - Institutional-grade signals: 15
-- High-confidence signals: 36
-- Weak/noisy signals: 94
-- High-confidence watchlist items: 36
+- High-confidence signals: 38
+- Weak/noisy signals: 96
+- High-confidence watchlist items: 38
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

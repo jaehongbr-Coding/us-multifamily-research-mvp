@@ -1,6 +1,6 @@
 # Submarket Intelligence Report
 
-Generated: 2026-12-03 22:00:21
+Generated: 2026-12-04 11:28:11
 
 - Total submarkets detected: 21
 
@@ -22,8 +22,8 @@ Generated: 2026-12-03 22:00:21
 - Miami (Florida): submarket_risk_score 78, Monitor refinancing / distress pipeline.
 - Los Angeles (Los Angeles): submarket_risk_score 59, Monitor entitlement precedent.
 - Jersey City (New York): submarket_risk_score 47, Monitor only.
-- New York (New York): submarket_risk_score 46, Monitor entitlement precedent.
-- Brooklyn (New York): submarket_risk_score 46, Review potential acquisition pipeline.
+- New York (New York): submarket_risk_score 45, Monitor entitlement precedent.
+- Brooklyn (New York): submarket_risk_score 45, Review potential acquisition pipeline.
 - Los Angeles / California (National / Other): submarket_risk_score 21, Monitor entitlement precedent.
 - Wilshire (Los Angeles): submarket_risk_score 15, Monitor entitlement precedent.
 - Southeast (National / Other): submarket_risk_score 15, Monitor entitlement precedent.
@@ -47,7 +47,7 @@ Generated: 2026-12-03 22:00:21
 
 - Miami: Apartment, Entertainment district.
 - Los Angeles: Multifamily, Mixed-use corridor.
-- New York: Mixed-Use Residential, Downtown infill.
+- New York: Apartment, Downtown infill.
 - Atlanta: Apartment, University-adjacent.
 - Phoenix: Apartment, General submarket monitoring.
 - Brooklyn: Mixed-Use Residential, Downtown infill.
@@ -61,9 +61,9 @@ Generated: 2026-12-03 22:00:21
 ## Timing and Entitlement Signals By Submarket
 
 - Miami: 3 timing signal(s), 0 entitlement signal(s).
-- Los Angeles: 1 timing signal(s), 5 entitlement signal(s).
+- Los Angeles: 1 timing signal(s), 4 entitlement signal(s).
 - New York: 2 timing signal(s), 1 entitlement signal(s).
-- Atlanta: 3 timing signal(s), 0 entitlement signal(s).
+- Atlanta: 4 timing signal(s), 0 entitlement signal(s).
 - Phoenix: 1 timing signal(s), 0 entitlement signal(s).
 - Brooklyn: 1 timing signal(s), 0 entitlement signal(s).
 - Austin: 2 timing signal(s), 0 entitlement signal(s).
@@ -94,8 +94,8 @@ Generated: 2026-12-03 22:00:21
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 74
-- LA lifecycle watch items: 40
-- Stage mix: Site Acquisition / Site Control: 8, Building Permit / Construction Permit: 2, Unknown Stage: 57, Refinancing / Recapitalization: 5, Vertical Construction: 2
+- Lifecycle records: 77
+- LA lifecycle watch items: 41
+- Stage mix: Site Acquisition / Site Control: 9, Unknown Stage: 58, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 6, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

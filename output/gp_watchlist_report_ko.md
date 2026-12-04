@@ -1,28 +1,28 @@
 # 한국어 GP Watchlist
 
-- 생성 시각: 2026-12-03 22:00:00
+- 생성 시각: 2026-12-04 11:27:41
 - 참고 원문 파일: `gp_watchlist_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 주요 GP Watchlist
 
-- Valiance Capital: 기타 / 미확인, 일반 주거, 점수 78 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - Blackstone: 기타 / 미확인, 일반 주거, 점수 76 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - CBRE: 기타 / 미확인, 일반 주거, 점수 76 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - Continuum Advisors: 기타 / 미확인, 일반 주거, 점수 76 (Tier 2 High Potential GP; Potential GP partnership candidate)
-- Greystar: 기타 / 미확인, 일반 주거, 점수 68 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
+- Valiance Capital: 기타 / 미확인, 일반 주거, 점수 76 (Tier 2 High Potential GP; Potential GP partnership candidate)
+- Greystar: 기타 / 미확인, 일반 주거, 점수 70 (Tier 2 High Potential GP; Capital market and pricing discovery reference)
+- ICON Real Estate: 기타 / 미확인, 일반 주거, 점수 65 (Tier 3 Monitoring GP; Potential GP partnership candidate)
+- ICON Real Estate Advisors: 기타 / 미확인, 일반 주거, 점수 65 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Giles Capital Group: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Toll Brothers Apartment Living: 기타 / 미확인, 일반 주거, 점수 63 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Marcus & Millichap: 기타 / 미확인, 일반 주거, 점수 61 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
-- ICON Real Estate Advisors: 기타 / 미확인, 일반 주거, 점수 61 (Tier 3 Monitoring GP; Potential GP partnership candidate)
-- Federal Home Loan Bank: 기타 / 미확인, 일반 주거, 점수 60 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 
 ## 기관자본 연결성
 
 - Blackstone: 기타 / 미확인, 학생주택, 점수 100 (Operational / Platform Investment; Potential JV / Partnership Signal)
+- Greystar: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; GP Capability Benchmark Signal)
 - Marcus & Millichap: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; GP Capability Benchmark Signal)
 - Toll Brothers Apartment Living: 기타 / 미확인, 아파트, 점수 98 (Capital Outflow / Exit; Potential JV / Partnership Signal)
-- Valiance Capital: 기타 / 미확인, 학생주택, 점수 98 (Capital Inflow; Potential JV / Partnership Signal)
 - CBRE: 기타 / 미확인, 아파트, 점수 97 (Capital Inflow; Potential JV / Partnership Signal)
 
 ## JV / Partnership 가능성

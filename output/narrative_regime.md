@@ -1,6 +1,6 @@
 # Narrative Regime Detection
 
-Generated: 2026-12-03 22:00:09
+Generated: 2026-12-04 11:27:54
 
 ## Detected Regime
 
@@ -13,10 +13,10 @@ Generated: 2026-12-03 22:00:09
 
 | Regime | Score |
 | --- | ---: |
-| Selective Capital Re-entry | 151 |
-| Developer Strategy Shift | 124 |
-| Financing Stress | 90 |
-| Supply Pressure | 52 |
+| Selective Capital Re-entry | 167 |
+| Developer Strategy Shift | 128 |
+| Financing Stress | 95 |
+| Supply Pressure | 42 |
 | Policy / Entitlement Watch | 25 |
 | Construction Cost Pressure | 0 |
 
@@ -28,44 +28,44 @@ Regime momentum is available in `regime_momentum_report.md` when previous heatma
 | Regime | Final Score | Strength |
 | --- | ---: | --- |
 | Selective Capital Re-entry | 89 | Very Strong |
-| Supply Pressure | 79 | Strong |
 | Policy / Entitlement Watch | 65 | Strong |
 | Financing Stress | 63 | Strong |
 | Developer Strategy Shift | 59 | Moderate |
+| Supply Pressure | 57 | Moderate |
 | Construction Cost Pressure | 3 | Not Detected |
 | Stable Monitoring Environment | 0 | Not Detected |
 
 ## Signal Inputs
 
-- Strategy-briefing articles reviewed: 46
+- Strategy-briefing articles reviewed: 47
 - Market-signal articles reviewed: 29
 - Articles with extracted numbers: 29
 - Institutional player mentions: 9
 
 ### Strategic Angles
 
-- Institutional Flow: 23
-- Developer Strategy: 23
-- Financing Risk: 17
-- Rent Growth / Demand: 7
+- Institutional Flow: 25
+- Developer Strategy: 24
+- Financing Risk: 18
 - Regulation Risk: 5
-- Supply Pressure: 4
+- Rent Growth / Demand: 5
+- Supply Pressure: 2
 
 ### Market Signals
 
-- Rent Growth Signal: 11
+- Deal Size Signal: 10
+- Rent Growth Signal: 9
 - Supply / Starts Signal: 9
-- Deal Size Signal: 8
 - Concession Signal: 1
 
 ### Decision Uses
 
-- Track Institutional Capital Flow: 23
-- Track Developer Strategy: 23
-- Track Financing Conditions: 17
-- Track Rent / Vacancy Trend: 7
+- Track Institutional Capital Flow: 25
+- Track Developer Strategy: 24
+- Track Financing Conditions: 18
 - Track Regulation Risk: 5
-- Track Supply Pipeline: 4
+- Track Rent / Vacancy Trend: 5
+- Track Supply Pipeline: 2
 
 ### Market Focus
 
@@ -74,23 +74,22 @@ Regime momentum is available in `regime_momentum_report.md` when previous heatma
 - Phoenix / Arizona: 5
 - Miami / Florida: 4
 - California: 3
-- National: 3
+- Atlanta / Georgia: 3
 
 ### Action Levels
 
 - Must Read: 32
-- Review: 11
+- Review: 12
 - Monitor: 3
 
 ### Woomi Relevance
 
-- High relevance to US residential developer strategy: 37
+- High relevance to US residential developer strategy: 38
 - Medium relevance to market monitoring: 9
 
 ## Key Thematic Context
 
-- Institutional Flow is Moderate Increase (16 to 23).
-- Market signal activity is increasing, led by Supply / Starts Signal (7 to 9).
+- Market signal activity is increasing, led by Deal Size Signal (8 to 10).
 
 ## Cross-Theme Interpretation
 

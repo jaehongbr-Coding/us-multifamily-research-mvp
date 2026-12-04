@@ -1,6 +1,6 @@
 # LA / Southern California Submarket Watch Report
 
-Generated: 2026-12-03 22:00:21
+Generated: 2026-12-04 11:28:11
 
 - Total LA / Southern California submarkets detected: 5
 
@@ -66,8 +66,8 @@ Asset / parcel-level site clues are available in `asset_parcel_intelligence_repo
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 74
-- LA lifecycle watch items: 40
-- Stage mix: Site Acquisition / Site Control: 8, Building Permit / Construction Permit: 2, Unknown Stage: 57, Refinancing / Recapitalization: 5, Vertical Construction: 2
+- Lifecycle records: 77
+- LA lifecycle watch items: 41
+- Stage mix: Site Acquisition / Site Control: 9, Unknown Stage: 58, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 6, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

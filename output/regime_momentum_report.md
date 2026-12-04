@@ -1,20 +1,20 @@
 # Regime Momentum Report
 
-Generated: 2026-12-03 22:00:09
+Generated: 2026-12-04 11:27:54
 
 - Top regime by final_score: Selective Capital Re-entry (89)
-- Second regime by final_score: Supply Pressure (79)
-- Dominant regime spread: 10
+- Second regime by final_score: Policy / Entitlement Watch (65)
+- Dominant regime spread: 24
 
 ## Momentum Summary
 
 | Regime | Previous Score | Latest Score | Change | Momentum |
 | --- | ---: | ---: | ---: | --- |
 | Selective Capital Re-entry | 89 | 89 | 0 | Stable |
-| Supply Pressure | 82 | 79 | -3 | Stable |
-| Policy / Entitlement Watch | 67 | 65 | -2 | Stable |
-| Financing Stress | 81 | 63 | -18 | Fading |
+| Policy / Entitlement Watch | 65 | 65 | 0 | Stable |
+| Financing Stress | 63 | 63 | 0 | Stable |
 | Developer Strategy Shift | 59 | 59 | 0 | Stable |
+| Supply Pressure | 79 | 57 | -22 | Fading |
 | Construction Cost Pressure | 3 | 3 | 0 | Stable |
 | Stable Monitoring Environment | 0 | 0 | 0 | Stable |
 
@@ -24,4 +24,4 @@ Generated: 2026-12-03 22:00:09
 
 ## Implications for Woomi / Woomi Global
 
-- No regime is accelerating sharply, but strong current scores still deserve monitoring: Selective Capital Re-entry, Supply Pressure, Policy / Entitlement Watch.
+- No regime is accelerating sharply, but strong current scores still deserve monitoring: Selective Capital Re-entry, Policy / Entitlement Watch, Financing Stress.

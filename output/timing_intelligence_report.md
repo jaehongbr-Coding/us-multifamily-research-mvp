@@ -1,12 +1,13 @@
 # Timing Intelligence Report
 
-Generated: 2026-12-03 22:00:21
+Generated: 2026-12-04 11:28:11
 
-- Total timing signals detected: 27
+- Total timing signals detected: 29
 
 ## Top Timing Signals
 
 - Entitlement / Permitting in Other / Unknown: in 2025, score 78, Weekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
+- Acquisition Window in Atlanta / Georgia: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Atlanta / Georgia: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Phoenix / Arizona: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Tampa / Florida: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
@@ -15,11 +16,10 @@ Generated: 2026-12-03 22:00:21
 - Entitlement / Permitting in Los Angeles / California: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in San Francisco / California: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Southeast: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
-- Office-to-Residential Conversion Timing in Los Angeles / California: No explicit timing reference, score 65, Biweekly monitoring. Monitor sector-specific platform timing and potential partnership relevance.
 
 ## Refinancing / Maturity Timing Watch
 
-- None detected.
+- Refinancing / Maturity Window in Other / Unknown: No explicit timing reference, score 64, Monthly monitoring. Track maturity, refinancing options, lender appetite, and recapitalization timing.
 
 ## Construction Start / Delivery Watch
 
@@ -38,6 +38,7 @@ Generated: 2026-12-03 22:00:21
 
 ## Acquisition / Capital Re-entry Timing Watch
 
+- Acquisition Window in Atlanta / Georgia: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Atlanta / Georgia: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Phoenix / Arizona: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Tampa / Florida: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
@@ -58,8 +59,8 @@ Generated: 2026-12-03 22:00:21
 
 ## Recommended Monitoring Cadence
 
-- Monthly: 16 timing signal(s)
-- Biweekly: 9 timing signal(s)
+- Monthly: 17 timing signal(s)
+- Biweekly: 10 timing signal(s)
 - Weekly: 1 timing signal(s)
 - Monitor Only: 1 timing signal(s)
 
@@ -73,9 +74,9 @@ Generated: 2026-12-03 22:00:21
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 74
-- LA lifecycle watch items: 40
-- Stage mix: Site Acquisition / Site Control: 8, Building Permit / Construction Permit: 2, Unknown Stage: 57, Refinancing / Recapitalization: 5, Vertical Construction: 2
+- Lifecycle records: 77
+- LA lifecycle watch items: 41
+- Stage mix: Site Acquisition / Site Control: 9, Unknown Stage: 58, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 6, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -83,10 +84,10 @@ Generated: 2026-12-03 22:00:21
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 74
-- Newly detected projects: 46
+- Lifecycle transitions analyzed: 77
+- Newly detected projects: 6
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 38
+- LA lifecycle transition watch items: 39
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 

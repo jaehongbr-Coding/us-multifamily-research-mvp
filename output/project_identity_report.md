@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-03 22:00:23
+Generated: 2026-12-04 11:28:14
 
-- Total raw project references: 580
-- Total canonical projects: 144
-- Duplicate project clusters: 91
-- High-confidence project identities: 580
+- Total raw project references: 599
+- Total canonical projects: 148
+- Duplicate project clusters: 94
+- High-confidence project identities: 599
 - Low-confidence identities needing review: 0
-- LA / California project references: 342
+- LA / California project references: 356
 
 ## Top Repeated Projects
 
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 45 occurrence(s), confidence 80.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
+- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

@@ -1,13 +1,13 @@
 # Market Entry Window Report
 
-Generated: 2026-12-03 22:00:21
+Generated: 2026-12-04 11:28:11
 
 ## Top Market Entry Windows
 
 - California: score 77, Selective Entry Window, posture: Track entitlement / permitting pipeline.
+- National / Other: score 62, Early Signal / Prepare, posture: Monitor refinancing and distress pipeline.
 - Texas: score 59, Early Signal / Prepare, posture: Prepare GP conversations.
-- National / Other: score 58, Early Signal / Prepare, posture: Monitor refinancing and distress pipeline.
-- New York: score 52, Early Signal / Prepare, posture: Prepare GP conversations.
+- New York: score 54, Early Signal / Prepare, posture: Prepare GP conversations.
 - Seattle: score 38, Monitor Only, posture: Prepare GP conversations.
 - Florida: score 32, Monitor Only, posture: Prepare GP conversations.
 - Los Angeles: score 30, Monitor Only, posture: Monitor only.
@@ -26,7 +26,7 @@ Generated: 2026-12-03 22:00:21
 
 ## New York / Refinancing Stress Window
 
-- New York: score 52, Early Signal / Prepare, posture: Prepare GP conversations.
+- New York: score 54, Early Signal / Prepare, posture: Prepare GP conversations.
 
 ## Entitlement / LA Watch Summary
 
@@ -41,8 +41,8 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 ## Recommended Entry Posture By Market
 
 - California: Track entitlement / permitting pipeline (Selective Entry Window).
-- Texas: Prepare GP conversations (Early Signal / Prepare).
 - National / Other: Monitor refinancing and distress pipeline (Early Signal / Prepare).
+- Texas: Prepare GP conversations (Early Signal / Prepare).
 - New York: Prepare GP conversations (Early Signal / Prepare).
 - Seattle: Prepare GP conversations (Monitor Only).
 - Florida: Prepare GP conversations (Monitor Only).
@@ -52,8 +52,8 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 ## Key Risks and Opportunities
 
 - California: risks: financing stress and refinancing pressure; entitlement, zoning, permitting, and policy uncertainty; opportunities: active opportunity radar signals; possible distress or recapitalization watch; capital-flow or institutional activity signal; core Woomi California / LA strategic relevance.
+- National / Other: risks: financing stress and refinancing pressure; supply, delivery, lease-up, or concession pressure; opportunities: active opportunity radar signals; possible distress or recapitalization watch.
 - Texas: risks: limited timing evidence; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
-- National / Other: risks: supply, delivery, lease-up, or concession pressure; opportunities: active opportunity radar signals; possible distress or recapitalization watch.
 - New York: risks: limited timing evidence; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
 - Seattle: risks: limited timing evidence; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
 
@@ -65,9 +65,9 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 74
-- LA lifecycle watch items: 40
-- Stage mix: Site Acquisition / Site Control: 8, Building Permit / Construction Permit: 2, Unknown Stage: 57, Refinancing / Recapitalization: 5, Vertical Construction: 2
+- Lifecycle records: 77
+- LA lifecycle watch items: 41
+- Stage mix: Site Acquisition / Site Control: 9, Unknown Stage: 58, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 6, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -75,10 +75,10 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 74
-- Newly detected projects: 46
+- Lifecycle transitions analyzed: 77
+- Newly detected projects: 6
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 38
+- LA lifecycle transition watch items: 39
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 

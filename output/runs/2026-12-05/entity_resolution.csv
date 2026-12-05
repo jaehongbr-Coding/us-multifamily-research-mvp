@@ -1,0 +1,224 @@
+﻿run_date,run_id,raw_entity,canonical_entity,entity_type,alias_matched,confidence_score,source_file,occurrence_count,notes
+2026-12-05,20261205-040556-49ee99b5,Allen Wolfsheimer 300 Venture Group,Allen Wolfsheimer 300 Venture Group,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Allen Wolfsheimer 300 Venture Group,Allen Wolfsheimer 300 Venture Group,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Arizona,Arizona,Market / Region,,40,regional_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Austin Apartment Overhaul M&T Realty Capital,Austin Apartment Overhaul M&T Realty Capital,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Austin Apartment Overhaul M&T Realty Capital,Austin Apartment Overhaul M&T Realty Capital,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Berkadia,Berkadia,Developer / GP,Berkadia,100,deal_pipeline.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Berkadia,Berkadia,Developer / GP,Berkadia,100,gp_intelligence.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Berkadia,Berkadia,Developer / GP,Berkadia,100,institutional_relationships.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Berkadia,Berkadia,Developer / GP,Berkadia,100,relationship_graph.csv,2,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,berkadia,Berkadia,Lender / Debt Provider,Berkadia,75,deal_pipeline.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,berkadia,Berkadia,Lender / Debt Provider,Berkadia,75,relationship_graph.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,Refinancing - Other / Unknown - Berkadia Arranges $131M Refinancing for 1.1 MSF Office Campus in Indianapolis,Berkadia,Project / Deal,Berkadia,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Blackstone,Blackstone,Developer / GP,Blackstone,100,deal_pipeline.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Blackstone,Blackstone,Developer / GP,Blackstone,100,gp_intelligence.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Blackstone,Blackstone,Developer / GP,Blackstone,100,institutional_relationships.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Blackstone,Blackstone,Developer / GP,Blackstone,100,relationship_graph.csv,3,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,blackstone,Blackstone,Institutional Capital,Blackstone,75,deal_pipeline.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,blackstone,Blackstone,Institutional Capital,Blackstone,75,relationship_graph.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,CBRE,CBRE,Developer / GP,CBRE,100,deal_pipeline.csv,3,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,CBRE,CBRE,Developer / GP,CBRE,100,gp_intelligence.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,CBRE,CBRE,Developer / GP,CBRE,100,institutional_relationships.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,CBRE,CBRE,Developer / GP,CBRE,100,relationship_graph.csv,8,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,cbre,CBRE,Lender / Debt Provider,CBRE,75,deal_pipeline.csv,3,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,cbre,CBRE,Lender / Debt Provider,CBRE,75,relationship_graph.csv,3,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,JV / Partnership - Other / Unknown - CBRE Arranges Sale of 258-Unit Garden Style Apartment Community Bancroft Lofts Located in...,CBRE,Project / Deal,CBRE,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,California,California,Market / Region,California,100,articles.csv,5,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,California,California,Market / Region,California,100,deal_pipeline.csv,8,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,California,California,Market / Region,California,100,regional_intelligence.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,California,California,Market / Region,California,100,relationship_graph.csv,5,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,San Francisco / California,California,Market / Region,California,60,articles.csv,3,partial match
+2026-12-05,20261205-040556-49ee99b5,San Francisco / California,California,Market / Region,California,60,deal_pipeline.csv,3,partial match
+2026-12-05,20261205-040556-49ee99b5,San Francisco / California,California,Market / Region,California,60,relationship_graph.csv,3,partial match
+2026-12-05,20261205-040556-49ee99b5,Santa Monica / California,California,Market / Region,California,60,articles.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Santa Monica / California,California,Market / Region,California,60,deal_pipeline.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Santa Monica / California,California,Market / Region,California,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties,California,Project / Deal,California,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Acquisition - San Francisco / California - Rubicon Partners Acquires 179 Units In Hayes Valley: The San Francisco Deal Sheet,California,Project / Deal,California,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Construction Financing - California - 300 Venture Group Secures $360M in Financing for Luxury Napa Development,California,Project / Deal,California,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,"Entitlement / Permitting - California - Apartments Proposed For 3888 7th Avenue, Sacramento",California,Project / Deal,California,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,"Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco",California,Project / Deal,California,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Entitlement / Permitting - Santa Monica / California - Student housing complex coming to Santa Monica College's Bundy campus,California,Project / Deal,California,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine,California,Project / Deal,California,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Construction Financing - Florida - Integra Nabs $61M to Build Townhomes in Boca Raton,Construction Financing - Florida - Integra Nabs $61M to Build Townhomes in Boca Raton,Project / Deal,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Development Start - Other / Unknown - Multifamily Built-for-Rent Share Rises,Development Start - Other / Unknown - Multifamily Built-for-Rent Share Rises,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Disposition / Exit - Other / Unknown - Framingham Apartments Trade to Institutional Buyer for Reported $95 Million,Disposition / Exit - Other / Unknown - Framingham Apartments Trade to Institutional Buyer for Reported $95 Million,Project / Deal,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Disposition / Exit - Seattle - Institutional Property Advisors Brokers Premier Multifamily Asset Sale in North Seattle fo...,Disposition / Exit - Seattle - Institutional Property Advisors Brokers Premier Multifamily Asset Sale in North Seattle fo...,Project / Deal,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Entitlement / Permitting - Other / Unknown - Shorter Apartment Construction Time in 2025,Entitlement / Permitting - Other / Unknown - Shorter Apartment Construction Time in 2025,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Florida,Florida,Market / Region,,40,articles.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Florida,Florida,Market / Region,,40,deal_pipeline.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Florida,Florida,Market / Region,,40,regional_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Florida,Florida,Market / Region,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Freddie Mac,Freddie Mac,Developer / GP,Freddie Mac,100,gp_intelligence.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Freddie Mac,Freddie Mac,Developer / GP,Freddie Mac,100,institutional_relationships.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,freddie mac,Freddie Mac,Lender / Debt Provider,Freddie Mac,75,deal_pipeline.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,freddie mac,Freddie Mac,Lender / Debt Provider,Freddie Mac,75,relationship_graph.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,General Project Signal - Other / Unknown - Multifamily Absorption Rate Jumps to Three-Year High,General Project Signal - Other / Unknown - Multifamily Absorption Rate Jumps to Three-Year High,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,General Project Signal - Other / Unknown - Multifamily Absorption Rate Remains Below 50%,General Project Signal - Other / Unknown - Multifamily Absorption Rate Remains Below 50%,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,General Project Signal - Other / Unknown - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025,General Project Signal - Other / Unknown - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Giles Capital Group,Giles Capital Group,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Giles Capital Group,Giles Capital Group,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Greystar,Greystar,Developer / GP,Greystar,100,deal_pipeline.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Greystar,Greystar,Developer / GP,Greystar,100,gp_intelligence.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Greystar,Greystar,Developer / GP,Greystar,100,institutional_relationships.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Greystar,Greystar,Developer / GP,Greystar,100,relationship_graph.csv,3,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio,Greystar,Project / Deal,Greystar,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,ICON Real Estate,ICON Real Estate,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,ICON Real Estate,ICON Real Estate,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,IPA,IPA,Developer / GP,,40,deal_pipeline.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,IPA,IPA,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,IPA,IPA,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,IPA,IPA,Developer / GP,,40,relationship_graph.csv,5,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Integritas Capital,Integritas Capital,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Integritas Capital,Integritas Capital,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Boston Landing JLL Capital,JLL,Developer / GP,JLL,60,gp_intelligence.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Boston Landing JLL Capital,JLL,Developer / GP,JLL,60,institutional_relationships.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,JLL,JLL,Developer / GP,JLL,100,deal_pipeline.csv,6,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,JLL,JLL,Developer / GP,JLL,100,gp_intelligence.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,JLL,JLL,Developer / GP,JLL,100,institutional_relationships.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,JLL,JLL,Developer / GP,JLL,100,relationship_graph.csv,12,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,jll,JLL,Lender / Debt Provider,JLL,75,deal_pipeline.csv,6,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,jll,JLL,Lender / Debt Provider,JLL,75,relationship_graph.csv,6,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,JV / Partnership - Other / Unknown - JLL Capital Markets Closes the Sale of Harper Apartments in Saint Paul,JLL,Project / Deal,JLL,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,"JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...",JLL,Project / Deal,JLL,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,JV / Partnership - Seattle - Legacy Partners and Silverpeak Break Ground on 170 Apartments in Seattle’s Fremont and Wal...,JV / Partnership - Seattle - Legacy Partners and Silverpeak Break Ground on 170 Apartments in Seattle’s Fremont and Wal...,Project / Deal,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,JV / Partnership - Washington DC - New 229-Unit Residential Project Breaks Ground at Reston Station,JV / Partnership - Washington DC - New 229-Unit Residential Project Breaks Ground at Reston Station,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Jasmine Kilman New 229-Unit Residential,Jasmine Kilman New 229-Unit Residential,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Jasmine Kilman New 229-Unit Residential,Jasmine Kilman New 229-Unit Residential,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Kennedy Wilson,Kennedy Wilson,Developer / GP,Kennedy Wilson,100,deal_pipeline.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Kennedy Wilson,Kennedy Wilson,Developer / GP,Kennedy Wilson,100,gp_intelligence.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Kennedy Wilson,Kennedy Wilson,Developer / GP,Kennedy Wilson,100,institutional_relationships.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Kennedy Wilson,Kennedy Wilson,Developer / GP,Kennedy Wilson,100,relationship_graph.csv,3,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,kennedy wilson,Kennedy Wilson,Institutional Capital,Kennedy Wilson,75,deal_pipeline.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,kennedy wilson,Kennedy Wilson,Institutional Capital,Kennedy Wilson,75,relationship_graph.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,Acquisition - Seattle - Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M,Kennedy Wilson,Project / Deal,Kennedy Wilson,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Legacy Partners,Legacy Partners,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Legacy Partners,Legacy Partners,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Atlanta / Georgia,Los Angeles,Market / Region,LA,60,articles.csv,5,partial match
+2026-12-05,20261205-040556-49ee99b5,Atlanta / Georgia,Los Angeles,Market / Region,LA,60,deal_pipeline.csv,5,partial match
+2026-12-05,20261205-040556-49ee99b5,Atlanta / Georgia,Los Angeles,Market / Region,LA,60,relationship_graph.csv,5,partial match
+2026-12-05,20261205-040556-49ee99b5,Los Angeles,Los Angeles,Market / Region,Los Angeles,100,deal_pipeline.csv,4,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Los Angeles,Los Angeles,Market / Region,Los Angeles,100,regional_intelligence.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Los Angeles,Los Angeles,Market / Region,Los Angeles,100,relationship_graph.csv,4,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Los Angeles / California,Los Angeles,Market / Region,Los Angeles,60,articles.csv,4,partial match
+2026-12-05,20261205-040556-49ee99b5,Los Angeles / California,Los Angeles,Market / Region,Los Angeles,60,deal_pipeline.csv,4,partial match
+2026-12-05,20261205-040556-49ee99b5,Los Angeles / California,Los Angeles,Market / Region,Los Angeles,60,relationship_graph.csv,4,partial match
+2026-12-05,20261205-040556-49ee99b5,Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Acquisition - National - Senior Housing Players Eye New Construction As Acquisition Prices Rise,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,"Acquisition - Virginia - Blackfin, IEC and Inland make late-November apartment acquisitions",Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Construction Financing - Other / Unknown - Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Disposition / Exit - Atlanta / Georgia - Perimeter Center Rental Community Goes for $120M,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,"Disposition / Exit - Los Angeles / California - Empirically, what’s going on with Measure ULA?",Los Angeles,Project / Deal,Los Angeles,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Development Site in Los Angeles,Los Angeles,Project / Deal,Los Angeles,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Entitlement / Permitting - Los Angeles / California - State Parks Commission signs off on Dodger Stadium Gondola,Los Angeles,Project / Deal,Los Angeles,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Entitlement / Permitting - National - Trump signs BAAJA permitting bill into law,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,"JV / Partnership - Atlanta / Georgia - Morehouse, Spelman Debut $147M Student Housing Project",Los Angeles,Project / Deal,LA,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,JV / Partnership - Other / Unknown - $109.9M in Financing and Joint Venture Equity Secured for Class A Apartment Community in P...,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,"JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project",Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park,Los Angeles,Project / Deal,Los Angeles,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Marcus & Millichap,Marcus & Millichap,Developer / GP,,40,deal_pipeline.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Marcus & Millichap,Marcus & Millichap,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Marcus & Millichap,Marcus & Millichap,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Marcus & Millichap,Marcus & Millichap,Developer / GP,,40,relationship_graph.csv,6,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Merchants Capital,Merchants Capital,Developer / GP,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Merchants Capital,Merchants Capital,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Merchants Capital,Merchants Capital,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Merchants Capital,Merchants Capital,Developer / GP,,40,relationship_graph.csv,4,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,National,National,Market / Region,,40,articles.csv,4,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,National,National,Market / Region,,40,deal_pipeline.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,National / Other,National / Other,Market / Region,,40,regional_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Brooklyn,New York,Market / Region,Brooklyn,75,deal_pipeline.csv,2,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,Brooklyn,New York,Market / Region,Brooklyn,75,relationship_graph.csv,2,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,New York,New York,Market / Region,New York,100,articles.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,New York,New York,Market / Region,New York,100,deal_pipeline.csv,2,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,New York,New York,Market / Region,New York,100,regional_intelligence.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,New York,New York,Market / Region,New York,100,relationship_graph.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,New York City / New York,New York,Market / Region,New York,60,articles.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,New York City / New York,New York,Market / Region,New York,60,deal_pipeline.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,New York City / New York,New York,Market / Region,New York,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Construction Financing - New York City / New York - Integritas Capital Lends $54M for Brooklyn Multifamily Tower,New York,Project / Deal,New York,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Disposition / Exit - New York - ICON Real Estate Closes Sale of Bergen County Garden Apartments,New York,Project / Deal,New York,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Disposition / Exit - New York City / New York - Marcus & Millichap Closes $14.85M Sale of Six-Property Multifamily Portfolio in Brooklyn,New York,Project / Deal,New York,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Office-to-Residential Conversion - Other / Unknown - Torrington Acquires Marriott-Branded Hotel in Metro Boston for $13.5M,Office-to-Residential Conversion - Other / Unknown - Torrington Acquires Marriott-Branded Hotel in Metro Boston for $13.5M,Project / Deal,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,"Operational / Property Management Tech - Other / Unknown - AI, Automation & the Future of Multifamily Finance","Operational / Property Management Tech - Other / Unknown - AI, Automation & the Future of Multifamily Finance",Project / Deal,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Other / Unknown,Other / Unknown,Market / Region,,40,articles.csv,24,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Other / Unknown,Other / Unknown,Market / Region,,40,deal_pipeline.csv,15,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Pinnacle Bank,Pinnacle Bank,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Pinnacle Bank,Pinnacle Bank,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,RXR,RXR,Developer / GP,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,RXR,RXR,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,RXR,RXR,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,RXR,RXR,Developer / GP,,40,relationship_graph.csv,3,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Rubicon Partners,Rubicon Partners,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Rubicon Partners,Rubicon Partners,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Sacramento,Sacramento,Market / Region,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Sacramento,Sacramento,Market / Region,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,San Francisco,San Francisco,Market / Region,,40,deal_pipeline.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,San Francisco,San Francisco,Market / Region,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Santa Monica,Santa Monica,Market / Region,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Santa Monica,Santa Monica,Market / Region,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Seattle,Seattle,Market / Region,,40,articles.csv,4,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Seattle,Seattle,Market / Region,,40,deal_pipeline.csv,6,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Seattle,Seattle,Market / Region,,40,regional_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Seattle,Seattle,Market / Region,,40,relationship_graph.csv,3,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,South Florida,South Florida,Market / Region,,40,deal_pipeline.csv,3,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,South Florida,South Florida,Market / Region,,40,relationship_graph.csv,3,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Southeast,Southeast,Market / Region,,40,articles.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Southeast,Southeast,Market / Region,,40,deal_pipeline.csv,4,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Southeast,Southeast,Market / Region,,40,regional_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Southeast,Southeast,Market / Region,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Atlanta,Sun Belt,Market / Region,Atlanta,75,deal_pipeline.csv,5,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,Atlanta,Sun Belt,Market / Region,Atlanta,75,relationship_graph.csv,5,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,Austin,Sun Belt,Market / Region,Austin,75,deal_pipeline.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,Austin,Sun Belt,Market / Region,Austin,75,regional_intelligence.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,Austin,Sun Belt,Market / Region,Austin,75,relationship_graph.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,Austin / Texas,Sun Belt,Market / Region,Austin,60,articles.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Austin / Texas,Sun Belt,Market / Region,Austin,60,deal_pipeline.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Austin / Texas,Sun Belt,Market / Region,Austin,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Dallas,Sun Belt,Market / Region,Dallas,75,regional_intelligence.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,Miami / Florida,Sun Belt,Market / Region,Miami,60,articles.csv,3,partial match
+2026-12-05,20261205-040556-49ee99b5,Miami / Florida,Sun Belt,Market / Region,Miami,60,deal_pipeline.csv,3,partial match
+2026-12-05,20261205-040556-49ee99b5,Miami / Florida,Sun Belt,Market / Region,Miami,60,relationship_graph.csv,3,partial match
+2026-12-05,20261205-040556-49ee99b5,Phoenix,Sun Belt,Market / Region,Phoenix,75,deal_pipeline.csv,2,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,Phoenix,Sun Belt,Market / Region,Phoenix,75,regional_intelligence.csv,1,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,Phoenix,Sun Belt,Market / Region,Phoenix,75,relationship_graph.csv,2,case or punctuation normalized match
+2026-12-05,20261205-040556-49ee99b5,Phoenix / Arizona,Sun Belt,Market / Region,Phoenix,60,articles.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Phoenix / Arizona,Sun Belt,Market / Region,Phoenix,60,deal_pipeline.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Phoenix / Arizona,Sun Belt,Market / Region,Phoenix,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Sun Belt,Sun Belt,Market / Region,Sun Belt,100,regional_intelligence.csv,1,exact canonical match
+2026-12-05,20261205-040556-49ee99b5,Acquisition - Austin / Texas - Lighthouse Group Closes on Financing for Austin Apartment Overhaul,Sun Belt,Project / Deal,Austin,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,"Acquisition - Phoenix / Arizona - Hillpointe Acquires Site for 396-Unit Multifamily Development in Aurora, CO",Sun Belt,Project / Deal,Phoenix,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,Construction Financing - Miami / Florida - RXR Lends $140M for Aventura Highrise Apartment Project,Sun Belt,Project / Deal,Miami,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,JV / Partnership - Miami / Florida - S. Florida Apartment Developers Form Joint Venture,Sun Belt,Project / Deal,Miami,60,relationship_graph.csv,2,partial match
+2026-12-05,20261205-040556-49ee99b5,"JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M",Sun Belt,Project / Deal,Phoenix,60,relationship_graph.csv,1,partial match
+2026-12-05,20261205-040556-49ee99b5,Texas,Texas,Market / Region,,40,regional_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Toll Brothers Apartment Living,Toll Brothers Apartment Living,Developer / GP,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Toll Brothers Apartment Living,Toll Brothers Apartment Living,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Toll Brothers Apartment Living,Toll Brothers Apartment Living,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Toll Brothers Apartment Living,Toll Brothers Apartment Living,Developer / GP,,40,relationship_graph.csv,3,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Two Bay Area Multifamily Properties IPA Capital,Two Bay Area Multifamily Properties IPA Capital,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Two Bay Area Multifamily Properties IPA Capital,Two Bay Area Multifamily Properties IPA Capital,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,U.S.,U.S.,Market / Region,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,U.S.,U.S.,Market / Region,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Unknown,Unknown,Developer / GP,,40,deal_pipeline.csv,31,unknown entity needs review
+2026-12-05,20261205-040556-49ee99b5,Unknown,Unknown,Institutional Capital,,40,deal_pipeline.csv,48,unknown entity needs review
+2026-12-05,20261205-040556-49ee99b5,Unknown,Unknown,Lender / Debt Provider,,40,deal_pipeline.csv,40,unknown entity needs review
+2026-12-05,20261205-040556-49ee99b5,Unknown,Unknown,Market / Region,,40,deal_pipeline.csv,16,unknown entity needs review
+2026-12-05,20261205-040556-49ee99b5,Valiance Capital,Valiance Capital,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Valiance Capital,Valiance Capital,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Virginia,Virginia,Market / Region,,40,articles.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Virginia,Virginia,Market / Region,,40,deal_pipeline.csv,3,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Virginia,Virginia,Market / Region,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Washington DC,Washington DC,Market / Region,,40,articles.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Washington DC,Washington DC,Market / Region,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Washington DC,Washington DC,Market / Region,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Westside Investment Partners,Westside Investment Partners,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,Westside Investment Partners,Westside Investment Partners,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,ares,ares,Institutional Capital,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-05,20261205-040556-49ee99b5,ares,ares,Institutional Capital,,40,relationship_graph.csv,1,weak match / needs review

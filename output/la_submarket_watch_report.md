@@ -1,15 +1,16 @@
 # LA / Southern California Submarket Watch Report
 
-Generated: 2026-12-04 11:28:11
+Generated: 2026-12-05 04:06:28
 
-- Total LA / Southern California submarkets detected: 5
+- Total LA / Southern California submarkets detected: 6
 
 ## Top LA / Southern California Submarkets
 
-- Los Angeles: opportunity 100, risk 59, Monitor only.
+- Los Angeles: opportunity 83, risk 44, Monitor only.
+- Santa Monica: opportunity 75, risk 45, Monitor only.
 - Wilshire: opportunity 67, risk 55, Koreatown multifamily watch.
 - Irvine: opportunity 66, risk 30, Orange County suburban apartment watch.
-- California: opportunity 32, risk 20, Monitor only.
+- California: opportunity 24, risk 20, Monitor only.
 - Orange County: opportunity 12, risk 30, Orange County suburban apartment watch.
 
 ## Koreatown / Wilshire Watch
@@ -47,12 +48,12 @@ Generated: 2026-12-04 11:28:11
 
 ## LA CEQA / Entitlement Risk Watch
 
-- Los Angeles: opportunity 100, risk 59, Monitor only.
 - Wilshire: opportunity 67, risk 55, Koreatown multifamily watch.
 
 ## Recommended Local Follow-up Actions
 
 - Track local planning docket and entitlement precedent: Los Angeles / Monitor only.
+- Track local planning docket and entitlement precedent: Santa Monica / Monitor only.
 - Track local planning docket and entitlement precedent: Wilshire / Koreatown multifamily watch.
 - Review potential acquisition pipeline: Irvine / Orange County suburban apartment watch.
 - Monitor only: California / Monitor only.
@@ -66,8 +67,8 @@ Asset / parcel-level site clues are available in `asset_parcel_intelligence_repo
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 77
-- LA lifecycle watch items: 41
-- Stage mix: Site Acquisition / Site Control: 9, Unknown Stage: 58, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 6, Vertical Construction: 2
+- Lifecycle records: 65
+- LA lifecycle watch items: 38
+- Stage mix: Unknown Stage: 48, Site Acquisition / Site Control: 10, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

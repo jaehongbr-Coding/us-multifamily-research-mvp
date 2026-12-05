@@ -1,8 +1,8 @@
 # LA Lifecycle Transition Watch Report
 
-Generated: 2026-12-04 11:28:14
+Generated: 2026-12-05 04:06:31
 
-- Total LA lifecycle transition watch items: 39
+- Total LA lifecycle transition watch items: 37
 
 ## LA Projects Moving Forward
 
@@ -20,9 +20,6 @@ Generated: 2026-12-04 11:28:14
 ## LA Refinancing / Recap Timing Watch
 
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Refinancing / recap timing watch.
-- Construction Financing - Miami / Florida - S3 Lends $125M Construction Loan for L.A. Investor’s First Miami Dev: Refinancing / Recapitalization -> Refinancing / Recapitalization, Refinancing / recap timing watch.
-- S3 Lends $125M Construction Loan for L.A. Investor’s First Miami Dev: Refinancing / Recapitalization -> Refinancing / Recapitalization, Refinancing / recap timing watch.
-- Refinancing - Other / Unknown - Helio Lands $85M Refinance For Palms Mixed-Use: No Previous Record -> Refinancing / Recapitalization, Refinancing / recap timing watch.
 
 ## LA Delivery / Lease-Up Benchmarks
 
@@ -32,21 +29,21 @@ Generated: 2026-12-04 11:28:14
 
 - Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco.
 - Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
-- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - S3 Lends $125M Construction Loan for L.A. Investor’s First Miami Dev.
-- Track maturity, lender, recapitalization need, and potential JV angle: S3 Lends $125M Construction Loan for L.A. Investor’s First Miami Dev.
 - Monitor for another run to confirm lifecycle direction: New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco.
-- Track maturity, lender, recapitalization need, and potential JV angle: Refinancing - Other / Unknown - Helio Lands $85M Refinance For Palms Mixed-Use.
-- Monitor for another run to confirm lifecycle direction: Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C....
-- Monitor for another run to confirm lifecycle direction: Planet Fitness to Open 14,520 SF Gym in Brooklyn.
+- Monitor for another run to confirm lifecycle direction: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
+- Monitor for another run to confirm lifecycle direction: Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M.
+- Monitor for another run to confirm lifecycle direction: JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine.
+- Monitor for another run to confirm lifecycle direction: Acquisition - Virginia - Blackfin, IEC and Inland make late-November apartment acquisitions.
+- Monitor for another run to confirm lifecycle direction: Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park.
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 599
-- Canonical projects: 148
-- Duplicate project clusters: 94
-- Persistent assets tracked: 148
+- Raw project references: 551
+- Canonical projects: 139
+- Duplicate project clusters: 102
+- Persistent assets tracked: 139
 - LA persistent asset watch items: 88
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

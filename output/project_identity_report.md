@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-04 11:28:14
+Generated: 2026-12-05 04:06:31
 
-- Total raw project references: 599
-- Total canonical projects: 148
-- Duplicate project clusters: 94
-- High-confidence project identities: 599
+- Total raw project references: 551
+- Total canonical projects: 139
+- Duplicate project clusters: 102
+- High-confidence project identities: 551
 - Low-confidence identities needing review: 0
-- LA / California project references: 356
+- LA / California project references: 366
 
 ## Top Repeated Projects
 
-- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
-- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
-- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
-- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
-- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
-- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
-- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
-- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
-- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
-- JV / Partnership - Other / Unknown - Pennrose Joint Venture Breaks Ground on Historic Strong School Redevelopment in New Haven: 39 occurrence(s), confidence 80.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
 
 ## Low-Confidence Identities Needing Review
 

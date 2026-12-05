@@ -1,37 +1,37 @@
 # Residential Sector Coverage Report
 
-Generated: 2026-12-04 11:27:54
+Generated: 2026-12-05 04:06:06
 
 - Active residential sectors: 10
 
 ## Sector Coverage Summary
 
-- Apartment: 32 article(s), 22 high-priority, 27 deal/project, Core Strategy Sector.
-- Multifamily: 16 article(s), 5 high-priority, 8 deal/project, Core Strategy Sector.
-- Affordable Housing: 5 article(s), 5 high-priority, 5 deal/project, Strategic Expansion Sector.
-- Student Housing: 5 article(s), 2 high-priority, 4 deal/project, Strategic Expansion Sector.
+- Apartment: 32 article(s), 23 high-priority, 27 deal/project, Core Strategy Sector.
+- Multifamily: 13 article(s), 3 high-priority, 5 deal/project, Core Strategy Sector.
+- Affordable Housing: 3 article(s), 3 high-priority, 3 deal/project, Strategic Expansion Sector.
+- Student Housing: 4 article(s), 2 high-priority, 4 deal/project, Strategic Expansion Sector.
 - Workforce Housing: 2 article(s), 2 high-priority, 2 deal/project, Strategic Expansion Sector.
 - BTR / Single-Family Rental: 1 article(s), 1 high-priority, 1 deal/project, Strategic Expansion Sector.
 - Office-to-Residential Conversion: 1 article(s), 1 high-priority, 1 deal/project, Strategic Expansion Sector.
-- Mixed-Use Residential: 6 article(s), 4 high-priority, 5 deal/project, Monitoring Sector.
+- Mixed-Use Residential: 3 article(s), 2 high-priority, 3 deal/project, Monitoring Sector.
+- General Residential: 4 article(s), 1 high-priority, 4 deal/project, Monitoring Sector.
 - Senior Housing: 1 article(s), 1 high-priority, 1 deal/project, Monitoring Sector.
-- General Residential: 1 article(s), 1 high-priority, 1 deal/project, Monitoring Sector.
 
 ## Top Residential Sectors By Relevance
 
-- Apartment: Core Strategy Sector, average relevance 86.0, dominant market Other / Unknown.
-- Multifamily: Core Strategy Sector, average relevance 65.9, dominant market Other / Unknown.
-- Affordable Housing: Strategic Expansion Sector, average relevance 98.2, dominant market Los Angeles / California.
-- Student Housing: Strategic Expansion Sector, average relevance 74.0, dominant market California.
+- Apartment: Core Strategy Sector, average relevance 87.2, dominant market Other / Unknown.
+- Multifamily: Core Strategy Sector, average relevance 63.4, dominant market Other / Unknown.
+- Affordable Housing: Strategic Expansion Sector, average relevance 100.0, dominant market Los Angeles / California.
+- Student Housing: Strategic Expansion Sector, average relevance 81.5, dominant market California.
 - Workforce Housing: Strategic Expansion Sector, average relevance 89.5, dominant market Austin / Texas.
-- BTR / Single-Family Rental: Strategic Expansion Sector, average relevance 82.0, dominant market Atlanta / Georgia.
+- BTR / Single-Family Rental: Strategic Expansion Sector, average relevance 100.0, dominant market Other / Unknown.
 - Office-to-Residential Conversion: Strategic Expansion Sector, average relevance 100.0, dominant market Los Angeles / California.
-- Mixed-Use Residential: Monitoring Sector, average relevance 80.8, dominant market Los Angeles / California.
+- Mixed-Use Residential: Monitoring Sector, average relevance 79.0, dominant market Southeast.
 
 ## Multifamily / Apartment
 
 - Apartment: 32 article(s), 27 deal/project signal(s), Core Strategy Sector. Keep in weekly developer strategy review.
-- Multifamily: 16 article(s), 8 deal/project signal(s), Core Strategy Sector. Keep in weekly developer strategy review.
+- Multifamily: 13 article(s), 5 deal/project signal(s), Core Strategy Sector. Keep in weekly developer strategy review.
 
 ## BTR / SFR
 
@@ -39,7 +39,7 @@ Generated: 2026-12-04 11:27:54
 
 ## Student Housing
 
-- Student Housing: 5 article(s), 4 deal/project signal(s), Strategic Expansion Sector. Monitor university-market demand and partnership signals.
+- Student Housing: 4 article(s), 4 deal/project signal(s), Strategic Expansion Sector. Monitor university-market demand and partnership signals.
 
 ## Senior Housing
 
@@ -47,7 +47,7 @@ Generated: 2026-12-04 11:27:54
 
 ## Affordable / Workforce Housing
 
-- Affordable Housing: 5 article(s), 5 deal/project signal(s), Strategic Expansion Sector. Add to sector watchlist.
+- Affordable Housing: 3 article(s), 3 deal/project signal(s), Strategic Expansion Sector. Add to sector watchlist.
 - Workforce Housing: 2 article(s), 2 deal/project signal(s), Strategic Expansion Sector. Add to sector watchlist.
 
 ## Office-to-Residential Conversion
@@ -68,6 +68,6 @@ Generated: 2026-12-04 11:27:54
 - BTR / Single-Family Rental: Monitor BTR / SFR operators, capital flows, and target markets
 - Office-to-Residential Conversion: Track conversion feasibility, policy support, and construction cost assumptions
 - Mixed-Use Residential: Add to sector watchlist
-- Senior Housing: Monitor senior housing demand and operating model signals
 - General Residential: Add to sector watchlist
+- Senior Housing: Monitor senior housing demand and operating model signals
 - Manufactured Housing: Add to sector watchlist

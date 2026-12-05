@@ -1,34 +1,34 @@
 # LA / Southern California Asset Watch Report
 
-Generated: 2026-12-04 11:28:12
+Generated: 2026-12-05 04:06:29
 
-- Total LA / Southern California asset watch items: 43
+- Total LA / Southern California asset watch items: 39
 
 ## Top LA Site-Level Opportunities
 
-- Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 100.
+- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 100.
 - Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
-- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
-- Acquisition - Atlanta / Georgia - Greystar Buys Atlantic Station Apartment Complex: The Atlanta Deal Sheet: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
+- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
 - Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Los Angeles, Construction-Ready Pipeline, la_asset_opportunity_score 100.
+- JV / Partnership - Other / Unknown - $109.9M in Financing and Joint Venture Equity Secured for Class A Apartment Community in P...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
 - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Los Angeles, Construction-Ready Pipeline, la_asset_opportunity_score 100.
-- Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C...: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, General Asset Signal, la_asset_opportunity_score 97.
-- JV / Partnership - New York City / New York - Planet Fitness to Open 14,520 SF Gym in Brooklyn: Los Angeles, General Asset Signal, la_asset_opportunity_score 93.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 90.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Development Site in Los Angeles: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
 
 ## Top LA Site-Level Risks
 
 - Construction Financing - California - 300 Venture Group Secures $360M in Financing for Luxury Napa Development: Los Angeles, General Asset Signal, la_asset_risk_score 55.
-- Construction Financing - Miami / Florida - S3 Lends $125M Construction Loan for L.A. Investor’s First Miami Dev: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 52.
+- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Los Angeles, Affordable / Density Bonus Strategy, la_asset_risk_score 49.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 47.
 - Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Los Angeles, Office-to-Residential Conversion, la_asset_risk_score 44.
-- Office-to-Residential Conversion - New York - Joint Venture Underway on Mixed-Use Adaptive Reuse Project in Tupper Lake, New York: Los Angeles, Office-to-Residential Conversion, la_asset_risk_score 43.
-- Refinancing - Other / Unknown - Helio Lands $85M Refinance For Palms Mixed-Use: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 43.
-- JV / Partnership - California - Continuum Advisors Brokers Sale of 1,062-Unit Life Plan Community Portfolio in Metro Chica...: Los Angeles, General Asset Signal, la_asset_risk_score 39.
-- JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio: Los Angeles, General Asset Signal, la_asset_risk_score 36.
-- Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle: Los Angeles, Affordable / Density Bonus Strategy, la_asset_risk_score 34.
+- Entitlement / Permitting - California - Apartments Proposed For 3888 7th Avenue, Sacramento: Los Angeles, Entitlement Play, la_asset_risk_score 40.
+- JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio: Los Angeles, General Asset Signal, la_asset_risk_score 37.
 - Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Los Angeles, Entitlement Play, la_asset_risk_score 34.
+- Entitlement / Permitting - Santa Monica / California - Student housing complex coming to Santa Monica College's Bundy campus: Los Angeles, Entitlement Play, la_asset_risk_score 34.
+- Disposition / Exit - Los Angeles / California - Empirically, what’s going on with Measure ULA?: Los Angeles, General Asset Signal, la_asset_risk_score 34.
+- Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Los Angeles, Entitlement Play, la_asset_risk_score 33.
 
 ## Koreatown / Wilshire Site Watch
 
@@ -37,7 +37,6 @@ Generated: 2026-12-04 11:28:12
 ## DTLA / Office Conversion Site Watch
 
 - Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 90.
-- Office-to-Residential Conversion - New York - Joint Venture Underway on Mixed-Use Adaptive Reuse Project in Tupper Lake, New York: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 86.
 
 ## Hollywood / TOD Site Watch
 
@@ -57,35 +56,35 @@ Generated: 2026-12-04 11:28:12
 
 ## Local Sponsor / Developer Watch
 
-- Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
-- Acquisition - Atlanta / Georgia - Greystar Buys Atlantic Station Apartment Complex: The Atlanta Deal Sheet: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 100.
+- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- JV / Partnership - Other / Unknown - $109.9M in Financing and Joint Venture Equity Secured for Class A Apartment Community in P...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
 - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Los Angeles, Construction-Ready Pipeline, la_asset_opportunity_score 100.
-- Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C...: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, General Asset Signal, la_asset_opportunity_score 97.
-- JV / Partnership - New York City / New York - Planet Fitness to Open 14,520 SF Gym in Brooklyn: Los Angeles, General Asset Signal, la_asset_opportunity_score 93.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Development Site in Los Angeles: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, General Asset Signal, la_asset_opportunity_score 96.
 - 400-Unit Mesa, AZ Apartment Community Trades for $120M: Los Angeles, General Asset Signal, la_asset_opportunity_score 90.
-- Developer retools plan for mixed-use project at 10003 Washington Blvd. in Palms: Los Angeles, Entitlement Play, la_asset_opportunity_score 90.
-- Greystar Buys Atlantic Station Apartment Complex: The Atlanta Deal Sheet: Los Angeles, General Asset Signal, la_asset_opportunity_score 90.
-- Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 90.
+- Marcus & Millichap Brokers $5.2M Sale of Development Site in Los Angeles: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 89.
 
 ## Recommended LA Asset Follow-up Actions
 
-- Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Los Angeles / California - Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle.
+- Track entitlement docket, density bonus use, and affordability requirement: Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in....
 - Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey.
-- Review parcel clue, entitlement path, sponsor, and comparable sites: Disposition / Exit - California - Marcus & Millichap Arranges $5.58M Sale of 26-Unit Multifamily Property in Stanton Califor....
-- Monitor asset for repeated local confirmation: Acquisition - Atlanta / Georgia - Greystar Buys Atlantic Station Apartment Complex: The Atlanta Deal Sheet.
+- Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd..
+- Monitor asset for repeated local confirmation: Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties.
 - Monitor asset for repeated local confirmation: Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco.
-- Monitor asset for repeated local confirmation: New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco.
-- Monitor asset for repeated local confirmation: Acquisition - Colorado - JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village C....
-- Monitor asset for repeated local confirmation: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
+- Monitor asset for repeated local confirmation: JV / Partnership - Other / Unknown - $109.9M in Financing and Joint Venture Equity Secured for Class A Apartment Community in P....
+- Monitor asset for repeated local confirmation: JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project.
+- Monitor asset for repeated local confirmation: JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino....
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 77
-- LA lifecycle watch items: 41
-- Stage mix: Site Acquisition / Site Control: 9, Unknown Stage: 58, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 6, Vertical Construction: 2
+- Lifecycle records: 65
+- LA lifecycle watch items: 38
+- Stage mix: Unknown Stage: 48, Site Acquisition / Site Control: 10, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -93,11 +92,11 @@ Generated: 2026-12-04 11:28:12
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 77
-- Newly detected projects: 6
+- Lifecycle transitions analyzed: 65
+- Newly detected projects: 33
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 39
+- LA lifecycle transition watch items: 37
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -105,10 +104,10 @@ Generated: 2026-12-04 11:28:12
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 599
-- Canonical projects: 148
-- Duplicate project clusters: 94
-- Persistent assets tracked: 148
+- Raw project references: 551
+- Canonical projects: 139
+- Duplicate project clusters: 102
+- Persistent assets tracked: 139
 - LA persistent asset watch items: 88
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

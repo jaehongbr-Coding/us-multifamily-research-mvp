@@ -1,21 +1,20 @@
 # Routing Balance Report
 
-- Market Intelligence count: 13
-- Development Activity count: 52
-- GP / Capital Activity count: 4
+- Market Intelligence count: 11
+- Development Activity count: 46
+- GP / Capital Activity count: 6
 - Excluded count: 1
-- Rent/Demand candidate count: 6
-- Project anchor article count: 45
-- Development-excluded transaction article count: 4
+- Rent/Demand candidate count: 5
+- Project anchor article count: 40
+- Development-excluded transaction article count: 7
 - Low-value promotional excluded count: 1
-- Site / Parcel positive candidates count: 5
+- Site / Parcel positive candidates count: 6
 - Site / Parcel excluded transaction count: 0
 - Source missing count: 0
 - Market missing count: 0
-- Stage missing count: 56
+- Stage missing count: 53
 
 ## Rent/Demand Titles
-- L.A. Multifamily Investment Activity Climbs 30% as Rents and Vacancy Hold Steady
 - Multifamily Absorption Rate Jumps to Three-Year High
 - Multifamily Absorption Rate Remains Below 50%
 - Rent Prices Continue to Rise, While Absorption Remains Low
@@ -26,23 +25,24 @@
 - AI, Automation & the Future of Multifamily Finance | promotional/event keyword: whitepaper
 
 ## Site / Parcel Included Examples
-- Sherman Oaks Luxury Apartment Property Trades for $20.5M | Development Activity | site/parcel signal with project anchor: parcel
-- Cushman & Wakefield Arranges $243M Construction Loan for Jersey City Multifamily Project | Development Activity | site/parcel signal with project anchor: acres + development/site signal
+- Student housing complex coming to Santa Monica College's Bundy campus | Development Activity | site/parcel signal with project anchor: to build
 - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project | Development Activity | site/parcel signal with project anchor: to build
+- Hillpointe Acquires Site for 396-Unit Multifamily Development in Aurora, CO | Development Activity | site/parcel signal with project anchor: development site
+- Integra Nabs $61M to Build Townhomes in Boca Raton | Development Activity | site/parcel signal with project anchor: to build
 - State Parks Commission signs off on Dodger Stadium Gondola | Development Activity | site/parcel signal with project anchor: to build
-- JLL Arranges $17.5M Financing for Apogean Telluride Development Site in Mountain Village Colorado | Development Activity | site/parcel signal with project anchor: development site
+- Marcus & Millichap Brokers $5.2M Sale of Development Site in Los Angeles | Development Activity | site/parcel signal with project anchor: development site
 
 ## Site / Parcel Excluded Transaction Examples
 - None
 
 ## Sample Validation
-- Greystar Buys Atlantic Station Apartment Complex: The Atlanta Deal Sheet | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 317-unit; address/street: 1220 mecaslin st)
+- $109.9M in Financing and Joint Venture Equity Secured for Class A Apartment Community in Plainfield Illinois | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 332-unit; project/asset term: project)
+- JLL Capital Markets Closes the Sale of Harper Apartments in Saint Paul | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 163-home; execution milestone: delivered; project/asset term: development)
+- Integritas Capital Lends $54M for Brooklyn Multifamily Tower | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 99-unit; address/street: 44 hoyt street; project/asset term: project; project financing tied to anchor: construction financing)
+- Student housing complex coming to Santa Monica College's Bundy campus | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (execution milestone: to build; project/asset term: development)
 - Empirically, what’s going on with Measure ULA? | Market Intelligence | rent_demand=No | market, macro, research, or supply-demand article without confirmed deal or project event
 - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (address/street: 4727 wilshire blvd; project/asset term: apartments)
 - 34 apartments take shape at 4424 Slauson Ave. in Del Rey | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (unit/site count: 34 apartments; address/street: 4424 slauson ave; project/asset term: project)
-- Affordable housing on the rise at 1723 S. Corinth Ave. in Sawtelle | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (address/street: 1723 s. corinth ave; site/parcel signal: site; project/asset term: project)
-- Developer retools plan for mixed-use project at 10003 Washington Blvd. in Palms | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (unit/site count: 207-unit; address/street: 10003 washington blvd; project/asset term: project)
+- Apartments Proposed For 3888 7th Avenue, Sacramento | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (address/street: 3888 7th avenue; execution milestone: proposed; project/asset term: development)
 - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (address/street: 241 dolores street; site/parcel signal: site; project/asset term: project)
-- Trammell Crow Residential Breaks Ground on First Phase of Braintree Project | Development Activity | rent_demand=No | development_project_anchor: Construction Start (execution milestone: breaks ground; project/asset term: project)
-- 400-Unit Mesa, AZ Apartment Community Trades for $120M | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 400-unit; address/street: 10141 e. williams field rd; project/asset term: community)
-- Hamilton Point Pays Nearly $60M for Tampa-Area Apartment Community | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 311-unit; project/asset term: development)
+- Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in Southeast Atlanta | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (project/asset term: project; project financing tied to anchor: construction financing)

@@ -1,10 +1,10 @@
 # Deal Fingerprint Report
 
-Generated: 2026-12-04 11:27:54
+Generated: 2026-12-05 04:06:06
 
-- Total canonical deals detected: 55
+- Total canonical deals detected: 51
 - Duplicate clusters detected: 0
-- California / LA recurring project count: 5
+- California / LA recurring project count: 4
 
 ## Largest Duplicate Clusters
 
@@ -16,57 +16,57 @@ Generated: 2026-12-04 11:27:54
 
 ## Strongest Recurring Refinancing Events
 
+- Construction Financing - Merchants Capital - Freddie Mac - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 100.
 - Construction Financing - RXR - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
-- Construction Financing - Unknown - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 65.
-- Construction Financing - Unknown - cushman - National: National, 1 article(s), 1 source(s), confidence 75.
 - Construction Financing - Unknown - New York: New York City / New York, 1 article(s), 1 source(s), confidence 65.
 - Construction Financing - Unknown - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 65.
+- Refinancing - Berkadia - Berkadia - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - Unknown - California: California, 1 article(s), 1 source(s), confidence 65.
-- Refinancing - Unknown - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 55.
+- Construction Financing - Unknown - Florida: Florida, 1 article(s), 1 source(s), confidence 65.
+- Construction Financing - JLL - JLL - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 70.
 
 ## Recurring California / LA Projects
 
 - JV / Partnership - Blackstone - California: California, 1 article(s), 1 source(s), confidence 80.
-- JV / Partnership - Unknown - California: California, 1 article(s), 1 source(s), confidence 75.
-- Disposition / Exit - Marcus & Millichap - California: California, 1 article(s), 1 source(s), confidence 80.
 - JV / Partnership - Unknown - California: California, 1 article(s), 1 source(s), confidence 65.
+- Entitlement / Permitting - Unknown - California: California, 1 article(s), 1 source(s), confidence 55.
 - Construction Financing - Unknown - California: California, 1 article(s), 1 source(s), confidence 65.
 
 ## Recurring GP / Lender Relationships
 
-- Acquisition - Berkadia - Sun Belt: Tampa / Florida, 1 article(s), 1 source(s), confidence 90.
+- Construction Financing - Merchants Capital - Freddie Mac - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 100.
 - Acquisition - CBRE - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
-- Acquisition - IPA - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 90.
-- Acquisition - JLL - Colorado: Colorado, 1 article(s), 1 source(s), confidence 90.
-- Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
-- Acquisition - Marcus & Millichap - Texas: Texas, 1 article(s), 1 source(s), confidence 80.
+- Acquisition - IPA - California: San Francisco / California, 1 article(s), 1 source(s), confidence 90.
+- Acquisition - Kennedy Wilson - Seattle: Seattle, 1 article(s), 1 source(s), confidence 90.
+- JV / Partnership - JLL - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - RXR - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - IPA - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - Marcus & Millichap - California: California, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - IPA - Seattle: Seattle, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
 
 ## Most Frequently Referenced Developments
 
-- Acquisition - Berkadia - Sun Belt: Tampa / Florida, 1 article(s), 1 source(s), confidence 90.
+- Construction Financing - Merchants Capital - Freddie Mac - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 100.
 - Acquisition - CBRE - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
-- Acquisition - IPA - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 90.
-- Acquisition - JLL - Colorado: Colorado, 1 article(s), 1 source(s), confidence 90.
-- Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
-- Acquisition - Marcus & Millichap - Texas: Texas, 1 article(s), 1 source(s), confidence 80.
+- Acquisition - IPA - California: San Francisco / California, 1 article(s), 1 source(s), confidence 90.
+- Acquisition - Kennedy Wilson - Seattle: Seattle, 1 article(s), 1 source(s), confidence 90.
+- JV / Partnership - JLL - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - RXR - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - IPA - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - Marcus & Millichap - California: California, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - IPA - Seattle: Seattle, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
 
 ## Highest-Confidence Canonical Events
 
-- Acquisition - Berkadia - Sun Belt: Tampa / Florida, 1 article(s), 1 source(s), confidence 90.
+- Construction Financing - Merchants Capital - Freddie Mac - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 100.
 - Acquisition - CBRE - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
-- Acquisition - IPA - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 90.
-- Acquisition - JLL - Colorado: Colorado, 1 article(s), 1 source(s), confidence 90.
-- Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
-- Acquisition - Marcus & Millichap - Texas: Texas, 1 article(s), 1 source(s), confidence 80.
+- Acquisition - IPA - California: San Francisco / California, 1 article(s), 1 source(s), confidence 90.
+- Acquisition - Kennedy Wilson - Seattle: Seattle, 1 article(s), 1 source(s), confidence 90.
+- JV / Partnership - JLL - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - RXR - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - IPA - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - Marcus & Millichap - California: California, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - IPA - Seattle: Seattle, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.

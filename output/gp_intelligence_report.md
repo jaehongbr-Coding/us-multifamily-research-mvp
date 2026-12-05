@@ -1,98 +1,98 @@
 # GP / Developer Intelligence Report
 
-Generated: 2026-12-04 11:27:54
+Generated: 2026-12-05 04:06:06
 
 ## Top Institutional Signals
 
-- Greystar: acquisition; disposition / exit; operational technology / AI adoption, Atlanta / Georgia, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. competitive pressure indicator; track construction innovation strategy.
-- Marcus & Millichap: acquisition; disposition / exit; refinancing; operational technology / AI adoption, Phoenix / Arizona, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. competitive pressure indicator; track refinancing pipeline.
+- CBRE: acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
+- JLL: acquisition; disposition / exit; refinancing; office-to-residential conversion; JV / partnership; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
+- Marcus & Millichap: acquisition; disposition / exit; operational technology / AI adoption, Seattle, sources: Core Multifamily News, strength 97. competitive pressure indicator; track construction innovation strategy.
 - Blackstone: JV / partnership; market expansion; operational technology / AI adoption, California, sources: Site / Parcel Source Expansion, strength 95. potential JV partnership signal; monitor JV activity.
-- CBRE: acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 89. potential JV partnership signal; monitor JV activity.
-- ICON Real Estate: acquisition; disposition / exit; JV / partnership; operational technology / AI adoption, New York, sources: Core Multifamily News, strength 89. potential JV partnership signal; monitor JV activity.
-- ICON Real Estate Advisors: acquisition; disposition / exit; JV / partnership; operational technology / AI adoption, New York, sources: Core Multifamily News, strength 89. potential JV partnership signal; monitor JV activity.
-- IPA: acquisition; disposition / exit; operational technology / AI adoption, Phoenix / Arizona, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 89. competitive pressure indicator; track construction innovation strategy.
-- Valiance Capital: acquisition; JV / partnership; operational technology / AI adoption, California, sources: Core Multifamily News, strength 83. potential JV partnership signal; monitor JV activity.
+- IPA: acquisition; disposition / exit; refinancing; operational technology / AI adoption, San Francisco / California, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 89. competitive pressure indicator; track refinancing pipeline.
+- Legacy Partners: acquisition; JV / partnership; operational technology / AI adoption, Seattle, sources: Core Multifamily News, strength 89. potential JV partnership signal; monitor JV activity.
+- Valiance Capital: acquisition; JV / partnership; operational technology / AI adoption, California, sources: Regional / California / LA Sources, strength 83. potential JV partnership signal; monitor JV activity.
+- Greystar: acquisition; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 81. competitive pressure indicator; track construction innovation strategy.
 - Allen Wolfsheimer 300 Venture Group: refinancing; operational technology / AI adoption, California, sources: Regional / California / LA Sources, strength 78. competitive pressure indicator; track refinancing pipeline.
-- Austin Apartment Overhaul M&T Realty Capital: acquisition; refinancing; capital raise; operational technology / AI adoption, Austin / Texas, sources: Site / Parcel Source Expansion, strength 73. competitive pressure indicator; track refinancing pipeline.
+- Kennedy Wilson: acquisition, Seattle, sources: Site / Parcel Source Expansion, strength 75. pricing discovery reference; review institutional pricing signals.
 
 ## Major GP Strategic Movements
 
-- Greystar: acquisition; disposition / exit; operational technology / AI adoption, Atlanta / Georgia, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. competitive pressure indicator; track construction innovation strategy.
-- Marcus & Millichap: acquisition; disposition / exit; refinancing; operational technology / AI adoption, Phoenix / Arizona, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. competitive pressure indicator; track refinancing pipeline.
+- CBRE: acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
+- JLL: acquisition; disposition / exit; refinancing; office-to-residential conversion; JV / partnership; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
+- Marcus & Millichap: acquisition; disposition / exit; operational technology / AI adoption, Seattle, sources: Core Multifamily News, strength 97. competitive pressure indicator; track construction innovation strategy.
 - Blackstone: JV / partnership; market expansion; operational technology / AI adoption, California, sources: Site / Parcel Source Expansion, strength 95. potential JV partnership signal; monitor JV activity.
-- CBRE: acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 89. potential JV partnership signal; monitor JV activity.
-- ICON Real Estate: acquisition; disposition / exit; JV / partnership; operational technology / AI adoption, New York, sources: Core Multifamily News, strength 89. potential JV partnership signal; monitor JV activity.
-- ICON Real Estate Advisors: acquisition; disposition / exit; JV / partnership; operational technology / AI adoption, New York, sources: Core Multifamily News, strength 89. potential JV partnership signal; monitor JV activity.
-- IPA: acquisition; disposition / exit; operational technology / AI adoption, Phoenix / Arizona, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 89. competitive pressure indicator; track construction innovation strategy.
-- Valiance Capital: acquisition; JV / partnership; operational technology / AI adoption, California, sources: Core Multifamily News, strength 83. potential JV partnership signal; monitor JV activity.
+- IPA: acquisition; disposition / exit; refinancing; operational technology / AI adoption, San Francisco / California, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 89. competitive pressure indicator; track refinancing pipeline.
+- Legacy Partners: acquisition; JV / partnership; operational technology / AI adoption, Seattle, sources: Core Multifamily News, strength 89. potential JV partnership signal; monitor JV activity.
+- Valiance Capital: acquisition; JV / partnership; operational technology / AI adoption, California, sources: Regional / California / LA Sources, strength 83. potential JV partnership signal; monitor JV activity.
+- Greystar: acquisition; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 81. competitive pressure indicator; track construction innovation strategy.
 - Allen Wolfsheimer 300 Venture Group: refinancing; operational technology / AI adoption, California, sources: Regional / California / LA Sources, strength 78. competitive pressure indicator; track refinancing pipeline.
-- Austin Apartment Overhaul M&T Realty Capital: acquisition; refinancing; capital raise; operational technology / AI adoption, Austin / Texas, sources: Site / Parcel Source Expansion, strength 73. competitive pressure indicator; track refinancing pipeline.
+- Kennedy Wilson: acquisition, Seattle, sources: Site / Parcel Source Expansion, strength 75. pricing discovery reference; review institutional pricing signals.
 
 ## California / LA Developer Activity
 
 - Blackstone: JV / partnership; market expansion; operational technology / AI adoption, California, sources: Site / Parcel Source Expansion, strength 95. potential JV partnership signal; monitor JV activity.
-- Valiance Capital: acquisition; JV / partnership; operational technology / AI adoption, California, sources: Core Multifamily News, strength 83. potential JV partnership signal; monitor JV activity.
+- Valiance Capital: acquisition; JV / partnership; operational technology / AI adoption, California, sources: Regional / California / LA Sources, strength 83. potential JV partnership signal; monitor JV activity.
 - Allen Wolfsheimer 300 Venture Group: refinancing; operational technology / AI adoption, California, sources: Regional / California / LA Sources, strength 78. competitive pressure indicator; track refinancing pipeline.
-- Continuum Advisors: acquisition; disposition / exit; JV / partnership, California, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 
 ## Sun Belt Expansion Watch
 
-- No current signal detected.
+- Pinnacle Bank: refinancing, Florida, sources: Core Multifamily News, strength 63. capital market sentiment indicator; track refinancing pipeline.
 
 ## BTR / Modular / Innovation Watch
 
-- Greystar: acquisition; disposition / exit; operational technology / AI adoption, Atlanta / Georgia, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. competitive pressure indicator; track construction innovation strategy.
-- Marcus & Millichap: acquisition; disposition / exit; refinancing; operational technology / AI adoption, Phoenix / Arizona, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. competitive pressure indicator; track refinancing pipeline.
+- CBRE: acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
+- JLL: acquisition; disposition / exit; refinancing; office-to-residential conversion; JV / partnership; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
+- Marcus & Millichap: acquisition; disposition / exit; operational technology / AI adoption, Seattle, sources: Core Multifamily News, strength 97. competitive pressure indicator; track construction innovation strategy.
 - Blackstone: JV / partnership; market expansion; operational technology / AI adoption, California, sources: Site / Parcel Source Expansion, strength 95. potential JV partnership signal; monitor JV activity.
-- CBRE: acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 89. potential JV partnership signal; monitor JV activity.
-- ICON Real Estate: acquisition; disposition / exit; JV / partnership; operational technology / AI adoption, New York, sources: Core Multifamily News, strength 89. potential JV partnership signal; monitor JV activity.
-- ICON Real Estate Advisors: acquisition; disposition / exit; JV / partnership; operational technology / AI adoption, New York, sources: Core Multifamily News, strength 89. potential JV partnership signal; monitor JV activity.
-- IPA: acquisition; disposition / exit; operational technology / AI adoption, Phoenix / Arizona, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 89. competitive pressure indicator; track construction innovation strategy.
-- Valiance Capital: acquisition; JV / partnership; operational technology / AI adoption, California, sources: Core Multifamily News, strength 83. potential JV partnership signal; monitor JV activity.
+- IPA: acquisition; disposition / exit; refinancing; operational technology / AI adoption, San Francisco / California, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 89. competitive pressure indicator; track refinancing pipeline.
+- Legacy Partners: acquisition; JV / partnership; operational technology / AI adoption, Seattle, sources: Core Multifamily News, strength 89. potential JV partnership signal; monitor JV activity.
+- Valiance Capital: acquisition; JV / partnership; operational technology / AI adoption, California, sources: Regional / California / LA Sources, strength 83. potential JV partnership signal; monitor JV activity.
+- Greystar: acquisition; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 81. competitive pressure indicator; track construction innovation strategy.
 - Allen Wolfsheimer 300 Venture Group: refinancing; operational technology / AI adoption, California, sources: Regional / California / LA Sources, strength 78. competitive pressure indicator; track refinancing pipeline.
 - Austin Apartment Overhaul M&T Realty Capital: acquisition; refinancing; capital raise; operational technology / AI adoption, Austin / Texas, sources: Site / Parcel Source Expansion, strength 73. competitive pressure indicator; track refinancing pipeline.
 
 ## Distressed / Refinancing Watch
 
-- Marcus & Millichap: acquisition; disposition / exit; refinancing; operational technology / AI adoption, Phoenix / Arizona, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. competitive pressure indicator; track refinancing pipeline.
-- CBRE: acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 89. potential JV partnership signal; monitor JV activity.
+- CBRE: acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
+- JLL: acquisition; disposition / exit; refinancing; office-to-residential conversion; JV / partnership; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
+- IPA: acquisition; disposition / exit; refinancing; operational technology / AI adoption, San Francisco / California, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 89. competitive pressure indicator; track refinancing pipeline.
 - Allen Wolfsheimer 300 Venture Group: refinancing; operational technology / AI adoption, California, sources: Regional / California / LA Sources, strength 78. competitive pressure indicator; track refinancing pipeline.
 - Austin Apartment Overhaul M&T Realty Capital: acquisition; refinancing; capital raise; operational technology / AI adoption, Austin / Texas, sources: Site / Parcel Source Expansion, strength 73. competitive pressure indicator; track refinancing pipeline.
-- Courtesy S3 Capital: refinancing; operational technology / AI adoption, Miami / Florida, sources: Core Multifamily News, strength 73. competitive pressure indicator; track refinancing pipeline.
-- Federal Home Loan Bank: refinancing; JV / partnership; operational technology / AI adoption, Other / Unknown, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
+- Freddie Mac: refinancing; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 - Giles Capital Group: refinancing; JV / partnership; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
-- Millichap Capital Corporation: refinancing; operational technology / AI adoption, Phoenix / Arizona, sources: Core Multifamily News, strength 73. competitive pressure indicator; track refinancing pipeline.
+- Jasmine Kilman New 229-Unit Residential: refinancing; JV / partnership; operational technology / AI adoption, Washington DC, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
+- Merchants Capital: refinancing; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 - RXR: refinancing; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. competitive pressure indicator; track refinancing pipeline.
-- Beaver Capital Management: acquisition; refinancing; operational technology / AI adoption, Colorado, sources: Core Multifamily News, strength 72. competitive pressure indicator; track refinancing pipeline.
 
 ## Potential Partnership Signals
 
+- CBRE: acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
+- JLL: acquisition; disposition / exit; refinancing; office-to-residential conversion; JV / partnership; operational technology / AI adoption, Other / Unknown, sources: Core Multifamily News; Site / Parcel Source Expansion, strength 97. potential JV partnership signal; monitor JV activity.
 - Blackstone: JV / partnership; market expansion; operational technology / AI adoption, California, sources: Site / Parcel Source Expansion, strength 95. potential JV partnership signal; monitor JV activity.
-- CBRE: acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 89. potential JV partnership signal; monitor JV activity.
-- ICON Real Estate: acquisition; disposition / exit; JV / partnership; operational technology / AI adoption, New York, sources: Core Multifamily News, strength 89. potential JV partnership signal; monitor JV activity.
-- ICON Real Estate Advisors: acquisition; disposition / exit; JV / partnership; operational technology / AI adoption, New York, sources: Core Multifamily News, strength 89. potential JV partnership signal; monitor JV activity.
-- Valiance Capital: acquisition; JV / partnership; operational technology / AI adoption, California, sources: Core Multifamily News, strength 83. potential JV partnership signal; monitor JV activity.
-- Continuum Advisors: acquisition; disposition / exit; JV / partnership, California, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
-- Federal Home Loan Bank: refinancing; JV / partnership; operational technology / AI adoption, Other / Unknown, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
+- Legacy Partners: acquisition; JV / partnership; operational technology / AI adoption, Seattle, sources: Core Multifamily News, strength 89. potential JV partnership signal; monitor JV activity.
+- Valiance Capital: acquisition; JV / partnership; operational technology / AI adoption, California, sources: Regional / California / LA Sources, strength 83. potential JV partnership signal; monitor JV activity.
+- Freddie Mac: refinancing; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
 - Giles Capital Group: refinancing; JV / partnership; operational technology / AI adoption, Miami / Florida, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
-- Toll Brothers Apartment Living: disposition / exit; JV / partnership; operational technology / AI adoption, Phoenix / Arizona, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
+- Jasmine Kilman New 229-Unit Residential: refinancing; JV / partnership; operational technology / AI adoption, Washington DC, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
+- Merchants Capital: refinancing; JV / partnership; operational technology / AI adoption, Atlanta / Georgia, sources: Site / Parcel Source Expansion, strength 73. potential JV partnership signal; monitor JV activity.
+- Rubicon Partners: acquisition; disposition / exit; JV / partnership; operational technology / AI adoption, San Francisco / California, sources: Core Multifamily News, strength 73. potential JV partnership signal; monitor JV activity.
 
 ## Institutional Relationship Layer
 
 Firm-tier weighting, capital-flow inference, and relationship scoring are available in `institutional_relationship_report.md`.
 
 - Blackstone: Tier 1 / Immediate Strategic Importance, Operational / Platform Investment, Potential JV / Partnership Signal.
-- Greystar: Tier 1 / Immediate Strategic Importance, Capital Inflow, GP Capability Benchmark Signal.
-- Marcus & Millichap: Tier 3 / Growth and Market Signal Watch, Capital Inflow, GP Capability Benchmark Signal.
+- CBRE: Tier 3 / Growth and Market Signal Watch, Capital Inflow, Potential JV / Partnership Signal.
+- IPA: Tier 3 / Growth and Market Signal Watch, Capital Inflow, GP Capability Benchmark Signal.
 
 ## Deal / Project Pipeline Context
 
 Deal and project extraction is available in `deal_pipeline_report.md`.
+- Merchants Capital: Construction Financing, Atlanta / Georgia, Capital market signal.
+- Kennedy Wilson: Acquisition, Seattle, Pricing benchmark.
 - Blackstone: JV / Partnership, California, GP partnership reference.
-- IPA: Acquisition, Phoenix / Arizona, Pricing benchmark.
-- Berkadia: Acquisition, Tampa / Florida, Pricing benchmark.
+- IPA: Acquisition, San Francisco / California, Pricing benchmark.
 - CBRE: Acquisition, Atlanta / Georgia, Pricing benchmark.
-- Marcus & Millichap: Disposition / Exit, California, Capital market signal.
 
 ## Relationship Graph Context
 
@@ -100,8 +100,8 @@ Developer and GP relationship edges are available in `relationship_graph_report.
 - Blackstone -> California: JV / Partnership.
 - Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership.
 - Blackstone -> blackstone: JV / Partnership.
-- CBRE -> cbre: Financing Relationship.
-- Berkadia -> berkadia: Financing Relationship.
+- Kennedy Wilson -> kennedy wilson: Acquisition / Buyer.
+- Merchants Capital -> freddie mac: Financing Relationship.
 
 ## Competitive Landscape Implications for Woomi
 
@@ -111,11 +111,11 @@ Developer and GP relationship edges are available in `relationship_graph_report.
 
 ## Recommended Executive Follow-Up
 
-- Greystar: track construction innovation strategy
-- Marcus & Millichap: track refinancing pipeline
-- Blackstone: monitor JV activity
 - CBRE: monitor JV activity
-- ICON Real Estate: monitor JV activity
-- ICON Real Estate Advisors: monitor JV activity
-- IPA: track construction innovation strategy
+- JLL: monitor JV activity
+- Marcus & Millichap: track construction innovation strategy
+- Blackstone: monitor JV activity
+- IPA: track refinancing pipeline
+- Legacy Partners: monitor JV activity
 - Valiance Capital: monitor JV activity
+- Greystar: track construction innovation strategy

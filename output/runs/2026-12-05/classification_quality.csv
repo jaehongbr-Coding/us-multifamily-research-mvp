@@ -1,0 +1,10 @@
+﻿run_date,run_id,primary_topic,article_count,high_confidence_count,medium_confidence_count,low_confidence_count,unknown_count,top_markets,top_sources
+2026-12-05,20261205-040556-49ee99b5,transaction_market,15,3,5,7,0,Atlanta / Georgia (3); San Francisco / California (2); Seattle (2); Other / Unknown (1); Austin / Texas (1),Connect CRE Atlanta (3); Yield PRO (3); REBusiness Online (2); Bisnow (2); Connect CRE Apartments (2)
+2026-12-05,20261205-040556-49ee99b5,institutional_capital,12,2,5,5,0,Other / Unknown (5); California (2); Washington DC (1); Phoenix / Arizona (1); Miami / Florida (1),Yield PRO (4); Connect CRE Apartments (2); REBusiness Online (1); Connect CRE Phoenix (1); Connect CRE South Florida (1)
+2026-12-05,20261205-040556-49ee99b5,capital_markets,8,1,7,0,0,Miami / Florida (2); Other / Unknown (2); New York City / New York (1); Atlanta / Georgia (1); Florida (1),Commercial Observer (2); REBusiness Online (2); Connect CRE South Florida (2); Connect CRE (1); Connect CRE California (1)
+2026-12-05,20261205-040556-49ee99b5,development_pipeline,8,2,3,3,0,Other / Unknown (6); San Francisco / California (1); National (1),NAHB Eye on Housing - Multifamily (5); SF YIMBY (1); REBusiness Online (1); Multifamily Dive (1)
+2026-12-05,20261205-040556-49ee99b5,supply_demand,7,0,1,6,0,Other / Unknown (4); National (2); California (1),NAHB Eye on Housing - Multifamily (4); Multifamily Executive (1); Connect CRE Apartments (1); Multifamily Dive (1)
+2026-12-05,20261205-040556-49ee99b5,gp_activity,6,0,0,0,6,Other / Unknown (5); Seattle (1),NAHB Eye on Housing - Multifamily (4); Connect CRE (1); Multifamily Dive (1)
+2026-12-05,20261205-040556-49ee99b5,other,4,0,0,0,4,Los Angeles / California (2); Southeast (1); California (1),Urbanize LA (3); SF YIMBY (1)
+2026-12-05,20261205-040556-49ee99b5,macro_financing,2,0,0,0,2,Los Angeles / California (1); Other / Unknown (1),Urbanize LA (1); NAHB Eye on Housing - Multifamily (1)
+2026-12-05,20261205-040556-49ee99b5,research_data,2,0,0,0,2,Santa Monica / California (1); Southeast (1),Urbanize LA (2)

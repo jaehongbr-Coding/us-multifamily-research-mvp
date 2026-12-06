@@ -1,6 +1,6 @@
 # LA / Southern California Submarket Watch Report
 
-Generated: 2026-12-05 04:06:28
+Generated: 2026-12-06 03:43:15
 
 - Total LA / Southern California submarkets detected: 6
 
@@ -10,7 +10,7 @@ Generated: 2026-12-05 04:06:28
 - Santa Monica: opportunity 75, risk 45, Monitor only.
 - Wilshire: opportunity 67, risk 55, Koreatown multifamily watch.
 - Irvine: opportunity 66, risk 30, Orange County suburban apartment watch.
-- California: opportunity 24, risk 20, Monitor only.
+- California: opportunity 32, risk 20, Monitor only.
 - Orange County: opportunity 12, risk 30, Orange County suburban apartment watch.
 
 ## Koreatown / Wilshire Watch
@@ -67,8 +67,8 @@ Asset / parcel-level site clues are available in `asset_parcel_intelligence_repo
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 65
-- LA lifecycle watch items: 38
-- Stage mix: Unknown Stage: 48, Site Acquisition / Site Control: 10, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
+- Lifecycle records: 67
+- LA lifecycle watch items: 44
+- Stage mix: Unknown Stage: 50, Site Acquisition / Site Control: 9, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

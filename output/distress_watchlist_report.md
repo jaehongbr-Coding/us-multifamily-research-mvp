@@ -1,6 +1,6 @@
 # Distress Watchlist Report
 
-Generated: 2026-12-05 04:06:28
+Generated: 2026-12-06 03:43:15
 
 - Total distress signals: 8
 
@@ -72,9 +72,9 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 65
-- LA lifecycle watch items: 38
-- Stage mix: Unknown Stage: 48, Site Acquisition / Site Control: 10, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
+- Lifecycle records: 67
+- LA lifecycle watch items: 44
+- Stage mix: Unknown Stage: 50, Site Acquisition / Site Control: 9, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -82,11 +82,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 65
-- Newly detected projects: 33
+- Lifecycle transitions analyzed: 67
+- Newly detected projects: 9
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 37
+- LA lifecycle transition watch items: 43
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -94,11 +94,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 551
-- Canonical projects: 139
-- Duplicate project clusters: 102
-- Persistent assets tracked: 139
-- LA persistent asset watch items: 88
+- Raw project references: 572
+- Canonical projects: 141
+- Duplicate project clusters: 100
+- Persistent assets tracked: 141
+- LA persistent asset watch items: 99
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -106,10 +106,10 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 139
-- Institutional-grade signals: 15
-- High-confidence signals: 39
-- Weak/noisy signals: 79
-- High-confidence watchlist items: 39
+- Signals evaluated: 141
+- Institutional-grade signals: 14
+- High-confidence signals: 37
+- Weak/noisy signals: 84
+- High-confidence watchlist items: 37
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

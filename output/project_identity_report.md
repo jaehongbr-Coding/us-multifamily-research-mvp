@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-05 04:06:31
+Generated: 2026-12-06 03:43:17
 
-- Total raw project references: 551
-- Total canonical projects: 139
-- Duplicate project clusters: 102
-- High-confidence project identities: 551
+- Total raw project references: 572
+- Total canonical projects: 141
+- Duplicate project clusters: 100
+- High-confidence project identities: 572
 - Low-confidence identities needing review: 0
-- LA / California project references: 366
+- LA / California project references: 429
 
 ## Top Repeated Projects
 
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: 34 occurrence(s), confidence 100.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

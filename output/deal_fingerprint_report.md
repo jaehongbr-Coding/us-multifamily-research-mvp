@@ -1,10 +1,10 @@
 # Deal Fingerprint Report
 
-Generated: 2026-12-05 04:06:06
+Generated: 2026-12-06 03:42:58
 
-- Total canonical deals detected: 51
+- Total canonical deals detected: 53
 - Duplicate clusters detected: 0
-- California / LA recurring project count: 4
+- California / LA recurring project count: 5
 
 ## Largest Duplicate Clusters
 
@@ -28,6 +28,7 @@ Generated: 2026-12-05 04:06:06
 ## Recurring California / LA Projects
 
 - JV / Partnership - Blackstone - California: California, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - California: California, 1 article(s), 1 source(s), confidence 80.
 - JV / Partnership - Unknown - California: California, 1 article(s), 1 source(s), confidence 65.
 - Entitlement / Permitting - Unknown - California: California, 1 article(s), 1 source(s), confidence 55.
 - Construction Financing - Unknown - California: California, 1 article(s), 1 source(s), confidence 65.
@@ -42,8 +43,8 @@ Generated: 2026-12-05 04:06:06
 - JV / Partnership - JLL - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - RXR - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
 - Disposition / Exit - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - IPA - Seattle: Seattle, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - California: California, 1 article(s), 1 source(s), confidence 80.
 
 ## Most Frequently Referenced Developments
 
@@ -55,8 +56,8 @@ Generated: 2026-12-05 04:06:06
 - JV / Partnership - JLL - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - RXR - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
 - Disposition / Exit - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - IPA - Seattle: Seattle, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - California: California, 1 article(s), 1 source(s), confidence 80.
 
 ## Highest-Confidence Canonical Events
 
@@ -68,5 +69,5 @@ Generated: 2026-12-05 04:06:06
 - JV / Partnership - JLL - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - RXR - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
 - Disposition / Exit - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - IPA - Seattle: Seattle, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - California: California, 1 article(s), 1 source(s), confidence 80.

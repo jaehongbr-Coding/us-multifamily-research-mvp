@@ -1,12 +1,12 @@
 # Executive Dashboard Brief
 
-Generated: 2026-12-05 04:05:56
+Generated: 2026-12-06 03:42:50
 
 ## Executive Snapshot
 
-- Total articles reviewed: 64
-- High-confidence signals: 39
-- Institutional-grade signals: 15
+- Total articles reviewed: 66
+- High-confidence signals: 37
+- Institutional-grade signals: 14
 - Opportunities: 48
 - Distress signals: 8
 - Recommended executive focus: Review Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in... and related high-confidence project signals.

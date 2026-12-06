@@ -1,21 +1,21 @@
 # LLM Prompt Quality Report
 
-Generated: 2026-12-05 04:06:05
+Generated: 2026-12-06 03:42:57
 
-- Total prompts reviewed: 41
-- Average prompt quality score: 91.2
-- Excellent prompts: 30
-- Good prompts: 11
+- Total prompts reviewed: 43
+- Average prompt quality score: 90.9
+- Excellent prompts: 31
+- Good prompts: 12
 - Needs Improvement prompts: 0
 - Poor prompts: 0
 
 ## Top 5 Strongest Prompts
 
-- 98 (Excellent): Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio
-- 98 (Excellent): New 229-Unit Residential Project Breaks Ground at Reston Station
-- 98 (Excellent): IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties
+- 98 (Excellent): Madison Capital Group Launches $500M Opportunity Zone 2.0 Fund
 - 98 (Excellent): Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M
-- 98 (Excellent): Legacy Partners and Silverpeak Break Ground on 170 Apartments in Seattle’s Fremont and Wallingford Neighborhoods
+- 98 (Excellent): Lighthouse Group Closes on Financing for Austin Apartment Overhaul
+- 98 (Excellent): Large-Scale Transaction Brings Two Premier Chicago-Area Senior Living Communities Under Nonprofit Ownership
+- 98 (Excellent): 400-Unit Mesa, AZ Apartment Community Trades for $120M
 
 ## Top 5 Weakest Prompts
 
@@ -27,6 +27,6 @@ Generated: 2026-12-05 04:06:05
 
 ## Common Missing Context Issues
 
-- missing market signal: 14
-- missing extracted numbers: 11
-- missing market focus: 10
+- missing market signal: 15
+- missing extracted numbers: 12
+- missing market focus: 11

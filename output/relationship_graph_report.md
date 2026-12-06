@@ -1,11 +1,11 @@
 # Developer Network & Relationship Graph Report
 
-Generated: 2026-12-05 04:06:06
+Generated: 2026-12-06 03:42:58
 
 - Total relationship edges: 98
 - Most connected developer / GP: JLL (12 edge(s))
 - Most connected lender / debt provider: jll (6 edge(s))
-- Most connected market: California (5 edge(s))
+- Most connected market: California (6 edge(s))
 - Strongest relationship edge: Blackstone -> California
 - Highest Woomi relevance edge: Blackstone -> California
 
@@ -43,10 +43,10 @@ Generated: 2026-12-05 04:06:06
 - JLL -> jll: JV / Partnership, Other / Unknown, score 91. Review potential JV relevance.
 - JLL -> jll: JV / Partnership, Other / Unknown, score 91. Review potential JV relevance.
 - CBRE -> cbre: Financing Relationship, Other / Unknown, score 87. Track GP relationship history.
+- CBRE -> cbre: Financing Relationship, Other / Unknown, score 87. Track GP relationship history.
 - JLL -> jll: Financing Relationship, Other / Unknown, score 87. Track GP relationship history.
 - JLL -> jll: JV / Partnership, Other / Unknown, score 86. Review potential JV relevance.
 - CBRE -> cbre: JV / Partnership, Other / Unknown, score 78. Review potential JV relevance.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 74. Track GP relationship history.
 
 ## Capital Partner / Institutional Flow Map
 
@@ -73,12 +73,12 @@ Generated: 2026-12-05 04:06:06
 - Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 100. Review potential JV relevance.
 - Blackstone -> blackstone: JV / Partnership, California, score 100. Review potential JV relevance.
 - IPA -> California: Acquisition / Buyer, San Francisco / California, score 84. Track GP relationship history.
+- Marcus & Millichap -> California: Disposition / Seller, California, score 69. Track GP relationship history.
+- Marcus & Millichap -> Disposition / Exit - California - Marcus & Millichap Del Mar Office Brokers Multifamily Manufactured Home Community Sale: Disposition / Seller, California, score 69. Track GP relationship history.
 - JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio -> California: JV / Partnership, California, score 66. Review potential JV relevance.
 - Entitlement / Permitting - California - Apartments Proposed For 3888 7th Avenue, Sacramento -> California: Entitlement / Permitting, California, score 61. Track LA / California activity.
 - Entitlement / Permitting - California - Apartments Proposed For 3888 7th Avenue, Sacramento -> Sacramento: Entitlement / Permitting, California, score 61. Track LA / California activity.
 - Construction Financing - California - 300 Venture Group Secures $360M in Financing for Luxury Napa Development -> California: Financing Relationship, California, score 58. Track LA / California activity.
-- Marcus & Millichap -> Los Angeles: Disposition / Seller, Los Angeles / California, score 56. Track GP relationship history.
-- Entitlement / Permitting - Los Angeles / California - State Parks Commission signs off on Dodger Stadium Gondola -> Los Angeles: Entitlement / Permitting, Los Angeles / California, score 46. Monitor only.
 
 ## Potential Woomi Partnership Signals
 
@@ -88,7 +88,7 @@ Generated: 2026-12-05 04:06:06
 - JLL -> jll: JV / Partnership, Other / Unknown, score 95. Review potential JV relevance.
 - JLL -> jll: JV / Partnership, Other / Unknown, score 91. Review potential JV relevance.
 - JLL -> jll: JV / Partnership, Other / Unknown, score 91. Review potential JV relevance.
-- JLL -> JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: JV / Partnership, Other / Unknown, score 87. Review potential JV relevance.
+- JLL -> JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: JV / Partnership, Other / Unknown, score 87. Review potential JV relevance.
 - JLL -> jll: JV / Partnership, Other / Unknown, score 86. Review potential JV relevance.
 - Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
@@ -153,10 +153,10 @@ Longitudinal memory is available in `historical_memory_report.md`.
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 551
-- Canonical projects: 139
-- Duplicate project clusters: 102
-- Persistent assets tracked: 139
-- LA persistent asset watch items: 88
+- Raw project references: 572
+- Canonical projects: 141
+- Duplicate project clusters: 100
+- Persistent assets tracked: 141
+- LA persistent asset watch items: 99
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

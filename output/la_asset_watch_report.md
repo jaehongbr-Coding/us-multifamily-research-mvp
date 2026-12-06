@@ -1,8 +1,8 @@
 # LA / Southern California Asset Watch Report
 
-Generated: 2026-12-05 04:06:29
+Generated: 2026-12-06 03:43:16
 
-- Total LA / Southern California asset watch items: 39
+- Total LA / Southern California asset watch items: 44
 
 ## Top LA Site-Level Opportunities
 
@@ -13,9 +13,9 @@ Generated: 2026-12-05 04:06:29
 - Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Los Angeles, Construction-Ready Pipeline, la_asset_opportunity_score 100.
 - JV / Partnership - Other / Unknown - $109.9M in Financing and Joint Venture Equity Secured for Class A Apartment Community in P...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
 - JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
 - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Los Angeles, Construction-Ready Pipeline, la_asset_opportunity_score 100.
-- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Development Site in Los Angeles: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
 
 ## Top LA Site-Level Risks
 
@@ -60,12 +60,12 @@ Generated: 2026-12-05 04:06:29
 - Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
 - JV / Partnership - Other / Unknown - $109.9M in Financing and Joint Venture Equity Secured for Class A Apartment Community in P...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
 - JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
 - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Los Angeles, Construction-Ready Pipeline, la_asset_opportunity_score 100.
-- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Development Site in Los Angeles: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, General Asset Signal, la_asset_opportunity_score 96.
+- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts: Los Angeles, General Asset Signal, la_asset_opportunity_score 91.
 - 400-Unit Mesa, AZ Apartment Community Trades for $120M: Los Angeles, General Asset Signal, la_asset_opportunity_score 90.
-- Marcus & Millichap Brokers $5.2M Sale of Development Site in Los Angeles: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 89.
 
 ## Recommended LA Asset Follow-up Actions
 
@@ -76,15 +76,15 @@ Generated: 2026-12-05 04:06:29
 - Monitor asset for repeated local confirmation: Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco.
 - Monitor asset for repeated local confirmation: JV / Partnership - Other / Unknown - $109.9M in Financing and Joint Venture Equity Secured for Class A Apartment Community in P....
 - Monitor asset for repeated local confirmation: JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project.
-- Monitor asset for repeated local confirmation: JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino....
+- Monitor asset for repeated local confirmation: JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 65
-- LA lifecycle watch items: 38
-- Stage mix: Unknown Stage: 48, Site Acquisition / Site Control: 10, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
+- Lifecycle records: 67
+- LA lifecycle watch items: 44
+- Stage mix: Unknown Stage: 50, Site Acquisition / Site Control: 9, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -92,11 +92,11 @@ Generated: 2026-12-05 04:06:29
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 65
-- Newly detected projects: 33
+- Lifecycle transitions analyzed: 67
+- Newly detected projects: 9
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 37
+- LA lifecycle transition watch items: 43
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -104,10 +104,10 @@ Generated: 2026-12-05 04:06:29
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 551
-- Canonical projects: 139
-- Duplicate project clusters: 102
-- Persistent assets tracked: 139
-- LA persistent asset watch items: 88
+- Raw project references: 572
+- Canonical projects: 141
+- Duplicate project clusters: 100
+- Persistent assets tracked: 141
+- LA persistent asset watch items: 99
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

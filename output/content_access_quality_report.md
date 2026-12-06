@@ -3,21 +3,21 @@
 Limited articles are retained only as conservative title/lead-based evidence. Limited access is tracked separately from article identity mismatches.
 
 ## Summary
-- Total articles: 64
-- Total limited_or_paywall articles: 10
+- Total articles: 66
+- Total limited_or_paywall articles: 11
 - suspicious_mismatch articles: 0
 - limited_or_paywall and suspicious_mismatch overlap: 0
-- Limited articles selected into Development Activity: 8
+- Limited articles selected into Development Activity: 9
 - Limited articles selected into GP / Capital Activity: 1
-- Limited articles selected into Representative Evidence: 1
+- Limited articles selected into Representative Evidence: 0
 
 ## Limited Articles by Source
-- Urbanize LA: 6
+- Urbanize LA: 7
 - SF YIMBY: 2
 - Bisnow: 2
 
 ## Limited Articles by Display Section
-- Development Activity: 8
+- Development Activity: 9
 - Market Intelligence: 1
 - GP / Capital Activity: 1
 
@@ -30,6 +30,7 @@ Limited articles are retained only as conservative title/lead-based evidence. Li
 - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco | SF YIMBY | Development Activity | low confidence
 - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd. | Urbanize LA | Development Activity | unknown confidence
 - Rubicon Partners Acquires 179 Units In Hayes Valley: The San Francisco Deal Sheet | Bisnow | Development Activity | low confidence
+- LAX people mover deal, Metro revised plans for Sepulveda rail line, and more | Urbanize LA | Development Activity | unknown confidence
 - Senior Housing Players Eye New Construction As Acquisition Prices Rise | Bisnow | GP / Capital Activity | low confidence
 - State Parks Commission signs off on Dodger Stadium Gondola | Urbanize LA | Development Activity | unknown confidence
 

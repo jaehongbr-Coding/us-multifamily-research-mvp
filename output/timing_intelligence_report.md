@@ -1,6 +1,6 @@
 # Timing Intelligence Report
 
-Generated: 2026-12-05 04:06:28
+Generated: 2026-12-06 03:43:15
 
 - Total timing signals detected: 31
 
@@ -75,9 +75,9 @@ Generated: 2026-12-05 04:06:28
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 65
-- LA lifecycle watch items: 38
-- Stage mix: Unknown Stage: 48, Site Acquisition / Site Control: 10, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
+- Lifecycle records: 67
+- LA lifecycle watch items: 44
+- Stage mix: Unknown Stage: 50, Site Acquisition / Site Control: 9, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -85,10 +85,10 @@ Generated: 2026-12-05 04:06:28
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 65
-- Newly detected projects: 33
+- Lifecycle transitions analyzed: 67
+- Newly detected projects: 9
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 37
+- LA lifecycle transition watch items: 43
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 

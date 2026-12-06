@@ -2,10 +2,10 @@
 
 ## Project-First Routing Summary
 
-- Market Intelligence count: 11
-- Development Activity count: 46
+- Market Intelligence count: 10
+- Development Activity count: 49
 - GP / Capital Activity count: 6
-- Project anchor article count: 40
+- Project anchor article count: 41
 
 ## Regression Samples
 

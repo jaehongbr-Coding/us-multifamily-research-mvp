@@ -1,6 +1,6 @@
 # 한국어 기회 레이더 리포트
 
-- 생성 시각: 2026-12-05 04:05:56
+- 생성 시각: 2026-12-06 03:42:50
 - 참고 원문 파일: `opportunity_radar_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -21,7 +21,7 @@
 
 - JV / Partnership Gap: California, 학생주택, 점수 90 (Evaluate LA / California entitlement, zoning, or local GP partnership relevance)
 - Acquisition Opportunity: San Francisco / California, 아파트, 점수 85 (Use as a possible acquisition, pricing, or distressed basis benchmark)
-- GP Capability Partnership Opportunity: Los Angeles / California, 일반 주거, 점수 75 (Map possible GP partnership or capability-building relationship)
+- LA / California Entitlement Opportunity: California, 제조주택, 점수 81 (Evaluate LA / California entitlement, zoning, or local GP partnership relevance)
 - JV / Partnership Gap: California, 학생주택, 점수 64 (Evaluate LA / California entitlement, zoning, or local GP partnership relevance)
 - LA / California Entitlement Opportunity: California, 아파트, 점수 64 (Evaluate LA / California entitlement, zoning, or local GP partnership relevance)
 

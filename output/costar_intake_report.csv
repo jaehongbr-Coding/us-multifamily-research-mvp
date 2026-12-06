@@ -1,2 +1,2 @@
 ﻿run_date,run_id,generated_at,file_name,file_type,file_status,rows_loaded,rows_accepted,rows_skipped,missing_required_fields,notes
-2026-12-05,20261205-040556-49ee99b5,2026-12-05 04:05:56,,,no files,0,0,0,,No supported CoStar files found in input/costar.
+2026-12-06,20261206-034250-90cf31f4,2026-12-06 03:42:50,,,no files,0,0,0,,No supported CoStar files found in input/costar.

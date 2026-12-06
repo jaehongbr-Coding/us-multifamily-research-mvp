@@ -1,6 +1,6 @@
 # Opportunity Deduplication Report
 
-Generated: 2026-12-05 04:06:28
+Generated: 2026-12-06 03:43:15
 
 - Total duplicate clusters: 8
 - Opportunities removed via deduplication: 0
@@ -24,20 +24,21 @@ Generated: 2026-12-05 04:06:28
 ## Repeated GP Partnership Stories
 
 - American Campus Communities Expands Partnership with UC Irvine: California, 1 related row(s), opportunity score 90, distress score 0.
-- JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illinois: Other / Unknown, 1 related row(s), opportunity score 86, distress score 0.
+- JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: Other / Unknown, 1 related row(s), opportunity score 86, distress score 0.
 - $109.9M in Financing and Joint Venture Equity Secured for Class A Apartment Community in Plainfield Illinois: Other / Unknown, 1 related row(s), opportunity score 84, distress score 0.
 - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: Other / Unknown, 1 related row(s), opportunity score 84, distress score 0.
+- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts: Other / Unknown, 1 related row(s), opportunity score 82, distress score 0.
 - Framingham Apartments Trade to Institutional Buyer for Reported $95 Million: Other / Unknown, 1 related row(s), opportunity score 82, distress score 0.
 - 400-Unit Mesa, AZ Apartment Community Trades for $120M: Phoenix / Arizona, 1 related row(s), opportunity score 82, distress score 0.
 - JLL Capital Markets Closes the Sale of Harper Apartments in Saint Paul: Other / Unknown, 1 related row(s), opportunity score 81, distress score 0.
-- Institutional Property Advisors Brokers Premier Multifamily Asset Sale in North Seattle for $83M: Seattle, 1 related row(s), opportunity score 80, distress score 0.
 - CBRE Arranges Sale of 258-Unit Garden Style Apartment Community Bancroft Lofts Located in Framingham Massachusetts: Other / Unknown, 1 related row(s), opportunity score 78, distress score 0.
-- Marcus & Millichap Closes $14.85M Sale of Six-Property Multifamily Portfolio in Brooklyn: New York City / New York, 1 related row(s), opportunity score 77, distress score 0.
+- Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio: California, 1 related row(s), opportunity score 64, distress score 0.
 
 ## California / LA Duplicate Project Tracking
 
 - 300 Venture Group Secures $360M in Financing for Luxury Napa Development: California, 2 related row(s), opportunity score 62, distress score 64.
 - American Campus Communities Expands Partnership with UC Irvine: California, 1 related row(s), opportunity score 90, distress score 0.
+- Marcus & Millichap Del Mar Office Brokers Multifamily Manufactured Home Community Sale: California, 1 related row(s), opportunity score 81, distress score 0.
 - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio: California, 1 related row(s), opportunity score 64, distress score 0.
 - Apartments Proposed For 3888 7th Avenue, Sacramento: California, 1 related row(s), opportunity score 64, distress score 0.
 

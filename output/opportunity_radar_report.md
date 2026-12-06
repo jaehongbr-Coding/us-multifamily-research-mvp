@@ -1,6 +1,6 @@
 # Opportunity Radar Report
 
-Generated: 2026-12-05 04:06:28
+Generated: 2026-12-06 03:43:15
 
 - Total opportunities detected: 48
 
@@ -9,7 +9,7 @@ Generated: 2026-12-05 04:06:28
 - JV / Partnership Gap in California: JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine, score 90. Add to executive opportunity review.
 - Acquisition Opportunity in Seattle: Acquisition - Seattle - Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M, score 89. Add to executive opportunity review.
 - Construction Financing Gap in Atlanta / Georgia: Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in..., score 87. Add to executive opportunity review.
-- JV / Partnership Gap in Other / Unknown: JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino..., score 86. Add to executive opportunity review.
+- JV / Partnership Gap in Other / Unknown: JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois, score 86. Add to executive opportunity review.
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M, score 85. Add to executive opportunity review.
 - Acquisition Opportunity in San Francisco / California: Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties, score 85. Add to executive opportunity review.
 - JV / Partnership Gap in Other / Unknown: JV / Partnership - Other / Unknown - $109.9M in Financing and Joint Venture Equity Secured for Class A Apartment Community in P..., score 84. Add to executive opportunity review.
@@ -20,6 +20,7 @@ Generated: 2026-12-05 04:06:28
 ## LA / California Opportunities
 
 - JV / Partnership Gap in California: JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine, score 90. Add to executive opportunity review.
+- LA / California Entitlement Opportunity in California: Disposition / Exit - California - Marcus & Millichap Del Mar Office Brokers Multifamily Manufactured Home Community Sale, score 81. Add to executive opportunity review.
 - JV / Partnership Gap in California: JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio, score 64. Map GP, capital partner, and relationship history.
 - LA / California Entitlement Opportunity in California: Entitlement / Permitting - California - Apartments Proposed For 3888 7th Avenue, Sacramento, score 64. Review entitlement, zoning, permitting, and local sponsor context.
 - Construction Financing Gap in California: Construction Financing - California - 300 Venture Group Secures $360M in Financing for Luxury Napa Development, score 62. Track debt stack, maturity, lender, and recapitalization details.
@@ -42,7 +43,7 @@ Generated: 2026-12-05 04:06:28
 
 ## BTR / SFR Opportunities
 
-- JV / Partnership Gap in Other / Unknown: JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino..., score 86. Add to executive opportunity review.
+- JV / Partnership Gap in Other / Unknown: JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois, score 86. Add to executive opportunity review.
 
 ## Office-to-Residential Opportunities
 
@@ -55,20 +56,21 @@ Generated: 2026-12-05 04:06:28
 - Acquisition Opportunity in Austin / Texas: Acquisition - Austin / Texas - Lighthouse Group Closes on Financing for Austin Apartment Overhaul, score 61. Research owner, basis, pricing, and transaction history.
 - Affordable / Workforce Housing Opportunity in Los Angeles / California: Disposition / Exit - Los Angeles / California - Empirically, what’s going on with Measure ULA?, score 60. Monitor for repeated signals.
 - LA / California Entitlement Opportunity in Southeast: Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey, score 60. Review entitlement, zoning, permitting, and local sponsor context.
+- Affordable / Workforce Housing Opportunity in Los Angeles / California: General Project Signal - Los Angeles / California - LAX people mover deal, Metro revised plans for Sepulveda rail line, and more, score 57. Monitor for repeated signals.
 - JV / Partnership Gap in Miami / Florida: JV / Partnership - Miami / Florida - S. Florida Apartment Developers Form Joint Venture, score 57. Map GP, capital partner, and relationship history.
 
 ## Potential GP Partnership Opportunities
 
 - JV / Partnership Gap in California: JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine, score 90. Add to executive opportunity review.
-- JV / Partnership Gap in Other / Unknown: JV / Partnership - Other / Unknown - JLL Secures $109.9M in Equity, Financing for Multifamily Development in Plainfield, Illino..., score 86. Add to executive opportunity review.
+- JV / Partnership Gap in Other / Unknown: JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois, score 86. Add to executive opportunity review.
 - JV / Partnership Gap in Other / Unknown: JV / Partnership - Other / Unknown - $109.9M in Financing and Joint Venture Equity Secured for Class A Apartment Community in P..., score 84. Add to executive opportunity review.
 - JV / Partnership Gap in Other / Unknown: JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project, score 84. Add to executive opportunity review.
+- GP Capability Partnership Opportunity in Other / Unknown: Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit..., score 82. Add to executive opportunity review.
 - GP Capability Partnership Opportunity in Other / Unknown: Disposition / Exit - Other / Unknown - Framingham Apartments Trade to Institutional Buyer for Reported $95 Million, score 82. Add to executive opportunity review.
 - JV / Partnership Gap in Phoenix / Arizona: JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M, score 82. Add to executive opportunity review.
 - JV / Partnership Gap in Other / Unknown: JV / Partnership - Other / Unknown - JLL Capital Markets Closes the Sale of Harper Apartments in Saint Paul, score 81. Add to executive opportunity review.
-- GP Capability Partnership Opportunity in Seattle: Disposition / Exit - Seattle - Institutional Property Advisors Brokers Premier Multifamily Asset Sale in North Seattle fo..., score 80. Add to executive opportunity review.
 - JV / Partnership Gap in Other / Unknown: JV / Partnership - Other / Unknown - CBRE Arranges Sale of 258-Unit Garden Style Apartment Community Bancroft Lofts Located in..., score 78. Map GP, capital partner, and relationship history.
-- GP Capability Partnership Opportunity in New York City / New York: Disposition / Exit - New York City / New York - Marcus & Millichap Closes $14.85M Sale of Six-Property Multifamily Portfolio in Brooklyn, score 77. Map GP, capital partner, and relationship history.
+- JV / Partnership Gap in California: JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio, score 64. Map GP, capital partner, and relationship history.
 
 ## Timing / Market Entry Window Summary
 
@@ -102,9 +104,9 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 65
-- LA lifecycle watch items: 38
-- Stage mix: Unknown Stage: 48, Site Acquisition / Site Control: 10, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
+- Lifecycle records: 67
+- LA lifecycle watch items: 44
+- Stage mix: Unknown Stage: 50, Site Acquisition / Site Control: 9, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -112,11 +114,11 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 65
-- Newly detected projects: 33
+- Lifecycle transitions analyzed: 67
+- Newly detected projects: 9
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 37
+- LA lifecycle transition watch items: 43
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -124,11 +126,11 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 551
-- Canonical projects: 139
-- Duplicate project clusters: 102
-- Persistent assets tracked: 139
-- LA persistent asset watch items: 88
+- Raw project references: 572
+- Canonical projects: 141
+- Duplicate project clusters: 100
+- Persistent assets tracked: 141
+- LA persistent asset watch items: 99
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -136,10 +138,10 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 139
-- Institutional-grade signals: 15
-- High-confidence signals: 39
-- Weak/noisy signals: 79
-- High-confidence watchlist items: 39
+- Signals evaluated: 141
+- Institutional-grade signals: 14
+- High-confidence signals: 37
+- Weak/noisy signals: 84
+- High-confidence watchlist items: 37
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

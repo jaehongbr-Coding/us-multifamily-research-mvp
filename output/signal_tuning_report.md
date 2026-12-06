@@ -1,6 +1,6 @@
 # Signal Tuning Report
 
-Generated: 2026-12-05 04:05:56
+Generated: 2026-12-06 03:42:50
 
 ## Top Strategic Relevance Articles
 
@@ -8,8 +8,8 @@ Generated: 2026-12-05 04:05:56
 - 86 / richness 85: Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio (Connect CRE California, California) - JV or partnership activity; institutional acquisition behavior
 - 85 / richness 85: Torrington Acquires Marriott-Branded Hotel in Metro Boston for $13.5M (REBusiness Online, Other / Unknown) - entitlement persistence; institutional acquisition behavior
 - 75 / richness 70: Berkadia Arranges $131M Refinancing for 1.1 MSF Office Campus in Indianapolis (REBusiness Online, Other / Unknown) - lease-up or absorption behavior; large-scale refinance tied to strategy
-- 74 / richness 75: Legacy Partners and Silverpeak Break Ground on 170 Apartments in Seattle’s Fremont and Wallingford Neighborhoods (Yield PRO, Seattle) - JV or partnership activity; institutional acquisition behavior; classification confidence penalty
 - 73 / richness 90: New 229-Unit Residential Project Breaks Ground at Reston Station (Connect CRE Apartments, Washington DC) - JV or partnership activity
+- 72 / richness 60: Madison Capital Group Launches $500M Opportunity Zone 2.0 Fund (Yield PRO, National) - platform or fund activity; institutional acquisition behavior; classification confidence penalty
 - 70 / richness 85: IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties (REBusiness Online, San Francisco / California) - institutional acquisition behavior
 - 70 / richness 85: Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M (REBusiness Online, Seattle) - institutional acquisition behavior
 - 70 / richness 85: Lighthouse Group Closes on Financing for Austin Apartment Overhaul (Connect CRE Texas, Austin / Texas) - institutional acquisition behavior
@@ -39,8 +39,8 @@ Generated: 2026-12-05 04:05:56
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 23
-- Development / sponsor behavior articles: 31
+- Financing-oriented articles: 22
+- Development / sponsor behavior articles: 32
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

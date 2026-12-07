@@ -1,6 +1,6 @@
 # Narrative Regime Detection
 
-Generated: 2026-12-06 03:42:57
+Generated: 2026-12-07 04:01:51
 
 ## Detected Regime
 
@@ -13,11 +13,11 @@ Generated: 2026-12-06 03:42:57
 
 | Regime | Score |
 | --- | ---: |
-| Selective Capital Re-entry | 179 |
+| Selective Capital Re-entry | 159 |
 | Developer Strategy Shift | 121 |
-| Financing Stress | 88 |
+| Financing Stress | 98 |
+| Supply Pressure | 35 |
 | Policy / Entitlement Watch | 30 |
-| Supply Pressure | 27 |
 | Construction Cost Pressure | 5 |
 
 ## Regime Heatmap Reference
@@ -29,9 +29,9 @@ Regime momentum is available in `regime_momentum_report.md` when previous heatma
 | --- | ---: | --- |
 | Selective Capital Re-entry | 89 | Very Strong |
 | Financing Stress | 69 | Strong |
-| Policy / Entitlement Watch | 65 | Strong |
+| Policy / Entitlement Watch | 67 | Strong |
+| Supply Pressure | 63 | Strong |
 | Developer Strategy Shift | 59 | Moderate |
-| Supply Pressure | 52 | Moderate |
 | Construction Cost Pressure | 17 | Not Detected |
 | Stable Monitoring Environment | 0 | Not Detected |
 
@@ -40,43 +40,43 @@ Regime momentum is available in `regime_momentum_report.md` when previous heatma
 - Strategy-briefing articles reviewed: 43
 - Market-signal articles reviewed: 31
 - Articles with extracted numbers: 31
-- Institutional player mentions: 10
+- Institutional player mentions: 8
 
 ### Strategic Angles
 
-- Institutional Flow: 26
 - Developer Strategy: 24
-- Financing Risk: 16
+- Institutional Flow: 23
+- Financing Risk: 18
 - Regulation Risk: 6
 - Rent Growth / Demand: 5
-- Cost Control: 1
+- Supply Pressure: 2
 
 ### Market Signals
 
-- Deal Size Signal: 12
+- Deal Size Signal: 11
 - Rent Growth Signal: 11
-- Supply / Starts Signal: 5
+- Supply / Starts Signal: 6
 - Financing Cost Signal: 1
 - Concession Signal: 1
 - Vacancy Signal: 1
 
 ### Decision Uses
 
-- Track Institutional Capital Flow: 26
 - Track Developer Strategy: 24
-- Track Financing Conditions: 16
+- Track Institutional Capital Flow: 23
+- Track Financing Conditions: 18
 - Track Regulation Risk: 6
 - Track Rent / Vacancy Trend: 5
-- Track Construction Cost: 1
+- Track Supply Pipeline: 2
 
 ### Market Focus
 
-- Other / Unknown: 11
-- National: 4
+- Other / Unknown: 9
+- National: 6
+- California: 4
 - Los Angeles / California: 4
 - Miami / Florida: 3
-- California: 3
-- San Francisco / California: 3
+- San Francisco / California: 2
 
 ### Action Levels
 
@@ -91,8 +91,9 @@ Regime momentum is available in `regime_momentum_report.md` when previous heatma
 
 ## Key Thematic Context
 
-- California focus is Sharp Increase (2 to 3).
-- Market signal activity is increasing, led by Rent Growth Signal (9 to 11).
+- Supply Pressure is Sharp Increase (1 to 2).
+- California focus is Moderate Increase (3 to 4).
+- Market signal activity is increasing, led by Supply / Starts Signal (5 to 6).
 
 ## Cross-Theme Interpretation
 

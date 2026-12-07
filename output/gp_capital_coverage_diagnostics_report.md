@@ -1,36 +1,36 @@
 # GP / Capital Coverage Diagnostics
 
-Generated: 2026-12-06 03:42:50
+Generated: 2026-12-07 04:01:45
 
 ## Summary
 
-- GP / Capital candidate articles: 40
-- Selected GP / Capital articles: 27
-- Excluded by repeat penalty: 7
+- GP / Capital candidate articles: 41
+- Selected GP / Capital articles: 24
+- Excluded by repeat penalty: 10
 - Excluded by integrity issue: 0
 
 ## Top Candidate Sources
 
-- Yield PRO: 8 candidate(s), 4 selected, activities: disposition_exit:4; joint_venture:3; platform_expansion:1.
-- REBusiness Online: 6 candidate(s), 6 selected, activities: acquisition:2; construction_financing:1; acquisition_financing:1; joint_venture:1; refinancing:1.
-- Connect CRE Apartments: 4 candidate(s), 3 selected, activities: joint_venture:2; acquisition:1; disposition_exit:1.
+- Yield PRO: 8 candidate(s), 4 selected, activities: disposition_exit:4; construction_financing:2; refinancing:1; platform_expansion:1.
+- REBusiness Online: 6 candidate(s), 5 selected, activities: acquisition:2; construction_financing:1; acquisition_financing:1; joint_venture:1; refinancing:1.
+- Connect CRE Apartments: 4 candidate(s), 2 selected, activities: joint_venture:2; acquisition:1; disposition_exit:1.
 - Connect CRE Atlanta: 4 candidate(s), 1 selected, activities: acquisition:2; disposition_exit:1; joint_venture:1.
-- Connect CRE South Florida: 3 candidate(s), 3 selected, activities: construction_financing:2; joint_venture:1.
-- Bisnow: 2 candidate(s), 2 selected, activities: acquisition:2.
+- Bisnow: 3 candidate(s), 2 selected, activities: acquisition:2; debt_financing:1.
+- Connect CRE South Florida: 3 candidate(s), 2 selected, activities: construction_financing:2; joint_venture:1.
 - Commercial Observer: 2 candidate(s), 2 selected, activities: construction_financing:2.
+- Connect CRE California: 2 candidate(s), 2 selected, activities: joint_venture:1; construction_financing:1.
 - Multifamily Dive: 2 candidate(s), 2 selected, activities: debt_financing:1; acquisition:1.
 - Connect CRE: 2 candidate(s), 1 selected, activities: disposition_exit:1; construction_financing:1.
-- Connect CRE California: 2 candidate(s), 1 selected, activities: joint_venture:1; construction_financing:1.
 
 ## Focus Source Coverage
 
 - Commercial Observer: status OK, articles 2, candidates 2, selected 2.
-- Bisnow: status OK, articles 2, candidates 2, selected 2.
+- Bisnow: status OK, articles 3, candidates 3, selected 2.
 - Connect CRE: status OK, articles 3, candidates 2, selected 1.
-- Connect CRE Apartments: status OK, articles 5, candidates 4, selected 3.
-- Connect CRE Texas: status OK, articles 1, candidates 1, selected 1.
-- Connect CRE South Florida: status OK, articles 3, candidates 3, selected 3.
-- REBusiness Online: status OK, articles 6, candidates 6, selected 6.
+- Connect CRE Apartments: status OK, articles 5, candidates 4, selected 2.
+- Connect CRE Texas: status OK, articles 1, candidates 1, selected 0.
+- Connect CRE South Florida: status OK, articles 3, candidates 3, selected 2.
+- REBusiness Online: status OK, articles 6, candidates 6, selected 5.
 - The Real Deal: status OK, articles 0, candidates 0, selected 0.
 - GlobeSt: status Failed, articles 0, candidates 0, selected 0.
 

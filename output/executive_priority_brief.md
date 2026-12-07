@@ -1,12 +1,12 @@
 # Executive Priority Brief
 
-Generated: 2026-12-06 03:42:58
+Generated: 2026-12-07 04:01:52
 
 ## Top 3 Executive Priorities
 
 - Rank 1: Financing Stress (100, Tier 1 Executive Attention)
 - Rank 2: Selective Capital Re-entry (100, Tier 1 Executive Attention)
-- Rank 3: Developer Strategy Shift (98, Tier 2 Strategic Review)
+- Rank 3: Supply Pressure (100, Tier 2 Strategic Review)
 
 ## Full Priority Table
 
@@ -14,9 +14,9 @@ Generated: 2026-12-06 03:42:58
 | ---: | --- | ---: | --- | --- | --- |
 | 1 | Financing Stress | 100 | Tier 1 Executive Attention | Finance / Treasury; Investment Team; Executive Committee; US Local Team | This Week |
 | 2 | Selective Capital Re-entry | 100 | Tier 1 Executive Attention | Investment Team; Strategy Team; Executive Committee; US Local Team | This Week |
-| 3 | Developer Strategy Shift | 98 | Tier 2 Strategic Review | Strategy Team; Development Team; US Local Team | This Week |
-| 4 | Policy / Entitlement Watch | 98 | Tier 2 Strategic Review | Development Team; US Local Team; Strategy Team | This Week |
-| 5 | Supply Pressure | 95 | Tier 3 Monitoring | Investment Team; Development Team; US Local Team | This Week |
+| 3 | Supply Pressure | 100 | Tier 2 Strategic Review | Investment Team; Development Team; US Local Team | This Week |
+| 4 | Developer Strategy Shift | 98 | Tier 2 Strategic Review | Strategy Team; Development Team; US Local Team | This Week |
+| 5 | Policy / Entitlement Watch | 98 | Tier 3 Monitoring | Development Team; US Local Team; Strategy Team | This Week |
 | 6 | Construction Cost Pressure | 34 | Tier 3 Monitoring | Development Team; Investment Team; US Local Team | Background Tracking |
 
 ## Tier 1 Executive Attention
@@ -26,12 +26,12 @@ Generated: 2026-12-06 03:42:58
 
 ## Tier 2 Strategic Review
 
-- Rank 3: Developer Strategy Shift (98). Developer strategy signals should be reviewed because they may reveal capability needs in product, operations, partnerships, or delivery model. Owner: Strategy Team; Development Team; US Local Team. Timing: This Week.
-- Rank 4: Policy / Entitlement Watch (98). Policy and entitlement signals should be monitored because they may affect approvals, zoning strategy, and local development feasibility. Owner: Development Team; US Local Team; Strategy Team. Timing: This Week.
+- Rank 3: Supply Pressure (100). Supply and lease-up signals should be monitored because they may affect rent growth, vacancy, and development timing. Owner: Investment Team; Development Team; US Local Team. Timing: This Week.
+- Rank 4: Developer Strategy Shift (98). Developer strategy signals should be reviewed because they may reveal capability needs in product, operations, partnerships, or delivery model. Owner: Strategy Team; Development Team; US Local Team. Timing: This Week.
 
 ## Monitoring Items
 
-- Rank 5: Supply Pressure (95). Supply and lease-up signals should be monitored because they may affect rent growth, vacancy, and development timing. Owner: Investment Team; Development Team; US Local Team. Timing: This Week.
+- Rank 5: Policy / Entitlement Watch (98). Policy and entitlement signals should be monitored because they may affect approvals, zoning strategy, and local development feasibility. Owner: Development Team; US Local Team; Strategy Team. Timing: This Week.
 - Rank 6: Construction Cost Pressure (34). Construction cost signals should be reviewed because they may affect feasibility, contingencies, and value engineering. Owner: Development Team; Investment Team; US Local Team. Timing: Background Tracking.
 
 ## Scenario Context
@@ -48,11 +48,11 @@ Sun Belt, Texas, Southeast, or related growth-market signals appear in the curre
 ## GP / Developer Intelligence
 
 Developer and GP platform intelligence is available in `gp_intelligence_report.md`.
-- CBRE: Immediate Watch, acquisition; disposition / exit; refinancing; entitlement; JV / partnership; operational technology / AI adoption, monitor JV activity.
-- JLL: Immediate Watch, acquisition; disposition / exit; refinancing; office-to-residential conversion; JV / partnership; operational technology / AI adoption, monitor JV activity.
-- Blackstone: Immediate Watch, JV / partnership; market expansion; operational technology / AI adoption, monitor JV activity.
-- Valiance Capital: Immediate Watch, acquisition; JV / partnership; operational technology / AI adoption, monitor JV activity.
+- CBRE: Immediate Watch, acquisition; disposition / exit; refinancing; entitlement; operational technology / AI adoption, track refinancing pipeline.
 - Greystar: Immediate Watch, acquisition; operational technology / AI adoption, track construction innovation strategy.
+- JLL: Immediate Watch, acquisition; refinancing; office-to-residential conversion; JV / partnership; operational technology / AI adoption, monitor JV activity.
+- Blackstone: Immediate Watch, JV / partnership; market expansion; operational technology / AI adoption, monitor JV activity.
+- IPA: Immediate Watch, acquisition; refinancing; operational technology / AI adoption, track refinancing pipeline.
 
 ## Institutional Relationship Context
 
@@ -60,8 +60,8 @@ Institutional relationship and capital-flow intelligence is available in `instit
 Use that report to compare GP partnership, pricing discovery, and capital partner tracking signals.
 
 - Blackstone: Potential JV / Partnership Signal, Operational / Platform Investment, score 100.
-- CBRE: Potential JV / Partnership Signal, Capital Inflow, score 100.
-- JLL: Potential JV / Partnership Signal, Capital Inflow, score 100.
+- CBRE: GP Capability Benchmark Signal, Capital Inflow, score 100.
+- Greystar: GP Capability Benchmark Signal, Capital Inflow, score 100.
 
 ## Deal / Project Pipeline Context
 
@@ -116,16 +116,16 @@ LA submarket watch is available in `la_submarket_watch_report.md`.
 
 - Review financing assumptions and debt sensitivity for the US residential development pipeline.
 - Track institutional capital activity, pricing discovery, and potential GP or capital partner signals.
+- Review supply pressure, lease-up, vacancy, concession, and rent-growth assumptions in relevant multifamily markets.
 - Discuss developer capability priorities across BTR, modular construction, operations technology, and amenity strategy.
-- Review LA / California entitlement, zoning, and permitting changes that may affect market-entry strategy.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 67
-- LA lifecycle watch items: 44
-- Stage mix: Unknown Stage: 50, Site Acquisition / Site Control: 9, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 2, Vertical Construction: 2
+- Lifecycle records: 69
+- LA lifecycle watch items: 46
+- Stage mix: Unknown Stage: 48, Refinancing / Recapitalization: 6, Site Acquisition / Site Control: 9, Vertical Construction: 1, Entitled / Approved: 1
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -133,7 +133,7 @@ LA submarket watch is available in `la_submarket_watch_report.md`.
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 67
+- Lifecycle transitions analyzed: 69
 - Newly detected projects: 9
 - Forward progression projects: 0
 - Possible stalled projects: 0
@@ -145,11 +145,11 @@ LA submarket watch is available in `la_submarket_watch_report.md`.
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 572
-- Canonical projects: 141
-- Duplicate project clusters: 100
-- Persistent assets tracked: 141
-- LA persistent asset watch items: 99
+- Raw project references: 582
+- Canonical projects: 149
+- Duplicate project clusters: 103
+- Persistent assets tracked: 149
+- LA persistent asset watch items: 96
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -157,10 +157,10 @@ LA submarket watch is available in `la_submarket_watch_report.md`.
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 141
+- Signals evaluated: 149
 - Institutional-grade signals: 14
 - High-confidence signals: 37
-- Weak/noisy signals: 84
+- Weak/noisy signals: 85
 - High-confidence watchlist items: 37
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 
@@ -170,7 +170,7 @@ LA submarket watch is available in `la_submarket_watch_report.md`.
 ## Dashboard Summary
 
 - Dashboard cards: 38
-- Dashboard watchlist items: 96
-- Recommended focus: Review Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in... and related high-confidence project signals.
+- Dashboard watchlist items: 98
+- Recommended focus: Review CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts and related high-confidence project signals.
 - Start with `executive_dashboard_brief.md`, then review `dashboard_cards.csv` and `dashboard_watchlists.csv` for future dashboard inputs.
 

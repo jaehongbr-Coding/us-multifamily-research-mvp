@@ -1,15 +1,15 @@
 # Executive Dashboard Brief
 
-Generated: 2026-12-06 03:42:50
+Generated: 2026-12-07 04:01:45
 
 ## Executive Snapshot
 
-- Total articles reviewed: 66
+- Total articles reviewed: 68
 - High-confidence signals: 37
 - Institutional-grade signals: 14
 - Opportunities: 48
-- Distress signals: 8
-- Recommended executive focus: Review Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in... and related high-confidence project signals.
+- Distress signals: 11
+- Recommended executive focus: Review CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts and related high-confidence project signals.
 
 ## Top 5 Things to Review Today
 
@@ -31,9 +31,9 @@ Generated: 2026-12-06 03:42:50
 
 - Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
 - Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Benchmark density bonus use Action: Track entitlement docket, density bonus use, and affordability requirement.
-- Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Watch construction-ready pipeline Action: Monitor asset for repeated local confirmation.
-- Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
+- Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap...: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
 - Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
+- JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
 
 ## GP / Capital Partner Watch
 
@@ -55,9 +55,9 @@ Generated: 2026-12-06 03:42:50
 
 - Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
 - Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Benchmark density bonus use Action: Track entitlement docket, density bonus use, and affordability requirement.
-- Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Watch construction-ready pipeline Action: Monitor asset for repeated local confirmation.
-- Entitlement / Permitting - Southeast - 34 apartments take shape at 4424 Slauson Ave. in Del Rey: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
+- Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap...: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
 - Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
+- JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
 
 ## Capital Flow Watch
 

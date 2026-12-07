@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-06 03:43:17
+Generated: 2026-12-07 04:02:06
 
-- Total raw project references: 572
-- Total canonical projects: 141
-- Duplicate project clusters: 100
-- High-confidence project identities: 572
+- Total raw project references: 582
+- Total canonical projects: 149
+- Duplicate project clusters: 103
+- High-confidence project identities: 582
 - Low-confidence identities needing review: 0
-- LA / California project references: 429
+- LA / California project references: 375
 
 ## Top Repeated Projects
 
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 37 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 41 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 41 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 41 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 41 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 41 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 41 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 41 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 41 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 41 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: 41 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

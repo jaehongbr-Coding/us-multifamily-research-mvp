@@ -1,6 +1,6 @@
 # 한국어 GP Watchlist
 
-- 생성 시각: 2026-12-06 03:42:50
+- 생성 시각: 2026-12-07 04:01:45
 - 참고 원문 파일: `gp_watchlist_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -10,20 +10,20 @@
 - Blackstone: 기타 / 미확인, 일반 주거, 점수 76 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - JLL: 기타 / 미확인, 일반 주거, 점수 75 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - JLL: 기타 / 미확인, 일반 주거, 점수 75 (Tier 2 High Potential GP; Potential GP partnership candidate)
-- CBRE: 기타 / 미확인, 일반 주거, 점수 73 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - Kennedy Wilson: 기타 / 미확인, 일반 주거, 점수 73 (Tier 2 High Potential GP; Capital market and pricing discovery reference)
+- Greystar: 기타 / 미확인, 일반 주거, 점수 72 (Tier 2 High Potential GP; Capital market and pricing discovery reference)
 - Merchants Capital: 기타 / 미확인, 일반 주거, 점수 71 (Tier 2 High Potential GP; Potential GP partnership candidate)
-- Greystar: 기타 / 미확인, 일반 주거, 점수 68 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
+- CBRE: 기타 / 미확인, 일반 주거, 점수 68 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
 - Jasmine Kilman New 229-Unit Residential: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Giles Capital Group: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 
 ## 기관자본 연결성
 
 - Blackstone: 기타 / 미확인, 학생주택, 점수 100 (Operational / Platform Investment; Potential JV / Partnership Signal)
-- CBRE: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; Potential JV / Partnership Signal)
+- CBRE: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; GP Capability Benchmark Signal)
+- Greystar: 기타 / 미확인, 시니어 하우징, 점수 100 (Capital Inflow; GP Capability Benchmark Signal)
+- IPA: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; GP Capability Benchmark Signal)
 - JLL: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; Potential JV / Partnership Signal)
-- Kennedy Wilson: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; Pricing Discovery Signal)
-- IPA: 기타 / 미확인, 아파트, 점수 99 (Capital Inflow; Pricing Discovery Signal)
 
 ## JV / Partnership 가능성
 

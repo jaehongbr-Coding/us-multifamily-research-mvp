@@ -1,6 +1,6 @@
 # Source Activation Report
 
-Generated: 2026-12-06 03:42:52
+Generated: 2026-12-07 04:01:46
 
 - Total sources evaluated: 163
 - Working sources: 21
@@ -14,28 +14,28 @@ Generated: 2026-12-06 03:42:52
 
 ## Strongest Signal-Generating Sources
 
-- Yield PRO (Tier 1): Working, RSS, score 94, 8 saved article(s).
+- Yield PRO (Tier 1): Working, RSS, score 97, 10 saved article(s).
 - Multifamily Dive (Tier 1): Working, RSS, score 90, 4 saved article(s).
 - Connect CRE (Tier 1): Working, RSS, score 87, 3 saved article(s).
+- Bisnow (Tier 1): Working, RSS, score 86, 3 saved article(s).
 - Connect CRE Apartments (Tier 2): Working, RSS, score 86, 7 saved article(s).
 - Connect CRE California (Tier 2): Working, RSS, score 84, 3 saved article(s).
 - REBusiness Online (Tier 2): Working, RSS, score 83, 6 saved article(s).
 - Connect CRE Atlanta (Tier 2): Working, RSS, score 82, 4 saved article(s).
 - Connect CRE South Florida (Tier 2): Working, RSS, score 82, 3 saved article(s).
-- Bisnow (Tier 1): Working, RSS, score 78, 2 saved article(s).
-- SF YIMBY (Tier 2): Working, RSS, score 74, 2 saved article(s).
 - Urbanize LA (Tier 2): Working, RSS, score 73, 7 saved article(s).
 - Connect CRE Orange County (Tier 2): Working, RSS, score 69, 1 saved article(s).
 - Commercial Observer (Tier 1): Working, RSS, score 68, 2 saved article(s).
 - NAHB Eye on Housing - Multifamily (Tier 3): Working, RSS, score 67, 14 saved article(s).
+- SF YIMBY (Tier 2): Working, RSS, score 60, 1 saved article(s).
 - Connect CRE Phoenix (Tier 2): Working, RSS, score 57, 1 saved article(s).
 
 ## Highest Institutional-Value Sources
 
-- Yield PRO (Tier 1): Working, RSS, score 94, 8 saved article(s).
+- Yield PRO (Tier 1): Working, RSS, score 97, 10 saved article(s).
 - Multifamily Dive (Tier 1): Working, RSS, score 90, 4 saved article(s).
 - Connect CRE (Tier 1): Working, RSS, score 87, 3 saved article(s).
-- Bisnow (Tier 1): Working, RSS, score 78, 2 saved article(s).
+- Bisnow (Tier 1): Working, RSS, score 86, 3 saved article(s).
 - Commercial Observer (Tier 1): Working, RSS, score 68, 2 saved article(s).
 - Multifamily Executive (Tier 1): Working, RSS, score 48, 2 saved article(s).
 - Construction Dive (Tier 1): Working, RSS, score 45, 0 saved article(s).
@@ -43,13 +43,13 @@ Generated: 2026-12-06 03:42:52
 
 ## California / LA Focused Sources
 
-- Yield PRO (Tier 1): Working, RSS, score 94, 8 saved article(s).
+- Yield PRO (Tier 1): Working, RSS, score 97, 10 saved article(s).
 - Connect CRE Apartments (Tier 2): Working, RSS, score 86, 7 saved article(s).
 - Connect CRE California (Tier 2): Working, RSS, score 84, 3 saved article(s).
 - Connect CRE Atlanta (Tier 2): Working, RSS, score 82, 4 saved article(s).
-- SF YIMBY (Tier 2): Working, RSS, score 74, 2 saved article(s).
 - Urbanize LA (Tier 2): Working, RSS, score 73, 7 saved article(s).
 - Connect CRE Orange County (Tier 2): Working, RSS, score 69, 1 saved article(s).
+- SF YIMBY (Tier 2): Working, RSS, score 60, 1 saved article(s).
 - Blackstone Real Estate Source Expansion (Tier 1): Failed, RSS, score 24, 0 saved article(s).
 - Urban Land Institute (Tier 1): Failed, RSS, score 24, 0 saved article(s).
 - Kennedy Wilson Source Expansion (Tier 1): Disabled, Manual, score 20, 0 saved article(s).
@@ -80,20 +80,20 @@ Generated: 2026-12-06 03:42:52
 
 ## RSS-Ready Sources
 
-- Yield PRO (Tier 1): Working, RSS, score 94, 8 saved article(s).
+- Yield PRO (Tier 1): Working, RSS, score 97, 10 saved article(s).
 - Multifamily Dive (Tier 1): Working, RSS, score 90, 4 saved article(s).
 - Connect CRE (Tier 1): Working, RSS, score 87, 3 saved article(s).
+- Bisnow (Tier 1): Working, RSS, score 86, 3 saved article(s).
 - Connect CRE Apartments (Tier 2): Working, RSS, score 86, 7 saved article(s).
 - Connect CRE California (Tier 2): Working, RSS, score 84, 3 saved article(s).
 - REBusiness Online (Tier 2): Working, RSS, score 83, 6 saved article(s).
 - Connect CRE Atlanta (Tier 2): Working, RSS, score 82, 4 saved article(s).
 - Connect CRE South Florida (Tier 2): Working, RSS, score 82, 3 saved article(s).
-- Bisnow (Tier 1): Working, RSS, score 78, 2 saved article(s).
-- SF YIMBY (Tier 2): Working, RSS, score 74, 2 saved article(s).
 - Urbanize LA (Tier 2): Working, RSS, score 73, 7 saved article(s).
 - Connect CRE Orange County (Tier 2): Working, RSS, score 69, 1 saved article(s).
 - Commercial Observer (Tier 1): Working, RSS, score 68, 2 saved article(s).
 - NAHB Eye on Housing - Multifamily (Tier 3): Working, RSS, score 67, 14 saved article(s).
+- SF YIMBY (Tier 2): Working, RSS, score 60, 1 saved article(s).
 - Connect CRE Phoenix (Tier 2): Working, RSS, score 57, 1 saved article(s).
 
 ## HTML-Only / Newsroom Sources
@@ -104,20 +104,20 @@ Generated: 2026-12-06 03:42:52
 
 | Rank | Source | Tier | Status | Score | Saved | Signal Density |
 | ---: | --- | --- | --- | ---: | ---: | ---: |
-| 1 | Yield PRO | Tier 1 | Working | 94 | 8 | 100 |
+| 1 | Yield PRO | Tier 1 | Working | 97 | 10 | 100 |
 | 2 | Multifamily Dive | Tier 1 | Working | 90 | 4 | 100 |
 | 3 | Connect CRE | Tier 1 | Working | 87 | 3 | 90 |
-| 4 | Connect CRE Apartments | Tier 2 | Working | 86 | 7 | 100 |
-| 5 | Connect CRE California | Tier 2 | Working | 84 | 3 | 90 |
-| 6 | REBusiness Online | Tier 2 | Working | 83 | 6 | 100 |
-| 7 | Connect CRE Atlanta | Tier 2 | Working | 82 | 4 | 100 |
-| 8 | Connect CRE South Florida | Tier 2 | Working | 82 | 3 | 100 |
-| 9 | Bisnow | Tier 1 | Working | 78 | 2 | 70 |
-| 10 | SF YIMBY | Tier 2 | Working | 74 | 2 | 100 |
-| 11 | Urbanize LA | Tier 2 | Working | 73 | 7 | 100 |
-| 12 | Connect CRE Orange County | Tier 2 | Working | 69 | 1 | 60 |
-| 13 | Commercial Observer | Tier 1 | Working | 68 | 2 | 35 |
-| 14 | NAHB Eye on Housing - Multifamily | Tier 3 | Working | 67 | 14 | 100 |
+| 4 | Bisnow | Tier 1 | Working | 86 | 3 | 90 |
+| 5 | Connect CRE Apartments | Tier 2 | Working | 86 | 7 | 100 |
+| 6 | Connect CRE California | Tier 2 | Working | 84 | 3 | 90 |
+| 7 | REBusiness Online | Tier 2 | Working | 83 | 6 | 100 |
+| 8 | Connect CRE Atlanta | Tier 2 | Working | 82 | 4 | 100 |
+| 9 | Connect CRE South Florida | Tier 2 | Working | 82 | 3 | 100 |
+| 10 | Urbanize LA | Tier 2 | Working | 73 | 7 | 100 |
+| 11 | Connect CRE Orange County | Tier 2 | Working | 69 | 1 | 60 |
+| 12 | Commercial Observer | Tier 1 | Working | 68 | 2 | 35 |
+| 13 | NAHB Eye on Housing - Multifamily | Tier 3 | Working | 67 | 14 | 100 |
+| 14 | SF YIMBY | Tier 2 | Working | 60 | 1 | 60 |
 | 15 | Connect CRE Phoenix | Tier 2 | Working | 57 | 1 | 40 |
 | 16 | Connect CRE Texas | Tier 2 | Working | 57 | 1 | 40 |
 | 17 | Multifamily Executive | Tier 1 | Working | 48 | 2 | 10 |

@@ -1,6 +1,6 @@
 # Strategy Scenario Report
 
-Generated: 2026-12-06 03:42:58
+Generated: 2026-12-07 04:01:52
 
 ## Scenario Overview
 
@@ -9,12 +9,12 @@ This report converts the current executive priorities into Base, Bull, and Bear 
 ## Base Case
 
 - Probability label: Most Likely
-- Key assumptions: Current dominant priorities remain in place: Financing Stress, Selective Capital Re-entry, Developer Strategy Shift. Financing Stress score 69, Selective Capital Re-entry score 89, Supply Pressure score 52.
+- Key assumptions: Current dominant priorities remain in place: Financing Stress, Selective Capital Re-entry, Supply Pressure. Financing Stress score 69, Selective Capital Re-entry score 89, Supply Pressure score 63.
 - Expected market environment: The market remains mixed: Financing Stress and Selective Capital Re-entry stay important, with 28 strategy-briefing articles containing numeric market signals.
 - Implication for Woomi: Woomi should treat US residential strategy as attractive but underwriting-sensitive, with capital partner tracking and disciplined project screening.
 - Recommended strategy response: Underwriting: conservative, with explicit debt and exit-cap sensitivity; Capital partners: active monitoring of institutional capital and pricing discovery; LA / California: targeted monitoring if local signals appear; GP / developer partnerships: prioritize proven partners with financing and execution discipline; Development timing: selective starts only where lease-up and financing assumptions are resilient; Cost focus: maintain value engineering review on new opportunities.
 - Key risks to monitor: Debt cost, refinancing assumptions, exit cap rates, lease-up pace, concessions, and capital partner behavior.
-- Trigger events to watch: Financing momentum turning Accelerating, capital momentum turning Fading, supply score rising above 60, or LA / California signal count rising above 3.
+- Trigger events to watch: Financing momentum turning Accelerating, capital momentum turning Fading, supply score rising above 60, or LA / California signal count rising above 4.
 
 ## Bull Case
 
@@ -34,7 +34,7 @@ This report converts the current executive priorities into Base, Bull, and Bear 
 - Implication for Woomi: Woomi should slow aggressive expansion assumptions, protect downside, and use the period to build local intelligence and partner optionality.
 - Recommended strategy response: Underwriting: defensive, with tighter debt, cap-rate, rent-growth, and absorption assumptions; Capital partners: watch for capital pullback and distressed pricing signals; LA / California: avoid policy-complex deals unless entitlement upside is clear; GP / developer partnerships: favor partners with balance-sheet strength and local operating depth; Development timing: delay marginal starts and prioritize downside-protected pipeline decisions; Cost focus: raise contingency, procurement, and value engineering scrutiny.
 - Key risks to monitor: Higher debt costs, widening exit cap assumptions, falling transaction liquidity, elevated concessions, and delayed lease-up.
-- Trigger events to watch: Financing Stress momentum Stable turning Accelerating, Supply Pressure momentum Stable turning Accelerating, or Selective Capital Re-entry momentum Stable turning Fading.
+- Trigger events to watch: Financing Stress momentum Stable turning Accelerating, Supply Pressure momentum Improving turning Accelerating, or Selective Capital Re-entry momentum Stable turning Fading.
 
 ## Scenario Comparison Table
 
@@ -46,26 +46,26 @@ This report converts the current executive priorities into Base, Bull, and Bear 
 
 ## Key Triggers to Watch
 
-- Base Case: Financing momentum turning Accelerating, capital momentum turning Fading, supply score rising above 60, or LA / California signal count rising above 3.
+- Base Case: Financing momentum turning Accelerating, capital momentum turning Fading, supply score rising above 60, or LA / California signal count rising above 4.
 - Bull Case: Financing Stress momentum Improving or Weakening, Selective Capital Re-entry Accelerating, deal-size signals increasing, and concession/vacancy signals staying stable.
-- Bear Case: Financing Stress momentum Stable turning Accelerating, Supply Pressure momentum Stable turning Accelerating, or Selective Capital Re-entry momentum Stable turning Fading.
+- Bear Case: Financing Stress momentum Stable turning Accelerating, Supply Pressure momentum Improving turning Accelerating, or Selective Capital Re-entry momentum Stable turning Fading.
 
 ## GP / Developer Scenario Context
 
 Detailed GP intelligence is available in `gp_intelligence_report.md`.
-- CBRE: operational efficiency push may be relevant to potential JV partnership signal.
+- CBRE: operational efficiency push may be relevant to competitive pressure indicator.
+- Greystar: operational efficiency push may be relevant to competitive pressure indicator.
 - JLL: operational efficiency push may be relevant to potential JV partnership signal.
 - Blackstone: operational efficiency push may be relevant to potential JV partnership signal.
-- Valiance Capital: operational efficiency push may be relevant to potential JV partnership signal.
-- Greystar: operational efficiency push may be relevant to competitive pressure indicator.
+- IPA: operational efficiency push may be relevant to competitive pressure indicator.
 
 ## Institutional Relationship Context
 
 Capital-flow and relationship signals are available in `institutional_relationship_report.md`.
 Use that report to identify whether scenario assumptions are supported by firm-level capital deployment, partnership, or pricing-discovery signals.
 - Blackstone: Map potential GP / JV relationship and monitor partnership activity (Potential JV / Partnership Signal).
-- CBRE: Map potential GP / JV relationship and monitor partnership activity (Potential JV / Partnership Signal).
-- JLL: Map potential GP / JV relationship and monitor partnership activity (Potential JV / Partnership Signal).
+- CBRE: Track capital deployment and pricing signals (GP Capability Benchmark Signal).
+- Greystar: Track capital deployment and pricing signals (GP Capability Benchmark Signal).
 
 ## Deal / Project Scenario Context
 

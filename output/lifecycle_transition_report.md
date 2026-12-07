@@ -1,8 +1,8 @@
 # Lifecycle Transition Report
 
-Generated: 2026-12-06 03:43:17
+Generated: 2026-12-07 04:02:06
 
-- Total lifecycle transitions analyzed: 67
+- Total lifecycle transitions analyzed: 69
 - Newly detected projects: 9
 - Forward progression projects: 0
 - Possible stalled projects: 0
@@ -11,15 +11,15 @@ Generated: 2026-12-06 03:43:17
 ## Strongest Progression Signals
 
 - Disposition / Exit - Other / Unknown - Framingham Apartments Trade to Institutional Buyer for Reported $95 Million: Vertical Construction -> Vertical Construction, Same Stage Persistence, progression_score 70.
-- JV / Partnership - Other / Unknown - CBRE Arranges Sale of 258-Unit Garden Style Apartment Community Bancroft Lofts Located in...: Vertical Construction -> Vertical Construction, Same Stage Persistence, progression_score 69.
-- Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 64.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 63.
-- New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 57.
+- Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 60.
+- Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 58.
+- Entitlement / Permitting - Other / Unknown - Multifamily housing approved at 13444 Camilla St. in Whittier: No Previous Record -> Entitled / Approved, Newly Detected Project, progression_score 58.
 - Refinancing - Other / Unknown - Berkadia Arranges $131M Refinancing for 1.1 MSF Office Campus in Indianapolis: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 54.
 - Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, progression_score 50.
+- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, progression_score 50.
+- Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit...: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, progression_score 50.
 - Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Unknown Stage -> Unknown Stage, Unknown Transition, progression_score 50.
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Unknown Stage -> Unknown Stage, Unknown Transition, progression_score 50.
-- Construction Financing - Other / Unknown - Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, progression_score 49.
 
 ## Highest Stall Risk Signals
 
@@ -27,24 +27,24 @@ Generated: 2026-12-06 03:43:17
 - Construction Financing - Other / Unknown - Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 39.
 - Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 38.
 - Entitlement / Permitting - California - Apartments Proposed For 3888 7th Avenue, Sacramento: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 38.
+- General Project Signal - Los Angeles / California - LAX people mover deal, Metro revised plans for Sepulveda rail line, and more: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 38.
 - Acquisition - Virginia - Blackfin, IEC and Inland make late-November apartment acquisitions: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 37.
 - Acquisition - Phoenix / Arizona - Hillpointe Acquires Site for 396-Unit Multifamily Development in Aurora, CO: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 37.
+- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
+- Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit...: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
 - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
-- Rubicon Partners Acquires 179 Units In Hayes Valley: The San Francisco Deal Sheet: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
-- Construction Financing - California - 300 Venture Group Secures $360M in Financing for Luxury Napa Development: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 35.
-- Construction Financing - New York City / New York - Integritas Capital Lends $54M for Brooklyn Multifamily Tower: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 35.
 
 ## Newly Detected Projects
 
-- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts: No Previous Record -> Site Acquisition / Site Control, Newly Detected Project, progression_score 45.
-- Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit...: No Previous Record -> Site Acquisition / Site Control, Newly Detected Project, progression_score 45.
-- Disposition / Exit - California - Marcus & Millichap Del Mar Office Brokers Multifamily Manufactured Home Community Sale: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
-- General Project Signal - Los Angeles / California - LAX people mover deal, Metro revised plans for Sepulveda rail line, and more: No Previous Record -> Early Site Signal, Newly Detected Project, progression_score 42.
-- General Project Signal - National - Madison Capital Group Launches $500M Opportunity Zone 2.0 Fund: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 41.
-- Colliers Announces Sale of 188-Unit Multifamily Apartments in Plano Texas: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 40.
-- Disposition / Exit - National - Large-Scale Transaction Brings Two Premier Chicago-Area Senior Living Communities Under No...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 39.
-- Disposition / Exit - Texas - Colliers Announces Sale of 188-Unit Multifamily Apartments in Plano Texas: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 39.
+- Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 60.
+- Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 58.
+- Entitlement / Permitting - Other / Unknown - Multifamily housing approved at 13444 Camilla St. in Whittier: No Previous Record -> Entitled / Approved, Newly Detected Project, progression_score 58.
+- Construction Financing - New York City / New York - Sky Equity Group Secures $360M Construction Loan for 356 Fulton Street in Downtown Brookly...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 48.
+- Sky Equity Group Secures $360M Construction Loan for 356 Fulton Street in Downtown Brooklyn: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 48.
+- Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 43.
+- Multifamily housing approved at 13444 Camilla St. in Whittier: No Previous Record -> Entitlement Under Review, Newly Detected Project, progression_score 42.
+- 8 Things Real Estate Needs To Know About BAAJA, Starting With The Word That's Missing: No Previous Record -> Entitlement Under Review, Newly Detected Project, progression_score 40.
+- Entitlement / Permitting - National - 8 Things Real Estate Needs To Know About BAAJA, Starting With The Word That's Missing: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 40.
 
 ## Forward Progression Projects
 
@@ -60,15 +60,16 @@ Generated: 2026-12-06 03:43:17
 
 ## Refinancing / Recap Timing Transitions
 
+- Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 31.
 - Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
+- Construction Financing - New York City / New York - Sky Equity Group Secures $360M Construction Loan for 356 Fulton Street in Downtown Brookly...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
+- Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 28.
 - Refinancing - Other / Unknown - Berkadia Arranges $131M Refinancing for 1.1 MSF Office Campus in Indianapolis: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 28.
+- Sky Equity Group Secures $360M Construction Loan for 356 Fulton Street in Downtown Brooklyn: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 27.
 
 ## Construction Start Transitions
 
 - Disposition / Exit - Other / Unknown - Framingham Apartments Trade to Institutional Buyer for Reported $95 Million: Vertical Construction -> Vertical Construction, Same Stage Persistence, progression_score 70.
-- JV / Partnership - Other / Unknown - CBRE Arranges Sale of 258-Unit Garden Style Apartment Community Bancroft Lofts Located in...: Vertical Construction -> Vertical Construction, Same Stage Persistence, progression_score 69.
-- Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 64.
-- New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 57.
 
 ## Implications for Woomi / Woomi Global
 
@@ -79,23 +80,23 @@ Generated: 2026-12-06 03:43:17
 ## Recommended Transition Follow-up Actions
 
 - Monitor for another run to confirm lifecycle direction: Disposition / Exit - Other / Unknown - Framingham Apartments Trade to Institutional Buyer for Reported $95 Million.
-- Monitor for another run to confirm lifecycle direction: JV / Partnership - Other / Unknown - CBRE Arranges Sale of 258-Unit Garden Style Apartment Community Bancroft Lofts Located in....
-- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - San Francisco / California - New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco.
 - Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
-- Monitor for another run to confirm lifecycle direction: New Building Permits Filed For Backyard Apartments at 241 Dolores Street, San Francisco.
+- Track maturity, lender, recapitalization need, and potential JV angle: Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood.
+- Track maturity, lender, recapitalization need, and potential JV angle: Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete....
+- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - Other / Unknown - Multifamily housing approved at 13444 Camilla St. in Whittier.
 - Track maturity, lender, recapitalization need, and potential JV angle: Refinancing - Other / Unknown - Berkadia Arranges $131M Refinancing for 1.1 MSF Office Campus in Indianapolis.
 - Monitor for another run to confirm lifecycle direction: Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing.
-- Monitor for another run to confirm lifecycle direction: Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in....
+- Monitor for another run to confirm lifecycle direction: CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts.
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 572
-- Canonical projects: 141
-- Duplicate project clusters: 100
-- Persistent assets tracked: 141
-- LA persistent asset watch items: 99
+- Raw project references: 582
+- Canonical projects: 149
+- Duplicate project clusters: 103
+- Persistent assets tracked: 149
+- LA persistent asset watch items: 96
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -103,10 +104,10 @@ Generated: 2026-12-06 03:43:17
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 141
+- Signals evaluated: 149
 - Institutional-grade signals: 14
 - High-confidence signals: 37
-- Weak/noisy signals: 84
+- Weak/noisy signals: 85
 - High-confidence watchlist items: 37
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

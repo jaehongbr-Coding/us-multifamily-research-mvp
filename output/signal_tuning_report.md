@@ -1,10 +1,9 @@
 # Signal Tuning Report
 
-Generated: 2026-12-06 03:42:50
+Generated: 2026-12-07 04:01:45
 
 ## Top Strategic Relevance Articles
 
-- 88 / richness 85: $109.9M in Financing and Joint Venture Equity Secured for Class A Apartment Community in Plainfield Illinois (Yield PRO, Other / Unknown) - JV or partnership activity; development continuation
 - 86 / richness 85: Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio (Connect CRE California, California) - JV or partnership activity; institutional acquisition behavior
 - 85 / richness 85: Torrington Acquires Marriott-Branded Hotel in Metro Boston for $13.5M (REBusiness Online, Other / Unknown) - entitlement persistence; institutional acquisition behavior
 - 75 / richness 70: Berkadia Arranges $131M Refinancing for 1.1 MSF Office Campus in Indianapolis (REBusiness Online, Other / Unknown) - lease-up or absorption behavior; large-scale refinance tied to strategy
@@ -14,6 +13,7 @@ Generated: 2026-12-06 03:42:50
 - 70 / richness 85: Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M (REBusiness Online, Seattle) - institutional acquisition behavior
 - 70 / richness 85: Lighthouse Group Closes on Financing for Austin Apartment Overhaul (Connect CRE Texas, Austin / Texas) - institutional acquisition behavior
 - 70 / richness 85: Hillpointe Acquires Site for 396-Unit Multifamily Development in Aurora, CO (Connect CRE Apartments, Phoenix / Arizona) - institutional acquisition behavior
+- 70 / richness 75: Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project (Connect CRE South Florida, Miami / Florida) - JV or partnership activity
 
 ## Low Quality Evidence Candidates
 
@@ -39,8 +39,8 @@ Generated: 2026-12-06 03:42:50
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 22
-- Development / sponsor behavior articles: 32
+- Financing-oriented articles: 25
+- Development / sponsor behavior articles: 33
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

@@ -1,8 +1,8 @@
 # LA Lifecycle Transition Watch Report
 
-Generated: 2026-12-07 04:02:06
+Generated: 2026-12-08 08:02:24
 
-- Total LA lifecycle transition watch items: 43
+- Total LA lifecycle transition watch items: 38
 
 ## LA Projects Moving Forward
 
@@ -14,13 +14,12 @@ Generated: 2026-12-07 04:02:06
 
 ## LA Permit / Construction Start Watch
 
-- None detected.
+- Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: No Previous Record -> Building Permit / Construction Permit, Permit issuance watch.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: No Previous Record -> Building Permit / Construction Permit, Permit issuance watch.
 
 ## LA Refinancing / Recap Timing Watch
 
-- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Refinancing / recap timing watch.
-- Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood: No Previous Record -> Refinancing / Recapitalization, Refinancing / recap timing watch.
-- Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete...: No Previous Record -> Refinancing / Recapitalization, Refinancing / recap timing watch.
+- None detected.
 
 ## LA Delivery / Lease-Up Benchmarks
 
@@ -28,23 +27,23 @@ Generated: 2026-12-07 04:02:06
 
 ## Recommended LA Transition Follow-up Actions
 
-- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project.
-- Track maturity, lender, recapitalization need, and potential JV angle: Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood.
-- Track maturity, lender, recapitalization need, and potential JV angle: Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete....
 - Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - Other / Unknown - Multifamily housing approved at 13444 Camilla St. in Whittier.
-- Monitor for another run to confirm lifecycle direction: Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing.
-- Monitor for another run to confirm lifecycle direction: CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts.
-- Monitor for another run to confirm lifecycle direction: Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit....
-- Monitor for another run to confirm lifecycle direction: Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in....
+- Monitor for another run to confirm lifecycle direction: Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park.
+- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park.
+- Monitor for another run to confirm lifecycle direction: Monterey Park approves mixed-use project at 220 S. Atlantic Blvd..
+- Monitor for another run to confirm lifecycle direction: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
+- Monitor for another run to confirm lifecycle direction: Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M.
+- Monitor for another run to confirm lifecycle direction: General Project Signal - Los Angeles / California - LAX people mover deal, Metro revised plans for Sepulveda rail line, and more.
+- Monitor for another run to confirm lifecycle direction: Multifamily housing approved at 13444 Camilla St. in Whittier.
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 582
-- Canonical projects: 149
-- Duplicate project clusters: 103
-- Persistent assets tracked: 149
-- LA persistent asset watch items: 96
+- Raw project references: 573
+- Canonical projects: 139
+- Duplicate project clusters: 97
+- Persistent assets tracked: 139
+- LA persistent asset watch items: 82
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

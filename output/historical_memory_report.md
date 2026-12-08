@@ -1,18 +1,18 @@
 # Historical Memory Report
 
-Generated: 2026-12-07 04:01:52
+Generated: 2026-12-08 08:02:08
 
-- Memory rows tracked: 14503
-- Fastest-rising GP: Blackstone
+- Memory rows tracked: 14606
+- Fastest-rising GP: Marcus & Millichap
 - Strongest recurring lender: northmarq
 
 ## Fastest-Rising GP
 
-- Blackstone (GP / Developer): Persistent, 23 observation(s), importance 74.
+- Marcus & Millichap (GP / Developer): Reappearing, 23 observation(s), importance 56.
 
 ## Strongest Recurring Lender
 
-- northmarq (Lender / Debt Provider): Fading, 14 observation(s), importance 78.
+- northmarq (Lender / Debt Provider): Fading, 14 observation(s), importance 76.
 - JLL (Lender / Debt Provider): Dormant, 27 observation(s), importance 76.
 - JLL (Lender / Debt Provider): Dormant, 65 observation(s), importance 76.
 - Fannie Mae (Lender / Debt Provider): Dormant, 7 observation(s), importance 71.
@@ -20,60 +20,60 @@ Generated: 2026-12-07 04:01:52
 - Freddie Mac (Lender / Debt Provider): Dormant, 6 observation(s), importance 70.
 - northmarq (Lender / Debt Provider): Dormant, 6 observation(s), importance 70.
 - northmarq (Lender / Debt Provider): Dormant, 6 observation(s), importance 70.
-- CBRE (Lender / Debt Provider): Dormant, 10 observation(s), importance 68.
 - CBRE (Lender / Debt Provider): Dormant, 41 observation(s), importance 68.
+- CBRE (Lender / Debt Provider): Dormant, 10 observation(s), importance 68.
 
 ## Recurring California / LA Relationships
 
-- Blackstone (Institutional Capital Partner): Persistent, 23 observation(s), importance 83.
-- Blackstone (Institutional Capital Partner): Persistent, 28 observation(s), importance 82.
-- California -> California (Relationship Edge): Persistent, 52 observation(s), importance 82.
-- Allen Wolfsheimer 300 Venture Group (Institutional Capital Partner): Persistent, 5 observation(s), importance 80.
-- Los Angeles -> northmarq (Relationship Edge): Fading, 34 observation(s), importance 79.
-- northmarq (Lender / Debt Provider): Fading, 14 observation(s), importance 78.
-- PCCP (Institutional Capital Partner): Fading, 7 observation(s), importance 78.
-- Blackstone -> Blackstone (Relationship Edge): Persistent, 28 observation(s), importance 77.
-- Blackstone -> California (Relationship Edge): Persistent, 56 observation(s), importance 77.
-- IPA -> California (Relationship Edge): Persistent, 13 observation(s), importance 76.
+- California -> California (Relationship Edge): Persistent, 53 observation(s), importance 82.
+- Blackstone (Institutional Capital Partner): Fading, 23 observation(s), importance 80.
+- Blackstone (Institutional Capital Partner): Fading, 28 observation(s), importance 80.
+- Allen Wolfsheimer 300 Venture Group (Institutional Capital Partner): Fading, 5 observation(s), importance 80.
+- Los Angeles -> northmarq (Relationship Edge): Fading, 34 observation(s), importance 78.
+- PCCP (Institutional Capital Partner): Fading, 7 observation(s), importance 77.
+- northmarq (Lender / Debt Provider): Fading, 14 observation(s), importance 76.
+- Valiance Capital (Institutional Capital Partner): Persistent, 6 observation(s), importance 76.
+- Fannie Mae (Institutional Capital Partner): Dormant, 27 observation(s), importance 76.
+- JLL (Lender / Debt Provider): Dormant, 27 observation(s), importance 76.
 
 ## Persistent BTR / Student / Senior Housing Players
 
-- Blackstone (Institutional Capital Partner): Persistent, 23 observation(s), importance 83.
-- Blackstone (Institutional Capital Partner): Persistent, 28 observation(s), importance 82.
+- Blackstone (Institutional Capital Partner): Fading, 23 observation(s), importance 80.
+- Blackstone (Institutional Capital Partner): Fading, 28 observation(s), importance 80.
+- Valiance Capital (Institutional Capital Partner): Persistent, 6 observation(s), importance 76.
 - JLL (Lender / Debt Provider): Dormant, 27 observation(s), importance 76.
 - Newport Beach Seniors Communities JLL Capital (Institutional Capital Partner): Dormant, 24 observation(s), importance 76.
-- Blackstone (GP / Developer): Persistent, 23 observation(s), importance 74.
-- Blackstone (GP / Developer): Persistent, 28 observation(s), importance 74.
-- JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine (Deal / Project): Persistent, 28 observation(s), importance 74.
-- Valiance Capital (Institutional Capital Partner): Persistent, 5 observation(s), importance 74.
-- Student Housing (Residential Sector): Persistent, 42 observation(s), importance 73.
-- Senior Housing (Residential Sector): Fading, 88 observation(s), importance 69.
+- Blackstone (GP / Developer): Fading, 28 observation(s), importance 72.
+- Blackstone (GP / Developer): Fading, 23 observation(s), importance 72.
+- JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine (Deal / Project): Fading, 28 observation(s), importance 72.
+- Senior Housing (Residential Sector): Persistent, 89 observation(s), importance 72.
+- Student Housing (Residential Sector): Fading, 42 observation(s), importance 72.
 
 ## Recurring Institutional Capital Pairings
 
-- Blackstone (Institutional Capital Partner): Persistent, 23 observation(s), importance 83.
-- Blackstone (Institutional Capital Partner): Persistent, 28 observation(s), importance 82.
-- California -> California (Relationship Edge): Persistent, 52 observation(s), importance 82.
-- Allen Wolfsheimer 300 Venture Group (Institutional Capital Partner): Persistent, 5 observation(s), importance 80.
-- Los Angeles -> northmarq (Relationship Edge): Fading, 34 observation(s), importance 79.
-- PCCP (Institutional Capital Partner): Fading, 7 observation(s), importance 78.
-- Blackstone -> Blackstone (Relationship Edge): Persistent, 28 observation(s), importance 77.
-- Blackstone -> California (Relationship Edge): Persistent, 56 observation(s), importance 77.
-- IPA -> California (Relationship Edge): Persistent, 13 observation(s), importance 76.
+- California -> California (Relationship Edge): Persistent, 53 observation(s), importance 82.
+- Blackstone (Institutional Capital Partner): Fading, 23 observation(s), importance 80.
+- Blackstone (Institutional Capital Partner): Fading, 28 observation(s), importance 80.
+- Allen Wolfsheimer 300 Venture Group (Institutional Capital Partner): Fading, 5 observation(s), importance 80.
+- Los Angeles -> northmarq (Relationship Edge): Fading, 34 observation(s), importance 78.
+- PCCP (Institutional Capital Partner): Fading, 7 observation(s), importance 77.
+- Valiance Capital (Institutional Capital Partner): Persistent, 6 observation(s), importance 76.
 - Fannie Mae (Institutional Capital Partner): Dormant, 27 observation(s), importance 76.
+- Newport Beach Seniors Communities JLL Capital (Institutional Capital Partner): Dormant, 24 observation(s), importance 76.
+- Santa Ana Multifamily JLL Capital (Institutional Capital Partner): Dormant, 22 observation(s), importance 76.
 
 ## Strongest Multi-Run Relationships
 
-- California -> California (Relationship Edge): Persistent, 52 observation(s), importance 82.
-- Los Angeles -> northmarq (Relationship Edge): Fading, 34 observation(s), importance 79.
-- Blackstone -> Blackstone (Relationship Edge): Persistent, 28 observation(s), importance 77.
-- Blackstone -> California (Relationship Edge): Persistent, 56 observation(s), importance 77.
-- IPA -> California (Relationship Edge): Persistent, 13 observation(s), importance 76.
-- Marcus & Millichap -> California (Relationship Edge): Persistent, 357 observation(s), importance 75.
-- Los Angeles -> California (Relationship Edge): Persistent, 27 observation(s), importance 74.
-- California -> California (Relationship Edge): Persistent, 26 observation(s), importance 74.
-- California -> California (Relationship Edge): Persistent, 61 observation(s), importance 74.
-- California -> California (Relationship Edge): Persistent, 18 observation(s), importance 74.
+- California -> California (Relationship Edge): Persistent, 53 observation(s), importance 82.
+- Los Angeles -> northmarq (Relationship Edge): Fading, 34 observation(s), importance 78.
+- Marcus & Millichap -> Los Angeles (Relationship Edge): Reappearing, 42 observation(s), importance 75.
+- Marcus & Millichap -> Los Angeles (Relationship Edge): Accelerating, 216 observation(s), importance 75.
+- Los Angeles -> California (Relationship Edge): Persistent, 28 observation(s), importance 74.
+- Blackstone -> Blackstone (Relationship Edge): Fading, 28 observation(s), importance 74.
+- Blackstone -> California (Relationship Edge): Fading, 56 observation(s), importance 74.
+- California -> California (Relationship Edge): Reappearing, 77 observation(s), importance 74.
+- IPA -> California (Relationship Edge): Fading, 13 observation(s), importance 74.
+- Marcus & Millichap -> California (Relationship Edge): Fading, 357 observation(s), importance 74.
 
 ## Accelerating Markets
 
@@ -81,28 +81,28 @@ Generated: 2026-12-07 04:01:52
 
 ## Fading Markets
 
-- California (Market / Region): Fading, 170 observation(s), importance 65.
-- California (Market / Region): Fading, 44 observation(s), importance 62.
-- Los Angeles (Market / Region): Fading, 9 observation(s), importance 61.
-- Texas (Market / Region): Fading, 66 observation(s), importance 56.
-- Arizona (Market / Region): Fading, 78 observation(s), importance 52.
-- Dallas (Market / Region): Fading, 52 observation(s), importance 52.
-- National / Other (Market / Region): Fading, 22 observation(s), importance 50.
-- National / Other (Market / Region): Fading, 76 observation(s), importance 49.
-- Seattle (Market / Region): Fading, 114 observation(s), importance 49.
-- Sun Belt (Market / Region): Fading, 83 observation(s), importance 49.
+- California (Market / Region): Fading, 9 observation(s), importance 72.
+- California (Market / Region): Fading, 44 observation(s), importance 61.
+- Los Angeles (Market / Region): Fading, 9 observation(s), importance 60.
+- Austin (Market / Region): Fading, 55 observation(s), importance 57.
+- Florida (Market / Region): Fading, 105 observation(s), importance 57.
+- New York (Market / Region): Fading, 83 observation(s), importance 57.
+- Arizona (Market / Region): Fading, 78 observation(s), importance 50.
+- Dallas (Market / Region): Fading, 52 observation(s), importance 50.
+- National / Other (Market / Region): Fading, 124 observation(s), importance 49.
+- Seattle (Market / Region): Fading, 18 observation(s), importance 49.
 
 ## Recurring Refinancing Stress Signals
 
-- Allen Wolfsheimer 300 Venture Group (Institutional Capital Partner): Persistent, 5 observation(s), importance 80.
-- PCCP (Institutional Capital Partner): Fading, 7 observation(s), importance 78.
+- Allen Wolfsheimer 300 Venture Group (Institutional Capital Partner): Fading, 5 observation(s), importance 80.
+- PCCP (Institutional Capital Partner): Fading, 7 observation(s), importance 77.
 - Fannie Mae (Institutional Capital Partner): Dormant, 27 observation(s), importance 76.
 - JLL (Lender / Debt Provider): Dormant, 27 observation(s), importance 76.
 - Newport Beach Seniors Communities JLL Capital (Institutional Capital Partner): Dormant, 24 observation(s), importance 76.
 - Santa Ana Multifamily JLL Capital (Institutional Capital Partner): Dormant, 22 observation(s), importance 76.
-- Giles Capital Group (Institutional Capital Partner): Persistent, 12 observation(s), importance 75.
-- Allen Wolfsheimer 300 Venture Group (GP / Developer): Persistent, 5 observation(s), importance 73.
 - Slatt Capital (Institutional Capital Partner): Dormant, 8 observation(s), importance 73.
+- Giles Capital Group (Institutional Capital Partner): Fading, 12 observation(s), importance 72.
+- Allen Wolfsheimer 300 Venture Group (GP / Developer): Fading, 5 observation(s), importance 71.
 - Fannie Mae (Lender / Debt Provider): Dormant, 7 observation(s), importance 71.
 
 ## Canonical Deal Summary

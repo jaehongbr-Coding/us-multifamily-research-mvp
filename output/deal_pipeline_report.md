@@ -1,101 +1,99 @@
 # Deal & Project Pipeline Report
 
-Generated: 2026-12-07 04:01:52
+Generated: 2026-12-08 08:02:07
 
-- Total deal/project signals found: 53
-- High deal intelligence count: 6
+- Total deal/project signals found: 50
+- High deal intelligence count: 4
 
 ## Top 10 Deal / Project Signals
 
-- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Construction Financing, Atlanta / Georgia, score 95. Capital market signal.
-- Acquisition - Seattle - Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M: Acquisition, Seattle, score 94. Pricing benchmark.
-- JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 88. GP partnership reference.
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Acquisition, San Francisco / California, score 87. Pricing benchmark.
+- Acquisition - New York City / New York - CBRE Brokers $30M Sale of Brooklyn Apartment Building: Acquisition, New York City / New York, score 95. Pricing benchmark.
+- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Construction Financing, Miami / Florida, score 95. Capital market signal.
+- Construction Financing - Southeast - PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Ca...: Construction Financing, Southeast, score 87. Capital market signal.
 - Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: JV / Partnership, Other / Unknown, score 85. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap...: Construction Financing, Other / Unknown, score 77. Capital market signal.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
-- JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: JV / Partnership, Other / Unknown, score 75. Capital market signal.
+- Refinancing - Other / Unknown - Northmarq Arranges $30.3M Loan for Refinancing of Apartment Community in Olympia, Washingt...: Refinancing, Other / Unknown, score 75. Capital market signal.
+- Disposition / Exit - Georgia - A View From the Southeast: Why Retail Became Everyone’s Favorite Asset Class Again: Disposition / Exit, Georgia, score 74. Underwriting benchmark.
+- General Project Signal - Sun Belt - Banks’ Apartment Loan Distress Hits a 13-Year High: General Project Signal, Sun Belt, score 74. Capital market signal.
+- Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Acquisition, Los Angeles / California, score 73. Pricing benchmark.
 
 ## California / LA Deal Watch
 
-- JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 88. GP partnership reference.
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Acquisition, San Francisco / California, score 87. Pricing benchmark.
-- Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete...: Refinancing, California, score 72. Capital market signal.
-- Disposition / Exit - California - Marcus & Millichap Del Mar Office Brokers Multifamily Manufactured Home Community Sale: Disposition / Exit, California, score 71. Capital market signal.
+- Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Acquisition, Los Angeles / California, score 73. Pricing benchmark.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California: Disposition / Exit, Los Angeles / California, score 73. Capital market signal.
+- Construction Financing - California - Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project: Construction Financing, California, score 72. Capital market signal.
 - JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio: JV / Partnership, California, score 66. Pricing benchmark.
-- Entitlement / Permitting - California - Apartments Proposed For 3888 7th Avenue, Sacramento: Entitlement / Permitting, California, score 63. Entitlement / zoning watch.
+- Acquisition - California - Advanced Real Estate Buys Santa Ana Apartment Community for $25.5M: Acquisition, California, score 62. Pricing benchmark.
 - Disposition / Exit - Los Angeles / California - Empirically, what’s going on with Measure ULA?: Disposition / Exit, Los Angeles / California, score 61. Underwriting benchmark.
-- Construction Financing - California - 300 Venture Group Secures $360M in Financing for Luxury Napa Development: Construction Financing, California, score 59. Capital market signal.
-- Entitlement / Permitting - Los Angeles / California - State Parks Commission signs off on Dodger Stadium Gondola: Entitlement / Permitting, Los Angeles / California, score 56. Entitlement / zoning watch.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Office-to-Residential Conversion, Los Angeles / California, score 51. Construction strategy reference.
+- Entitlement / Permitting - Los Angeles / California - 35 homes take shape at 2434 Birkdale Ave in Frogtown: Entitlement / Permitting, Los Angeles / California, score 61. Entitlement / zoning watch.
+- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Acquisition, California, score 60. Entitlement / zoning watch.
+- General Project Signal - Los Angeles / California - LAX people mover deal, Metro revised plans for Sepulveda rail line, and more: General Project Signal, Los Angeles / California, score 49. Underwriting benchmark.
 
 ## GP / Developer Activity
 
-- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Construction Financing, Atlanta / Georgia, score 95. Capital market signal.
-- Acquisition - Seattle - Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M: Acquisition, Seattle, score 94. Pricing benchmark.
-- JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 88. GP partnership reference.
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Acquisition, San Francisco / California, score 87. Pricing benchmark.
+- Acquisition - New York City / New York - CBRE Brokers $30M Sale of Brooklyn Apartment Building: Acquisition, New York City / New York, score 95. Pricing benchmark.
+- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Construction Financing, Miami / Florida, score 95. Capital market signal.
+- Construction Financing - Southeast - PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Ca...: Construction Financing, Southeast, score 87. Capital market signal.
 - Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: JV / Partnership, Other / Unknown, score 85. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap...: Construction Financing, Other / Unknown, score 77. Capital market signal.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
-- JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: JV / Partnership, Other / Unknown, score 75. Capital market signal.
+- Refinancing - Other / Unknown - Northmarq Arranges $30.3M Loan for Refinancing of Apartment Community in Olympia, Washingt...: Refinancing, Other / Unknown, score 75. Capital market signal.
+- Disposition / Exit - Georgia - A View From the Southeast: Why Retail Became Everyone’s Favorite Asset Class Again: Disposition / Exit, Georgia, score 74. Underwriting benchmark.
+- General Project Signal - Sun Belt - Banks’ Apartment Loan Distress Hits a 13-Year High: General Project Signal, Sun Belt, score 74. Capital market signal.
+- Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Acquisition, Los Angeles / California, score 73. Pricing benchmark.
 
 ## Financing / Refinancing Signals
 
-- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Construction Financing, Atlanta / Georgia, score 95. Capital market signal.
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Acquisition, San Francisco / California, score 87. Pricing benchmark.
+- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Construction Financing, Miami / Florida, score 95. Capital market signal.
+- Construction Financing - Southeast - PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Ca...: Construction Financing, Southeast, score 87. Capital market signal.
 - Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: JV / Partnership, Other / Unknown, score 85. Capital market signal.
-- Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap...: Construction Financing, Other / Unknown, score 77. Capital market signal.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
-- JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: JV / Partnership, Other / Unknown, score 75. Capital market signal.
+- Refinancing - Other / Unknown - Northmarq Arranges $30.3M Loan for Refinancing of Apartment Community in Olympia, Washingt...: Refinancing, Other / Unknown, score 75. Capital market signal.
+- General Project Signal - Sun Belt - Banks’ Apartment Loan Distress Hits a 13-Year High: General Project Signal, Sun Belt, score 74. Capital market signal.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California: Disposition / Exit, Los Angeles / California, score 73. Capital market signal.
+- Construction Financing - California - Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project: Construction Financing, California, score 72. Capital market signal.
 - Construction Financing - Miami / Florida - RXR Lends $140M for Aventura Highrise Apartment Project: Construction Financing, Miami / Florida, score 72. Capital market signal.
-- Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete...: Refinancing, California, score 72. Capital market signal.
-- Acquisition - Austin / Texas - Lighthouse Group Closes on Financing for Austin Apartment Overhaul: Acquisition, Austin / Texas, score 71. Pricing benchmark.
+- Disposition / Exit - Washington DC - KLNB Brokers $24M Sale of Norfolk Apartment Community: Disposition / Exit, Washington DC, score 68. Capital market signal.
 
 ## Project Pipeline / Supply Signals
 
-- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Construction Financing, Atlanta / Georgia, score 95. Capital market signal.
-- Acquisition - Seattle - Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M: Acquisition, Seattle, score 94. Pricing benchmark.
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Acquisition, San Francisco / California, score 87. Pricing benchmark.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: JV / Partnership, Other / Unknown, score 85. Capital market signal.
+- Acquisition - New York City / New York - CBRE Brokers $30M Sale of Brooklyn Apartment Building: Acquisition, New York City / New York, score 95. Pricing benchmark.
+- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Construction Financing, Miami / Florida, score 95. Capital market signal.
+- Construction Financing - Southeast - PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Ca...: Construction Financing, Southeast, score 87. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap...: Construction Financing, Other / Unknown, score 77. Capital market signal.
-- Acquisition - San Francisco / California - Rubicon Partners Acquires 179 Units In Hayes Valley: The San Francisco Deal Sheet: Acquisition, San Francisco / California, score 73. Underwriting benchmark.
-- Acquisition - Austin / Texas - Lighthouse Group Closes on Financing for Austin Apartment Overhaul: Acquisition, Austin / Texas, score 71. Pricing benchmark.
-- Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit...: Disposition / Exit, Other / Unknown, score 71. Underwriting benchmark.
 - Entitlement / Permitting - Santa Monica / California - Student housing complex coming to Santa Monica College's Bundy campus: Entitlement / Permitting, Santa Monica / California, score 65. Entitlement / zoning watch.
+- Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Entitlement / Permitting, Southeast, score 64. Entitlement / zoning watch.
+- Entitlement / Permitting - Los Angeles / California - 35 homes take shape at 2434 Birkdale Ave in Frogtown: Entitlement / Permitting, Los Angeles / California, score 61. Entitlement / zoning watch.
+- General Project Signal - West Palm Beach / Florida - Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trade...: General Project Signal, West Palm Beach / Florida, score 59. Underwriting benchmark.
+- General Project Signal - Santa Monica / California - Taller look revealed for high-rise at 1435 5th St. in Downtown Santa Monica: General Project Signal, Santa Monica / California, score 54. Underwriting benchmark.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Entitlement / Permitting, San Francisco / California, score 39. Entitlement / zoning watch.
 
 ## BTR / Modular / Innovation Signals
 
 - Operational / Property Management Tech - Other / Unknown - AI, Automation & the Future of Multifamily Finance: Operational / Property Management Tech, Other / Unknown, score 39. Monitor only.
+- Modular / Construction Innovation - National - How 2026 policy decisions are shaping modular multifamily development in 2027: Modular / Construction Innovation, National, score 25. Construction strategy reference.
 
 ## Pricing / Cap Rate / Valuation Signals
 
-- Acquisition - Seattle - Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M: Acquisition, Seattle, score 94. Pricing benchmark.
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Acquisition, San Francisco / California, score 87. Pricing benchmark.
+- Acquisition - New York City / New York - CBRE Brokers $30M Sale of Brooklyn Apartment Building: Acquisition, New York City / New York, score 95. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- Acquisition - Austin / Texas - Lighthouse Group Closes on Financing for Austin Apartment Overhaul: Acquisition, Austin / Texas, score 71. Pricing benchmark.
-- Office-to-Residential Conversion - Other / Unknown - Torrington Acquires Marriott-Branded Hotel in Metro Boston for $13.5M: Office-to-Residential Conversion, Other / Unknown, score 71. Pricing benchmark.
+- Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Acquisition, Los Angeles / California, score 73. Pricing benchmark.
 - JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio: JV / Partnership, California, score 66. Pricing benchmark.
+- Office-to-Residential Conversion - New York - Vanbarton Closes On $132M Acquisition, Loan For Back Bay Conversion: Office-to-Residential Conversion, New York, score 66. Pricing benchmark.
+- Acquisition - Phoenix / Arizona - ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M: Acquisition, Phoenix / Arizona, score 63. Pricing benchmark.
+- Acquisition - California - Advanced Real Estate Buys Santa Ana Apartment Community for $25.5M: Acquisition, California, score 62. Pricing benchmark.
 
 ## Deal / Project Signals By Residential Sector
 
-- Apartment: 25 deal/project signal(s)
-- Multifamily: 5 deal/project signal(s)
-- Affordable Housing: 4 deal/project signal(s)
-- Student Housing: 4 deal/project signal(s)
-- Mixed-Use Residential: 4 deal/project signal(s)
-- General Residential: 3 deal/project signal(s)
-- Senior Housing: 3 deal/project signal(s)
-- Workforce Housing: 2 deal/project signal(s)
-- BTR / Single-Family Rental: 1 deal/project signal(s)
-- Manufactured Housing: 1 deal/project signal(s)
+- Apartment: 26 deal/project signal(s)
+- Multifamily: 9 deal/project signal(s)
+- Affordable Housing: 5 deal/project signal(s)
+- Mixed-Use Residential: 3 deal/project signal(s)
+- Student Housing: 3 deal/project signal(s)
+- Senior Housing: 2 deal/project signal(s)
+- General Residential: 1 deal/project signal(s)
 - Office-to-Residential Conversion: 1 deal/project signal(s)
 
 ## Canonical Deal Summary
@@ -107,11 +105,11 @@ Use those reports to separate repeated coverage from genuinely separate events.
 ## Relationship Graph Intelligence
 
 Developer, lender, capital partner, market, and deal edges are available in `relationship_graph_report.md`.
-- Blackstone -> California: JV / Partnership, score 100.
-- Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, score 100.
-- Blackstone -> blackstone: JV / Partnership, score 100.
-- Kennedy Wilson -> kennedy wilson: Acquisition / Buyer, score 100.
-- Merchants Capital -> freddie mac: Financing Relationship, score 97.
+- CBRE -> cbre: Financing Relationship, score 98.
+- Walker & Dunlop -> walker & dunlop: Financing Relationship, score 98.
+- CBRE -> cbre: Financing Relationship, score 93.
+- Walker & Dunlop -> Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Financing Relationship, score 90.
+- Walker & Dunlop -> Miami: Financing Relationship, score 90.
 
 ## Implications for Woomi / Woomi Global
 
@@ -122,11 +120,11 @@ Developer, lender, capital partner, market, and deal edges are available in `rel
 
 ## Recommended Follow-up Actions
 
-- Capital market signal: read `Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in Southeast Atlanta` from REBusiness Online. Canonical market: Los Angeles.
-- Pricing benchmark: read `Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M` from REBusiness Online. Canonical market: Seattle.
-- GP partnership reference: read `American Campus Communities Expands Partnership with UC Irvine` from Connect CRE Orange County. Canonical market: California.
-- Pricing benchmark: read `IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties` from REBusiness Online. Canonical market: California.
+- Pricing benchmark: read `CBRE Brokers $30M Sale of Brooklyn Apartment Building` from REBusiness Online. Canonical market: New York.
+- Capital market signal: read `NR Investments Lands $130M to Build Miami Residential Tower` from Commercial Observer. Canonical market: Sun Belt.
+- Capital market signal: read `PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Carolina` from REBusiness Online. Canonical market: Southeast.
 - Pricing benchmark: read `ORIX Acquires Buckhead Apartments for $83M` from Connect CRE Atlanta. Canonical market: Los Angeles.
-- Capital market signal: read `JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois` from REBusiness Online. Canonical market: Other / Unknown.
 - Pricing benchmark: read `Greystar Adds 317 Units to Atlanta-Area Portfolio` from Connect CRE Atlanta. Canonical market: Los Angeles.
-- Capital market signal: read `Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood` from Yield PRO. Canonical market: Other / Unknown.
+- Capital market signal: read `400-Unit Mesa, AZ Apartment Community Trades for $120M` from Connect CRE Phoenix. Canonical market: Sun Belt.
+- Capital market signal: read `Northmarq Arranges $30.3M Loan for Refinancing of Apartment Community in Olympia, Washington` from REBusiness Online. Canonical market: Other / Unknown.
+- Underwriting benchmark: read `A View From the Southeast: Why Retail Became Everyone’s Favorite Asset Class Again` from REBusiness Online. Canonical market: Georgia.

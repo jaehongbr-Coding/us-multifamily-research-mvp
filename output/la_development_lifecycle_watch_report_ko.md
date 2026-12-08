@@ -1,34 +1,34 @@
 # 한국어 LA 개발 단계 Watch
 
-- 생성 시각: 2026-12-07 04:01:45
+- 생성 시각: 2026-12-08 08:01:56
 - 참고 원문 파일: `la_development_lifecycle_watch_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 개발 단계별 프로젝트 현황
 
-- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Los Angeles, 어포더블 하우징, 점수 100 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
-- Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood: Los Angeles, 아파트, 점수 100 (Refinancing / Recapitalization; Review lender exposure, sponsor stress, and possible JV or rescue-capital angle)
-- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts: Los Angeles, 아파트, 점수 100 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
-- Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit...: Los Angeles, 아파트, 점수 100 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
-- Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing: Los Angeles, 일반 주거, 점수 99 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: California, 아파트, 점수 98 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
+- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Los Angeles, 어포더블 하우징, 점수 100 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
+- Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Los Angeles, 멀티패밀리, 점수 100 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
+- Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Los Angeles, 멀티패밀리, 점수 100 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California: Los Angeles, 아파트, 점수 96 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, 아파트, 점수 95 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
-- Construction Financing - Other / Unknown - Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing: Los Angeles, 일반 주거, 점수 91 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
-- Disposition / Exit - California - Marcus & Millichap Del Mar Office Brokers Multifamily Manufactured Home Community Sale: California, 제조주택, 점수 90 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
-- JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: Los Angeles, 아파트, 점수 90 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
+- General Project Signal - Sun Belt - Banks’ Apartment Loan Distress Hits a 13-Year High: Los Angeles, 아파트, 점수 93 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
+- Disposition / Exit - Georgia - A View From the Southeast: Why Retail Became Everyone’s Favorite Asset Class Again: Los Angeles, 일반 주거, 점수 93 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
+- Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Los Angeles, 어포더블 하우징, 점수 93 (Building Permit / Construction Permit; Monitor permit status, financing, and construction-start readiness)
+- Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Community in Sioux Falls: Los Angeles, 아파트, 점수 92 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
+- Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Los Angeles, 주거복합, 점수 88 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
 
 ## 진행 / 정체 / 재등장 신호
 
-- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Los Angeles, 아파트, 점수 63 (Same Stage Persistence; Stable)
-- Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood: Los Angeles, 아파트, 점수 60 (Newly Detected Project; Unknown)
-- Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete...: California, 어포더블 하우징, 점수 58 (Newly Detected Project; Unknown)
-- Entitlement / Permitting - Other / Unknown - Multifamily housing approved at 13444 Camilla St. in Whittier: Los Angeles, 멀티패밀리, 점수 58 (Newly Detected Project; Unknown)
-- Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing: Los Angeles, 일반 주거, 점수 50 (Same Stage Persistence; Stable)
-- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts: Los Angeles, 아파트, 점수 50 (Same Stage Persistence; Stable)
-- Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit...: Los Angeles, 아파트, 점수 50 (Same Stage Persistence; Stable)
-- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Los Angeles, 어포더블 하우징, 점수 50 (Unknown Transition; Unknown)
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: California, 아파트, 점수 50 (Unknown Transition; Unknown)
-- Construction Financing - Other / Unknown - Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing: Los Angeles, 일반 주거, 점수 49 (Same Stage Persistence; Stable)
+- Entitlement / Permitting - Other / Unknown - Multifamily housing approved at 13444 Camilla St. in Whittier: Los Angeles, 멀티패밀리, 점수 63 (Same Stage Persistence; Stable)
+- Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Los Angeles, 어포더블 하우징, 점수 59 (Newly Detected Project; Unknown)
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Los Angeles, 어포더블 하우징, 점수 58 (Newly Detected Project; Unknown)
+- Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Los Angeles, 주거복합, 점수 49 (Same Stage Persistence; Stable)
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, 아파트, 점수 49 (Unknown Transition; Unknown)
+- Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Los Angeles, 아파트, 점수 48 (Unknown Transition; Unknown)
+- General Project Signal - Los Angeles / California - LAX people mover deal, Metro revised plans for Sepulveda rail line, and more: Los Angeles, 어포더블 하우징, 점수 47 (Same Stage Persistence; Stable)
+- Multifamily housing approved at 13444 Camilla St. in Whittier: Los Angeles, 멀티패밀리, 점수 47 (Same Stage Persistence; Stable)
+- Disposition / Exit - Los Angeles / California - Empirically, what’s going on with Measure ULA?: Los Angeles, 어포더블 하우징, 점수 47 (Unknown Transition; Unknown)
+- Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Los Angeles, 주거복합, 점수 47 (Unknown Transition; Unknown)
 
 ## 인허가 / 착공 / 리스업 타이밍
 

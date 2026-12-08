@@ -1,37 +1,37 @@
 # 한국어 LA 자산 / 프로젝트 Watch
 
-- 생성 시각: 2026-12-07 04:01:45
+- 생성 시각: 2026-12-08 08:01:56
 - 참고 원문 파일: `la_asset_watch_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## LA / Southern California 자산 Watch
 
-- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Los Angeles, 어포더블 하우징, 점수 100 (Unknown; Track entitlement docket, density bonus use, and affordability requirement)
-- Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap...: Los Angeles, 아파트, 점수 100 (Unknown; Monitor asset for repeated local confirmation)
+- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Los Angeles, 어포더블 하우징, 점수 100 (Site Controlled; Monitor asset for repeated local confirmation)
 - Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Los Angeles, 주거복합, 점수 100 (Unknown; Track entitlement docket, density bonus use, and affordability requirement)
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Los Angeles, 아파트, 점수 100 (Unknown; Monitor asset for repeated local confirmation)
-- JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: Los Angeles, 아파트, 점수 100 (Unknown; Monitor asset for repeated local confirmation)
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: Los Angeles, BTR / 단독주택 임대, 점수 100 (Unknown; Monitor asset for repeated local confirmation)
-- Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit...: Los Angeles, 아파트, 점수 100 (Site Search / Early Signal; Monitor asset for repeated local confirmation)
+- Entitlement / Permitting - Los Angeles / California - 35 homes take shape at 2434 Birkdale Ave in Frogtown: Los Angeles, 주거복합, 점수 100 (Unknown; Track entitlement docket, density bonus use, and affordability requirement)
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California: Los Angeles, 아파트, 점수 100 (Unknown; Monitor asset for repeated local confirmation)
+- General Project Signal - Other / Unknown - Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Commun...: Los Angeles, 아파트, 점수 100 (Unknown; Monitor asset for repeated local confirmation)
+- Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Los Angeles, 멀티패밀리, 점수 100 (Site Controlled; Monitor asset for repeated local confirmation)
+- Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Los Angeles, 멀티패밀리, 점수 100 (Site Controlled; Monitor asset for repeated local confirmation)
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, 아파트, 점수 96 (Unknown; Monitor asset for repeated local confirmation)
 - Entitlement / Permitting - Santa Monica / California - Student housing complex coming to Santa Monica College's Bundy campus: Los Angeles, 학생주택, 점수 94 (Unknown; Track entitlement docket, density bonus use, and affordability requirement)
-- Entitlement / Permitting - California - Apartments Proposed For 3888 7th Avenue, Sacramento: Los Angeles, 아파트, 점수 92 (Unknown; Review parcel clue, entitlement path, sponsor, and comparable sites)
+- Disposition / Exit - Georgia - A View From the Southeast: Why Retail Became Everyone’s Favorite Asset Class Again: Los Angeles, 일반 주거, 점수 91 (Unknown; Monitor asset for repeated local confirmation)
 
 ## 프로젝트 / 부지 단서
 
-- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Atlanta, Los Angeles
-- Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap...: Unknown, Los Angeles
+- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Miami, Los Angeles
 - Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: 220 S. Atlantic Blvd, Los Angeles
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: California, Los Angeles
-- JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: Unknown, Los Angeles
+- Entitlement / Permitting - Los Angeles / California - 35 homes take shape at 2434 Birkdale Ave in Frogtown: 2434 Birkdale Ave, Los Angeles
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California: Los Angeles, Los Angeles
+- General Project Signal - Other / Unknown - Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Commun...: Unknown, Los Angeles
 
 ## 인허가 / 개발 단계
 
-- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Los Angeles, 어포더블 하우징, 점수 100 (Unknown Stage; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: Los Angeles, 아파트, 점수 100 (Unknown Stage; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
-- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts: Los Angeles, 아파트, 점수 99 (Unknown Stage; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
-- Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap...: Los Angeles, 아파트, 점수 98 (Unknown Stage; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: California, 아파트, 점수 98 (Unknown Stage; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
+- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Los Angeles, 어포더블 하우징, 점수 100 (Site Acquisition / Site Control; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California: Los Angeles, 멀티패밀리, 점수 100 (Site Acquisition / Site Control; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
+- General Project Signal - Other / Unknown - Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Commun...: Los Angeles, 아파트, 점수 97 (Unknown Stage; Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes)
+- Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Los Angeles, 주거복합, 점수 92 (Unknown Stage; Monitor for repeated project updates)
+- Entitlement / Permitting - Los Angeles / California - 35 homes take shape at 2434 Birkdale Ave in Frogtown: Los Angeles, 주거복합, 점수 91 (Unknown Stage; Monitor for repeated project updates)
 
 ## 추천 현지 확인 사항
 

@@ -1,19 +1,19 @@
 # Signal Tuning Report
 
-Generated: 2026-12-07 04:01:45
+Generated: 2026-12-08 08:01:56
 
 ## Top Strategic Relevance Articles
 
+- 92 / richness 75: North River Partners Joint Venture Closed a Bridge Loan for Newly Developed 138-Unit Independent Living Community in South Carolina (Yield PRO, Other / Unknown) - JV or partnership activity; lease-up or absorption behavior; large-scale refinance tied to strategy
 - 86 / richness 85: Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio (Connect CRE California, California) - JV or partnership activity; institutional acquisition behavior
-- 85 / richness 85: Torrington Acquires Marriott-Branded Hotel in Metro Boston for $13.5M (REBusiness Online, Other / Unknown) - entitlement persistence; institutional acquisition behavior
-- 75 / richness 70: Berkadia Arranges $131M Refinancing for 1.1 MSF Office Campus in Indianapolis (REBusiness Online, Other / Unknown) - lease-up or absorption behavior; large-scale refinance tied to strategy
-- 73 / richness 90: New 229-Unit Residential Project Breaks Ground at Reston Station (Connect CRE Apartments, Washington DC) - JV or partnership activity
-- 72 / richness 60: Madison Capital Group Launches $500M Opportunity Zone 2.0 Fund (Yield PRO, National) - platform or fund activity; institutional acquisition behavior; classification confidence penalty
-- 70 / richness 85: IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties (REBusiness Online, San Francisco / California) - institutional acquisition behavior
-- 70 / richness 85: Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M (REBusiness Online, Seattle) - institutional acquisition behavior
-- 70 / richness 85: Lighthouse Group Closes on Financing for Austin Apartment Overhaul (Connect CRE Texas, Austin / Texas) - institutional acquisition behavior
-- 70 / richness 85: Hillpointe Acquires Site for 396-Unit Multifamily Development in Aurora, CO (Connect CRE Apartments, Phoenix / Arizona) - institutional acquisition behavior
-- 70 / richness 75: Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project (Connect CRE South Florida, Miami / Florida) - JV or partnership activity
+- 74 / richness 100: CBRE Brokers $30M Sale of Brooklyn Apartment Building (REBusiness Online, New York City / New York) - institutional acquisition behavior
+- 70 / richness 85: ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE, Phoenix / Arizona) - institutional acquisition behavior
+- 70 / richness 85: Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles (REBusiness Online, Los Angeles / California) - institutional acquisition behavior
+- 67 / richness 70: PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park (Connect CRE, California) - institutional acquisition behavior
+- 67 / richness 55: Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Community in Sioux Falls (Yield PRO, Other / Unknown) - platform or fund activity
+- 64 / richness 75: Dwight Investment Management Provides $42M Loan for Refinancing of College Station Apartment Complex (REBusiness Online, New York City / New York) - large-scale refinance tied to strategy
+- 63 / richness 55: Clear Investment Group Acquires 398-Unit Multifamily Portfolio in Cincinnati (Connect CRE Apartments, Other / Unknown) - institutional acquisition behavior
+- 61 / richness 45: Empirically, what’s going on with Measure ULA? (Urbanize LA, Los Angeles / California) - sponsor expansion; entitlement persistence; limited article: title/lead-based review needed; classification confidence penalty
 
 ## Low Quality Evidence Candidates
 
@@ -30,16 +30,17 @@ Generated: 2026-12-07 04:01:45
 - 0: Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily) - confidence medium; integrity valid
 - 0: Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily) - confidence medium; integrity valid
 - 0: Morehouse, Spelman Debut $147M Student Housing Project (Connect CRE Atlanta) - confidence low; integrity valid
+- 0: Building Workforce Readiness for Multifamily Properties (Multifamily Executive) - confidence low; integrity low_value_promotional
 - 0: ORIX Acquires Buckhead Apartments for $83M (Connect CRE Atlanta) - confidence high; integrity valid
-- 0: American Campus Communities Expands Partnership with UC Irvine (Connect CRE Orange County) - confidence medium; integrity valid
 
 ## Potential Parsing Integrity Issues
 
 - low_value_promotional: AI, Automation & the Future of Multifamily Finance (Multifamily Executive) - promotional/event keyword: whitepaper
+- low_value_promotional: Building Workforce Readiness for Multifamily Properties (Multifamily Executive) - promotional/event keyword: whitepaper
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 25
+- Financing-oriented articles: 20
 - Development / sponsor behavior articles: 33
 - Financing coverage does not dominate the current representative evidence pool.
 

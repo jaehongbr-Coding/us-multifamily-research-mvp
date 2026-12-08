@@ -1,58 +1,60 @@
 # Development Lifecycle Report
 
-Generated: 2026-12-07 04:02:06
+Generated: 2026-12-08 08:02:24
 
-- Total lifecycle records: 69
+- Total lifecycle records: 72
 
 ## Lifecycle Stage Distribution
 
-- Unknown Stage: 48
-- Site Acquisition / Site Control: 9
-- Refinancing / Recapitalization: 6
-- Entitlement Under Review: 2
-- Early Site Signal: 2
-- Vertical Construction: 1
+- Unknown Stage: 51
+- Site Acquisition / Site Control: 7
+- Refinancing / Recapitalization: 5
+- Early Site Signal: 3
+- Building Permit / Construction Permit: 2
+- Delivery / Opening: 2
 - Entitled / Approved: 1
+- Entitlement Under Review: 1
 
 ## Top Development Timing Opportunities
 
-- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Unknown Stage, Atlanta, lifecycle_opportunity_score 100.
-- Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood: Refinancing / Recapitalization, Unknown, lifecycle_opportunity_score 100.
-- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts: Site Acquisition / Site Control, Unknown, lifecycle_opportunity_score 100.
-- Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit...: Site Acquisition / Site Control, Unknown, lifecycle_opportunity_score 100.
-- Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing: Site Acquisition / Site Control, Unknown, lifecycle_opportunity_score 99.
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: Unknown Stage, California, lifecycle_opportunity_score 98.
+- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Site Acquisition / Site Control, Miami, lifecycle_opportunity_score 100.
+- Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Site Acquisition / Site Control, Los Angeles, lifecycle_opportunity_score 100.
+- Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Site Acquisition / Site Control, Unknown, lifecycle_opportunity_score 100.
+- Vanbarton Closes On $132M Acquisition, Loan For Back Bay Conversion: Site Acquisition / Site Control, New York, lifecycle_opportunity_score 97.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California: Unknown Stage, Los Angeles, lifecycle_opportunity_score 96.
+- Construction Financing - Southeast - PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Ca...: Refinancing / Recapitalization, Southeast, lifecycle_opportunity_score 95.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Unknown Stage, Atlanta, lifecycle_opportunity_score 95.
+- PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Carolina: Refinancing / Recapitalization, Unknown, lifecycle_opportunity_score 94.
 - 400-Unit Mesa, AZ Apartment Community Trades for $120M: Unknown Stage, Phoenix, lifecycle_opportunity_score 93.
-- Construction Financing - Other / Unknown - Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing: Site Acquisition / Site Control, Unknown, lifecycle_opportunity_score 91.
-- Disposition / Exit - California - Marcus & Millichap Del Mar Office Brokers Multifamily Manufactured Home Community Sale: Unknown Stage, California, lifecycle_opportunity_score 90.
+- General Project Signal - Sun Belt - Banks’ Apartment Loan Distress Hits a 13-Year High: Unknown Stage, Orlando, lifecycle_opportunity_score 93.
 
 ## Top Lifecycle Risks
 
-- Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete...: Refinancing / Recapitalization, California, lifecycle_risk_score 68.
-- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 57.
-- Construction Financing - California - 300 Venture Group Secures $360M in Financing for Luxury Napa Development: Unknown Stage, California, lifecycle_risk_score 55.
-- Construction Financing - New York City / New York - Sky Equity Group Secures $360M Construction Loan for 356 Fulton Street in Downtown Brookly...: Refinancing / Recapitalization, New York City, lifecycle_risk_score 55.
-- Construction Financing - New York City / New York - Integritas Capital Lends $54M for Brooklyn Multifamily Tower: Unknown Stage, Brooklyn, lifecycle_risk_score 53.
-- Refinancing - Other / Unknown - Berkadia Arranges $131M Refinancing for 1.1 MSF Office Campus in Indianapolis: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 47.
-- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Unknown Stage, Atlanta, lifecycle_risk_score 46.
-- Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap...: Unknown Stage, Unknown, lifecycle_risk_score 45.
-- Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 43.
+- Refinancing - New York City / New York - Dwight Investment Management Provides $42M Loan for Refinancing of College Station Apartme...: Refinancing / Recapitalization, New York City, lifecycle_risk_score 60.
+- Construction Financing - California - Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project: Unknown Stage, California, lifecycle_risk_score 59.
+- Construction Financing - Other / Unknown - North River Partners Joint Venture Closed a Bridge Loan for Newly Developed 138-Unit Indep...: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 54.
+- Construction Financing - Southeast - PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Ca...: Refinancing / Recapitalization, Southeast, lifecycle_risk_score 52.
+- Refinancing - Other / Unknown - Northmarq Arranges $30.3M Loan for Refinancing of Apartment Community in Olympia, Washingt...: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 51.
+- Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project: Unknown Stage, Unknown, lifecycle_risk_score 51.
+- PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Carolina: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 44.
 - Construction Financing - Miami / Florida - RXR Lends $140M for Aventura Highrise Apartment Project: Unknown Stage, South Florida, lifecycle_risk_score 42.
+- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Site Acquisition / Site Control, Miami, lifecycle_risk_score 35.
+- JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio: Unknown Stage, California, lifecycle_risk_score 33.
 
 ## Projects Under Entitlement / Planning
 
 - Entitlement / Permitting - Other / Unknown - Multifamily housing approved at 13444 Camilla St. in Whittier: Entitled / Approved, Unknown, lifecycle_opportunity_score 80.
 - Multifamily housing approved at 13444 Camilla St. in Whittier: Entitlement Under Review, Los Angeles, lifecycle_opportunity_score 75.
-- 8 Things Real Estate Needs To Know About BAAJA, Starting With The Word That's Missing: Entitlement Under Review, Unknown, lifecycle_opportunity_score 63.
 
 ## Construction-Ready / Construction-Start Signals
 
-- Disposition / Exit - Other / Unknown - Framingham Apartments Trade to Institutional Buyer for Reported $95 Million: Vertical Construction, Unknown, lifecycle_opportunity_score 84.
+- Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Building Permit / Construction Permit, Unknown, lifecycle_opportunity_score 93.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Building Permit / Construction Permit, San Francisco, lifecycle_opportunity_score 85.
 
 ## Delivery / Lease-Up Signals
 
-- None detected.
+- Disposition / Exit - Washington DC - KLNB Brokers $24M Sale of Norfolk Apartment Community: Delivery / Opening, Virginia, lifecycle_opportunity_score 84.
+- KLNB Brokers $24M Sale of Norfolk Apartment Community: Delivery / Opening, Unknown, lifecycle_opportunity_score 77.
 
 ## Distressed / Stalled Lifecycle Signals
 
@@ -60,12 +62,11 @@ Generated: 2026-12-07 04:02:06
 
 ## Refinancing / Recapitalization Lifecycle Signals
 
-- Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete...: Refinancing / Recapitalization, California, lifecycle_risk_score 68.
-- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 57.
-- Construction Financing - New York City / New York - Sky Equity Group Secures $360M Construction Loan for 356 Fulton Street in Downtown Brookly...: Refinancing / Recapitalization, New York City, lifecycle_risk_score 55.
-- Refinancing - Other / Unknown - Berkadia Arranges $131M Refinancing for 1.1 MSF Office Campus in Indianapolis: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 47.
-- Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 43.
-- Sky Equity Group Secures $360M Construction Loan for 356 Fulton Street in Downtown Brooklyn: Refinancing / Recapitalization, Brooklyn, lifecycle_risk_score 38.
+- Refinancing - New York City / New York - Dwight Investment Management Provides $42M Loan for Refinancing of College Station Apartme...: Refinancing / Recapitalization, New York City, lifecycle_risk_score 60.
+- Construction Financing - Other / Unknown - North River Partners Joint Venture Closed a Bridge Loan for Newly Developed 138-Unit Indep...: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 54.
+- Construction Financing - Southeast - PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Ca...: Refinancing / Recapitalization, Southeast, lifecycle_risk_score 52.
+- Refinancing - Other / Unknown - Northmarq Arranges $30.3M Loan for Refinancing of Apartment Community in Olympia, Washingt...: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 51.
+- PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Carolina: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 44.
 
 ## Implications for Woomi / Woomi Global
 
@@ -74,24 +75,24 @@ Generated: 2026-12-07 04:02:06
 
 ## Recommended Lifecycle Follow-up Actions
 
-- Monitor lifecycle signal for repeated confirmation: Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in....
-- Track lender, maturity, debt terms, and recapitalization need: Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood.
-- Monitor lifecycle signal for repeated confirmation: CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts.
-- Monitor lifecycle signal for repeated confirmation: Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit....
-- Monitor lifecycle signal for repeated confirmation: Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing.
-- Monitor lifecycle signal for repeated confirmation: Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties.
+- Monitor lifecycle signal for repeated confirmation: Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower.
+- Monitor lifecycle signal for repeated confirmation: Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles.
+- Monitor lifecycle signal for repeated confirmation: Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles.
+- Monitor lifecycle signal for repeated confirmation: Vanbarton Closes On $132M Acquisition, Loan For Back Bay Conversion.
+- Monitor lifecycle signal for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California.
+- Track lender, maturity, debt terms, and recapitalization need: Construction Financing - Southeast - PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Ca....
 - Monitor lifecycle signal for repeated confirmation: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
-- Monitor lifecycle signal for repeated confirmation: 400-Unit Mesa, AZ Apartment Community Trades for $120M.
+- Track lender, maturity, debt terms, and recapitalization need: PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Carolina.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 69
-- Newly detected projects: 9
+- Lifecycle transitions analyzed: 72
+- Newly detected projects: 48
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 43
+- LA lifecycle transition watch items: 38
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -99,11 +100,11 @@ Generated: 2026-12-07 04:02:06
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 582
-- Canonical projects: 149
-- Duplicate project clusters: 103
-- Persistent assets tracked: 149
-- LA persistent asset watch items: 96
+- Raw project references: 573
+- Canonical projects: 139
+- Duplicate project clusters: 97
+- Persistent assets tracked: 139
+- LA persistent asset watch items: 82
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -111,10 +112,10 @@ Generated: 2026-12-07 04:02:06
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 149
-- Institutional-grade signals: 14
-- High-confidence signals: 37
-- Weak/noisy signals: 85
-- High-confidence watchlist items: 37
+- Signals evaluated: 139
+- Institutional-grade signals: 15
+- High-confidence signals: 40
+- Weak/noisy signals: 80
+- High-confidence watchlist items: 40
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

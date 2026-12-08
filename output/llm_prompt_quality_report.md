@@ -1,32 +1,32 @@
 # LLM Prompt Quality Report
 
-Generated: 2026-12-07 04:01:51
+Generated: 2026-12-08 08:02:07
 
-- Total prompts reviewed: 43
-- Average prompt quality score: 91.5
-- Excellent prompts: 32
-- Good prompts: 11
+- Total prompts reviewed: 41
+- Average prompt quality score: 92.1
+- Excellent prompts: 34
+- Good prompts: 7
 - Needs Improvement prompts: 0
 - Poor prompts: 0
 
 ## Top 5 Strongest Prompts
 
-- 98 (Excellent): Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio
-- 98 (Excellent): New 229-Unit Residential Project Breaks Ground at Reston Station
-- 98 (Excellent): IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties
-- 98 (Excellent): Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Veterans
-- 98 (Excellent): Madison Capital Group Launches $500M Opportunity Zone 2.0 Fund
+- 98 (Excellent): CBRE Brokers $30M Sale of Brooklyn Apartment Building
+- 98 (Excellent): ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M
+- 98 (Excellent): Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles
+- 98 (Excellent): KLNB Brokers $24M Sale of Norfolk Apartment Community
+- 98 (Excellent): Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trader Joe’s
 
 ## Top 5 Weakest Prompts
 
+- 74 (Good): Clear Investment Group Acquires 398-Unit Multifamily Portfolio in Cincinnati - Missing: missing extracted numbers; missing market focus; missing market signal
+- 74 (Good): Pennrose Completes 61-Unit Mixed-Income Multifamily Project in Providence - Missing: missing extracted numbers; missing market focus; missing market signal
+- 74 (Good): Northmarq Brokers Sale of Newly Built Class A Multifamily Property in Lawrence Kansas - Missing: missing extracted numbers; missing market focus; missing market signal
 - 74 (Good): Declining Conditions for Multifamily Missing Middle - Missing: missing extracted numbers; missing market focus; missing market signal
-- 82 (Good): Trump signs BAAJA permitting bill into law - Missing: missing extracted numbers; missing market signal
-- 82 (Good): Pappas Properties First Southeast Senior Housing Community Breaks Ground in Charlotte - Missing: missing extracted numbers; missing market signal
-- 82 (Good): 8 Things Real Estate Needs To Know About BAAJA, Starting With The Word That's Missing - Missing: missing extracted numbers; missing market signal
-- 82 (Good): Apartments Proposed For 3888 7th Avenue, Sacramento - Missing: missing extracted numbers; missing market signal
+- 82 (Good): Northmarq Arranges $30.3M Loan for Refinancing of Apartment Community in Olympia, Washington - Missing: missing market focus; missing market signal
 
 ## Common Missing Context Issues
 
-- missing market signal: 15
-- missing extracted numbers: 11
-- missing market focus: 9
+- missing market focus: 13
+- missing market signal: 11
+- missing extracted numbers: 6

@@ -1,17 +1,17 @@
 # LA Development Lifecycle Watch Report
 
-Generated: 2026-12-07 04:02:06
+Generated: 2026-12-08 08:02:24
 
-- Total LA lifecycle watch items: 46
+- Total LA lifecycle watch items: 39
 
 ## LA Lifecycle Stage Distribution
 
-- Unknown Stage: 31
-- Site Acquisition / Site Control: 7
-- Refinancing / Recapitalization: 3
-- Entitlement Under Review: 2
-- Early Site Signal: 2
+- Unknown Stage: 27
+- Site Acquisition / Site Control: 5
+- Early Site Signal: 3
+- Building Permit / Construction Permit: 2
 - Entitled / Approved: 1
+- Entitlement Under Review: 1
 
 ## Koreatown / Wilshire Lifecycle Watch
 
@@ -47,28 +47,29 @@ Generated: 2026-12-07 04:02:06
 
 ## Construction-Ready LA Project Watch
 
-- None detected.
+- Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Building Permit / Construction Permit, Monitor permit issuance, opportunity 93.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Building Permit / Construction Permit, Monitor permit issuance, opportunity 85.
 
 ## Recommended LA Lifecycle Follow-up Actions
 
-- Monitor lifecycle status for repeated confirmation: Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in....
-- Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood.
-- Monitor lifecycle status for repeated confirmation: CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts.
-- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Other / Unknown - CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit....
-- Monitor lifecycle status for repeated confirmation: Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing.
-- Monitor lifecycle status for repeated confirmation: Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties.
+- Monitor lifecycle status for repeated confirmation: Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower.
+- Monitor lifecycle status for repeated confirmation: Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles.
+- Monitor lifecycle status for repeated confirmation: Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles.
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California.
 - Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
-- Monitor lifecycle status for repeated confirmation: Construction Financing - Other / Unknown - Wells Fargo Lends on Curio by Hilton Hotel in Boston Landing.
+- Monitor lifecycle status for repeated confirmation: General Project Signal - Sun Belt - Banks’ Apartment Loan Distress Hits a 13-Year High.
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Georgia - A View From the Southeast: Why Retail Became Everyone’s Favorite Asset Class Again.
+- Monitor permit status, financing, and construction-start readiness: Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 69
-- Newly detected projects: 9
+- Lifecycle transitions analyzed: 72
+- Newly detected projects: 48
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 43
+- LA lifecycle transition watch items: 38
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -76,10 +77,10 @@ Generated: 2026-12-07 04:02:06
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 582
-- Canonical projects: 149
-- Duplicate project clusters: 103
-- Persistent assets tracked: 149
-- LA persistent asset watch items: 96
+- Raw project references: 573
+- Canonical projects: 139
+- Duplicate project clusters: 97
+- Persistent assets tracked: 139
+- LA persistent asset watch items: 82
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

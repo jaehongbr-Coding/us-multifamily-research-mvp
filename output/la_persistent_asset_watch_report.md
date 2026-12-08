@@ -1,21 +1,21 @@
 # LA Persistent Asset Watch Report
 
-Generated: 2026-12-07 04:02:06
+Generated: 2026-12-08 08:02:24
 
-- Total LA persistent asset watch items: 96
+- Total LA persistent asset watch items: 82
 
 ## Priority LA Asset Watch Items
 
-- Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in...: Los Angeles, Unknown Stage, Track repeat project updates.
-- JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: Los Angeles, Unknown Stage, Track repeat project updates.
-- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts: Los Angeles, Unknown Stage, Track repeat project updates.
-- Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap...: Los Angeles, Unknown Stage, Track repeat project updates.
-- Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties: California, Unknown Stage, Track repeat project updates.
+- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
+- General Project Signal - Other / Unknown - Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Commun...: Los Angeles, Unknown Stage, Track repeat project updates.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, Unknown Stage, Track repeat project updates.
-- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
-- Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete...: California, Refinancing / Recapitalization, Track repeat project updates.
-- Construction Financing - Miami / Florida - Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
-- Office-to-Residential Conversion - Los Angeles / California - Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park: Los Angeles, Early Site Signal, Track repeat project updates.
+- Disposition / Exit - Georgia - A View From the Southeast: Why Retail Became Everyone’s Favorite Asset Class Again: Los Angeles, Unknown Stage, Track repeat project updates.
+- General Project Signal - Sun Belt - Banks’ Apartment Loan Distress Hits a 13-Year High: Los Angeles, Unknown Stage, Track repeat project updates.
+- Construction Financing - California - Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project: California, Unknown Stage, Track repeat project updates.
+- General Project Signal - Los Angeles / California - LAX people mover deal, Metro revised plans for Sepulveda rail line, and more: Los Angeles, Unknown Stage, Track repeat project updates.
+- General Project Signal - Santa Monica / California - Taller look revealed for high-rise at 1435 5th St. in Downtown Santa Monica: Santa Monica, Unknown Stage, Track repeat project updates.
+- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: California, Unknown Stage, Track repeat project updates.
 
 ## Koreatown / Wilshire Persistent Assets
 
@@ -39,7 +39,7 @@ Generated: 2026-12-07 04:02:06
 
 ## Stalled / Delayed LA Asset Watch
 
-- Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete...: California, Refinancing / Recapitalization, Track repeat project updates.
+- Construction Financing - California - Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project: California, Unknown Stage, Track repeat project updates.
 
 ## Construction / Delivery Transition Watch
 
@@ -47,11 +47,11 @@ Generated: 2026-12-07 04:02:06
 
 ## Recommended Local Follow-up Actions
 
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - Atlanta / Georgia - Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in....
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - Other / Unknown - Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chap....
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - San Francisco / California - IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: General Project Signal - Other / Unknown - Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Commun....
 - Monitor for repeated project updates: Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd..
+- Monitor for repeated project updates: Entitlement / Permitting - Los Angeles / California - 35 homes take shape at 2434 Birkdale Ave in Frogtown.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts.
+- Monitor for repeated project updates: Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - Georgia - A View From the Southeast: Why Retail Became Everyone’s Favorite Asset Class Again.

@@ -1,111 +1,108 @@
 # Developer Network & Relationship Graph Report
 
-Generated: 2026-12-07 04:01:52
+Generated: 2026-12-08 08:02:07
 
-- Total relationship edges: 95
-- Most connected developer / GP: JLL (8 edge(s))
-- Most connected lender / debt provider: jll (4 edge(s))
-- Most connected market: California (7 edge(s))
-- Strongest relationship edge: Blackstone -> California
-- Highest Woomi relevance edge: Blackstone -> California
+- Total relationship edges: 97
+- Most connected developer / GP: CBRE (8 edge(s))
+- Most connected lender / debt provider: walker & dunlop (3 edge(s))
+- Most connected market: Los Angeles (5 edge(s))
+- Strongest relationship edge: CBRE -> cbre
+- Highest Woomi relevance edge: Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M
 
 ## Top 10 Relationship Edges
 
-- Blackstone -> California: JV / Partnership, California, score 100. Review potential JV relevance.
-- Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 100. Review potential JV relevance.
-- Blackstone -> blackstone: JV / Partnership, California, score 100. Review potential JV relevance.
-- Kennedy Wilson -> kennedy wilson: Acquisition / Buyer, Seattle, score 100. Track GP relationship history.
-- Merchants Capital -> freddie mac: Financing Relationship, Atlanta / Georgia, score 97. Track GP relationship history.
-- JLL -> jll: JV / Partnership, Other / Unknown, score 95. Review potential JV relevance.
+- CBRE -> cbre: Financing Relationship, New York City / New York, score 98. Track GP relationship history.
+- Walker & Dunlop -> walker & dunlop: Financing Relationship, Miami / Florida, score 98. Track GP relationship history.
 - CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 93. Track GP relationship history.
-- Kennedy Wilson -> Acquisition - Seattle - Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M: Acquisition / Buyer, Seattle, score 92. Track GP relationship history.
-- Kennedy Wilson -> Seattle: Acquisition / Buyer, Seattle, score 92. Track GP relationship history.
-- JLL -> jll: JV / Partnership, Other / Unknown, score 91. Review potential JV relevance.
+- Walker & Dunlop -> Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
+- Walker & Dunlop -> Miami: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
+- Walker & Dunlop -> Miami / Florida: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
+- CBRE -> Acquisition - New York City / New York - CBRE Brokers $30M Sale of Brooklyn Apartment Building: Acquisition / Buyer, New York City / New York, score 88. Track GP relationship history.
+- CBRE -> New York City: Acquisition / Buyer, New York City / New York, score 88. Track GP relationship history.
+- CBRE -> New York City / New York: Acquisition / Buyer, New York City / New York, score 88. Track GP relationship history.
+- Bridge Investment Group -> northmarq: Financing Relationship, Other / Unknown, score 86. Track GP relationship history.
 
 ## Developer / GP Relationship Map
 
-- Blackstone -> California: JV / Partnership, California, score 100. Review potential JV relevance.
-- Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 100. Review potential JV relevance.
-- Blackstone -> blackstone: JV / Partnership, California, score 100. Review potential JV relevance.
-- Kennedy Wilson -> kennedy wilson: Acquisition / Buyer, Seattle, score 100. Track GP relationship history.
-- Merchants Capital -> freddie mac: Financing Relationship, Atlanta / Georgia, score 97. Track GP relationship history.
-- JLL -> jll: JV / Partnership, Other / Unknown, score 95. Review potential JV relevance.
+- CBRE -> cbre: Financing Relationship, New York City / New York, score 98. Track GP relationship history.
+- Walker & Dunlop -> walker & dunlop: Financing Relationship, Miami / Florida, score 98. Track GP relationship history.
 - CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 93. Track GP relationship history.
-- Kennedy Wilson -> Acquisition - Seattle - Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M: Acquisition / Buyer, Seattle, score 92. Track GP relationship history.
-- Kennedy Wilson -> Seattle: Acquisition / Buyer, Seattle, score 92. Track GP relationship history.
-- JLL -> jll: JV / Partnership, Other / Unknown, score 91. Review potential JV relevance.
+- Walker & Dunlop -> Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
+- Walker & Dunlop -> Miami: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
+- Walker & Dunlop -> Miami / Florida: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
+- CBRE -> Acquisition - New York City / New York - CBRE Brokers $30M Sale of Brooklyn Apartment Building: Acquisition / Buyer, New York City / New York, score 88. Track GP relationship history.
+- CBRE -> New York City: Acquisition / Buyer, New York City / New York, score 88. Track GP relationship history.
+- CBRE -> New York City / New York: Acquisition / Buyer, New York City / New York, score 88. Track GP relationship history.
+- Bridge Investment Group -> northmarq: Financing Relationship, Other / Unknown, score 86. Track GP relationship history.
 
 ## Lender / Debt Provider Relationship Map
 
-- Merchants Capital -> freddie mac: Financing Relationship, Atlanta / Georgia, score 97. Track GP relationship history.
-- JLL -> jll: JV / Partnership, Other / Unknown, score 95. Review potential JV relevance.
+- CBRE -> cbre: Financing Relationship, New York City / New York, score 98. Track GP relationship history.
+- Walker & Dunlop -> walker & dunlop: Financing Relationship, Miami / Florida, score 98. Track GP relationship history.
 - CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 93. Track GP relationship history.
-- JLL -> jll: JV / Partnership, Other / Unknown, score 91. Review potential JV relevance.
-- CBRE -> cbre: Financing Relationship, Other / Unknown, score 87. Track GP relationship history.
-- CBRE -> cbre: Financing Relationship, Other / Unknown, score 87. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 87. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 74. Track GP relationship history.
-- Berkadia -> berkadia: Financing Relationship, Other / Unknown, score 71. Track GP relationship history.
+- Bridge Investment Group -> northmarq: Financing Relationship, Other / Unknown, score 86. Track GP relationship history.
+- Freddie Mac -> freddie mac: Financing Relationship, Sun Belt, score 85. Track GP relationship history.
+- JLL -> jll: Financing Relationship, Georgia, score 82. Track GP relationship history.
+- Fannie Mae -> fannie mae: Financing Relationship, Other / Unknown, score 81. Track GP relationship history.
+- Walker & Dunlop -> walker & dunlop: Financing Relationship, Other / Unknown, score 81. Track GP relationship history.
+- Walker & Dunlop -> walker & dunlop: Financing Relationship, Other / Unknown, score 77. Track GP relationship history.
+- Disposition / Exit - Other / Unknown - Northmarq Brokers Sale of Newly Built Class A Multifamily Property in Lawrence Kansas -> northmarq: Financing Relationship, Other / Unknown, score 59. Monitor lender activity.
 
 ## Capital Partner / Institutional Flow Map
 
-- Blackstone -> blackstone: JV / Partnership, California, score 100. Review potential JV relevance.
-- Kennedy Wilson -> kennedy wilson: Acquisition / Buyer, Seattle, score 100. Track GP relationship history.
+- IPA -> essex: Disposition / Seller, Other / Unknown, score 65. Track GP relationship history.
+- Essex Realty Group -> essex: Disposition / Seller, Other / Unknown, score 63. Track GP relationship history.
 - Operational / Property Management Tech - Other / Unknown - AI, Automation & the Future of Multifamily Finance -> ares: Capital Flow, Other / Unknown, score 49. Monitor only.
 
 ## Market Relationship Map
 
-- Blackstone -> California: JV / Partnership, California, score 100. Review potential JV relevance.
-- Kennedy Wilson -> Seattle: Acquisition / Buyer, Seattle, score 92. Track GP relationship history.
-- Merchants Capital -> Atlanta: Financing Relationship, Atlanta / Georgia, score 89. Track GP relationship history.
-- Merchants Capital -> Atlanta / Georgia: Financing Relationship, Atlanta / Georgia, score 89. Track GP relationship history.
+- Walker & Dunlop -> Miami: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
+- Walker & Dunlop -> Miami / Florida: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
+- CBRE -> New York City: Acquisition / Buyer, New York City / New York, score 88. Track GP relationship history.
+- CBRE -> New York City / New York: Acquisition / Buyer, New York City / New York, score 88. Track GP relationship history.
 - Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
-- IPA -> California: Acquisition / Buyer, San Francisco / California, score 84. Track GP relationship history.
-- IPA -> San Francisco / California: Acquisition / Buyer, San Francisco / California, score 84. Track GP relationship history.
 - CBRE -> Atlanta: Acquisition / Buyer, Atlanta / Georgia, score 83. Track GP relationship history.
 - CBRE -> Atlanta / Georgia: Acquisition / Buyer, Atlanta / Georgia, score 83. Track GP relationship history.
+- PCCP -> Southeast: Financing Relationship, Southeast, score 83. Track GP relationship history.
+- Greystar -> Atlanta: Acquisition / Buyer, Atlanta / Georgia, score 80. Track GP relationship history.
 
 ## California / LA Relationship Signals
 
-- Blackstone -> California: JV / Partnership, California, score 100. Review potential JV relevance.
-- Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 100. Review potential JV relevance.
-- Blackstone -> blackstone: JV / Partnership, California, score 100. Review potential JV relevance.
-- IPA -> California: Acquisition / Buyer, San Francisco / California, score 84. Track GP relationship history.
-- Marcus & Millichap -> California: Disposition / Seller, California, score 69. Track GP relationship history.
-- Marcus & Millichap -> Disposition / Exit - California - Marcus & Millichap Del Mar Office Brokers Multifamily Manufactured Home Community Sale: Disposition / Seller, California, score 69. Track GP relationship history.
-- Refinancing - California - Bridge Loan Supports Completion of Income-Restricted Apartment Project for Qualifying Vete... -> California: Financing Relationship, California, score 69. Track LA / California activity.
+- Marcus & Millichap -> Los Angeles: Acquisition / Buyer, Los Angeles / California, score 77. Track GP relationship history.
+- Marcus & Millichap -> Los Angeles: Disposition / Seller, Los Angeles / California, score 69. Track GP relationship history.
+- PEF Advisors -> Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Acquisition / Buyer, California, score 69. Track GP relationship history.
+- PEF Advisors -> California: Acquisition / Buyer, California, score 69. Track GP relationship history.
+- Construction Financing - California - Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project -> California: Financing Relationship, California, score 68. Track LA / California activity.
 - JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio -> California: JV / Partnership, California, score 66. Review potential JV relevance.
-- Entitlement / Permitting - California - Apartments Proposed For 3888 7th Avenue, Sacramento -> California: Entitlement / Permitting, California, score 61. Track LA / California activity.
-- Entitlement / Permitting - California - Apartments Proposed For 3888 7th Avenue, Sacramento -> Sacramento: Entitlement / Permitting, California, score 61. Track LA / California activity.
+- Acquisition - California - Advanced Real Estate Buys Santa Ana Apartment Community for $25.5M -> California: Acquisition / Buyer, California, score 58. Track LA / California activity.
+- Entitlement / Permitting - Los Angeles / California - 35 homes take shape at 2434 Birkdale Ave in Frogtown -> Los Angeles: Entitlement / Permitting, Los Angeles / California, score 51. Monitor only.
+- Disposition / Exit - Los Angeles / California - Empirically, what’s going on with Measure ULA? -> Los Angeles: Disposition / Seller, Los Angeles / California, score 45. Monitor only.
+- General Project Signal - Los Angeles / California - LAX people mover deal, Metro revised plans for Sepulveda rail line, and more -> Los Angeles: Market Expansion, Los Angeles / California, score 40. Monitor only.
 
 ## Potential Woomi Partnership Signals
 
-- Blackstone -> California: JV / Partnership, California, score 100. Review potential JV relevance.
-- Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine: JV / Partnership, California, score 100. Review potential JV relevance.
-- Blackstone -> blackstone: JV / Partnership, California, score 100. Review potential JV relevance.
-- JLL -> jll: JV / Partnership, Other / Unknown, score 95. Review potential JV relevance.
-- JLL -> jll: JV / Partnership, Other / Unknown, score 91. Review potential JV relevance.
-- JLL -> JV / Partnership - Other / Unknown - JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois: JV / Partnership, Other / Unknown, score 87. Review potential JV relevance.
 - Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
-- JLL -> JV / Partnership - Other / Unknown - $110M in Financing, JV Equity Secured for Plainfield Apartment Project: JV / Partnership, Other / Unknown, score 83. Review potential JV relevance.
+- JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio -> California: JV / Partnership, California, score 66. Review potential JV relevance.
+- JV / Partnership - Atlanta / Georgia - Morehouse, Spelman Debut $147M Student Housing Project -> Atlanta: JV / Partnership, Atlanta / Georgia, score 47. Review potential JV relevance.
+- JV / Partnership - Atlanta / Georgia - Morehouse, Spelman Debut $147M Student Housing Project -> Atlanta / Georgia: JV / Partnership, Atlanta / Georgia, score 47. Review potential JV relevance.
 
 ## Canonical Relationship Map
 
 | Source | Target | Relationship | Confidence |
 | --- | --- | --- | ---: |
-| Blackstone | California | JV / Partnership | 100 |
-| Blackstone | California | JV / Partnership | 60 |
-| Blackstone | Blackstone | JV / Partnership | 75 |
-| Kennedy Wilson | Kennedy Wilson | Acquisition / Buyer | 75 |
-| Merchants Capital | Freddie Mac | Financing Relationship | 40 |
-| JLL | JLL | JV / Partnership | 75 |
 | CBRE | CBRE | Financing Relationship | 75 |
-| Kennedy Wilson | Kennedy Wilson | Acquisition / Buyer | 60 |
-| Kennedy Wilson | Seattle | Acquisition / Buyer | 40 |
-| JLL | JLL | JV / Partnership | 75 |
+| Walker & Dunlop | walker & dunlop | Financing Relationship | 40 |
+| CBRE | CBRE | Financing Relationship | 75 |
+| Walker & Dunlop | Los Angeles | Financing Relationship | 40 |
+| Walker & Dunlop | Sun Belt | Financing Relationship | 40 |
+| Walker & Dunlop | Sun Belt | Financing Relationship | 40 |
+| CBRE | CBRE | Acquisition / Buyer | 60 |
+| CBRE | New York | Acquisition / Buyer | 60 |
+| CBRE | New York | Acquisition / Buyer | 60 |
+| Bridge Investment Group | northmarq | Financing Relationship | 40 |
 
 ## Multi-Source Confirmation Summary
 
@@ -116,10 +113,10 @@ Relationship repeat strength uses unique canonical deal/event counts instead of 
 
 Ranked GP watchlist signals are available in `gp_watchlist_report.md`.
 - Valiance Capital: 77 (Tier 2 High Potential GP), Potential GP partnership candidate.
-- Blackstone: 76 (Tier 2 High Potential GP), Potential GP partnership candidate.
-- JLL: 75 (Tier 2 High Potential GP), Potential GP partnership candidate.
-- JLL: 75 (Tier 2 High Potential GP), Potential GP partnership candidate.
-- Kennedy Wilson: 73 (Tier 2 High Potential GP), Capital market and pricing discovery reference.
+- CBRE: 70 (Tier 2 High Potential GP), Capital market and pricing discovery reference.
+- Greystar: 68 (Tier 3 Monitoring GP), Capital market and pricing discovery reference.
+- Fannie Mae: 64 (Tier 3 Monitoring GP), Capital market and pricing discovery reference.
+- Toll Brothers Apartment Living: 63 (Tier 3 Monitoring GP), Potential GP partnership candidate.
 
 ## GP Source Expansion Summary
 
@@ -139,23 +136,23 @@ Longitudinal memory is available in `historical_memory_report.md`.
 
 ## Recommended Executive Follow-Up
 
-- Review potential JV relevance: Blackstone -> California (JV / Partnership).
-- Review potential JV relevance: Blackstone -> JV / Partnership - California - American Campus Communities Expands Partnership with UC Irvine (JV / Partnership).
-- Review potential JV relevance: Blackstone -> blackstone (JV / Partnership).
-- Track GP relationship history: Kennedy Wilson -> kennedy wilson (Acquisition / Buyer).
-- Track GP relationship history: Merchants Capital -> freddie mac (Financing Relationship).
-- Review potential JV relevance: JLL -> jll (JV / Partnership).
 - Track GP relationship history: CBRE -> cbre (Financing Relationship).
-- Track GP relationship history: Kennedy Wilson -> Acquisition - Seattle - Kennedy Wilson Acquires 295-Unit Owl Apartments in Seattle for $83.2M (Acquisition / Buyer).
+- Track GP relationship history: Walker & Dunlop -> walker & dunlop (Financing Relationship).
+- Track GP relationship history: CBRE -> cbre (Financing Relationship).
+- Track GP relationship history: Walker & Dunlop -> Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower (Financing Relationship).
+- Track GP relationship history: Walker & Dunlop -> Miami (Financing Relationship).
+- Track GP relationship history: Walker & Dunlop -> Miami / Florida (Financing Relationship).
+- Track GP relationship history: CBRE -> Acquisition - New York City / New York - CBRE Brokers $30M Sale of Brooklyn Apartment Building (Acquisition / Buyer).
+- Track GP relationship history: CBRE -> New York City (Acquisition / Buyer).
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 582
-- Canonical projects: 149
-- Duplicate project clusters: 103
-- Persistent assets tracked: 149
-- LA persistent asset watch items: 96
+- Raw project references: 573
+- Canonical projects: 139
+- Duplicate project clusters: 97
+- Persistent assets tracked: 139
+- LA persistent asset watch items: 82
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

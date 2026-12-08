@@ -1,37 +1,37 @@
 # 한국어 기회 레이더 리포트
 
-- 생성 시각: 2026-12-07 04:01:45
+- 생성 시각: 2026-12-08 08:01:56
 - 참고 원문 파일: `opportunity_radar_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 주요 기회 신호
 
-- JV / Partnership Gap: California, 학생주택, 점수 90 (Immediate Opportunity Watch; Add to executive opportunity review)
-- Acquisition Opportunity: Seattle, 아파트, 점수 89 (Immediate Opportunity Watch; Add to executive opportunity review)
-- Construction Financing Gap: Atlanta / Georgia, 어포더블 하우징, 점수 87 (Immediate Opportunity Watch; Add to executive opportunity review)
-- JV / Partnership Gap: 기타 / 미확인, BTR / 단독주택 임대, 점수 86 (Immediate Opportunity Watch; Add to executive opportunity review)
-- Acquisition Opportunity: Atlanta / Georgia, 아파트, 점수 85 (Immediate Opportunity Watch; Add to executive opportunity review)
-- Acquisition Opportunity: San Francisco / California, 아파트, 점수 85 (Immediate Opportunity Watch; Add to executive opportunity review)
-- Construction Financing Gap: 기타 / 미확인, 아파트, 점수 84 (Immediate Opportunity Watch; Add to executive opportunity review)
-- JV / Partnership Gap: 기타 / 미확인, 아파트, 점수 84 (Immediate Opportunity Watch; Add to executive opportunity review)
-- Office-to-Residential Conversion Opportunity: 기타 / 미확인, 아파트, 점수 83 (Immediate Opportunity Watch; Add to executive opportunity review)
+- Acquisition Opportunity: New York City / New York, 아파트, 점수 88 (Immediate Opportunity Watch; Add to executive opportunity review)
+- Construction Financing Gap: Miami / Florida, 어포더블 하우징, 점수 88 (Immediate Opportunity Watch; Add to executive opportunity review)
+- Construction Financing Gap: Southeast, 아파트, 점수 87 (Immediate Opportunity Watch; Add to executive opportunity review)
+- Acquisition Opportunity: Atlanta / Georgia, 아파트, 점수 86 (Immediate Opportunity Watch; Add to executive opportunity review)
+- Refinancing Gap: 기타 / 미확인, 아파트, 점수 83 (Immediate Opportunity Watch; Add to executive opportunity review)
 - Acquisition Opportunity: Atlanta / Georgia, 아파트, 점수 82 (Immediate Opportunity Watch; Add to executive opportunity review)
+- JV / Partnership Gap: Phoenix / Arizona, 아파트, 점수 82 (Immediate Opportunity Watch; Add to executive opportunity review)
+- Acquisition Opportunity: Los Angeles / California, 멀티패밀리, 점수 81 (Immediate Opportunity Watch; Add to executive opportunity review)
+- GP Capability Partnership Opportunity: Los Angeles / California, 아파트, 점수 81 (Immediate Opportunity Watch; Add to executive opportunity review)
+- GP Capability Partnership Opportunity: 기타 / 미확인, 아파트, 점수 80 (Immediate Opportunity Watch; Add to executive opportunity review)
 
 ## LA / California 기회
 
-- JV / Partnership Gap: California, 학생주택, 점수 90 (Evaluate LA / California entitlement, zoning, or local GP partnership relevance)
-- Acquisition Opportunity: San Francisco / California, 아파트, 점수 85 (Use as a possible acquisition, pricing, or distressed basis benchmark)
-- LA / California Entitlement Opportunity: California, 제조주택, 점수 81 (Evaluate LA / California entitlement, zoning, or local GP partnership relevance)
-- Refinancing Gap: California, 어포더블 하우징, 점수 69 (Evaluate LA / California entitlement, zoning, or local GP partnership relevance)
-- JV / Partnership Gap: California, 학생주택, 점수 64 (Evaluate LA / California entitlement, zoning, or local GP partnership relevance)
+- Acquisition Opportunity: Los Angeles / California, 멀티패밀리, 점수 81 (Use as a possible acquisition, pricing, or distressed basis benchmark)
+- GP Capability Partnership Opportunity: Los Angeles / California, 아파트, 점수 81 (Map possible GP partnership or capability-building relationship)
+- Acquisition Opportunity: California, 시니어 하우징, 점수 77 (Evaluate LA / California entitlement, zoning, or local GP partnership relevance)
+- Construction Financing Gap: California, 주거복합, 점수 65 (Evaluate LA / California entitlement, zoning, or local GP partnership relevance)
+- Acquisition Opportunity: California, 아파트, 점수 64 (Evaluate LA / California entitlement, zoning, or local GP partnership relevance)
 
 ## JV / Partnership Gap
 
-- Blackstone: California, 학생주택, 점수 90 (Evaluate LA / California entitlement, zoning, or local GP partnership relevance)
-- JLL: 기타 / 미확인, BTR / 단독주택 임대, 점수 86 (Map possible GP partnership or capability-building relationship)
-- JLL: 기타 / 미확인, 아파트, 점수 84 (Map possible GP partnership or capability-building relationship)
-- CBRE: 기타 / 미확인, 아파트, 점수 82 (Map possible GP partnership or capability-building relationship)
-- CBRE: 기타 / 미확인, 아파트, 점수 82 (Map possible GP partnership or capability-building relationship)
+- Toll Brothers Apartment Living: Phoenix / Arizona, 아파트, 점수 82 (Map possible GP partnership or capability-building relationship)
+- Marcus & Millichap: Los Angeles / California, 아파트, 점수 81 (Map possible GP partnership or capability-building relationship)
+- Walker & Dunlop: 기타 / 미확인, 아파트, 점수 80 (Map possible GP partnership or capability-building relationship)
+- Freddie Mac: Sun Belt, 아파트, 점수 80 (Map possible GP partnership or capability-building relationship)
+- JLL: Georgia, 일반 주거, 점수 79 (Map possible GP partnership or capability-building relationship)
 
 ## 추천 후속 조치
 

@@ -1,18 +1,18 @@
 # Routing Balance Report
 
-- Market Intelligence count: 10
-- Development Activity count: 51
-- GP / Capital Activity count: 6
-- Excluded count: 1
+- Market Intelligence count: 11
+- Development Activity count: 52
+- GP / Capital Activity count: 3
+- Excluded count: 2
 - Rent/Demand candidate count: 5
-- Project anchor article count: 42
-- Development-excluded transaction article count: 6
-- Low-value promotional excluded count: 1
-- Site / Parcel positive candidates count: 6
+- Project anchor article count: 45
+- Development-excluded transaction article count: 3
+- Low-value promotional excluded count: 2
+- Site / Parcel positive candidates count: 4
 - Site / Parcel excluded transaction count: 0
 - Source missing count: 0
 - Market missing count: 0
-- Stage missing count: 55
+- Stage missing count: 54
 
 ## Rent/Demand Titles
 - Multifamily Absorption Rate Jumps to Three-Year High
@@ -23,26 +23,25 @@
 
 ## Excluded Promotional Articles
 - AI, Automation & the Future of Multifamily Finance | promotional/event keyword: whitepaper
+- Building Workforce Readiness for Multifamily Properties | promotional/event keyword: whitepaper
 
 ## Site / Parcel Included Examples
-- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts | Development Activity | site/parcel signal with project anchor: parcel
+- NR Investments Lands $130M to Build Miami Residential Tower | Development Activity | site/parcel signal with project anchor: to build
 - Student housing complex coming to Santa Monica College's Bundy campus | Development Activity | site/parcel signal with project anchor: to build
-- Joint Venture Lands $96M Construction Loan for 404-Unit Coconut Creek Project | Development Activity | site/parcel signal with project anchor: to build
-- Hillpointe Acquires Site for 396-Unit Multifamily Development in Aurora, CO | Development Activity | site/parcel signal with project anchor: development site
-- Integra Nabs $61M to Build Townhomes in Boca Raton | Development Activity | site/parcel signal with project anchor: to build
-- State Parks Commission signs off on Dodger Stadium Gondola | Development Activity | site/parcel signal with project anchor: to build
+- PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Carolina | Development Activity | site/parcel signal with project anchor: acres + development/site signal
+- Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles | Development Activity | site/parcel signal with project anchor: development site
 
 ## Site / Parcel Excluded Transaction Examples
 - None
 
 ## Sample Validation
-- Senior Loan Secured for the Construction of a Class A Luxury Multifamily Community in Chapel Hills Meadowmont Neighborhood | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 468-unit; address/street: 5115 barbee chapel road; project/asset term: project; project financing tied to anchor: construction loan)
-- CBRE Arranges Sale of 10.18-Acre Parcel of Land Permitted for the Construction of 332-Unit Garden Style Apartments in Waltham Massachusetts | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 18-acre; address/street: 265 winter street; site/parcel signal: parcel; project/asset term: development)
-- Integritas Capital Lends $54M for Brooklyn Multifamily Tower | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 99-unit; address/street: 44 hoyt street; project/asset term: project; project financing tied to anchor: construction financing)
+- Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Community in Sioux Falls | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 350-unit; project/asset term: development)
+- NR Investments Lands $130M to Build Miami Residential Tower | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 398 apartments; execution milestone: to build; project/asset term: development; project financing tied to anchor: construction loan)
+- 124-unit affordable housing complex planned at 1463 S. Wellesley Ave. in Sawtelle | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (unit/site count: 124-unit; address/street: 1463 s. wellesley ave; project/asset term: project)
 - Student housing complex coming to Santa Monica College's Bundy campus | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (execution milestone: to build; project/asset term: development)
 - Empirically, what’s going on with Measure ULA? | Market Intelligence | rent_demand=No | market, macro, research, or supply-demand article without confirmed deal or project event
-- Office-to-housing conversion underway at 4727 Wilshire Blvd. in Hancock Park | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (address/street: 4727 wilshire blvd; project/asset term: apartments)
-- Apartments Proposed For 3888 7th Avenue, Sacramento | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (address/street: 3888 7th avenue; execution milestone: proposed; project/asset term: development)
-- Merchants Capital Secures $23.8M Construction Financing for Affordable Housing Project in Southeast Atlanta | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (project/asset term: project; project financing tied to anchor: construction financing)
-- IPA Arranges $37.6M in Acquisition Financing for Two Bay Area Multifamily Properties | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 196 units; project financing tied to anchor: acquisition financing)
-- JLL Secures $109.9M in Financing for Multifamily Development in Plainfield, Illinois | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 332 units; project/asset term: project)
+- PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Carolina | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 468 apartments; project/asset term: development; project financing tied to anchor: construction loan)
+- CBRE Brokers $30M Sale of Brooklyn Apartment Building | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 51 units; address/street: 59 bogart st; project/asset term: apartments)
+- Northmarq Arranges $30.3M Loan for Refinancing of Apartment Community in Olympia, Washington | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 128-unit; project/asset term: development)
+- 400-Unit Mesa, AZ Apartment Community Trades for $120M | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 400-unit; address/street: 10141 e. williams field rd; project/asset term: community)
+- ORIX Acquires Buckhead Apartments for $83M | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 391-unit; address/street: 3478 lakeside dr; project/asset term: development)

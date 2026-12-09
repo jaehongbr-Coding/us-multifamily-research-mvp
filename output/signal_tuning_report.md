@@ -1,25 +1,27 @@
 # Signal Tuning Report
 
-Generated: 2026-12-08 08:01:56
+Generated: 2026-12-09 07:30:13
 
 ## Top Strategic Relevance Articles
 
-- 92 / richness 75: North River Partners Joint Venture Closed a Bridge Loan for Newly Developed 138-Unit Independent Living Community in South Carolina (Yield PRO, Other / Unknown) - JV or partnership activity; lease-up or absorption behavior; large-scale refinance tied to strategy
-- 86 / richness 85: Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio (Connect CRE California, California) - JV or partnership activity; institutional acquisition behavior
-- 74 / richness 100: CBRE Brokers $30M Sale of Brooklyn Apartment Building (REBusiness Online, New York City / New York) - institutional acquisition behavior
-- 70 / richness 85: ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE, Phoenix / Arizona) - institutional acquisition behavior
-- 70 / richness 85: Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles (REBusiness Online, Los Angeles / California) - institutional acquisition behavior
-- 67 / richness 70: PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park (Connect CRE, California) - institutional acquisition behavior
-- 67 / richness 55: Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Community in Sioux Falls (Yield PRO, Other / Unknown) - platform or fund activity
-- 64 / richness 75: Dwight Investment Management Provides $42M Loan for Refinancing of College Station Apartment Complex (REBusiness Online, New York City / New York) - large-scale refinance tied to strategy
-- 63 / richness 55: Clear Investment Group Acquires 398-Unit Multifamily Portfolio in Cincinnati (Connect CRE Apartments, Other / Unknown) - institutional acquisition behavior
-- 61 / richness 45: Empirically, what’s going on with Measure ULA? (Urbanize LA, Los Angeles / California) - sponsor expansion; entitlement persistence; limited article: title/lead-based review needed; classification confidence penalty
+- 86 / richness 85: JLL Arranges Sale, Financing of 168-Unit Seniors Housing Community in Southern California (REBusiness Online, California) - JV or partnership activity; institutional acquisition behavior
+- 79 / richness 55: JLL Arranges Sale of 163-Unit Harper Apartments in St. Paul (REBusiness Online, Other / Unknown) - JV or partnership activity; institutional acquisition behavior
+- 74 / richness 100: Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego (REBusiness Online, California) - institutional acquisition behavior
+- 74 / richness 100: Marcus & Millichap Brokers $6.2M Sale of Childcare Facility in Vernon Hills, Illinois (REBusiness Online, Miami / Florida) - institutional acquisition behavior
+- 73 / richness 90: SL Green Secures $500M Financing for Midtown Residential Conversion (Connect CRE Apartments, New York) - JV or partnership activity
+- 70 / richness 85: ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE Phoenix, Phoenix / Arizona) - institutional acquisition behavior
+- 70 / richness 75: Joint Venture To Develop 260-Unit Affordable Housing Project in Mesquite, Texas (REBusiness Online, Texas) - JV or partnership activity
+- 68 / richness 75: Developer Integra Buys Waterfront Properties on Miami Beach’s Venetian Islands (Commercial Observer, Miami / Florida) - institutional acquisition behavior
+- 67 / richness 70: PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park (Connect CRE Orange County, California) - institutional acquisition behavior
+- 66 / richness 85: San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan (Connect CRE, California) - large-scale refinance tied to strategy
 
 ## Low Quality Evidence Candidates
 
 - 0: Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
+- 0: Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily) - confidence unknown; integrity valid
 - 0: Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily) - confidence unknown; integrity valid
 - 0: AI, Automation & the Future of Multifamily Finance (Multifamily Executive) - confidence low; integrity low_value_promotional
+- 0: Multifamily Built-for-Rent Share Rises (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
 - 0: Second Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
 - 0: Multifamily Developer Confidence Weakens in Third Quarter (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
 - 0: Multifamily Developer Confidence Weakens in Second Quarter (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
@@ -30,8 +32,6 @@ Generated: 2026-12-08 08:01:56
 - 0: Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily) - confidence medium; integrity valid
 - 0: Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily) - confidence medium; integrity valid
 - 0: Morehouse, Spelman Debut $147M Student Housing Project (Connect CRE Atlanta) - confidence low; integrity valid
-- 0: Building Workforce Readiness for Multifamily Properties (Multifamily Executive) - confidence low; integrity low_value_promotional
-- 0: ORIX Acquires Buckhead Apartments for $83M (Connect CRE Atlanta) - confidence high; integrity valid
 
 ## Potential Parsing Integrity Issues
 
@@ -41,7 +41,7 @@ Generated: 2026-12-08 08:01:56
 ## Financing Bias Observations
 
 - Financing-oriented articles: 20
-- Development / sponsor behavior articles: 33
+- Development / sponsor behavior articles: 30
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

@@ -1,32 +1,32 @@
 # LLM Prompt Quality Report
 
-Generated: 2026-12-08 08:02:07
+Generated: 2026-12-09 07:30:20
 
-- Total prompts reviewed: 41
-- Average prompt quality score: 92.1
-- Excellent prompts: 34
-- Good prompts: 7
+- Total prompts reviewed: 36
+- Average prompt quality score: 92.9
+- Excellent prompts: 30
+- Good prompts: 6
 - Needs Improvement prompts: 0
 - Poor prompts: 0
 
 ## Top 5 Strongest Prompts
 
-- 98 (Excellent): CBRE Brokers $30M Sale of Brooklyn Apartment Building
-- 98 (Excellent): ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M
-- 98 (Excellent): Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles
-- 98 (Excellent): KLNB Brokers $24M Sale of Norfolk Apartment Community
-- 98 (Excellent): Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trader Joe’s
+- 98 (Excellent): Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego
+- 98 (Excellent): Marcus & Millichap Brokers $6.2M Sale of Childcare Facility in Vernon Hills, Illinois
+- 98 (Excellent): SL Green Secures $500M Financing for Midtown Residential Conversion
+- 98 (Excellent): Developer Integra Buys Waterfront Properties on Miami Beach’s Venetian Islands
+- 98 (Excellent): Joint Venture To Develop 260-Unit Affordable Housing Project in Mesquite, Texas
 
 ## Top 5 Weakest Prompts
 
-- 74 (Good): Clear Investment Group Acquires 398-Unit Multifamily Portfolio in Cincinnati - Missing: missing extracted numbers; missing market focus; missing market signal
-- 74 (Good): Pennrose Completes 61-Unit Mixed-Income Multifamily Project in Providence - Missing: missing extracted numbers; missing market focus; missing market signal
-- 74 (Good): Northmarq Brokers Sale of Newly Built Class A Multifamily Property in Lawrence Kansas - Missing: missing extracted numbers; missing market focus; missing market signal
-- 74 (Good): Declining Conditions for Multifamily Missing Middle - Missing: missing extracted numbers; missing market focus; missing market signal
-- 82 (Good): Northmarq Arranges $30.3M Loan for Refinancing of Apartment Community in Olympia, Washington - Missing: missing market focus; missing market signal
+- 74 (Good): JLL Arranges Sale of 163-Unit Harper Apartments in St. Paul - Missing: missing extracted numbers; missing market focus; missing market signal
+- 74 (Good): McShane Construction Company Completes 248-Unit Luxury Apartment Residence in West Allis Wisconsin - Missing: missing extracted numbers; missing market focus; missing market signal
+- 82 (Good): JLL Arranges Sale, Financing of 168-Unit Seniors Housing Community in Southern California - Missing: missing extracted numbers; missing market signal
+- 82 (Good): Landmark, Peninsula Complete 700-Bed Student Housing Project Near Binghamton University - Missing: missing extracted numbers; missing market signal
+- 82 (Good): 124-unit affordable housing complex planned at 1463 S. Wellesley Ave. in Sawtelle - Missing: missing extracted numbers; missing market signal
 
 ## Common Missing Context Issues
 
-- missing market focus: 13
-- missing market signal: 11
+- missing market signal: 12
 - missing extracted numbers: 6
+- missing market focus: 5

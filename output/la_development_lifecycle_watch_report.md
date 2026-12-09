@@ -1,17 +1,19 @@
 # LA Development Lifecycle Watch Report
 
-Generated: 2026-12-08 08:02:24
+Generated: 2026-12-09 07:30:35
 
-- Total LA lifecycle watch items: 39
+- Total LA lifecycle watch items: 51
 
 ## LA Lifecycle Stage Distribution
 
-- Unknown Stage: 27
-- Site Acquisition / Site Control: 5
-- Early Site Signal: 3
+- Unknown Stage: 29
+- Site Acquisition / Site Control: 6
+- Early Site Signal: 5
+- Refinancing / Recapitalization: 3
+- Entitlement Under Review: 3
+- Delivery / Opening: 2
 - Building Permit / Construction Permit: 2
 - Entitled / Approved: 1
-- Entitlement Under Review: 1
 
 ## Koreatown / Wilshire Lifecycle Watch
 
@@ -52,24 +54,24 @@ Generated: 2026-12-08 08:02:24
 
 ## Recommended LA Lifecycle Follow-up Actions
 
-- Monitor lifecycle status for repeated confirmation: Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower.
-- Monitor lifecycle status for repeated confirmation: Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles.
-- Monitor lifecycle status for repeated confirmation: Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles.
-- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California.
+- Monitor lifecycle status for repeated confirmation: Construction Financing - California - $111.2M Construction Financing Arranged for Trophy Mixed-Use Development in Downtown Redwo....
+- Monitor lifecycle status for repeated confirmation: Acquisition - California - Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego.
+- Monitor lifecycle status for repeated confirmation: Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego.
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - California - Marcus & Millichap Arranges Sale of 26-Unit Luxury Multifamily Property in Sunnyvale Calif....
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Encino Office Brokers Sale of Luxury Multifamily Property in Los Angele....
+- Monitor lifecycle status for repeated confirmation: JV / Partnership - California - JLL Arranges Sale, Financing of 168-Unit Seniors Housing Community in Southern California.
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $19.65M Sale of Six-Property Multifamily Portfolio in Los Angel....
 - Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
-- Monitor lifecycle status for repeated confirmation: General Project Signal - Sun Belt - Banks’ Apartment Loan Distress Hits a 13-Year High.
-- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Georgia - A View From the Southeast: Why Retail Became Everyone’s Favorite Asset Class Again.
-- Monitor permit status, financing, and construction-start readiness: Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 72
-- Newly detected projects: 48
+- Lifecycle transitions analyzed: 74
+- Newly detected projects: 39
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 38
+- LA lifecycle transition watch items: 50
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -77,10 +79,10 @@ Generated: 2026-12-08 08:02:24
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 573
-- Canonical projects: 139
-- Duplicate project clusters: 97
-- Persistent assets tracked: 139
-- LA persistent asset watch items: 82
+- Raw project references: 596
+- Canonical projects: 134
+- Duplicate project clusters: 88
+- Persistent assets tracked: 134
+- LA persistent asset watch items: 96
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

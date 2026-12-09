@@ -1,7 +1,7 @@
 ﻿run_id,run_date,cluster_title,persistence_label,trend_direction,consecutive_run_count,7d_presence,30d_presence,average_article_count,average_confidence,article_count,retained_count,source_diversity,lender_diversity,dominant_market,confidence_label,regime_shift_signal,synthesis_participation
-20261208-080156-5fc243f5,2026-12-08,Construction financing still selective,Weakening,weakening,43,8,31,5.52,3.48,5,5,5,2,Miami / Florida,Broadly Confirmed,Construction financing still selective visibility is weakening versus prior runs.,
-20261208-080156-5fc243f5,2026-12-08,Institutional recap over expansion,Building,stable,4,6,26,2.16,2.35,2,2,1,1,New York City / New York,Source-Concentrated,steady visibility,
-20261208-080156-5fc243f5,2026-12-08,JV / partnership activity observed,Weakening,weakening,224,8,31,7.13,3.77,4,4,4,1,Phoenix / Arizona,Moderate Signal,JV / partnership activity observed visibility is weakening versus prior runs.,
-20261208-080156-5fc243f5,2026-12-08,LA entitlement precedent accumulation,Weakening,weakening,224,8,31,7.65,3.0,6,6,3,0,Los Angeles / California,Moderate Signal,LA entitlement precedent accumulation visibility is weakening versus prior runs.,
-20261208-080156-5fc243f5,2026-12-08,Refinancing pressure unresolved,Building,accelerating,4,6,26,2.58,2.52,3,3,2,1,New York City / New York,Moderate Signal,Refinancing pressure unresolved signal is accelerating versus prior runs.,
-20261208-080156-5fc243f5,2026-12-08,Sun Belt lease-up pressure watch,Building,stable,224,8,31,3.19,2.68,5,5,3,2,Georgia,Moderate Signal,steady visibility,
+20261209-073013-05341b0b,2026-12-09,Construction financing still selective,Weakening,weakening,44,8,31,5.48,3.48,3,3,3,2,California,Moderate Signal,Construction financing still selective visibility is weakening versus prior runs.,
+20261209-073013-05341b0b,2026-12-09,Institutional recap over expansion,Building,stable,5,6,26,2.1,2.32,2,2,1,1,Los Angeles / California,Source-Concentrated,steady visibility,
+20261209-073013-05341b0b,2026-12-09,JV / partnership activity observed,Persistent,stable,225,8,31,7.19,3.74,7,7,4,1,New York,Moderate Signal,steady visibility,
+20261209-073013-05341b0b,2026-12-09,LA entitlement precedent accumulation,Building,stable,225,8,31,7.65,3.0,7,7,3,0,Los Angeles / California,Source-Concentrated,steady visibility,
+20261209-073013-05341b0b,2026-12-09,Refinancing pressure unresolved,Weakening,weakening,5,6,26,2.52,2.48,2,2,1,1,Los Angeles / California,Source-Concentrated,Refinancing pressure unresolved visibility is weakening versus prior runs.,
+20261209-073013-05341b0b,2026-12-09,Sun Belt lease-up pressure watch,Weakening,weakening,225,8,31,3.23,2.65,4,4,2,0,,Source-Concentrated,Sun Belt lease-up pressure watch visibility is weakening versus prior runs.,

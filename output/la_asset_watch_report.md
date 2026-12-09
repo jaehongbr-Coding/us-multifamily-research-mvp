@@ -1,34 +1,34 @@
 # LA / Southern California Asset Watch Report
 
-Generated: 2026-12-08 08:02:23
+Generated: 2026-12-09 07:30:34
 
-- Total LA / Southern California asset watch items: 44
+- Total LA / Southern California asset watch items: 54
 
 ## Top LA Site-Level Opportunities
 
-- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
+- Construction Financing - California - $111.2M Construction Financing Arranged for Trophy Mixed-Use Development in Downtown Redwo...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
 - Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
 - Entitlement / Permitting - Los Angeles / California - 35 homes take shape at 2434 Birkdale Ave in Frogtown: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
-- Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
-- General Project Signal - Other / Unknown - Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Commun...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
-- Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
-- Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
+- Disposition / Exit - California - Marcus & Millichap Arranges Sale of 26-Unit Luxury Multifamily Property in Sunnyvale Calif...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Encino Office Brokers Sale of Luxury Multifamily Property in Los Angele...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- Acquisition - California - Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego: Los Angeles, Lease-Up / Delivery, la_asset_opportunity_score 100.
+- Entitlement / Permitting - Los Angeles / California - The Affordability Crisis Nithya Raman Inherits: Los Angeles, Entitlement Play, la_asset_opportunity_score 99.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $19.65M Sale of Six-Property Multifamily Portfolio in Los Angel...: Los Angeles, General Asset Signal, la_asset_opportunity_score 98.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, General Asset Signal, la_asset_opportunity_score 96.
-- Entitlement / Permitting - Santa Monica / California - Student housing complex coming to Santa Monica College's Bundy campus: Los Angeles, Entitlement Play, la_asset_opportunity_score 94.
-- Disposition / Exit - Georgia - A View From the Southeast: Why Retail Became Everyone’s Favorite Asset Class Again: Los Angeles, General Asset Signal, la_asset_opportunity_score 91.
 
 ## Top LA Site-Level Risks
 
-- Construction Financing - California - Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project: Los Angeles, General Asset Signal, la_asset_risk_score 63.
-- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Los Angeles, Acquisition / Site Control, la_asset_risk_score 41.
-- Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project: Los Angeles, General Asset Signal, la_asset_risk_score 39.
-- JV / Partnership - California - Valiance Capital and ArrowMark Partners Acquire Berkeley Student Housing Portfolio: Los Angeles, General Asset Signal, la_asset_risk_score 37.
+- Construction Financing - California - Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project: Los Angeles, General Asset Signal, la_asset_risk_score 64.
+- Construction Financing - California - $111.2M Construction Financing Arranged for Trophy Mixed-Use Development in Downtown Redwo...: Los Angeles, General Asset Signal, la_asset_risk_score 59.
+- Refinancing - California - San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 57.
+- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 46.
+- Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project: Los Angeles, General Asset Signal, la_asset_risk_score 40.
+- Entitlement / Permitting - Other / Unknown - Plans Approved For 790 Mission Avenue, San Rafael: Los Angeles, Construction-Ready Pipeline, la_asset_risk_score 36.
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Los Angeles, Entitlement Play, la_asset_risk_score 34.
+- Entitlement / Permitting - Los Angeles / California - The Affordability Crisis Nithya Raman Inherits: Los Angeles, Entitlement Play, la_asset_risk_score 34.
 - Entitlement / Permitting - Santa Monica / California - Student housing complex coming to Santa Monica College's Bundy campus: Los Angeles, Entitlement Play, la_asset_risk_score 34.
-- Disposition / Exit - Los Angeles / California - Empirically, what’s going on with Measure ULA?: Los Angeles, General Asset Signal, la_asset_risk_score 34.
 - Acquisition - California - Advanced Real Estate Buys Santa Ana Apartment Community for $25.5M: Los Angeles, General Asset Signal, la_asset_risk_score 34.
-- Disposition / Exit - Other / Unknown - Northmarq Brokers Sale of Newly Built Class A Multifamily Property in Lawrence Kansas: Los Angeles, General Asset Signal, la_asset_risk_score 34.
-- Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Los Angeles, Entitlement Play, la_asset_risk_score 33.
-- General Project Signal - Santa Monica / California - Taller look revealed for high-rise at 1435 5th St. in Downtown Santa Monica: Los Angeles, General Asset Signal, la_asset_risk_score 33.
 
 ## Koreatown / Wilshire Site Watch
 
@@ -36,7 +36,7 @@ Generated: 2026-12-08 08:02:23
 
 ## DTLA / Office Conversion Site Watch
 
-- Vanbarton Closes On $132M Acquisition, Loan For Back Bay Conversion: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 81.
+- None detected.
 
 ## Hollywood / TOD Site Watch
 
@@ -56,35 +56,35 @@ Generated: 2026-12-08 08:02:23
 
 ## Local Sponsor / Developer Watch
 
-- Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
-- Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
-- General Project Signal - Other / Unknown - Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Commun...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
-- Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
-- Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
+- Construction Financing - California - $111.2M Construction Financing Arranged for Trophy Mixed-Use Development in Downtown Redwo...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- Disposition / Exit - California - Marcus & Millichap Arranges Sale of 26-Unit Luxury Multifamily Property in Sunnyvale Calif...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Encino Office Brokers Sale of Luxury Multifamily Property in Los Angele...: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- Acquisition - California - Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego: Los Angeles, Lease-Up / Delivery, la_asset_opportunity_score 100.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $19.65M Sale of Six-Property Multifamily Portfolio in Los Angel...: Los Angeles, General Asset Signal, la_asset_opportunity_score 98.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, General Asset Signal, la_asset_opportunity_score 96.
-- Disposition / Exit - Georgia - A View From the Southeast: Why Retail Became Everyone’s Favorite Asset Class Again: Los Angeles, General Asset Signal, la_asset_opportunity_score 91.
-- 124-unit affordable housing complex planned at 1463 S. Wellesley Ave. in Sawtelle: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 90.
-- 400-Unit Mesa, AZ Apartment Community Trades for $120M: Los Angeles, General Asset Signal, la_asset_opportunity_score 90.
-- General Project Signal - Sun Belt - Banks’ Apartment Loan Distress Hits a 13-Year High: Los Angeles, General Asset Signal, la_asset_opportunity_score 90.
+- Acquisition - Other / Unknown - JLL Capital Markets Closes $9.3M Sale of Mixed-Use asset in Philadelphia Pennsylvania: Los Angeles, General Asset Signal, la_asset_opportunity_score 94.
+- Marcus & Millichap Encino Office Brokers Sale of Luxury Multifamily Property in Los Angeles: Los Angeles, General Asset Signal, la_asset_opportunity_score 91.
+- Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego: Los Angeles, Lease-Up / Delivery, la_asset_opportunity_score 91.
+- JV / Partnership - California - JLL Arranges Sale, Financing of 168-Unit Seniors Housing Community in Southern California: Los Angeles, General Asset Signal, la_asset_opportunity_score 90.
 
 ## Recommended LA Asset Follow-up Actions
 
-- Monitor asset for repeated local confirmation: Construction Financing - Miami / Florida - NR Investments Lands $130M to Build Miami Residential Tower.
+- Review parcel clue, entitlement path, sponsor, and comparable sites: Construction Financing - California - $111.2M Construction Financing Arranged for Trophy Mixed-Use Development in Downtown Redwo....
+- Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square.
 - Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd..
 - Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Los Angeles / California - 35 homes take shape at 2434 Birkdale Ave in Frogtown.
-- Monitor asset for repeated local confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California.
-- Monitor asset for repeated local confirmation: General Project Signal - Other / Unknown - Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Commun....
-- Monitor asset for repeated local confirmation: Acquisition - Los Angeles / California - Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles.
-- Monitor asset for repeated local confirmation: Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles.
-- Monitor asset for repeated local confirmation: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
+- Review parcel clue, entitlement path, sponsor, and comparable sites: Disposition / Exit - California - Marcus & Millichap Arranges Sale of 26-Unit Luxury Multifamily Property in Sunnyvale Calif....
+- Monitor asset for repeated local confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Encino Office Brokers Sale of Luxury Multifamily Property in Los Angele....
+- Review parcel clue, entitlement path, sponsor, and comparable sites: Acquisition - California - Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego.
+- Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Los Angeles / California - The Affordability Crisis Nithya Raman Inherits.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 72
-- LA lifecycle watch items: 39
-- Stage mix: Site Acquisition / Site Control: 7, Unknown Stage: 51, Refinancing / Recapitalization: 5, Building Permit / Construction Permit: 2, Delivery / Opening: 2
+- Lifecycle records: 74
+- LA lifecycle watch items: 51
+- Stage mix: Unknown Stage: 48, Delivery / Opening: 2, Refinancing / Recapitalization: 5, Building Permit / Construction Permit: 2, Site Acquisition / Site Control: 7
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -92,11 +92,11 @@ Generated: 2026-12-08 08:02:23
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 72
-- Newly detected projects: 48
+- Lifecycle transitions analyzed: 74
+- Newly detected projects: 39
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 38
+- LA lifecycle transition watch items: 50
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -104,10 +104,10 @@ Generated: 2026-12-08 08:02:23
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 573
-- Canonical projects: 139
-- Duplicate project clusters: 97
-- Persistent assets tracked: 139
-- LA persistent asset watch items: 82
+- Raw project references: 596
+- Canonical projects: 134
+- Duplicate project clusters: 88
+- Persistent assets tracked: 134
+- LA persistent asset watch items: 96
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

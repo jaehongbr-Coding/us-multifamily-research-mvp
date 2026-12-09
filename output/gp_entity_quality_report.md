@@ -1,37 +1,37 @@
 # GP / Capital Entity Quality Report
 
-Generated: 2026-12-08 08:02:07
+Generated: 2026-12-09 07:30:20
 
 ## Summary
 
-- Total GP/Capital articles: 38
-- Participant not identified: 13
-- Dictionary match: 19
-- Title fallback / headline extraction: 4
-- Low confidence or unresolved: 13
+- Total GP/Capital articles: 35
+- Participant not identified: 11
+- Dictionary match: 15
+- Title fallback / headline extraction: 3
+- Low confidence or unresolved: 11
 
 ## Representative Resolved Samples
 
-- Fannie Mae: Northmarq’s Debt + Equity Team Arranges $26.1M in Financing for Class A multifamily Community in Sioux Falls (dictionary_match, high)
-- Walker & Dunlop: NR Investments Lands $130M to Build Miami Residential Tower (dictionary_match, high)
-- PCCP: PCCP Provides $127.5M Construction Loan for Apartment Development in Chapel Hill, North Carolina (dictionary_match, high)
-- Bridge Investment Group: Northmarq Arranges $30.3M Loan for Refinancing of Apartment Community in Olympia, Washington (dictionary_match, high)
+- Cirrus Real Estate Partners: $111.2M Construction Financing Arranged for Trophy Mixed-Use Development in Downtown Redwood City California (dictionary_match, high)
+- Marcus & Millichap: Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego (dictionary_match, high)
+- JLL: JLL Arranges Sale of 163-Unit Harper Apartments in St. Paul (dictionary_match, high)
+- Midtown Residential Conversion: SL Green Secures $500M Financing for Midtown Residential Conversion (title_lead_pattern, medium)
 - Toll Brothers Apartment Living: 400-Unit Mesa, AZ Apartment Community Trades for $120M (dictionary_match, high)
 - CBRE: ORIX Acquires Buckhead Apartments for $83M (dictionary_match, high)
-- Marcus & Millichap: Marcus & Millichap Closes Luxury Multifamily Asset Sale in Sherman Oaks California (dictionary_match, high)
-- Freddie Mac: Banks’ Apartment Loan Distress Hits a 13-Year High (dictionary_match, high)
-- Dwight Investment Management: Dwight Investment Management Provides $42M Loan for Refinancing of College Station Apartment Complex (title_lead_pattern, medium)
-- Marcus & Millichap: Marcus & Millichap Brokers $5.2M Sale of Multifamily Development Site in Los Angeles (dictionary_match, high)
+- Marcus & Millichap: Marcus & Millichap Encino Office Brokers Sale of Luxury Multifamily Property in Los Angeles (dictionary_match, high)
+- Venetian Islands Residential: Developer Integra Buys Waterfront Properties on Miami Beach’s Venetian Islands (capital_event_sentence, medium)
+- Walker & Dunlop: NR Inks $130M Construction Loan for Miami Apartments (dictionary_match, high)
+- Javelin Group: Joint Venture To Develop 260-Unit Affordable Housing Project in Mesquite, Texas (capital_event_sentence, medium)
 
 ## Unresolved Examples
 
-- Empirically, what’s going on with Measure ULA? | Urbanize LA | No institution name detected in dictionary, title, summary, or source text.
-- Northmarq Brokers Sale of Newly Built Class A Multifamily Property in Lawrence Kansas | Yield PRO | No institution name detected in dictionary, title, summary, or source text.
-- Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project | Connect CRE | No institution name detected in dictionary, title, summary, or source text.
-- ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M | Connect CRE | No institution name detected in dictionary, title, summary, or source text.
-- Cronheim Mortgage Arranges $10M in Permanent Financing for Connecticut Apartment Complex | REBusiness Online | No institution name detected in dictionary, title, summary, or source text.
-- KLNB Brokers $24M Sale of Norfolk Apartment Community | Connect CRE Apartments | No institution name detected in dictionary, title, summary, or source text.
-- Pennrose Completes 61-Unit Mixed-Income Multifamily Project in Providence | REBusiness Online | No institution name detected in dictionary, title, summary, or source text.
-- Miami Heat's Giannis Antetokounmpo Acquires Third Chicago Apartment Building In 2026 | Bisnow | No institution name detected in dictionary, title, summary, or source text.
+- The Affordability Crisis Nithya Raman Inherits | Urbanize LA | No institution name detected in dictionary, title, summary, or source text.
+- Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project | Connect CRE California | No institution name detected in dictionary, title, summary, or source text.
+- ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M | Connect CRE Phoenix | No institution name detected in dictionary, title, summary, or source text.
+- Landmark, Peninsula Complete 700-Bed Student Housing Project Near Binghamton University | REBusiness Online | No institution name detected in dictionary, title, summary, or source text.
 - Despite United Fidelity’s problems, multifamily bank loans appear healthy | Multifamily Dive | No institution name detected in dictionary, title, summary, or source text.
+- Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood | Connect CRE | No institution name detected in dictionary, title, summary, or source text.
 - Perimeter Center Rental Community Goes for $120M | Connect CRE Atlanta | No institution name detected in dictionary, title, summary, or source text.
+- Three Pillars Capital launches distressed fund | Multifamily Dive | No institution name detected in dictionary, title, summary, or source text.
+- NewQuest Underway on 80-Acre Mixed-Use Project in Conroe, Texas | REBusiness Online | No institution name detected in dictionary, title, summary, or source text.
+- Morehouse, Spelman Debut $147M Student Housing Project | Connect CRE Atlanta | No institution name detected in dictionary, title, summary, or source text.

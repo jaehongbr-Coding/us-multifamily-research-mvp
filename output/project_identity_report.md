@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-08 08:02:24
+Generated: 2026-12-09 07:30:35
 
-- Total raw project references: 573
-- Total canonical projects: 139
-- Duplicate project clusters: 97
-- High-confidence project identities: 573
+- Total raw project references: 596
+- Total canonical projects: 134
+- Duplicate project clusters: 88
+- High-confidence project identities: 596
 - Low-confidence identities needing review: 0
-- LA / California project references: 329
+- LA / California project references: 452
 
 ## Top Repeated Projects
 
-- General Project Signal - West Palm Beach / Florida - Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trade...: 42 occurrence(s), confidence 80.
-- General Project Signal - West Palm Beach / Florida - Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trade...: 42 occurrence(s), confidence 80.
-- General Project Signal - West Palm Beach / Florida - Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trade...: 42 occurrence(s), confidence 80.
-- General Project Signal - West Palm Beach / Florida - Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trade...: 42 occurrence(s), confidence 80.
-- General Project Signal - West Palm Beach / Florida - Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trade...: 42 occurrence(s), confidence 80.
-- General Project Signal - West Palm Beach / Florida - Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trade...: 42 occurrence(s), confidence 80.
-- General Project Signal - West Palm Beach / Florida - Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trade...: 42 occurrence(s), confidence 80.
-- General Project Signal - West Palm Beach / Florida - Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trade...: 42 occurrence(s), confidence 80.
-- General Project Signal - West Palm Beach / Florida - Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trade...: 42 occurrence(s), confidence 80.
-- General Project Signal - West Palm Beach / Florida - Woodfield, Flagler Realty Deliver Apartment Community in West Palm Beach Anchored by Trade...: 42 occurrence(s), confidence 80.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 53 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

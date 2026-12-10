@@ -1,0 +1,10 @@
+﻿run_date,run_id,primary_topic,article_count,high_confidence_count,medium_confidence_count,low_confidence_count,unknown_count,top_markets,top_sources
+2026-12-10,20261210-110648-112fc01c,development_pipeline,16,0,6,10,0,Other / Unknown (9); California (2); Texas (1); Atlanta / Georgia (1); National (1),NAHB Eye on Housing - Multifamily (5); REBusiness Online (2); Urbanize LA (2); SF YIMBY (2); Yield PRO (1)
+2026-12-10,20261210-110648-112fc01c,transaction_market,14,5,6,3,0,Atlanta / Georgia (3); Austin / Texas (1); Other / Unknown (1); Florida (1); Phoenix / Arizona (1),Connect CRE Atlanta (3); Yield PRO (3); REBusiness Online (2); Connect CRE (2); Connect CRE Phoenix (1)
+2026-12-10,20261210-110648-112fc01c,capital_markets,11,6,4,1,0,California (5); Miami / Florida (2); Virginia (1); Other / Unknown (1); National (1),Connect CRE Apartments (3); Connect CRE California (3); Yield PRO (2); REBusiness Online (2); Connect CRE South Florida (1)
+2026-12-10,20261210-110648-112fc01c,gp_activity,7,0,0,0,7,Other / Unknown (4); Dallas / Texas (1); Texas (1); National (1),NAHB Eye on Housing - Multifamily (4); Multifamily Dive (2); Connect CRE Apartments (1)
+2026-12-10,20261210-110648-112fc01c,supply_demand,7,0,1,6,0,Other / Unknown (4); National (3),NAHB Eye on Housing - Multifamily (4); Multifamily Executive (2); Multifamily Dive (1)
+2026-12-10,20261210-110648-112fc01c,macro_financing,4,0,0,0,4,Other / Unknown (2); California (1); Los Angeles / California (1),Connect CRE California (1); Connect CRE Apartments (1); Urbanize LA (1); NAHB Eye on Housing - Multifamily (1)
+2026-12-10,20261210-110648-112fc01c,other,4,0,0,0,4,Los Angeles / California (2); Santa Monica / California (1); Other / Unknown (1),Urbanize LA (3); SF YIMBY (1)
+2026-12-10,20261210-110648-112fc01c,institutional_capital,2,0,1,1,0,Phoenix / Arizona (1); National (1),Connect CRE Phoenix (1); REBusiness Online (1)
+2026-12-10,20261210-110648-112fc01c,research_data,2,0,0,0,2,Los Angeles / California (2),Urbanize LA (2)

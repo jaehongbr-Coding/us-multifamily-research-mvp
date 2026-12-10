@@ -1,19 +1,19 @@
 # Signal Tuning Report
 
-Generated: 2026-12-09 07:30:13
+Generated: 2026-12-10 11:06:48
 
 ## Top Strategic Relevance Articles
 
-- 86 / richness 85: JLL Arranges Sale, Financing of 168-Unit Seniors Housing Community in Southern California (REBusiness Online, California) - JV or partnership activity; institutional acquisition behavior
-- 79 / richness 55: JLL Arranges Sale of 163-Unit Harper Apartments in St. Paul (REBusiness Online, Other / Unknown) - JV or partnership activity; institutional acquisition behavior
-- 74 / richness 100: Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego (REBusiness Online, California) - institutional acquisition behavior
-- 74 / richness 100: Marcus & Millichap Brokers $6.2M Sale of Childcare Facility in Vernon Hills, Illinois (REBusiness Online, Miami / Florida) - institutional acquisition behavior
-- 73 / richness 90: SL Green Secures $500M Financing for Midtown Residential Conversion (Connect CRE Apartments, New York) - JV or partnership activity
+- 98 / richness 85: Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego (Yield PRO, California) - platform or fund activity; institutional acquisition behavior; large-scale refinance tied to strategy
+- 85 / richness 70: Trammell Crow Residential Acquires Land for Second Waltham Development (Connect CRE, Other / Unknown) - platform or fund activity; institutional acquisition behavior
+- 78 / richness 75: PGIM Provides $465M to Refinance Eight-Property Greystar Portfolio (Connect CRE Apartments, National) - institutional acquisition behavior; large-scale refinance tied to strategy
+- 77 / richness 70: $84M Refinancing Secured for River North Luxury High-Rise (Connect CRE Apartments, Other / Unknown) - institutional acquisition behavior; large-scale refinance tied to strategy
+- 71 / richness 70: Berkadia Adds Two Investment Sales Advisors in Orlando (Yield PRO, Florida) - platform or fund activity
+- 70 / richness 85: Value Cos. Sells 100-Unit Apartment Complex in Paterson, New Jersey (REBusiness Online, Austin / Texas) - institutional acquisition behavior
+- 70 / richness 85: Greenstone Partners Brokers $10M Sale of Apartment, Retail Property in Chicago (REBusiness Online, Other / Unknown) - institutional acquisition behavior
 - 70 / richness 85: ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE Phoenix, Phoenix / Arizona) - institutional acquisition behavior
-- 70 / richness 75: Joint Venture To Develop 260-Unit Affordable Housing Project in Mesquite, Texas (REBusiness Online, Texas) - JV or partnership activity
-- 68 / richness 75: Developer Integra Buys Waterfront Properties on Miami Beach’s Venetian Islands (Commercial Observer, Miami / Florida) - institutional acquisition behavior
-- 67 / richness 70: PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park (Connect CRE Orange County, California) - institutional acquisition behavior
-- 66 / richness 85: San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan (Connect CRE, California) - large-scale refinance tied to strategy
+- 70 / richness 85: IPA Negotiates Sale of 122-Unit Build-to-Rent Complex in Plano (REBusiness Online, Texas) - institutional acquisition behavior
+- 70 / richness 85: Corient to Acquire $21B Multi-Family Office (WealthManagement Real Estate, Miami / Florida) - institutional acquisition behavior
 
 ## Low Quality Evidence Candidates
 
@@ -31,7 +31,7 @@ Generated: 2026-12-09 07:30:13
 - 0: Perimeter Center Rental Community Goes for $120M (Connect CRE Atlanta) - confidence medium; integrity valid
 - 0: Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily) - confidence medium; integrity valid
 - 0: Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily) - confidence medium; integrity valid
-- 0: Morehouse, Spelman Debut $147M Student Housing Project (Connect CRE Atlanta) - confidence low; integrity valid
+- 0: Building Workforce Readiness for Multifamily Properties (Multifamily Executive) - confidence low; integrity low_value_promotional
 
 ## Potential Parsing Integrity Issues
 
@@ -41,7 +41,7 @@ Generated: 2026-12-09 07:30:13
 ## Financing Bias Observations
 
 - Financing-oriented articles: 20
-- Development / sponsor behavior articles: 30
+- Development / sponsor behavior articles: 40
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

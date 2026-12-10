@@ -1,32 +1,32 @@
 # LLM Prompt Quality Report
 
-Generated: 2026-12-09 07:30:20
+Generated: 2026-12-10 11:06:53
 
-- Total prompts reviewed: 36
-- Average prompt quality score: 92.9
+- Total prompts reviewed: 39
+- Average prompt quality score: 91.4
 - Excellent prompts: 30
-- Good prompts: 6
+- Good prompts: 9
 - Needs Improvement prompts: 0
 - Poor prompts: 0
 
 ## Top 5 Strongest Prompts
 
-- 98 (Excellent): Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego
-- 98 (Excellent): Marcus & Millichap Brokers $6.2M Sale of Childcare Facility in Vernon Hills, Illinois
-- 98 (Excellent): SL Green Secures $500M Financing for Midtown Residential Conversion
-- 98 (Excellent): Developer Integra Buys Waterfront Properties on Miami Beach’s Venetian Islands
-- 98 (Excellent): Joint Venture To Develop 260-Unit Affordable Housing Project in Mesquite, Texas
+- 98 (Excellent): IPA Negotiates Sale of 122-Unit Build-to-Rent Complex in Plano
+- 98 (Excellent): Corient to Acquire $21B Multi-Family Office
+- 98 (Excellent): PGIM Provides $465M to Refinance Eight-Property Greystar Portfolio
+- 98 (Excellent): RREI, West Point Builders to Develop 215-Unit Active Adult Community in Plainfield, Illinois
+- 98 (Excellent): ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M
 
 ## Top 5 Weakest Prompts
 
-- 74 (Good): JLL Arranges Sale of 163-Unit Harper Apartments in St. Paul - Missing: missing extracted numbers; missing market focus; missing market signal
-- 74 (Good): McShane Construction Company Completes 248-Unit Luxury Apartment Residence in West Allis Wisconsin - Missing: missing extracted numbers; missing market focus; missing market signal
-- 82 (Good): JLL Arranges Sale, Financing of 168-Unit Seniors Housing Community in Southern California - Missing: missing extracted numbers; missing market signal
-- 82 (Good): Landmark, Peninsula Complete 700-Bed Student Housing Project Near Binghamton University - Missing: missing extracted numbers; missing market signal
-- 82 (Good): 124-unit affordable housing complex planned at 1463 S. Wellesley Ave. in Sawtelle - Missing: missing extracted numbers; missing market signal
+- 74 (Good): Trammell Crow Residential Acquires Land for Second Waltham Development - Missing: missing extracted numbers; missing market focus; missing market signal
+- 74 (Good): Essex Realty Group Markets Renovated 10-Unit Apartment Building in Lakeview - Missing: missing extracted numbers; missing market focus; missing market signal
+- 82 (Good): Berkadia Adds Two Investment Sales Advisors in Orlando - Missing: missing extracted numbers; missing market signal
+- 82 (Good): Value Cos. Sells 100-Unit Apartment Complex in Paterson, New Jersey - Missing: missing extracted numbers; missing market signal
+- 82 (Good): Castellan Real Estate Partners Breaks Ground on Affordable Housing Development in Pasadena - Missing: missing extracted numbers; missing market signal
 
 ## Common Missing Context Issues
 
-- missing market signal: 12
-- missing extracted numbers: 6
-- missing market focus: 5
+- missing market signal: 17
+- missing extracted numbers: 9
+- missing market focus: 6

@@ -1,23 +1,23 @@
 # Narrative Regime Detection
 
-Generated: 2026-12-09 07:30:20
+Generated: 2026-12-10 11:06:53
 
 ## Detected Regime
 
 - Primary regime: Selective Capital Re-entry
 - Secondary regime: Developer Strategy Shift
-- Confidence level: High
+- Confidence level: Medium
 - Explanation: Institutional flow, deal-size, or major-player signals suggest the team should watch pricing discovery and capital re-entry.
 
 ## Regime Scorecard
 
 | Regime | Score |
 | --- | ---: |
-| Selective Capital Re-entry | 125 |
-| Developer Strategy Shift | 113 |
-| Financing Stress | 92 |
-| Supply Pressure | 31 |
-| Policy / Entitlement Watch | 20 |
+| Selective Capital Re-entry | 118 |
+| Developer Strategy Shift | 116 |
+| Financing Stress | 97 |
+| Supply Pressure | 34 |
+| Policy / Entitlement Watch | 15 |
 | Construction Cost Pressure | 0 |
 
 ## Regime Heatmap Reference
@@ -27,71 +27,69 @@ Regime momentum is available in `regime_momentum_report.md` when previous heatma
 
 | Regime | Final Score | Strength |
 | --- | ---: | --- |
-| Selective Capital Re-entry | 89 | Very Strong |
+| Selective Capital Re-entry | 84 | Very Strong |
 | Financing Stress | 81 | Very Strong |
-| Policy / Entitlement Watch | 67 | Strong |
 | Developer Strategy Shift | 59 | Moderate |
+| Policy / Entitlement Watch | 55 | Moderate |
 | Supply Pressure | 41 | Moderate |
-| Construction Cost Pressure | 8 | Not Detected |
+| Construction Cost Pressure | 5 | Not Detected |
 | Stable Monitoring Environment | 0 | Not Detected |
 
 ## Signal Inputs
 
-- Strategy-briefing articles reviewed: 36
-- Market-signal articles reviewed: 27
-- Articles with extracted numbers: 27
-- Institutional player mentions: 6
+- Strategy-briefing articles reviewed: 39
+- Market-signal articles reviewed: 24
+- Articles with extracted numbers: 24
+- Institutional player mentions: 13
 
 ### Strategic Angles
 
 - Developer Strategy: 22
-- Institutional Flow: 19
-- Financing Risk: 15
-- Regulation Risk: 4
-- Rent Growth / Demand: 3
+- Institutional Flow: 18
+- Financing Risk: 16
+- Regulation Risk: 3
+- Rent Growth / Demand: 2
 - Supply Pressure: 1
 
 ### Market Signals
 
-- Rent Growth Signal: 9
-- Deal Size Signal: 7
-- Supply / Starts Signal: 7
+- Rent Growth Signal: 8
+- Supply / Starts Signal: 8
 - Financing Cost Signal: 4
+- Deal Size Signal: 4
 
 ### Decision Uses
 
 - Track Developer Strategy: 22
-- Track Institutional Capital Flow: 19
-- Track Financing Conditions: 15
-- Track Regulation Risk: 4
-- Track Rent / Vacancy Trend: 3
+- Track Institutional Capital Flow: 18
+- Track Financing Conditions: 16
+- Track Regulation Risk: 3
+- Track Rent / Vacancy Trend: 2
 - Track Supply Pipeline: 1
 
 ### Market Focus
 
-- Los Angeles / California: 7
-- California: 6
-- Other / Unknown: 5
+- California: 8
+- Other / Unknown: 6
+- Los Angeles / California: 5
 - Miami / Florida: 3
-- Phoenix / Arizona: 3
-- New York: 2
+- National: 3
+- Texas: 2
 
 ### Action Levels
 
-- Must Read: 25
-- Review: 8
-- Monitor: 3
+- Must Read: 28
+- Review: 9
+- Monitor: 2
 
 ### Woomi Relevance
 
 - High relevance to US residential developer strategy: 31
-- Medium relevance to market monitoring: 5
+- Medium relevance to market monitoring: 8
 
 ## Key Thematic Context
 
-- California focus is Sharp Increase (3 to 6).
-- Regulation Risk is Sharp Increase (2 to 4).
-- Market signal activity is increasing, led by Financing Cost Signal (3 to 4).
+- California focus is Moderate Increase (6 to 8).
 
 ## Cross-Theme Interpretation
 

@@ -1,64 +1,69 @@
 # Development Lifecycle Report
 
-Generated: 2026-12-09 07:30:35
+Generated: 2026-12-10 11:07:15
 
-- Total lifecycle records: 74
+- Total lifecycle records: 77
 
 ## Lifecycle Stage Distribution
 
-- Unknown Stage: 48
+- Unknown Stage: 41
+- Refinancing / Recapitalization: 13
 - Site Acquisition / Site Control: 7
-- Refinancing / Recapitalization: 5
-- Early Site Signal: 5
-- Entitlement Under Review: 3
-- Delivery / Opening: 2
+- Entitlement Under Review: 4
+- Delivery / Opening: 3
+- Early Site Signal: 3
 - Building Permit / Construction Permit: 2
+- Construction Started: 2
 - Entitled / Approved: 1
 - Stabilized / Operating: 1
 
 ## Top Development Timing Opportunities
 
-- Construction Financing - California - $111.2M Construction Financing Arranged for Trophy Mixed-Use Development in Downtown Redwo...: Unknown Stage, California, lifecycle_opportunity_score 100.
-- Acquisition - California - Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego: Delivery / Opening, California, lifecycle_opportunity_score 100.
-- Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego: Delivery / Opening, Unknown, lifecycle_opportunity_score 100.
-- Disposition / Exit - California - Marcus & Millichap Arranges Sale of 26-Unit Luxury Multifamily Property in Sunnyvale Calif...: Unknown Stage, California, lifecycle_opportunity_score 99.
-- Disposition / Exit - Los Angeles / California - Marcus & Millichap Encino Office Brokers Sale of Luxury Multifamily Property in Los Angele...: Unknown Stage, Los Angeles, lifecycle_opportunity_score 99.
-- JV / Partnership - California - JLL Arranges Sale, Financing of 168-Unit Seniors Housing Community in Southern California: Unknown Stage, Southern California, lifecycle_opportunity_score 96.
-- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $19.65M Sale of Six-Property Multifamily Portfolio in Los Angel...: Unknown Stage, Los Angeles, lifecycle_opportunity_score 96.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Unknown Stage, Atlanta, lifecycle_opportunity_score 95.
-- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing / Recapitalization, South Florida, lifecycle_opportunity_score 94.
-- Marcus & Millichap Encino Office Brokers Sale of Luxury Multifamily Property in Los Angeles: Unknown Stage, Burbank, lifecycle_opportunity_score 94.
+- Construction Financing - California - Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, C...: Refinancing / Recapitalization, California, lifecycle_opportunity_score 100.
+- Refinancing - California - Northmarq Arranges $16.6M Loan for Refinancing of San Diego Apartment Complex: Refinancing / Recapitalization, California, lifecycle_opportunity_score 100.
+- Refinancing - California - Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego: Refinancing / Recapitalization, California, lifecycle_opportunity_score 100.
+- Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, California: Refinancing / Recapitalization, Unknown, lifecycle_opportunity_score 100.
+- Disposition / Exit - Florida - Berkadia Adds Two Investment Sales Advisors in Orlando: Site Acquisition / Site Control, Orlando, lifecycle_opportunity_score 100.
+- JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Site Acquisition / Site Control, Dallas, lifecycle_opportunity_score 100.
+- Trammell Crow Residential Acquires Land for Second Waltham Development: Site Acquisition / Site Control, Unknown, lifecycle_opportunity_score 100.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Unknown Stage, Atlanta, lifecycle_opportunity_score 99.
+- Refinancing - National - PGIM Provides $465M to Refinance Eight-Property Greystar Portfolio: Refinancing / Recapitalization, National, lifecycle_opportunity_score 98.
+- Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego: Refinancing / Recapitalization, Unknown, lifecycle_opportunity_score 95.
 
 ## Top Lifecycle Risks
 
 - Refinancing - California - San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan: Refinancing / Recapitalization, California, lifecycle_risk_score 64.
+- Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for 284-Unit Class A Multifamily Development i...: Refinancing / Recapitalization, Virginia, lifecycle_risk_score 60.
 - Construction Financing - California - Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project: Unknown Stage, California, lifecycle_risk_score 60.
-- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Refinancing / Recapitalization, Los Angeles, lifecycle_risk_score 56.
-- Construction Financing - California - $111.2M Construction Financing Arranged for Trophy Mixed-Use Development in Downtown Redwo...: Unknown Stage, California, lifecycle_risk_score 52.
-- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 51.
-- Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project: Unknown Stage, Unknown, lifecycle_risk_score 51.
-- $111.2M Construction Financing Arranged for Trophy Mixed-Use Development in Downtown Redwood City California: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 48.
-- Refinancing - Other / Unknown - Vista Property Refinances River North Apartment Tower: The Chicago Deal Sheet: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 45.
-- Office-to-Residential Conversion - New York - SL Green Secures $500M Financing for Midtown Residential Conversion: Unknown Stage, New York, lifecycle_risk_score 35.
-- Entitlement / Permitting - Southeast - Monterey Park approves mixed-use project at 220 S. Atlantic Blvd.: Unknown Stage, Southeast, lifecycle_risk_score 32.
+- Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 60.
+- Construction Financing - California - Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, C...: Refinancing / Recapitalization, California, lifecycle_risk_score 59.
+- Refinancing - California - Northmarq Arranges $16.6M Loan for Refinancing of San Diego Apartment Complex: Refinancing / Recapitalization, California, lifecycle_risk_score 59.
+- Refinancing - California - Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego: Refinancing / Recapitalization, California, lifecycle_risk_score 59.
+- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Refinancing / Recapitalization, Los Angeles, lifecycle_risk_score 57.
+- Northmarq Arranges $93.3M Construction Loan for 284-Unit Class A Multifamily Development in Virginia: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 53.
+- Refinancing - National - PGIM Provides $465M to Refinance Eight-Property Greystar Portfolio: Refinancing / Recapitalization, National, lifecycle_risk_score 52.
 
 ## Projects Under Entitlement / Planning
 
+- High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Under Review, Atlanta, lifecycle_opportunity_score 82.
 - Entitlement / Permitting - Other / Unknown - Multifamily housing approved at 13444 Camilla St. in Whittier: Entitled / Approved, Unknown, lifecycle_opportunity_score 80.
 - Multifamily housing approved at 13444 Camilla St. in Whittier: Entitlement Under Review, Los Angeles, lifecycle_opportunity_score 75.
 - Plans Approved For 790 Mission Avenue, San Rafael: Entitlement Under Review, Unknown, lifecycle_opportunity_score 74.
-- Entitlement / Permitting - Other / Unknown - Plans Approved For 790 Mission Avenue, San Rafael: Entitlement Under Review, Unknown, lifecycle_opportunity_score 69.
+- Entitlement / Permitting - Other / Unknown - Plans Approved For 790 Mission Avenue, San Rafael: Entitlement Under Review, Unknown, lifecycle_opportunity_score 70.
 
 ## Construction-Ready / Construction-Start Signals
 
 - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Building Permit / Construction Permit, Unknown, lifecycle_opportunity_score 93.
 - Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Building Permit / Construction Permit, San Francisco, lifecycle_opportunity_score 85.
+- NewQuest Reveals Groundbreaking Date for 450K-SF Conroe Retail Center: Construction Started, Houston, lifecycle_opportunity_score 79.
+- Development Start - Houston / Texas - NewQuest Reveals Groundbreaking Date for 450K-SF Conroe Retail Center: Construction Started, Houston, lifecycle_opportunity_score 63.
 
 ## Delivery / Lease-Up Signals
 
-- Acquisition - California - Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego: Delivery / Opening, California, lifecycle_opportunity_score 100.
-- Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego: Delivery / Opening, Unknown, lifecycle_opportunity_score 100.
-- Vista Property Refinances River North Apartment Tower: The Chicago Deal Sheet: Stabilized / Operating, Unknown, lifecycle_opportunity_score 75.
+- Office-to-Residential Conversion - Other / Unknown - $20.7M Financing Secured for Roebling Lofts in Trenton New Jersey: Delivery / Opening, Unknown, lifecycle_opportunity_score 82.
+- Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City: Delivery / Opening, Culver City, lifecycle_opportunity_score 80.
+- General Project Signal - National - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City: Delivery / Opening, Unknown, lifecycle_opportunity_score 78.
+- Meet the Honorees: Justin Pelsinger of Charney Companies: Stabilized / Operating, Unknown, lifecycle_opportunity_score 61.
 
 ## Distressed / Stalled Lifecycle Signals
 
@@ -67,10 +72,15 @@ Generated: 2026-12-09 07:30:35
 ## Refinancing / Recapitalization Lifecycle Signals
 
 - Refinancing - California - San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan: Refinancing / Recapitalization, California, lifecycle_risk_score 64.
-- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Refinancing / Recapitalization, Los Angeles, lifecycle_risk_score 56.
+- Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for 284-Unit Class A Multifamily Development i...: Refinancing / Recapitalization, Virginia, lifecycle_risk_score 60.
+- Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 60.
+- Construction Financing - California - Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, C...: Refinancing / Recapitalization, California, lifecycle_risk_score 59.
+- Refinancing - California - Northmarq Arranges $16.6M Loan for Refinancing of San Diego Apartment Complex: Refinancing / Recapitalization, California, lifecycle_risk_score 59.
+- Refinancing - California - Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego: Refinancing / Recapitalization, California, lifecycle_risk_score 59.
+- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Refinancing / Recapitalization, Los Angeles, lifecycle_risk_score 57.
+- Northmarq Arranges $93.3M Construction Loan for 284-Unit Class A Multifamily Development in Virginia: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 53.
+- Refinancing - National - PGIM Provides $465M to Refinance Eight-Property Greystar Portfolio: Refinancing / Recapitalization, National, lifecycle_risk_score 52.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 51.
-- $111.2M Construction Financing Arranged for Trophy Mixed-Use Development in Downtown Redwood City California: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 48.
-- Refinancing - Other / Unknown - Vista Property Refinances River North Apartment Tower: The Chicago Deal Sheet: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 45.
 
 ## Implications for Woomi / Woomi Global
 
@@ -79,24 +89,24 @@ Generated: 2026-12-09 07:30:35
 
 ## Recommended Lifecycle Follow-up Actions
 
-- Monitor lifecycle signal for repeated confirmation: Construction Financing - California - $111.2M Construction Financing Arranged for Trophy Mixed-Use Development in Downtown Redwo....
-- Benchmark delivery, lease-up, occupancy, and rent assumptions: Acquisition - California - Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego.
-- Benchmark delivery, lease-up, occupancy, and rent assumptions: Marcus & Millichap Brokers $10M Sale of Multifamily Property in San Diego.
-- Monitor lifecycle signal for repeated confirmation: Disposition / Exit - California - Marcus & Millichap Arranges Sale of 26-Unit Luxury Multifamily Property in Sunnyvale Calif....
-- Monitor lifecycle signal for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Encino Office Brokers Sale of Luxury Multifamily Property in Los Angele....
-- Monitor lifecycle signal for repeated confirmation: JV / Partnership - California - JLL Arranges Sale, Financing of 168-Unit Seniors Housing Community in Southern California.
-- Monitor lifecycle signal for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $19.65M Sale of Six-Property Multifamily Portfolio in Los Angel....
+- Track lender, maturity, debt terms, and recapitalization need: Construction Financing - California - Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, C....
+- Track lender, maturity, debt terms, and recapitalization need: Refinancing - California - Northmarq Arranges $16.6M Loan for Refinancing of San Diego Apartment Complex.
+- Track lender, maturity, debt terms, and recapitalization need: Refinancing - California - Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego.
+- Track lender, maturity, debt terms, and recapitalization need: Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, California.
+- Monitor lifecycle signal for repeated confirmation: Disposition / Exit - Florida - Berkadia Adds Two Investment Sales Advisors in Orlando.
+- Monitor lifecycle signal for repeated confirmation: JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community.
+- Monitor lifecycle signal for repeated confirmation: Trammell Crow Residential Acquires Land for Second Waltham Development.
 - Monitor lifecycle signal for repeated confirmation: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 74
-- Newly detected projects: 39
+- Lifecycle transitions analyzed: 77
+- Newly detected projects: 41
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 50
+- LA lifecycle transition watch items: 51
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -104,11 +114,11 @@ Generated: 2026-12-09 07:30:35
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 596
-- Canonical projects: 134
-- Duplicate project clusters: 88
-- Persistent assets tracked: 134
-- LA persistent asset watch items: 96
+- Raw project references: 634
+- Canonical projects: 151
+- Duplicate project clusters: 98
+- Persistent assets tracked: 151
+- LA persistent asset watch items: 108
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -116,10 +126,10 @@ Generated: 2026-12-09 07:30:35
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 134
-- Institutional-grade signals: 14
-- High-confidence signals: 37
-- Weak/noisy signals: 77
-- High-confidence watchlist items: 37
+- Signals evaluated: 151
+- Institutional-grade signals: 19
+- High-confidence signals: 46
+- Weak/noisy signals: 83
+- High-confidence watchlist items: 46
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

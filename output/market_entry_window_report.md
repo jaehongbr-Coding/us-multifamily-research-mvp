@@ -1,32 +1,32 @@
 # Market Entry Window Report
 
-Generated: 2026-12-09 07:30:34
+Generated: 2026-12-10 11:07:12
 
 ## Top Market Entry Windows
 
-- California: score 88, Active Watch Window, posture: Actively source opportunities.
-- National / Other: score 66, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
-- Texas: score 60, Early Signal / Prepare, posture: Prepare GP conversations.
-- New York: score 55, Early Signal / Prepare, posture: Prepare GP conversations.
-- Seattle: score 39, Monitor Only, posture: Prepare GP conversations.
-- Florida: score 32, Monitor Only, posture: Monitor only.
+- California: score 87, Active Watch Window, posture: Actively source opportunities.
+- National / Other: score 70, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
+- Texas: score 63, Early Signal / Prepare, posture: Prepare GP conversations.
+- New York: score 54, Early Signal / Prepare, posture: Prepare GP conversations.
+- Florida: score 45, Monitor Only, posture: Prepare GP conversations.
 - Los Angeles: score 30, Monitor Only, posture: Monitor only.
 - Sun Belt: score 29, Not Attractive Now, posture: Monitor only.
+- Seattle: score 28, Not Attractive Now, posture: Monitor only.
 
 ## LA / California Entry Window
 
-- California: score 88, Active Watch Window, posture: Actively source opportunities.
+- California: score 87, Active Watch Window, posture: Actively source opportunities.
 - Los Angeles: score 30, Monitor Only, posture: Monitor only.
 
 ## Sun Belt Entry Window
 
-- Texas: score 60, Early Signal / Prepare, posture: Prepare GP conversations.
-- Florida: score 32, Monitor Only, posture: Monitor only.
+- Texas: score 63, Early Signal / Prepare, posture: Prepare GP conversations.
+- Florida: score 45, Monitor Only, posture: Prepare GP conversations.
 - Sun Belt: score 29, Not Attractive Now, posture: Monitor only.
 
 ## New York / Refinancing Stress Window
 
-- New York: score 55, Early Signal / Prepare, posture: Prepare GP conversations.
+- New York: score 54, Early Signal / Prepare, posture: Prepare GP conversations.
 
 ## Entitlement / LA Watch Summary
 
@@ -44,18 +44,18 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 - National / Other: Monitor refinancing and distress pipeline (Selective Entry Window).
 - Texas: Prepare GP conversations (Early Signal / Prepare).
 - New York: Prepare GP conversations (Early Signal / Prepare).
-- Seattle: Prepare GP conversations (Monitor Only).
-- Florida: Monitor only (Monitor Only).
+- Florida: Prepare GP conversations (Monitor Only).
 - Los Angeles: Monitor only (Monitor Only).
 - Sun Belt: Monitor only (Not Attractive Now).
+- Seattle: Monitor only (Not Attractive Now).
 
 ## Key Risks and Opportunities
 
-- California: risks: financing stress and refinancing pressure; supply, delivery, lease-up, or concession pressure; entitlement, zoning, permitting, and policy uncertainty; opportunities: active opportunity radar signals; possible distress or recapitalization watch; capital-flow or institutional activity signal; core Woomi California / LA strategic relevance.
+- California: risks: financing stress and refinancing pressure; entitlement, zoning, permitting, and policy uncertainty; opportunities: active opportunity radar signals; possible distress or recapitalization watch; capital-flow or institutional activity signal; core Woomi California / LA strategic relevance.
 - National / Other: risks: financing stress and refinancing pressure; supply, delivery, lease-up, or concession pressure; opportunities: active opportunity radar signals; possible distress or recapitalization watch.
 - Texas: risks: supply, delivery, lease-up, or concession pressure; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
 - New York: risks: limited timing evidence; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
-- Seattle: risks: limited timing evidence; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
+- Florida: risks: limited timing evidence; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
 
 ## Executive Summary for Woomi
 
@@ -65,9 +65,9 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 74
-- LA lifecycle watch items: 51
-- Stage mix: Unknown Stage: 48, Delivery / Opening: 2, Refinancing / Recapitalization: 5, Building Permit / Construction Permit: 2, Site Acquisition / Site Control: 7
+- Lifecycle records: 77
+- LA lifecycle watch items: 52
+- Stage mix: Refinancing / Recapitalization: 13, Site Acquisition / Site Control: 7, Unknown Stage: 41, Building Permit / Construction Permit: 2, Entitlement Under Review: 4
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -75,10 +75,10 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 74
-- Newly detected projects: 39
+- Lifecycle transitions analyzed: 77
+- Newly detected projects: 41
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 50
+- LA lifecycle transition watch items: 51
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 

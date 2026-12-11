@@ -1,69 +1,68 @@
 # Entity Resolution Report
 
-Generated: 2026-12-10 11:06:54
+Generated: 2026-12-11 11:56:33
 
-- Total raw entities reviewed: 234
-- Total canonical entities created: 61
-- Possible duplicate entity groups: 10
-- Weak matches needing review: 175
+- Total raw entities reviewed: 253
+- Total canonical entities created: 65
+- Possible duplicate entity groups: 9
+- Weak matches needing review: 199
 - Unknown entities needing review: 4
 
 ## Top Canonical Firms
 
-- Unknown: 118 occurrence(s)
-- JLL: 30 occurrence(s)
-- Fannie Mae: 14 occurrence(s)
-- IPA: 12 occurrence(s)
-- Greystar: 10 occurrence(s)
-- Berkadia: 9 occurrence(s)
-- CBRE: 9 occurrence(s)
-- Freddie Mac: 9 occurrence(s)
-- Trammell Crow Residential: 8 occurrence(s)
+- Unknown: 147 occurrence(s)
+- JLL: 26 occurrence(s)
+- CBRE: 16 occurrence(s)
+- Trammell Crow Residential: 10 occurrence(s)
+- Fannie Mae: 9 occurrence(s)
+- IPA: 9 occurrence(s)
+- Marcus & Millichap: 9 occurrence(s)
+- Berkadia: 8 occurrence(s)
 - Walker & Dunlop: 7 occurrence(s)
+- Greystar: 6 occurrence(s)
 
 ## Top Canonical Markets
 
-- Los Angeles: 44 occurrence(s)
-- Sun Belt: 43 occurrence(s)
-- California: 40 occurrence(s)
+- Los Angeles: 81 occurrence(s)
+- Sun Belt: 47 occurrence(s)
+- California: 35 occurrence(s)
 - Other / Unknown: 35 occurrence(s)
-- Unknown: 15 occurrence(s)
-- National: 13 occurrence(s)
-- Texas: 10 occurrence(s)
-- New York: 9 occurrence(s)
-- Connecticut: 4 occurrence(s)
-- Florida: 4 occurrence(s)
+- New York: 20 occurrence(s)
+- Unknown: 16 occurrence(s)
+- National: 10 occurrence(s)
+- Florida: 8 occurrence(s)
+- Georgia: 4 occurrence(s)
+- South Florida: 4 occurrence(s)
 
 ## Possible Duplicate Entities
 
-- Berkadia: Berkadia, Disposition / Exit - Florida - Berkadia Adds Two Investment Sales Advisors in Orlando, berkadia
+- Berkadia: Berkadia, Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments, berkadia
 - CBRE: CBRE, cbre
-- California: Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park, California, Construction Financing - California - Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, C..., Construction Financing - California - Mecah Ventures Scores $111M in Construction Money for Bay Area Mixed-Use Project, General Project Signal - California - James Investment Partners Secures $16.6M Refi Loan on San Diego Multifamily Property, General Project Signal - California - Swenson Breaks Ground on $150M Affordable Housing Project in San Jose, General Project Signal - Santa Monica / California - Taller look revealed for high-rise at 1435 5th St. in Downtown Santa Monica, Refinancing - California - Northmarq Arranges $16.6M Loan for Refinancing of San Diego Apartment Complex, Refinancing - California - Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego, Refinancing - California - San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan, San Francisco / California, Santa Monica / California
+- California: Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park, California, Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California, General Project Signal - California - James Investment Partners Secures $16.6M Refi Loan on San Diego Multifamily Property, General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley..., General Project Signal - California - Swenson Breaks Ground on $150M Affordable Housing Project in San Jose, General Project Signal - Santa Monica / California - Taller look revealed for high-rise at 1435 5th St. in Downtown Santa Monica, JV / Partnership - California - Partnership to Develop 455,500 SF Multifamily Project Within San Bernardino Community Coll..., Refinancing - California - San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan, Riverside / California, Santa Monica / California
 - Fannie Mae: Fannie Mae, fannie mae
-- Freddie Mac: Freddie Mac, freddie mac
-- Greystar: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio, Greystar, Refinancing - National - PGIM Provides $465M to Refinance Eight-Property Greystar Portfolio
-- JLL: Acquisition - New York - Resonance Consultancy Adds JLL’s Global Tourism & Destination Advisory Practice, JLL, jll
-- Los Angeles: Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M, Acquisition - Other / Unknown - Trammell Crow Residential Acquires Land for Second Waltham Development, Atlanta / Georgia, BTR / Build-to-Rent - National - RREI, West Point Builders to Develop 215-Unit Active Adult Community in Plainfield, Illino..., BTR / Build-to-Rent - Texas - IPA Negotiates Sale of 122-Unit Build-to-Rent Complex in Plano, Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for 284-Unit Class A Multifamily Development i..., Dallas / Texas, Disposition / Exit - Atlanta / Georgia - Perimeter Center Rental Community Goes for $120M, Disposition / Exit - Dallas / Texas - Colliers Close the Sale of 265-Unit Villas at Cantamar Dallas Texas, Disposition / Exit - Other / Unknown - Essex Realty Group Markets Renovated 10-Unit Apartment Building in Lakeview, Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units, Entitlement / Permitting - Los Angeles / California - 35 homes take shape at 2434 Birkdale Ave in Frogtown, Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square, Entitlement / Permitting - Los Angeles / California - Studio complex takes shape near SoFi Stadium in Inglewood, Entitlement / Permitting - Los Angeles / California - The Affordability Crisis Nithya Raman Inherits, Entitlement / Permitting - Other / Unknown - Multifamily housing approved at 13444 Camilla St. in Whittier, Entitlement / Permitting - Other / Unknown - Plans Approved For 790 Mission Avenue, San Rafael, Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park, JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community, Los Angeles, Los Angeles / California, Modular / Construction Innovation - National - How 2026 policy decisions are shaping modular multifamily development in 2027, Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood
-- New York: Construction Financing - New York City / New York - Meet the Honorees: Justin Pelsinger of Charney Companies, New York, New York City / New York
-- Sun Belt: Acquisition - Austin / Texas - Value Cos. Sells 100-Unit Apartment Complex in Paterson, New Jersey, Acquisition - Miami / Florida - Corient to Acquire $21B Multi-Family Office, Acquisition - Phoenix / Arizona - ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M, Atlanta, Austin, Austin / Texas, Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan, Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments, Dallas, JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M, Miami, Miami / Florida, Orlando, Phoenix, Phoenix / Arizona, Sun Belt
+- Greystar: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio, Greystar
+- JLL: Acquisition - New York City / New York - JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments, JLL, Prospect Lefferts Gardens Apartments JLL Capital, Refinancing - Other / Unknown - JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North, jll
+- Los Angeles: Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M, Acquisition - Dallas / Texas - The Multifamily Group Arranges Sale of 91-Unit Complex in Temple, Texas, Acquisition - Los Angeles / California - Renderings galore for Westwood Village Theater's planned overhaul, Acquisition - Los Angeles / California - Six-Property Los Angeles Apartment Portfolio Sold in $19.65M Deal, Atlanta / Georgia, Construction Financing - Las Vegas / Nevada - Kingsbarn Realty Capital Receives $57M in Construction Financing for Multifamily Developme..., Construction Financing - Los Angeles / California - Lionheart Strategic Management Provides $20M Mezzanine Construction Loan for 3800 W Sixth..., Dallas / Texas, Disposition / Exit - Atlanta / Georgia - Perimeter Center Rental Community Goes for $120M, Disposition / Exit - Other / Unknown - Essex Realty Group Markets Fully Renovated 10-Unit Apartment Building in Lakeview, Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units, Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square, Entitlement / Permitting - Los Angeles / California - Studio complex takes shape near SoFi Stadium in Inglewood, Entitlement / Permitting - Los Angeles / California - The Affordability Crisis Nithya Raman Inherits, Entitlement / Permitting - Other / Unknown - Plans Approved For 790 Mission Avenue, San Rafael, General Project Signal - Los Angeles / California - HVN Development plans 185 apartments at 5900 W. 85th Pl. in Westchester, General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital, JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult..., JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community, JV / Partnership - Los Angeles / California - Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston, JV / Partnership - Los Angeles / California - Cityview, Groma Launch JV to Acquire Multifamily Assets in Boston, Los Angeles, Las Vegas, Las Vegas / Nevada, Los Angeles, Los Angeles / California, Modular / Construction Innovation - National - How 2026 policy decisions are shaping modular multifamily development in 2027, Modular / Construction Innovation - Riverside / California - Menifee School District Breaks Ground on $61M Campus Expansion, Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ..., Office-to-Residential Conversion - National - Apartment conversion completions dip, but a surge is brewing: RentCafe, Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park, Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood
+- New York: Brooklyn, Construction Financing - New York City / New York - Meet the Honorees: Justin Pelsinger of Charney Companies, Construction Financing - New York City / New York - Northwind Group, InterVest Provide $432M Loan for Brooklyn Luxury Condo Tower, Disposition / Exit - New York City / New York - Marcus & Millichap Brokers Sale of Multifamily Development Site in Brooklyn’s Clinton Hill..., New York, New York City / New York
+- Sun Belt: Acquisition - Miami / Florida - Corient to Acquire $21B Multi-Family Office, Acquisition - Phoenix / Arizona - ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M, Atlanta, Austin, Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan, Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments, Dallas, General Project Signal - Nashville / Tennessee - Matthews Negotiates Ground Lease for 990-Unit Affordable Housing Project in Queens, JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M, Miami, Miami / Florida, Nashville, Nashville / Tennessee, Orlando, Phoenix, Phoenix / Arizona, Refinancing - Nashville / Tennessee - Barings Provides $130M Loan for Refinancing of Mixed-Use Project in Nashville, Sun Belt
 
 ## Weak Matches Needing Manual Review
 
-- Acquisition - Other / Unknown - Greenstone Partners Brokers $10M Sale of Apartment, Retail Property in Chicago -> Acquisition - Other / Unknown - Greenstone Partners Brokers $10M Sale of Apartment, Retail Property in Chicago (40, relationship_graph.csv)
-- America -> America (40, deal_pipeline.csv)
-- America -> America (40, relationship_graph.csv)
+- AJ Capital Partners -> AJ Capital Partners (40, gp_intelligence.csv)
+- AJ Capital Partners -> AJ Capital Partners (40, institutional_relationships.csv)
 - Arizona -> Arizona (40, regional_intelligence.csv)
 - Avatar Financial Group -> Avatar Financial Group (40, gp_intelligence.csv)
 - Avatar Financial Group -> Avatar Financial Group (40, institutional_relationships.csv)
 - Bell Partners -> Bell Partners (40, gp_intelligence.csv)
 - Bell Partners -> Bell Partners (40, institutional_relationships.csv)
-- Disposition / Exit - Florida - Berkadia Adds Two Investment Sales Advisors in Orlando -> Berkadia (60, relationship_graph.csv)
-- San Francisco / California -> California (60, articles.csv)
-- San Francisco / California -> California (60, deal_pipeline.csv)
-- San Francisco / California -> California (60, relationship_graph.csv)
+- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments -> Berkadia (60, relationship_graph.csv)
+- Boston Residential -> Boston Residential (40, gp_intelligence.csv)
+- Boston Residential -> Boston Residential (40, institutional_relationships.csv)
+- Riverside / California -> California (60, articles.csv)
+- Riverside / California -> California (60, deal_pipeline.csv)
+- Riverside / California -> California (60, relationship_graph.csv)
 - Santa Monica / California -> California (60, articles.csv)
 - Santa Monica / California -> California (60, deal_pipeline.csv)
-- Santa Monica / California -> California (60, relationship_graph.csv)
 
 ## Relationship Graph Improvement Notes
 

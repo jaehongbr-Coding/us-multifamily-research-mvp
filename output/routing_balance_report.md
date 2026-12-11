@@ -1,18 +1,18 @@
 # Routing Balance Report
 
-- Market Intelligence count: 10
-- Development Activity count: 49
-- GP / Capital Activity count: 6
+- Market Intelligence count: 11
+- Development Activity count: 56
+- GP / Capital Activity count: 4
 - Excluded count: 2
 - Rent/Demand candidate count: 5
-- Project anchor article count: 45
-- Development-excluded transaction article count: 7
+- Project anchor article count: 50
+- Development-excluded transaction article count: 5
 - Low-value promotional excluded count: 2
-- Site / Parcel positive candidates count: 4
+- Site / Parcel positive candidates count: 5
 - Site / Parcel excluded transaction count: 0
 - Source missing count: 0
 - Market missing count: 0
-- Stage missing count: 50
+- Stage missing count: 57
 
 ## Rent/Demand Titles
 - Multifamily Absorption Rate Jumps to Three-Year High
@@ -27,21 +27,22 @@
 
 ## Site / Parcel Included Examples
 - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community | Development Activity | site/parcel signal with project anchor: to build
+- Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Multifamily in Fort Worth Texas | Development Activity | site/parcel signal with project anchor: development site
 - High Street Greenlit for 350 Atlanta Apartment Units | Development Activity | site/parcel signal with project anchor: acres + development/site signal
-- IPA Negotiates Sale of 122-Unit Build-to-Rent Complex in Plano | Development Activity | site/parcel signal with project anchor: acres + development/site signal
+- Matthews Negotiates Ground Lease for 990-Unit Affordable Housing Project in Queens | Development Activity | site/parcel signal with project anchor: parcel
 - Housing Planned At 2340 East 21st Street in Meadow Brook, Oakland | Development Activity | site/parcel signal with project anchor: parcel
 
 ## Site / Parcel Excluded Transaction Examples
 - None
 
 ## Sample Validation
-- Northmarq Arranges $93.3M Construction Loan for 284-Unit Class A Multifamily Development in Virginia | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 284-unit; address/street: 4554 virginia beach blvd; project/asset term: development; project financing tied to anchor: construction loan)
-- Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 85-unit; address/street: 2015 hancock st; project/asset term: apartments)
-- $20.7M Financing Secured for Roebling Lofts in Trenton New Jersey | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 138-unit; project/asset term: development)
+- Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier California | Development Activity | rent_demand=No | renovation, repositioning, redevelopment, or asset strategy signal detected
+- Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (execution milestone: targeting)
+- Aquarian Holdings Originates $49M Construction Loan on N.J. Senior Housing | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 118-unit; project/asset term: development; project financing tied to anchor: construction loan)
+- JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 55-unit; address/street: 271 lenox rd; project/asset term: apartments; project financing tied to anchor: acquisition financing)
+- HVN Development plans 185 apartments at 5900 W. 85th Pl. in Westchester | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (unit/site count: 185 apartments; execution milestone: proposed; project/asset term: project)
 - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (address/street: 4135 wilshire blvd; execution milestone: proposed; project/asset term: project)
 - The Affordability Crisis Nithya Raman Inherits | GP / Capital Activity | rent_demand=No | capital event, financing, transaction, or sponsor activity detected
-- 124-unit affordable housing complex planned at 1463 S. Wellesley Ave. in Sawtelle | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (unit/site count: 124-unit; address/street: 1463 s. wellesley ave; project/asset term: project)
-- Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, California | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (project/asset term: project; project financing tied to anchor: construction loan)
-- Value Cos. Sells 100-Unit Apartment Complex in Paterson, New Jersey | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 100-unit; project/asset term: community)
-- Northmarq Arranges $16.6M Loan for Refinancing of San Diego Apartment Complex | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 85-unit; project/asset term: apartments)
-- Greenstone Partners Brokers $10M Sale of Apartment, Retail Property in Chicago | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (address/street: 935 w. webster ave; project/asset term: development)
+- JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 245 units; project/asset term: apartment tower)
+- Kingsbarn Realty Capital Receives $57M in Construction Financing for Multifamily Development in Carson City, Nevada | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 210 apartments; project/asset term: development; project financing tied to anchor: construction financing)
+- Woodfield Breaks Ground on 336-Unit Multifamily Redevelopment Project in Sandy Springs, Georgia | Development Activity | rent_demand=No | development_project_anchor: Construction Start (unit/site count: 336-unit; execution milestone: breaks ground; project/asset term: project)

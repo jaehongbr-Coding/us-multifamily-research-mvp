@@ -1,19 +1,19 @@
 # Signal Tuning Report
 
-Generated: 2026-12-10 11:06:48
+Generated: 2026-12-11 11:56:19
 
 ## Top Strategic Relevance Articles
 
-- 98 / richness 85: Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego (Yield PRO, California) - platform or fund activity; institutional acquisition behavior; large-scale refinance tied to strategy
-- 85 / richness 70: Trammell Crow Residential Acquires Land for Second Waltham Development (Connect CRE, Other / Unknown) - platform or fund activity; institutional acquisition behavior
-- 78 / richness 75: PGIM Provides $465M to Refinance Eight-Property Greystar Portfolio (Connect CRE Apartments, National) - institutional acquisition behavior; large-scale refinance tied to strategy
-- 77 / richness 70: $84M Refinancing Secured for River North Luxury High-Rise (Connect CRE Apartments, Other / Unknown) - institutional acquisition behavior; large-scale refinance tied to strategy
-- 71 / richness 70: Berkadia Adds Two Investment Sales Advisors in Orlando (Yield PRO, Florida) - platform or fund activity
-- 70 / richness 85: Value Cos. Sells 100-Unit Apartment Complex in Paterson, New Jersey (REBusiness Online, Austin / Texas) - institutional acquisition behavior
-- 70 / richness 85: Greenstone Partners Brokers $10M Sale of Apartment, Retail Property in Chicago (REBusiness Online, Other / Unknown) - institutional acquisition behavior
+- 86 / richness 85: Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston (Commercial Observer, Los Angeles / California) - JV or partnership activity; institutional acquisition behavior
+- 77 / richness 70: JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North (REBusiness Online, Other / Unknown) - institutional acquisition behavior; large-scale refinance tied to strategy
+- 77 / richness 70: $84M Refinancing Secured for Luxury High-Rise in Chicago’s River North (Yield PRO, Other / Unknown) - institutional acquisition behavior; large-scale refinance tied to strategy
+- 76 / richness 75: Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park (REBusiness Online, Florida) - lease-up or absorption behavior; large-scale refinance tied to strategy
+- 71 / richness 70: Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital (Commercial Observer, Northern Virginia / Virginia) - platform or fund activity
+- 70 / richness 85: JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments (Connect CRE, New York City / New York) - institutional acquisition behavior
 - 70 / richness 85: ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE Phoenix, Phoenix / Arizona) - institutional acquisition behavior
-- 70 / richness 85: IPA Negotiates Sale of 122-Unit Build-to-Rent Complex in Plano (REBusiness Online, Texas) - institutional acquisition behavior
+- 70 / richness 85: The Multifamily Group Arranges Sale of 91-Unit Complex in Temple, Texas (REBusiness Online, Dallas / Texas) - institutional acquisition behavior
 - 70 / richness 85: Corient to Acquire $21B Multi-Family Office (WealthManagement Real Estate, Miami / Florida) - institutional acquisition behavior
+- 70 / richness 75: Aquarian Holdings Originates $49M Construction Loan on N.J. Senior Housing (Commercial Observer, Other / Unknown) - JV or partnership activity
 
 ## Low Quality Evidence Candidates
 
@@ -23,6 +23,7 @@ Generated: 2026-12-10 11:06:48
 - 0: AI, Automation & the Future of Multifamily Finance (Multifamily Executive) - confidence low; integrity low_value_promotional
 - 0: Multifamily Built-for-Rent Share Rises (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
 - 0: Second Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
+- 0: NewQuest Reveals Groundbreaking Date for 450K-SF Conroe Retail Center (Connect CRE Texas) - confidence low; integrity valid
 - 0: Multifamily Developer Confidence Weakens in Third Quarter (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
 - 0: Multifamily Developer Confidence Weakens in Second Quarter (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
 - 0: HBGI Q1 2026: Single-Family Construction Slips Across All Geographies (NAHB Eye on Housing - Multifamily) - confidence unknown; integrity valid
@@ -31,17 +32,17 @@ Generated: 2026-12-10 11:06:48
 - 0: Perimeter Center Rental Community Goes for $120M (Connect CRE Atlanta) - confidence medium; integrity valid
 - 0: Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily) - confidence medium; integrity valid
 - 0: Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily) - confidence medium; integrity valid
-- 0: Building Workforce Readiness for Multifamily Properties (Multifamily Executive) - confidence low; integrity low_value_promotional
 
 ## Potential Parsing Integrity Issues
 
 - low_value_promotional: AI, Automation & the Future of Multifamily Finance (Multifamily Executive) - promotional/event keyword: whitepaper
 - low_value_promotional: Building Workforce Readiness for Multifamily Properties (Multifamily Executive) - promotional/event keyword: whitepaper
+- suspicious_duplicate: Renderings galore for Westwood Village Theater's planned overhaul (Urbanize LA) - source-feed signal bleed suspected
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 20
-- Development / sponsor behavior articles: 40
+- Financing-oriented articles: 25
+- Development / sponsor behavior articles: 38
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

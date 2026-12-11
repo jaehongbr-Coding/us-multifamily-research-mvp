@@ -1,63 +1,63 @@
 # Persistent Asset Memory Report
 
-Generated: 2026-12-10 11:07:15
+Generated: 2026-12-11 11:57:01
 
-- Total persistent assets tracked: 151
-- Newly detected assets: 133
+- Total persistent assets tracked: 167
+- Newly detected assets: 141
 - Progressing assets: 0
 - Possible stalled assets: 6
 
 ## Highest Priority Asset Watch Items
 
-- Construction Financing - California - Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, C...: Priority Asset Watch, Refinancing / Recapitalization, score 94.
-- Refinancing - California - Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego: Priority Asset Watch, Refinancing / Recapitalization, score 94.
-- General Project Signal - California - James Investment Partners Secures $16.6M Refi Loan on San Diego Multifamily Property: Priority Asset Watch, Refinancing / Recapitalization, score 90.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Priority Asset Watch, Unknown Stage, score 90.
-- JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Priority Asset Watch, Site Acquisition / Site Control, score 87.
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Priority Asset Watch, Unknown Stage, score 86.
-- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Priority Asset Watch, Refinancing / Recapitalization, score 84.
-- BTR / Build-to-Rent - Texas - IPA Negotiates Sale of 122-Unit Build-to-Rent Complex in Plano: Priority Asset Watch, Unknown Stage, score 84.
-- Disposition / Exit - Florida - Berkadia Adds Two Investment Sales Advisors in Orlando: Priority Asset Watch, Site Acquisition / Site Control, score 83.
-- Disposition / Exit - Dallas / Texas - Colliers Close the Sale of 265-Unit Villas at Cantamar Dallas Texas: Priority Asset Watch, Unknown Stage, score 82.
+- JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Priority Asset Watch, Site Acquisition / Site Control, score 90.
+- JV / Partnership - California - Partnership to Develop 455,500 SF Multifamily Project Within San Bernardino Community Coll...: Priority Asset Watch, Refinancing / Recapitalization, score 89.
+- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: Priority Asset Watch, Unknown Stage, score 88.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Priority Asset Watch, Unknown Stage, score 87.
+- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Priority Asset Watch, Unknown Stage, score 87.
+- Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: Priority Asset Watch, Unknown Stage, score 87.
+- Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: Priority Asset Watch, Refinancing / Recapitalization, score 86.
+- JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult...: Priority Asset Watch, Site Acquisition / Site Control, score 86.
+- General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley...: Priority Asset Watch, Unknown Stage, score 85.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: Priority Asset Watch, Refinancing / Recapitalization, score 84.
 
 ## Assets With Repeated Financing Signals
 
-- Construction Financing - California - Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, C...: Priority Asset Watch, Refinancing / Recapitalization, score 94.
-- Refinancing - California - Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego: Priority Asset Watch, Refinancing / Recapitalization, score 94.
-- General Project Signal - California - James Investment Partners Secures $16.6M Refi Loan on San Diego Multifamily Property: Priority Asset Watch, Refinancing / Recapitalization, score 90.
-- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Priority Asset Watch, Refinancing / Recapitalization, score 84.
-- Disposition / Exit - Dallas / Texas - Colliers Close the Sale of 265-Unit Villas at Cantamar Dallas Texas: Priority Asset Watch, Unknown Stage, score 82.
-- Refinancing - National - PGIM Provides $465M to Refinance Eight-Property Greystar Portfolio: Priority Asset Watch, Refinancing / Recapitalization, score 79.
-- Office-to-Residential Conversion - Other / Unknown - $20.7M Financing Secured for Roebling Lofts in Trenton New Jersey: Priority Asset Watch, Unknown Stage, score 79.
-- Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for 284-Unit Class A Multifamily Development i...: Priority Asset Watch, Refinancing / Recapitalization, score 77.
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Priority Asset Watch, Entitlement Under Review, score 75.
-- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Priority Asset Watch, Site Acquisition / Site Control, score 75.
+- JV / Partnership - California - Partnership to Develop 455,500 SF Multifamily Project Within San Bernardino Community Coll...: Priority Asset Watch, Refinancing / Recapitalization, score 89.
+- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: Priority Asset Watch, Unknown Stage, score 88.
+- Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: Priority Asset Watch, Refinancing / Recapitalization, score 86.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: Priority Asset Watch, Refinancing / Recapitalization, score 84.
+- Office-to-Residential Conversion - Other / Unknown - Aquarian Holdings Originates $49M Construction Loan on N.J. Senior Housing: Priority Asset Watch, Refinancing / Recapitalization, score 79.
+- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments: Priority Asset Watch, Refinancing / Recapitalization, score 78.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: Priority Asset Watch, Early Site Signal, score 75.
+- Acquisition - New York City / New York - JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments: Strategic Asset Watch, Unknown Stage, score 73.
+- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Strategic Asset Watch, Refinancing / Recapitalization, score 70.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: Strategic Asset Watch, Site Acquisition / Site Control, score 70.
 
 ## Assets With Repeated Entitlement Signals
 
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Priority Asset Watch, Unknown Stage, score 86.
-- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Priority Asset Watch, Refinancing / Recapitalization, score 84.
-- Office-to-Residential Conversion - Other / Unknown - $20.7M Financing Secured for Roebling Lofts in Trenton New Jersey: Priority Asset Watch, Unknown Stage, score 79.
-- Modular / Construction Innovation - National - How 2026 policy decisions are shaping modular multifamily development in 2027: Priority Asset Watch, Entitled / Approved, score 75.
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Priority Asset Watch, Entitlement Under Review, score 75.
-- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Priority Asset Watch, Site Acquisition / Site Control, score 75.
-- Disposition / Exit - Florida - Berkadia Adds Two Investment Sales Advisors in Orlando: Strategic Asset Watch, Site Acquisition / Site Control, score 73.
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: Strategic Asset Watch, Building Permit / Construction Permit, score 70.
+- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Priority Asset Watch, Unknown Stage, score 87.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: Priority Asset Watch, Refinancing / Recapitalization, score 84.
+- Office-to-Residential Conversion - Other / Unknown - Aquarian Holdings Originates $49M Construction Loan on N.J. Senior Housing: Priority Asset Watch, Refinancing / Recapitalization, score 79.
+- Modular / Construction Innovation - National - How 2026 policy decisions are shaping modular multifamily development in 2027: Priority Asset Watch, Delivery / Opening, score 77.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: Priority Asset Watch, Early Site Signal, score 75.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: Strategic Asset Watch, Site Acquisition / Site Control, score 70.
 - Taller look revealed for high-rise at 1435 5th St. in Downtown Santa Monica: Strategic Asset Watch, Unknown Stage, score 67.
 - General Project Signal - Other / Unknown - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025: Strategic Asset Watch, Entitlement Under Review, score 65.
+- General Project Signal - Other / Unknown - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025: Strategic Asset Watch, Unknown Stage, score 60.
+- Modular / Construction Innovation - National - How 2026 policy decisions are shaping modular multifamily development in 2027: Strategic Asset Watch, Unknown Stage, score 55.
 
 ## Recurring Asset Signals
 
-- Construction Financing - California - Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, C...: Priority Asset Watch, Refinancing / Recapitalization, score 94.
-- Refinancing - California - Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego: Priority Asset Watch, Refinancing / Recapitalization, score 94.
-- General Project Signal - California - James Investment Partners Secures $16.6M Refi Loan on San Diego Multifamily Property: Priority Asset Watch, Refinancing / Recapitalization, score 90.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Priority Asset Watch, Unknown Stage, score 90.
-- JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Priority Asset Watch, Site Acquisition / Site Control, score 87.
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Priority Asset Watch, Unknown Stage, score 86.
-- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Priority Asset Watch, Refinancing / Recapitalization, score 84.
-- BTR / Build-to-Rent - Texas - IPA Negotiates Sale of 122-Unit Build-to-Rent Complex in Plano: Priority Asset Watch, Unknown Stage, score 84.
-- Disposition / Exit - Florida - Berkadia Adds Two Investment Sales Advisors in Orlando: Priority Asset Watch, Site Acquisition / Site Control, score 83.
-- Disposition / Exit - Dallas / Texas - Colliers Close the Sale of 265-Unit Villas at Cantamar Dallas Texas: Priority Asset Watch, Unknown Stage, score 82.
+- JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Priority Asset Watch, Site Acquisition / Site Control, score 90.
+- JV / Partnership - California - Partnership to Develop 455,500 SF Multifamily Project Within San Bernardino Community Coll...: Priority Asset Watch, Refinancing / Recapitalization, score 89.
+- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: Priority Asset Watch, Unknown Stage, score 88.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Priority Asset Watch, Unknown Stage, score 87.
+- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Priority Asset Watch, Unknown Stage, score 87.
+- Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: Priority Asset Watch, Unknown Stage, score 87.
+- Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: Priority Asset Watch, Refinancing / Recapitalization, score 86.
+- JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult...: Priority Asset Watch, Site Acquisition / Site Control, score 86.
+- General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley...: Priority Asset Watch, Unknown Stage, score 85.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: Priority Asset Watch, Refinancing / Recapitalization, score 84.
 
 ## Implications for Woomi / Woomi Global
 
@@ -66,23 +66,23 @@ Generated: 2026-12-10 11:07:15
 
 ## Recommended Asset Memory Follow-up
 
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - California - Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, C....
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Refinancing - California - Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: General Project Signal - California - James Investment Partners Secures $16.6M Refi Loan on San Diego Multifamily Property.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: JV / Partnership - California - Partnership to Develop 455,500 SF Multifamily Project Within San Bernardino Community Coll....
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: BTR / Build-to-Rent - Texas - IPA Negotiates Sale of 122-Unit Build-to-Rent Complex in Plano.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult....
 
 
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 151
-- Institutional-grade signals: 19
-- High-confidence signals: 46
-- Weak/noisy signals: 83
-- High-confidence watchlist items: 46
+- Signals evaluated: 167
+- Institutional-grade signals: 17
+- High-confidence signals: 40
+- Weak/noisy signals: 96
+- High-confidence watchlist items: 40
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

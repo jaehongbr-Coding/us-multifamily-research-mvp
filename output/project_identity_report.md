@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-10 11:07:15
+Generated: 2026-12-11 11:57:01
 
-- Total raw project references: 634
-- Total canonical projects: 151
-- Duplicate project clusters: 98
-- High-confidence project identities: 634
+- Total raw project references: 686
+- Total canonical projects: 167
+- Duplicate project clusters: 111
+- High-confidence project identities: 686
 - Low-confidence identities needing review: 0
-- LA / California project references: 451
+- LA / California project references: 464
 
 ## Top Repeated Projects
 
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 46 occurrence(s), confidence 80.
-- Entitlement / Permitting - San Francisco / California - Building Permits Filed For Laurel Landing, Approved Affordable Housing in Menlo Park: 46 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

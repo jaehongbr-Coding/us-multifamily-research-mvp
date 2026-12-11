@@ -1,23 +1,23 @@
 # Regime Heatmap Report
 
-Generated: 2026-12-10 11:06:53
+Generated: 2026-12-11 11:56:32
 
 Scores are calibrated with capped weighted components, so final_score is less likely to saturate at 100 unless the supporting signals are very strong.
 
-- Top regime by final_score: Selective Capital Re-entry (84)
+- Top regime by final_score: Selective Capital Re-entry (89)
 - Second regime by final_score: Financing Stress (81)
 
 ## Full Regime Score Table
 
 | Regime | Raw Score | Normalized Score | Final Score | Strength | Supporting Signals |
 | --- | ---: | ---: | ---: | --- | --- |
-| Selective Capital Re-entry | 126 | 84 | 84 | Very Strong | Institutional Flow articles: 18; Deal Size Signal articles: 4; Institutional player mentions: 13 |
-| Financing Stress | 121 | 81 | 81 | Very Strong | Financing Risk articles: 16; Financing/cap-rate market signals: 4; Financing matched-keyword articles: 15 |
-| Developer Strategy Shift | 88 | 59 | 59 | Moderate | Developer Strategy articles: 22; Developer matched-keyword articles: 11; Must Read articles: 28 |
-| Policy / Entitlement Watch | 83 | 55 | 55 | Moderate | Regulation Risk articles: 3; Policy matched-keyword articles: 5; California / Los Angeles focus count: 8 |
-| Supply Pressure | 61 | 41 | 41 | Moderate | Supply Pressure articles: 1; Supply/vacancy/concession signals: 8; Supply matched-keyword articles: 1 |
+| Selective Capital Re-entry | 134 | 89 | 89 | Very Strong | Institutional Flow articles: 20; Deal Size Signal articles: 12; Institutional player mentions: 10 |
+| Financing Stress | 121 | 81 | 81 | Very Strong | Financing Risk articles: 20; Financing/cap-rate market signals: 3; Financing matched-keyword articles: 18 |
+| Developer Strategy Shift | 88 | 59 | 59 | Moderate | Developer Strategy articles: 22; Developer matched-keyword articles: 11; Must Read articles: 30 |
+| Policy / Entitlement Watch | 79 | 53 | 53 | Moderate | Regulation Risk articles: 3; Policy matched-keyword articles: 4; California / Los Angeles focus count: 6 |
+| Supply Pressure | 61 | 41 | 41 | Moderate | Supply Pressure articles: 0; Supply/vacancy/concession signals: 8; Supply matched-keyword articles: 1 |
 | Construction Cost Pressure | 8 | 5 | 5 | Not Detected | Cost Control articles: 0; Construction Cost Signal articles: 0; Cost matched-keyword articles: 2 |
-| Stable Monitoring Environment | 0 | 0 | 0 | Not Detected | Highest active regime score before stable adjustment: 126; Monitor articles: 2 |
+| Stable Monitoring Environment | 0 | 0 | 0 | Not Detected | Highest active regime score before stable adjustment: 134; Monitor articles: 2 |
 
 ## Regime Interpretations
 

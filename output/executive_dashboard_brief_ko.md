@@ -1,49 +1,49 @@
 # 한국어 경영진 대시보드 브리핑
 
-- 생성 시각: 2026-12-10 11:06:48
+- 생성 시각: 2026-12-11 11:56:19
 - 참고 원문 파일: `executive_dashboard_brief.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 오늘의 핵심 브리핑
 
 경영진 대시보드 기준 핵심 신호 38건을 요약했습니다. 본 리포트는 유료 API 없이 규칙 기반으로 작성되며, 우미 / 우미글로벌의 미국 주거 개발 전략 관점에서 우선순위와 후속 조치를 빠르게 확인하기 위한 자료입니다.
-- 저장 기사 수: 67
-- 높은 신뢰도 신호: 46
+- 저장 기사 수: 74
+- 높은 신뢰도 신호: 40
 - 대시보드 카드: 38
 - 최우선 카드: Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital
-- 추천 경영진 포커스: Review Construction Financing - California - Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, C... and related high-confidence project signals.
+- 추천 경영진 포커스: Review JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community and related high-confidence project signals.
 
 ## 우선 확인 Top 5
 
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital: Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital, 아파트, 점수 100 (Capital Flow; Track capital flow pattern and related relationships)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Capital Flow; Track capital flow pattern and related relationships)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Capital Flow; Track capital flow pattern and related relationships)
-- Construction Financing - California - Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, C...: Los Angeles, 주거복합, 점수 100 (LA Asset Watch; Review parcel clue, entitlement path, sponsor, and comparable sites)
-- Entitlement / Permitting - Los Angeles / California - 35 homes take shape at 2434 Birkdale Ave in Frogtown: Los Angeles, 주거복합, 점수 100 (LA Asset Watch; Track entitlement docket, density bonus use, and affordability requirement)
+- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, 주거복합, 점수 100 (LA Asset Watch; Track entitlement docket, density bonus use, and affordability requirement)
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Los Angeles, 어포더블 하우징, 점수 100 (LA Asset Watch; Track entitlement docket, density bonus use, and affordability requirement)
 
 ## LA / California Watch
 
-- Construction Financing - California - Mecah Ventures Receives $111.2M Construction Loan for Mixed-Use Project in Redwood City, C...: Los Angeles, 주거복합, 점수 100 (Review parcel clue, entitlement path, sponsor, and comparable sites)
-- Entitlement / Permitting - Los Angeles / California - 35 homes take shape at 2434 Birkdale Ave in Frogtown: Los Angeles, 주거복합, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
+- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, 주거복합, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
 - Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Los Angeles, 어포더블 하우징, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
-- Refinancing - California - Northmarq Arranges $16.6M Loan for Refinancing of San Diego Apartment Complex: Los Angeles, 아파트, 점수 100 (Review parcel clue, entitlement path, sponsor, and comparable sites)
-- Refinancing - California - Northmarq Arranges $16.6M Refinancing of 85-Unit Multifamily Property in San Diego: Los Angeles, 아파트, 점수 100 (Review parcel clue, entitlement path, sponsor, and comparable sites)
+- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: Los Angeles, 아파트, 점수 100 (Monitor asset for repeated local confirmation)
+- JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult...: Los Angeles, 멀티패밀리, 점수 100 (Monitor asset for repeated local confirmation)
+- JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Los Angeles, 아파트, 점수 100 (Monitor asset for repeated local confirmation)
 
 ## GP / Capital Partner Watch
 
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital: Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital, 아파트, 점수 100 (Track capital flow pattern and related relationships)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Track capital flow pattern and related relationships)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Track capital flow pattern and related relationships)
-- Fannie Mae: California, 아파트, 점수 81 (Track JV and capital partner activity)
-- James Investment Partners: California, 아파트, 점수 81 (Track JV and capital partner activity)
+- James Investment Partners: California, 아파트, 점수 80 (Track JV and capital partner activity)
+- Trammell Crow Residential: Dallas / Texas, 아파트, 점수 78 (Track JV and capital partner activity)
 
 ## Opportunity / Distress Watch
 
-- Refinancing Gap: California, 아파트, 점수 96 (Add to executive opportunity review)
-- Refinancing Gap: California, 아파트, 점수 96 (Add to executive opportunity review)
-- Construction Financing Gap: California, 주거복합, 점수 95 (Add to executive opportunity review)
-- Refinancing Gap: 전국, 아파트, 점수 89 (Add to executive opportunity review)
-- Refinancing Gap: 기타 / 미확인, 아파트, 점수 88 (Add to executive opportunity review)
+- Refinancing Gap: 기타 / 미확인, 아파트, 점수 90 (Add to executive opportunity review)
+- Acquisition Opportunity: New York City / New York, 아파트, 점수 86 (Add to executive opportunity review)
+- LA / California Entitlement Opportunity: California, 멀티패밀리, 점수 86 (Add to executive opportunity review)
+- Refinancing Gap: Florida, 아파트, 점수 86 (Add to executive opportunity review)
+- Refinancing Gap: 기타 / 미확인, 아파트, 점수 86 (Add to executive opportunity review)
 
 ## 추천 경영진 액션
 

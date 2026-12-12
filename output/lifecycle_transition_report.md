@@ -1,9 +1,9 @@
 # Lifecycle Transition Report
 
-Generated: 2026-12-11 11:57:01
+Generated: 2026-12-12 12:12:25
 
-- Total lifecycle transitions analyzed: 83
-- Newly detected projects: 43
+- Total lifecycle transitions analyzed: 79
+- Newly detected projects: 41
 - Forward progression projects: 0
 - Possible stalled projects: 0
 - Reappearing projects: 0
@@ -12,40 +12,40 @@ Generated: 2026-12-11 11:57:01
 
 - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 78.
 - General Project Signal - National - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 77.
-- NewQuest Reveals Groundbreaking Date for 450K-SF Conroe Retail Center: Construction Started -> Construction Started, Same Stage Persistence, progression_score 69.
-- Development Start - Houston / Texas - NewQuest Reveals Groundbreaking Date for 450K-SF Conroe Retail Center: Construction Started -> Construction Started, Same Stage Persistence, progression_score 67.
-- Marcus & Millichap Brokers Sale of Multifamily Development Site in Brooklyn’s Clinton Hill Neighborhood: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 66.
-- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 63.
-- Refinancing - California - San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 62.
-- Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 60.
-- Office-to-Residential Conversion - National - Apartment conversion completions dip, but a surge is brewing: RentCafe: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 60.
-- Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 59.
+- General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 72.
+- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 67.
+- Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 66.
+- 400-Unit Mesa Arizona Apartment Community Sells for $120M: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 65.
+- Office-to-Residential Conversion - National - Apartment conversion completions dip, but a surge is brewing: RentCafe: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 65.
+- Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 63.
+- Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 62.
+- 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 61.
 
 ## Highest Stall Risk Signals
 
-- Entitlement / Permitting - Other / Unknown - Plans Approved For 790 Mission Avenue, San Rafael: Entitlement Under Review -> Entitlement Under Review, Same Stage Persistence, stall_risk_score 39.
 - Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 38.
 - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Under Review -> Entitlement Under Review, Same Stage Persistence, stall_risk_score 38.
-- Plans Approved For 790 Mission Avenue, San Rafael: Entitlement Under Review -> Entitlement Under Review, Same Stage Persistence, stall_risk_score 37.
+- General Project Signal - Los Angeles / California - HVN Development plans 185 apartments at 5900 W. 85th Pl. in Westchester: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 38.
+- Acquisition - Los Angeles / California - Renderings galore for Westwood Village Theater's planned overhaul: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 38.
+- Northwind Group, InterVest Provide $432M Loan for Brooklyn Luxury Condo Tower: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 38.
+- Renderings galore for Westwood Village Theater's planned overhaul: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 37.
 - JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
 - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 36.
-- Construction Financing - New York City / New York - Meet the Honorees: Justin Pelsinger of Charney Companies: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 35.
-- Entitlement / Permitting - Los Angeles / California - The Affordability Crisis Nithya Raman Inherits: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
-- General Project Signal - California - James Investment Partners Secures $16.6M Refi Loan on San Diego Multifamily Property: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
-- General Project Signal - California - Swenson Breaks Ground on $150M Affordable Housing Project in San Jose: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
+- Rendering vs. Reality: Apartments at 13126 Western Ave. in Gardena: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
+- HVN Development plans 185 apartments at 5900 W. 85th Pl. in Westchester: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 35.
 
 ## Newly Detected Projects
 
-- Marcus & Millichap Brokers Sale of Multifamily Development Site in Brooklyn’s Clinton Hill Neighborhood: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 66.
-- Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 60.
-- Office-to-Residential Conversion - National - Apartment conversion completions dip, but a surge is brewing: RentCafe: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 60.
-- Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 59.
-- Construction Financing - Los Angeles / California - Lionheart Strategic Management Provides $20M Mezzanine Construction Loan for 3800 W Sixth...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 58.
-- Lionheart Strategic Management Provides $20M Mezzanine Construction Loan for 3800 W Sixth Street in Los Angeles: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 58.
-- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 52.
-- Office-to-Residential Conversion - Other / Unknown - Aquarian Holdings Originates $49M Construction Loan on N.J. Senior Housing: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 50.
-- Refinancing - Other / Unknown - $84M Refinancing Secured for Luxury High-Rise in Chicago’s River North: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 50.
-- Refinancing - Other / Unknown - JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 50.
+- General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 72.
+- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 67.
+- Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 66.
+- 400-Unit Mesa Arizona Apartment Community Sells for $120M: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 65.
+- Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 63.
+- Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 62.
+- 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 61.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 60.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 58.
+- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 52.
 
 ## Forward Progression Projects
 
@@ -61,21 +61,18 @@ Generated: 2026-12-11 11:57:01
 
 ## Refinancing / Recap Timing Transitions
 
-- Refinancing - California - San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 31.
-- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
-- Construction Financing - Los Angeles / California - Lionheart Strategic Management Provides $20M Mezzanine Construction Loan for 3800 W Sixth...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
 - Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
-- Refinancing - Nashville / Tennessee - Barings Provides $130M Loan for Refinancing of Mixed-Use Project in Nashville: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
+- Construction Financing - Washington DC - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 29.
-- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
-- Office-to-Residential Conversion - Other / Unknown - Aquarian Holdings Originates $49M Construction Loan on N.J. Senior Housing: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
-- Refinancing - Other / Unknown - $84M Refinancing Secured for Luxury High-Rise in Chicago’s River North: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
-- Refinancing - Other / Unknown - JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
+- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
+- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
 
 ## Construction Start Transitions
 
-- NewQuest Reveals Groundbreaking Date for 450K-SF Conroe Retail Center: Construction Started -> Construction Started, Same Stage Persistence, progression_score 69.
-- Development Start - Houston / Texas - NewQuest Reveals Groundbreaking Date for 450K-SF Conroe Retail Center: Construction Started -> Construction Started, Same Stage Persistence, progression_score 67.
+- None detected.
 
 ## Implications for Woomi / Woomi Global
 
@@ -87,22 +84,22 @@ Generated: 2026-12-11 11:57:01
 
 - Use as delivery, lease-up, and underwriting benchmark: Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City.
 - Use as delivery, lease-up, and underwriting benchmark: General Project Signal - National - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City.
-- Monitor for another run to confirm lifecycle direction: NewQuest Reveals Groundbreaking Date for 450K-SF Conroe Retail Center.
-- Monitor for another run to confirm lifecycle direction: Development Start - Houston / Texas - NewQuest Reveals Groundbreaking Date for 450K-SF Conroe Retail Center.
-- Use as delivery, lease-up, and underwriting benchmark: Marcus & Millichap Brokers Sale of Multifamily Development Site in Brooklyn’s Clinton Hill Neighborhood.
-- Track maturity, lender, recapitalization need, and potential JV angle: Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood.
-- Track maturity, lender, recapitalization need, and potential JV angle: Refinancing - California - San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan.
-- Track maturity, lender, recapitalization need, and potential JV angle: Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park.
+- Use as delivery, lease-up, and underwriting benchmark: General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community.
+- Use as delivery, lease-up, and underwriting benchmark: JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix.
+- Use as delivery, lease-up, and underwriting benchmark: Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M.
+- Use as delivery, lease-up, and underwriting benchmark: 400-Unit Mesa Arizona Apartment Community Sells for $120M.
+- Use as delivery, lease-up, and underwriting benchmark: Office-to-Residential Conversion - National - Apartment conversion completions dip, but a surge is brewing: RentCafe.
+- Use as delivery, lease-up, and underwriting benchmark: Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach.
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 686
-- Canonical projects: 167
-- Duplicate project clusters: 111
-- Persistent assets tracked: 167
-- LA persistent asset watch items: 104
+- Raw project references: 647
+- Canonical projects: 163
+- Duplicate project clusters: 109
+- Persistent assets tracked: 163
+- LA persistent asset watch items: 93
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -110,10 +107,10 @@ Generated: 2026-12-11 11:57:01
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 167
-- Institutional-grade signals: 17
-- High-confidence signals: 40
-- Weak/noisy signals: 96
-- High-confidence watchlist items: 40
+- Signals evaluated: 163
+- Institutional-grade signals: 18
+- High-confidence signals: 48
+- Weak/noisy signals: 91
+- High-confidence watchlist items: 48
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

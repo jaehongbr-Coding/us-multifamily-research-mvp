@@ -1,27 +1,27 @@
 # Market Entry Window Report
 
-Generated: 2026-12-11 11:56:57
+Generated: 2026-12-12 12:12:22
 
 ## Top Market Entry Windows
 
-- California: score 81, Active Watch Window, posture: Actively source opportunities.
-- Florida: score 79, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
 - National / Other: score 70, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
+- California: score 66, Selective Entry Window, posture: Track entitlement / permitting pipeline.
+- Seattle: score 56, Early Signal / Prepare, posture: Prepare GP conversations.
 - Los Angeles: score 34, Monitor Only, posture: Prepare GP conversations.
 - Texas: score 33, Monitor Only, posture: Prepare GP conversations.
+- Florida: score 32, Monitor Only, posture: Prepare GP conversations.
 - New York: score 31, Monitor Only, posture: Prepare GP conversations.
 - Sun Belt: score 29, Not Attractive Now, posture: Monitor only.
-- Seattle: score 28, Not Attractive Now, posture: Monitor only.
 
 ## LA / California Entry Window
 
-- California: score 81, Active Watch Window, posture: Actively source opportunities.
+- California: score 66, Selective Entry Window, posture: Track entitlement / permitting pipeline.
 - Los Angeles: score 34, Monitor Only, posture: Prepare GP conversations.
 
 ## Sun Belt Entry Window
 
-- Florida: score 79, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
 - Texas: score 33, Monitor Only, posture: Prepare GP conversations.
+- Florida: score 32, Monitor Only, posture: Prepare GP conversations.
 - Sun Belt: score 29, Not Attractive Now, posture: Monitor only.
 
 ## New York / Refinancing Stress Window
@@ -40,34 +40,34 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Recommended Entry Posture By Market
 
-- California: Actively source opportunities (Active Watch Window).
-- Florida: Monitor refinancing and distress pipeline (Selective Entry Window).
 - National / Other: Monitor refinancing and distress pipeline (Selective Entry Window).
+- California: Track entitlement / permitting pipeline (Selective Entry Window).
+- Seattle: Prepare GP conversations (Early Signal / Prepare).
 - Los Angeles: Prepare GP conversations (Monitor Only).
 - Texas: Prepare GP conversations (Monitor Only).
+- Florida: Prepare GP conversations (Monitor Only).
 - New York: Prepare GP conversations (Monitor Only).
 - Sun Belt: Monitor only (Not Attractive Now).
-- Seattle: Monitor only (Not Attractive Now).
 
 ## Key Risks and Opportunities
 
-- California: risks: financing stress and refinancing pressure; entitlement, zoning, permitting, and policy uncertainty; opportunities: active opportunity radar signals; possible distress or recapitalization watch; capital-flow or institutional activity signal; core Woomi California / LA strategic relevance.
-- Florida: risks: financing stress and refinancing pressure; opportunities: active opportunity radar signals; possible distress or recapitalization watch; capital-flow or institutional activity signal.
 - National / Other: risks: financing stress and refinancing pressure; supply, delivery, lease-up, or concession pressure; opportunities: active opportunity radar signals; possible distress or recapitalization watch.
+- California: risks: supply, delivery, lease-up, or concession pressure; entitlement, zoning, permitting, and policy uncertainty; opportunities: active opportunity radar signals; capital-flow or institutional activity signal; core Woomi California / LA strategic relevance.
+- Seattle: risks: limited timing evidence; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
 - Los Angeles: risks: entitlement, zoning, permitting, and policy uncertainty; opportunities: capital-flow or institutional activity signal; core Woomi California / LA strategic relevance.
 - Texas: risks: limited timing evidence; opportunities: capital-flow or institutional activity signal.
 
 ## Executive Summary for Woomi
 
-- Top current market entry window is California with a Active Watch Window label and posture: Actively source opportunities.
+- Top current market entry window is National / Other with a Selective Entry Window label and posture: Monitor refinancing and distress pipeline.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 83
-- LA lifecycle watch items: 50
-- Stage mix: Refinancing / Recapitalization: 15, Site Acquisition / Site Control: 5, Unknown Stage: 47, Delivery / Opening: 4, Entitlement Under Review: 3
+- Lifecycle records: 79
+- LA lifecycle watch items: 44
+- Stage mix: Refinancing / Recapitalization: 8, Unknown Stage: 42, Early Site Signal: 8, Site Acquisition / Site Control: 8, Delivery / Opening: 10
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -75,10 +75,10 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 83
-- Newly detected projects: 43
+- Lifecycle transitions analyzed: 79
+- Newly detected projects: 41
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 49
+- LA lifecycle transition watch items: 43
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 

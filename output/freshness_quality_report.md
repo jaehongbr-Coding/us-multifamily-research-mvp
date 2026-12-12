@@ -1,37 +1,35 @@
 # Freshness Quality Report
 
-Generated: 2026-12-11 11:56:21
+Generated: 2026-12-12 12:11:46
 
 ## Freshness Summary
 
-- Total articles reviewed: 74
-- fresh_0_3d: 54
+- Total articles reviewed: 72
+- fresh_0_3d: 53
 - recent_4_14d: 5
 - stale_15_30d: 0
-- old_31d_plus: 15
+- old_31d_plus: 14
 - unknown_date: 0
 
 ## Old Articles Excluded From Representative Evidence
 
-- ORIX Acquires Buckhead Apartments for $83M (Connect CRE Atlanta, 2026-10-23): published date parsed; article age 49 day(s)
-- Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily, 2026-07-27): published date parsed; article age 137 day(s)
-- Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 17 day(s)
-- Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily, 2026-08-26): published date parsed; article age 107 day(s)
-- Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily, 2026-08-28): published date parsed; article age 105 day(s)
-- Shorter Apartment Construction Time in 2025 (NAHB Eye on Housing - Multifamily, 2026-09-07): published date parsed; article age 95 day(s)
-- AI, Automation & the Future of Multifamily Finance (Multifamily Executive, 2026-11-19): published date parsed; article age 22 day(s)
-- Multifamily Built-for-Rent Share Rises (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 17 day(s)
-- Second Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily, 2026-08-25): published date parsed; article age 108 day(s)
-- Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily, 2026-05-29): published date parsed; article age 196 day(s)
-- Perimeter Center Rental Community Goes for $120M (Connect CRE Atlanta, 2026-11-03): published date parsed; article age 38 day(s)
-- Multifamily Developer Confidence Weakens in Third Quarter (NAHB Eye on Housing - Multifamily, 2026-11-05): published date parsed; article age 36 day(s)
-- Multifamily Developer Confidence Weakens in Second Quarter (NAHB Eye on Housing - Multifamily, 2026-08-06): published date parsed; article age 127 day(s)
-- HBGI Q1 2026: Single-Family Construction Slips Across All Geographies (NAHB Eye on Housing - Multifamily, 2026-06-02): published date parsed; article age 192 day(s)
-- HBGI Q2 2026: Single-Family Construction Contracts Broadly While Multifamily Expands (NAHB Eye on Housing - Multifamily, 2026-09-01): published date parsed; article age 101 day(s)
+- Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily, 2026-07-27): published date parsed; article age 138 day(s)
+- Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 18 day(s)
+- Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily, 2026-08-26): published date parsed; article age 108 day(s)
+- Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily, 2026-08-28): published date parsed; article age 106 day(s)
+- Shorter Apartment Construction Time in 2025 (NAHB Eye on Housing - Multifamily, 2026-09-07): published date parsed; article age 96 day(s)
+- AI, Automation & the Future of Multifamily Finance (Multifamily Executive, 2026-11-19): published date parsed; article age 23 day(s)
+- Multifamily Built-for-Rent Share Rises (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 18 day(s)
+- Second Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily, 2026-08-25): published date parsed; article age 109 day(s)
+- Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily, 2026-05-29): published date parsed; article age 197 day(s)
+- Perimeter Center Rental Community Goes for $120M (Connect CRE Atlanta, 2026-11-03): published date parsed; article age 39 day(s)
+- Multifamily Developer Confidence Weakens in Third Quarter (NAHB Eye on Housing - Multifamily, 2026-11-05): published date parsed; article age 37 day(s)
+- Multifamily Developer Confidence Weakens in Second Quarter (NAHB Eye on Housing - Multifamily, 2026-08-06): published date parsed; article age 128 day(s)
+- HBGI Q1 2026: Single-Family Construction Slips Across All Geographies (NAHB Eye on Housing - Multifamily, 2026-06-02): published date parsed; article age 193 day(s)
+- HBGI Q2 2026: Single-Family Construction Contracts Broadly While Multifamily Expands (NAHB Eye on Housing - Multifamily, 2026-09-01): published date parsed; article age 102 day(s)
 
 ## Old Articles Excluded From Development Activity Top Exposure
 
-- ORIX Acquires Buckhead Apartments for $83M (Connect CRE Atlanta): marked historical/background.
 - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily): marked historical/background.
 - Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily): marked historical/background.
 - Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily): marked historical/background.
@@ -41,7 +39,6 @@ Generated: 2026-12-11 11:56:21
 
 ## Old Articles Excluded From GP / Capital Activity
 
-- ORIX Acquires Buckhead Apartments for $83M (Connect CRE Atlanta): repeat exposure penalty; historical article over 30 days old
 - Perimeter Center Rental Community Goes for $120M (Connect CRE Atlanta): repeat exposure penalty; historical article over 30 days old; development article without confirmed capital event
 - HBGI Q1 2026: Single-Family Construction Slips Across All Geographies (NAHB Eye on Housing - Multifamily): repeat exposure penalty; historical article over 30 days old
 
@@ -52,8 +49,8 @@ Generated: 2026-12-11 11:56:21
 ## Sources With Stale / Unknown Dates
 
 - NAHB Eye on Housing - Multifamily: 12 stale/old/unknown-date article(s)
-- Connect CRE Atlanta: 2 stale/old/unknown-date article(s)
 - Multifamily Executive: 1 stale/old/unknown-date article(s)
+- Connect CRE Atlanta: 1 stale/old/unknown-date article(s)
 
 ## Recommended Source / Date Parsing Fixes
 

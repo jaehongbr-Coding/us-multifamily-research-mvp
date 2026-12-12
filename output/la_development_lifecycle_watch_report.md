@@ -1,17 +1,17 @@
 # LA Development Lifecycle Watch Report
 
-Generated: 2026-12-11 11:57:01
+Generated: 2026-12-12 12:12:25
 
-- Total LA lifecycle watch items: 50
+- Total LA lifecycle watch items: 44
 
 ## LA Lifecycle Stage Distribution
 
-- Unknown Stage: 30
-- Refinancing / Recapitalization: 6
-- Early Site Signal: 6
-- Site Acquisition / Site Control: 3
+- Unknown Stage: 21
+- Early Site Signal: 8
+- Site Acquisition / Site Control: 6
+- Delivery / Opening: 4
 - Entitlement Under Review: 3
-- Delivery / Opening: 2
+- Refinancing / Recapitalization: 2
 
 ## Koreatown / Wilshire Lifecycle Watch
 
@@ -51,24 +51,24 @@ Generated: 2026-12-11 11:57:01
 
 ## Recommended LA Lifecycle Follow-up Actions
 
-- Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park.
-- Monitor lifecycle status for repeated confirmation: JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult....
-- Monitor lifecycle status for repeated confirmation: JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community.
-- Monitor lifecycle status for repeated confirmation: General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital.
-- Monitor lifecycle status for repeated confirmation: Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California.
+- Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal.
 - Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
-- Review lender exposure, sponsor stress, and possible JV or rescue-capital angle: Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park.
-- Monitor lifecycle status for repeated confirmation: General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley....
+- Monitor lifecycle status for repeated confirmation: Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey.
+- Monitor lifecycle status for repeated confirmation: JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community.
+- Monitor lifecycle status for repeated confirmation: JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix.
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles.
+- Monitor lifecycle status for repeated confirmation: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units.
+- Monitor lifecycle status for repeated confirmation: Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 83
-- Newly detected projects: 43
+- Lifecycle transitions analyzed: 79
+- Newly detected projects: 41
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 49
+- LA lifecycle transition watch items: 43
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -76,10 +76,10 @@ Generated: 2026-12-11 11:57:01
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 686
-- Canonical projects: 167
-- Duplicate project clusters: 111
-- Persistent assets tracked: 167
-- LA persistent asset watch items: 104
+- Raw project references: 647
+- Canonical projects: 163
+- Duplicate project clusters: 109
+- Persistent assets tracked: 163
+- LA persistent asset watch items: 93
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

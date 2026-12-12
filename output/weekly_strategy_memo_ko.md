@@ -1,6 +1,6 @@
 # 한국어 주간 전략 메모
 
-- 생성 시각: 2026-12-11 11:56:19
+- 생성 시각: 2026-12-12 12:11:44
 - 참고 원문 파일: `weekly_strategy_memo.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -13,9 +13,9 @@
 
 - Financing Stress: 기타 / 미확인, 아파트, 점수 100 (Tier 1 Executive Attention)
 - Selective Capital Re-entry: 기타 / 미확인, 아파트, 점수 100 (Tier 1 Executive Attention)
+- Policy / Entitlement Watch: 기타 / 미확인, 아파트, 점수 99 (Tier 2 Strategic Review)
 - Developer Strategy Shift: 기타 / 미확인, 아파트, 점수 98 (Tier 2 Strategic Review)
-- Supply Pressure: 기타 / 미확인, 아파트, 점수 86 (Tier 2 Strategic Review)
-- Policy / Entitlement Watch: 기타 / 미확인, 아파트, 점수 78 (Tier 3 Monitoring)
+- Supply Pressure: 기타 / 미확인, 아파트, 점수 71 (Tier 3 Monitoring)
 
 ## 자본시장 / GP 동향
 
@@ -25,9 +25,9 @@
 
 ## 지역 / 섹터 관찰
 
-- California: California, 일반 주거, 점수 81 (Active Watch Window; Actively source opportunities)
-- Florida: Florida, 일반 주거, 점수 79 (Selective Entry Window; Monitor refinancing and distress pipeline)
 - National / Other: 전국 / 기타, 일반 주거, 점수 70 (Selective Entry Window; Monitor refinancing and distress pipeline)
+- California: California, 일반 주거, 점수 66 (Selective Entry Window; Track entitlement / permitting pipeline)
+- Seattle: Seattle, 일반 주거, 점수 56 (Early Signal / Prepare; Prepare GP conversations)
 - Los Angeles: Los Angeles, 일반 주거, 점수 34 (Monitor Only; Prepare GP conversations)
 - Texas: Texas, 일반 주거, 점수 33 (Monitor Only; Prepare GP conversations)
 

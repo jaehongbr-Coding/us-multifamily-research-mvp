@@ -1,0 +1,10 @@
+﻿run_date,run_id,primary_topic,article_count,high_confidence_count,medium_confidence_count,low_confidence_count,unknown_count,top_markets,top_sources
+2026-12-12,20261212-121144-7b5fa295,development_pipeline,17,0,4,13,0,Other / Unknown (6); California (3); National (2); Los Angeles / California (1); Georgia (1),NAHB Eye on Housing - Multifamily (5); Connect CRE California (3); Urbanize LA (2); Connect CRE Apartments (2); REBusiness Online (2)
+2026-12-12,20261212-121144-7b5fa295,capital_markets,14,8,5,1,0,Miami / Florida (4); National (2); Arizona (1); Washington DC (1); Virginia (1),Commercial Observer (4); Yield PRO (3); REBusiness Online (2); Connect CRE Apartments (2); Connect CRE South Florida (2)
+2026-12-12,20261212-121144-7b5fa295,transaction_market,10,2,3,5,0,Los Angeles / California (2); Atlanta / Georgia (2); Phoenix / Arizona (1); Other / Unknown (1); Seattle (1),Connect CRE Atlanta (2); Connect CRE California (1); Yield PRO (1); Connect CRE Phoenix (1); REBusiness Online (1)
+2026-12-12,20261212-121144-7b5fa295,institutional_capital,8,2,3,3,0,Los Angeles / California (4); Phoenix / Arizona (2); Dallas / Texas (1); Seattle (1),REBusiness Online (2); Bisnow (1); Commercial Observer (1); Connect CRE Phoenix (1); Connect CRE California (1)
+2026-12-12,20261212-121144-7b5fa295,supply_demand,7,0,0,7,0,Other / Unknown (3); National (3); New York City / New York (1),NAHB Eye on Housing - Multifamily (4); Multifamily Executive (2); Commercial Observer (1)
+2026-12-12,20261212-121144-7b5fa295,gp_activity,6,0,0,0,6,Other / Unknown (5); Dallas / Texas (1),NAHB Eye on Housing - Multifamily (4); Connect CRE Texas (1); Multifamily Dive (1)
+2026-12-12,20261212-121144-7b5fa295,other,5,0,0,0,5,Los Angeles / California (2); Other / Unknown (2); Atlanta / Georgia (1),Urbanize LA (3); Bisnow (1); SF YIMBY (1)
+2026-12-12,20261212-121144-7b5fa295,macro_financing,4,0,0,1,3,Other / Unknown (2); Los Angeles / California (2),Urbanize LA (2); Multifamily Dive (1); NAHB Eye on Housing - Multifamily (1)
+2026-12-12,20261212-121144-7b5fa295,research_data,1,0,0,0,1,Los Angeles / California (1),Urbanize LA (1)

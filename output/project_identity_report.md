@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-11 11:57:01
+Generated: 2026-12-12 12:12:25
 
-- Total raw project references: 686
-- Total canonical projects: 167
-- Duplicate project clusters: 111
-- High-confidence project identities: 686
+- Total raw project references: 647
+- Total canonical projects: 163
+- Duplicate project clusters: 109
+- High-confidence project identities: 647
 - Low-confidence identities needing review: 0
-- LA / California project references: 464
+- LA / California project references: 415
 
 ## Top Repeated Projects
 
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: 55 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

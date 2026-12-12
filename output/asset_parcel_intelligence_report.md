@@ -1,90 +1,91 @@
 # Real Asset & Parcel Intelligence Report
 
-Generated: 2026-12-11 11:56:59
+Generated: 2026-12-12 12:12:23
 
-- Total asset / parcel signals: 83
+- Total asset / parcel signals: 79
 
 ## Top Site-Level Opportunities
 
+- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Entitlement Play, 1350 N. Western Ave, asset_opportunity_score 100.
+- Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Entitlement Play, 13488 W. Maxella Ave, asset_opportunity_score 100.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing / Recapitalization, Miami, asset_opportunity_score 99.
 - JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Acquisition / Site Control, Dallas, asset_opportunity_score 99.
-- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: General Asset Signal, Northern Virginia, asset_opportunity_score 96.
-- JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult...: Acquisition / Site Control, Fort Worth, asset_opportunity_score 96.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: General Asset Signal, Atlanta, asset_opportunity_score 95.
 - Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Entitlement Play, 4135 Wilshire Blvd, asset_opportunity_score 94.
-- Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: General Asset Signal, California, asset_opportunity_score 92.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles: General Asset Signal, Los Angeles, asset_opportunity_score 93.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Play, Atlanta, asset_opportunity_score 92.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: General Asset Signal, Atlanta, asset_opportunity_score 91.
-- Acquisition - New York City / New York - JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments: General Asset Signal, Brooklyn, asset_opportunity_score 88.
-- Refinancing - Other / Unknown - JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North: Refinancing / Recapitalization, Unknown, asset_opportunity_score 88.
-- General Project Signal - National - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City: General Asset Signal, 3727 S. Robertson Blvd, asset_opportunity_score 88.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing / Recapitalization, Tampa, asset_opportunity_score 89.
+- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing / Recapitalization, U.S., asset_opportunity_score 88.
 
 ## Top Site-Level Risks
 
-- Refinancing - California - San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan: Refinancing / Recapitalization, California, asset_risk_score 58.
-- Construction Financing - Las Vegas / Nevada - Kingsbarn Realty Capital Receives $57M in Construction Financing for Multifamily Developme...: General Asset Signal, Las Vegas, asset_risk_score 55.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization, Atlanta, asset_risk_score 56.
 - Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan: Refinancing / Recapitalization, South Florida, asset_risk_score 55.
-- Construction Financing - New York City / New York - Meet the Honorees: Justin Pelsinger of Charney Companies: General Asset Signal, New York City / New York, asset_risk_score 51.
+- Construction Financing - Washington DC - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia: Refinancing / Recapitalization, Virginia, asset_risk_score 55.
 - Construction Financing - New York City / New York - Northwind Group, InterVest Provide $432M Loan for Brooklyn Luxury Condo Tower: General Asset Signal, Brooklyn, asset_risk_score 51.
-- Refinancing - Nashville / Tennessee - Barings Provides $130M Loan for Refinancing of Mixed-Use Project in Nashville: Refinancing / Recapitalization, Tennessee, asset_risk_score 50.
-- Acquisition - New York City / New York - JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments: General Asset Signal, Brooklyn, asset_risk_score 49.
-- Refinancing - Other / Unknown - JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North: Refinancing / Recapitalization, Unknown, asset_risk_score 49.
-- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments: Refinancing / Recapitalization, Florida, asset_risk_score 49.
-- Office-to-Residential Conversion - Other / Unknown - Aquarian Holdings Originates $49M Construction Loan on N.J. Senior Housing: Refinancing / Recapitalization, Unknown, asset_risk_score 48.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing / Recapitalization, Tampa, asset_risk_score 50.
+- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing / Recapitalization, U.S., asset_risk_score 50.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing / Recapitalization, Miami, asset_risk_score 49.
+- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing / Recapitalization, South Florida, asset_risk_score 49.
+- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing / Recapitalization, South Florida, asset_risk_score 48.
+- Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach: Refinancing / Recapitalization, Virginia, asset_risk_score 47.
 
 ## Assets With Address / Location Clues
 
+- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Entitlement Play, 1350 N. Western Ave, asset_opportunity_score 100.
+- Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Entitlement Play, 13488 W. Maxella Ave, asset_opportunity_score 100.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing / Recapitalization, Miami, asset_opportunity_score 99.
 - JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Acquisition / Site Control, Dallas, asset_opportunity_score 99.
-- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: General Asset Signal, Northern Virginia, asset_opportunity_score 96.
-- JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult...: Acquisition / Site Control, Fort Worth, asset_opportunity_score 96.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: General Asset Signal, Atlanta, asset_opportunity_score 95.
 - Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Entitlement Play, 4135 Wilshire Blvd, asset_opportunity_score 94.
-- Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: General Asset Signal, California, asset_opportunity_score 92.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles: General Asset Signal, Los Angeles, asset_opportunity_score 93.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Play, Atlanta, asset_opportunity_score 92.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: General Asset Signal, Atlanta, asset_opportunity_score 91.
-- Acquisition - New York City / New York - JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments: General Asset Signal, Brooklyn, asset_opportunity_score 88.
-- General Project Signal - National - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City: General Asset Signal, 3727 S. Robertson Blvd, asset_opportunity_score 88.
-- General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley...: General Asset Signal, California, asset_opportunity_score 88.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing / Recapitalization, Tampa, asset_opportunity_score 89.
+- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing / Recapitalization, U.S., asset_opportunity_score 88.
 
 ## Assets With Identified Developers / Sponsors
 
+- Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Entitlement Play, 13488 W. Maxella Ave, asset_opportunity_score 100.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing / Recapitalization, Miami, asset_opportunity_score 99.
 - JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Acquisition / Site Control, Dallas, asset_opportunity_score 99.
-- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: General Asset Signal, Northern Virginia, asset_opportunity_score 96.
-- JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult...: Acquisition / Site Control, Fort Worth, asset_opportunity_score 96.
-- Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: General Asset Signal, California, asset_opportunity_score 92.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: General Asset Signal, Atlanta, asset_opportunity_score 95.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles: General Asset Signal, Los Angeles, asset_opportunity_score 93.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Play, Atlanta, asset_opportunity_score 92.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: General Asset Signal, Atlanta, asset_opportunity_score 91.
-- Acquisition - New York City / New York - JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments: General Asset Signal, Brooklyn, asset_opportunity_score 88.
-- Refinancing - Other / Unknown - JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North: Refinancing / Recapitalization, Unknown, asset_opportunity_score 88.
-- General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley...: General Asset Signal, California, asset_opportunity_score 88.
-- Disposition / Exit - New York City / New York - Marcus & Millichap Brokers Sale of Multifamily Development Site in Brooklyn’s Clinton Hill...: Acquisition / Site Control, Brooklyn, asset_opportunity_score 88.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing / Recapitalization, Tampa, asset_opportunity_score 89.
+- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing / Recapitalization, U.S., asset_opportunity_score 88.
+- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: Lease-Up / Delivery, Phoenix, asset_opportunity_score 88.
+- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing / Recapitalization, South Florida, asset_opportunity_score 87.
 
 ## Assets With Entitlement or Permit Signals
 
-- Entitlement / Permitting - Other / Unknown - Plans Approved For 790 Mission Avenue, San Rafael: Construction-Ready Pipeline, 790 Mission Avenue, asset_opportunity_score 81.
+- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Entitlement Play, 1350 N. Western Ave, asset_opportunity_score 100.
+- City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Entitlement Play, 1350 N. Western Ave, asset_opportunity_score 85.
 - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Play, 350 Atlanta Apartment Units High Street, asset_opportunity_score 81.
-- Plans Approved For 790 Mission Avenue, San Rafael: Construction-Ready Pipeline, 790 Mission Avenue, asset_opportunity_score 71.
 
 ## Assets With Financing / Refinancing Signals
 
-- Refinancing - California - San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan: Refinancing / Recapitalization, California, asset_risk_score 58.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization, Atlanta, asset_risk_score 56.
 - Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan: Refinancing / Recapitalization, South Florida, asset_risk_score 55.
-- Refinancing - Nashville / Tennessee - Barings Provides $130M Loan for Refinancing of Mixed-Use Project in Nashville: Refinancing / Recapitalization, Tennessee, asset_risk_score 50.
-- Refinancing - Other / Unknown - JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North: Refinancing / Recapitalization, Unknown, asset_risk_score 49.
-- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments: Refinancing / Recapitalization, Florida, asset_risk_score 49.
-- Office-to-Residential Conversion - Other / Unknown - Aquarian Holdings Originates $49M Construction Loan on N.J. Senior Housing: Refinancing / Recapitalization, Unknown, asset_risk_score 48.
+- Construction Financing - Washington DC - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia: Refinancing / Recapitalization, Virginia, asset_risk_score 55.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing / Recapitalization, Tampa, asset_risk_score 50.
+- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing / Recapitalization, U.S., asset_risk_score 50.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing / Recapitalization, Miami, asset_risk_score 49.
+- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing / Recapitalization, South Florida, asset_risk_score 49.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing / Recapitalization, South Florida, asset_risk_score 48.
-- Refinancing - Los Angeles / California - Helio Obtains $85M Refi Loan on Res Development in Los Angeles’ Palms Neighborhood: Refinancing / Recapitalization, Los Angeles, asset_risk_score 48.
-- Refinancing - Other / Unknown - $84M Refinancing Secured for Luxury High-Rise in Chicago’s River North: Refinancing / Recapitalization, Unknown, asset_risk_score 47.
-- Construction Financing - Los Angeles / California - Lionheart Strategic Management Provides $20M Mezzanine Construction Loan for 3800 W Sixth...: Refinancing / Recapitalization, 3800 W Sixth Street, asset_risk_score 46.
+- Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach: Refinancing / Recapitalization, Virginia, asset_risk_score 47.
+- Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach: Refinancing / Recapitalization, 4554 Virginia Beach Blvd, asset_risk_score 26.
 
 ## Office-to-Residential Asset Signals
 
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: Office-to-Residential Conversion, Los Angeles, asset_opportunity_score 75.
+- Office-to-Residential Conversion - Seattle - Japan-Based REIT Buys Seattle Office-to-Residential Conversion for $30M: Office-to-Residential Conversion, Seattle, asset_opportunity_score 69.
+- Office-to-Residential Conversion - Miami / Florida - 3650 Capital Provides Equity for Multifamily Adaptive Reuse Project in Mansfield, Massachu...: Office-to-Residential Conversion, Miami, asset_opportunity_score 58.
 - Office-to-Residential Conversion - National - Apartment conversion completions dip, but a surge is brewing: RentCafe: Office-to-Residential Conversion, Unknown, asset_opportunity_score 49.
+- Japan-Based REIT Buys Seattle Office-to-Residential Conversion for $30M: Office-to-Residential Conversion, Other / Unknown, asset_opportunity_score 29.
 
 ## Affordable / Density Bonus Asset Signals
 
 - General Project Signal - California - Swenson Breaks Ground on $150M Affordable Housing Project in San Jose: Affordable / Density Bonus Strategy, California, asset_opportunity_score 82.
 - Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Affordable / Density Bonus Strategy, California, asset_opportunity_score 69.
-- General Project Signal - Nashville / Tennessee - Matthews Negotiates Ground Lease for 990-Unit Affordable Housing Project in Queens: Affordable / Density Bonus Strategy, Nashville, asset_opportunity_score 67.
 
 ## Implications for Woomi / Woomi Global
 
@@ -93,22 +94,22 @@ Generated: 2026-12-11 11:56:59
 
 ## Recommended Asset-Level Follow-up Actions
 
+- Track entitlement, permit, density bonus, and construction-readiness milestones: Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood.
+- Track entitlement, permit, density bonus, and construction-readiness milestones: Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey.
+- Review acquisition, financing, ownership, and comparable transaction details: Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal.
 - Review acquisition, financing, ownership, and comparable transaction details: JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community.
-- Monitor asset-level signal for repeated confirmation: General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital.
-- Review acquisition, financing, ownership, and comparable transaction details: JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult....
-- Track entitlement, permit, density bonus, and construction-readiness milestones: Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square.
-- Review site details, sponsor, entitlement path, and local precedent: Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California.
-- Track entitlement, permit, density bonus, and construction-readiness milestones: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units.
 - Monitor asset-level signal for repeated confirmation: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
-- Monitor asset-level signal for repeated confirmation: Acquisition - New York City / New York - JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments.
+- Track entitlement, permit, density bonus, and construction-readiness milestones: Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square.
+- Monitor asset-level signal for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles.
+- Track entitlement, permit, density bonus, and construction-readiness milestones: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 83
-- LA lifecycle watch items: 50
-- Stage mix: Refinancing / Recapitalization: 15, Site Acquisition / Site Control: 5, Unknown Stage: 47, Delivery / Opening: 4, Entitlement Under Review: 3
+- Lifecycle records: 79
+- LA lifecycle watch items: 44
+- Stage mix: Refinancing / Recapitalization: 8, Unknown Stage: 42, Early Site Signal: 8, Site Acquisition / Site Control: 8, Delivery / Opening: 10
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -116,11 +117,11 @@ Generated: 2026-12-11 11:56:59
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 83
-- Newly detected projects: 43
+- Lifecycle transitions analyzed: 79
+- Newly detected projects: 41
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 49
+- LA lifecycle transition watch items: 43
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -128,10 +129,10 @@ Generated: 2026-12-11 11:56:59
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 686
-- Canonical projects: 167
-- Duplicate project clusters: 111
-- Persistent assets tracked: 167
-- LA persistent asset watch items: 104
+- Raw project references: 647
+- Canonical projects: 163
+- Duplicate project clusters: 109
+- Persistent assets tracked: 163
+- LA persistent asset watch items: 93
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

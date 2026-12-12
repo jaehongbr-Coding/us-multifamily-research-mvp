@@ -1,23 +1,23 @@
 # Emerging GP Ranking & Watchlist Report
 
-Generated: 2026-12-11 11:56:33
+Generated: 2026-12-12 12:11:57
 
-- GP/developer candidates reviewed: 26
+- GP/developer candidates reviewed: 23
 - Tier 1 Strategic GPs: 0
-- Tier 2 High Potential GPs: 5
+- Tier 2 High Potential GPs: 4
 
 ## Top Emerging GPs
 
-- James Investment Partners: 80 (Tier 2 High Potential GP), California, Institutional-backed regional expansion.
-- Trammell Crow Residential: 78 (Tier 2 High Potential GP), Dallas / Texas, California / LA strategic positioning.
+- Carmel Partners: 76 (Tier 2 High Potential GP), Los Angeles / California, California / LA strategic positioning.
+- Greystar: 76 (Tier 2 High Potential GP), Phoenix / Arizona, California / LA strategic positioning.
 - Boston Residential: 76 (Tier 2 High Potential GP), Los Angeles / California, California / LA strategic positioning.
-- Schroders Capital: 73 (Tier 2 High Potential GP), Other / Unknown, California / LA strategic positioning.
-- CBRE: 70 (Tier 2 High Potential GP), Atlanta / Georgia, California / LA strategic positioning.
-- Waterton: 69 (Tier 3 Monitoring GP), Dallas / Texas, Selective residential growth.
-- Greystar: 68 (Tier 3 Monitoring GP), Atlanta / Georgia, California / LA strategic positioning.
-- JLL: 67 (Tier 3 Monitoring GP), Other / Unknown, Selective residential growth.
-- JLL: 67 (Tier 3 Monitoring GP), Other / Unknown, Selective residential growth.
-- Marcus & Millichap: 66 (Tier 3 Monitoring GP), California, Institutional-backed regional expansion.
+- Trammell Crow Residential: 74 (Tier 2 High Potential GP), Dallas / Texas, California / LA strategic positioning.
+- Toll Brothers Apartment Living: 68 (Tier 3 Monitoring GP), Arizona, Institutional-backed regional expansion.
+- Waterton: 65 (Tier 3 Monitoring GP), Dallas / Texas, Selective residential growth.
+- Canyon Partners Real Estate: 65 (Tier 3 Monitoring GP), Arizona, Institutional-backed regional expansion.
+- EBSCO Real Estate: 64 (Tier 3 Monitoring GP), Atlanta / Georgia, Distressed opportunity positioning.
+- Northwind Group: 63 (Tier 3 Monitoring GP), New York City / New York, Distressed opportunity positioning.
+- Build West Palm Rental Residential: 62 (Tier 3 Monitoring GP), West Palm Beach / Florida, Distressed opportunity positioning.
 
 ## Tier 1 Strategic GP
 
@@ -25,24 +25,20 @@ Generated: 2026-12-11 11:56:33
 
 ## Tier 2 High Potential GP
 
-- James Investment Partners: score 80, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Trammell Crow Residential: score 78, Tier 2 High Potential GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
+- Carmel Partners: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
+- Greystar: score 76, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - Boston Residential: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Schroders Capital: score 73, Tier 2 High Potential GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- CBRE: score 70, Tier 2 High Potential GP, Atlanta / Georgia, Capital market and pricing discovery reference. Review LA / California development activity.
+- Trammell Crow Residential: score 74, Tier 2 High Potential GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## California / LA GP Activity
 
-- James Investment Partners: score 80, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Trammell Crow Residential: score 78, Tier 2 High Potential GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
+- Carmel Partners: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
+- Greystar: score 76, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - Boston Residential: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Schroders Capital: score 73, Tier 2 High Potential GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- CBRE: score 70, Tier 2 High Potential GP, Atlanta / Georgia, Capital market and pricing discovery reference. Review LA / California development activity.
-- Greystar: score 68, Tier 3 Monitoring GP, Atlanta / Georgia, Capital market and pricing discovery reference. Review LA / California development activity.
-- Marcus & Millichap: score 66, Tier 3 Monitoring GP, California, Capital market and pricing discovery reference. Review LA / California development activity.
-- Fannie Mae: score 66, Tier 3 Monitoring GP, Northern Virginia / Virginia, Capital market and pricing discovery reference. Review LA / California development activity.
-- IPA: score 65, Tier 3 Monitoring GP, California, Capital market and pricing discovery reference. Review LA / California development activity.
-- Essex Realty Group: score 60, Tier 3 Monitoring GP, Other / Unknown, Capital market and pricing discovery reference. Review LA / California development activity.
+- Trammell Crow Residential: score 74, Tier 2 High Potential GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
+- Marcus & Millichap: score 60, Tier 3 Monitoring GP, Los Angeles / California, Capital market and pricing discovery reference. Review LA / California development activity.
+- PEF Advisors: score 57, Tier 3 Monitoring GP, California, Capital market and pricing discovery reference. Review LA / California development activity.
+- High Street Residential: score 54, Emerging Watchlist, Atlanta / Georgia, Capital market and pricing discovery reference. Review LA / California development activity.
 
 ## BTR / SFR GP Activity
 
@@ -62,29 +58,29 @@ Generated: 2026-12-11 11:56:33
 
 ## Institutional Capital Magnet
 
-- James Investment Partners: score 80, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Trammell Crow Residential: score 78, Tier 2 High Potential GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
+- Carmel Partners: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
+- Greystar: score 76, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - Boston Residential: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Schroders Capital: score 73, Tier 2 High Potential GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- CBRE: score 70, Tier 2 High Potential GP, Atlanta / Georgia, Capital market and pricing discovery reference. Review LA / California development activity.
-- Waterton: score 69, Tier 3 Monitoring GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
-- Greystar: score 68, Tier 3 Monitoring GP, Atlanta / Georgia, Capital market and pricing discovery reference. Review LA / California development activity.
-- JLL: score 67, Tier 3 Monitoring GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- JLL: score 67, Tier 3 Monitoring GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- Marcus & Millichap: score 66, Tier 3 Monitoring GP, California, Capital market and pricing discovery reference. Review LA / California development activity.
+- Trammell Crow Residential: score 74, Tier 2 High Potential GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
+- Toll Brothers Apartment Living: score 68, Tier 3 Monitoring GP, Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
+- Waterton: score 65, Tier 3 Monitoring GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
+- Canyon Partners Real Estate: score 65, Tier 3 Monitoring GP, Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
+- EBSCO Real Estate: score 64, Tier 3 Monitoring GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- Northwind Group: score 63, Tier 3 Monitoring GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
+- Build West Palm Rental Residential: score 62, Tier 3 Monitoring GP, West Palm Beach / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## Potential Woomi Partnership Candidates
 
-- James Investment Partners: score 80, Tier 2 High Potential GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Trammell Crow Residential: score 78, Tier 2 High Potential GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
+- Carmel Partners: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
+- Greystar: score 76, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - Boston Residential: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Schroders Capital: score 73, Tier 2 High Potential GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- CBRE: score 70, Tier 2 High Potential GP, Atlanta / Georgia, Capital market and pricing discovery reference. Review LA / California development activity.
-- Waterton: score 69, Tier 3 Monitoring GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
-- Greystar: score 68, Tier 3 Monitoring GP, Atlanta / Georgia, Capital market and pricing discovery reference. Review LA / California development activity.
-- JLL: score 67, Tier 3 Monitoring GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- JLL: score 67, Tier 3 Monitoring GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
-- Fannie Mae: score 66, Tier 3 Monitoring GP, Northern Virginia / Virginia, Capital market and pricing discovery reference. Review LA / California development activity.
+- Trammell Crow Residential: score 74, Tier 2 High Potential GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
+- Toll Brothers Apartment Living: score 68, Tier 3 Monitoring GP, Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
+- Waterton: score 65, Tier 3 Monitoring GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
+- Canyon Partners Real Estate: score 65, Tier 3 Monitoring GP, Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
+- EBSCO Real Estate: score 64, Tier 3 Monitoring GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- Northwind Group: score 63, Tier 3 Monitoring GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
+- Build West Palm Rental Residential: score 62, Tier 3 Monitoring GP, West Palm Beach / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## GP Source Expansion Summary
 
@@ -113,31 +109,31 @@ Market entry window scoring is available in `market_entry_window_report.md`.
 
 ## Recommended Management Meeting Targets
 
-- James Investment Partners: Track JV and capital partner activity (Medium confidence).
-- Trammell Crow Residential: Track JV and capital partner activity (Medium confidence).
+- Carmel Partners: Track JV and capital partner activity (Medium confidence).
+- Greystar: Track JV and capital partner activity (Medium confidence).
 - Boston Residential: Track JV and capital partner activity (Low confidence).
-- Schroders Capital: Track JV and capital partner activity (Medium confidence).
-- CBRE: Review LA / California development activity (High confidence).
+- Trammell Crow Residential: Track JV and capital partner activity (Medium confidence).
+- Toll Brothers Apartment Living: Track JV and capital partner activity (High confidence).
 
 ## Recommended Strategic Follow-up Actions
 
-- James Investment Partners: Track JV and capital partner activity.
-- Trammell Crow Residential: Track JV and capital partner activity.
+- Carmel Partners: Track JV and capital partner activity.
+- Greystar: Track JV and capital partner activity.
 - Boston Residential: Track JV and capital partner activity.
-- Schroders Capital: Track JV and capital partner activity.
-- CBRE: Review LA / California development activity.
+- Trammell Crow Residential: Track JV and capital partner activity.
+- Toll Brothers Apartment Living: Track JV and capital partner activity.
 - Waterton: Track JV and capital partner activity.
-- Greystar: Review LA / California development activity.
-- JLL: Track JV and capital partner activity.
+- Canyon Partners Real Estate: Track JV and capital partner activity.
+- EBSCO Real Estate: Track JV and capital partner activity.
 
 
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 167
-- Institutional-grade signals: 17
-- High-confidence signals: 40
-- Weak/noisy signals: 96
-- High-confidence watchlist items: 40
+- Signals evaluated: 163
+- Institutional-grade signals: 18
+- High-confidence signals: 48
+- Weak/noisy signals: 91
+- High-confidence watchlist items: 48
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

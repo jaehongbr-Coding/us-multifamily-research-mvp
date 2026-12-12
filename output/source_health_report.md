@@ -1,6 +1,6 @@
 # Source Health Report
 
-Generated: 2026-12-11 11:56:21
+Generated: 2026-12-12 12:11:46
 
 - Total sources attempted: 163
 - Working sources: 22
@@ -10,24 +10,25 @@ Generated: 2026-12-11 11:56:21
 
 ## High-Value Sources
 
-- Multifamily Dive (Core Multifamily News): 4 saved article(s).
+- Multifamily Dive (Core Multifamily News): 3 saved article(s).
 - Multifamily Executive (Core Multifamily News): 3 saved article(s).
-- Yield PRO (Core Multifamily News): 9 saved article(s).
+- Yield PRO (Core Multifamily News): 6 saved article(s).
 - Commercial Observer (Core Multifamily News): 6 saved article(s).
 - NAHB Eye on Housing - Multifamily (Public Agency / Housing Data): 14 saved article(s).
 - Urbanize LA (Regional / California / LA Sources): 8 saved article(s).
-- REBusiness Online (Site / Parcel Source Expansion): 8 saved article(s).
-- Connect CRE Apartments (Site / Parcel Source Expansion): 4 saved article(s).
+- REBusiness Online (Site / Parcel Source Expansion): 7 saved article(s).
+- Connect CRE Apartments (Site / Parcel Source Expansion): 7 saved article(s).
+- Connect CRE South Florida (Site / Parcel Source Expansion): 3 saved article(s).
+- Connect CRE Phoenix (Site / Parcel Source Expansion): 3 saved article(s).
 - Connect CRE Atlanta (Site / Parcel Source Expansion): 4 saved article(s).
-- Connect CRE California (Regional / California / LA Sources): 7 saved article(s).
+- Connect CRE California (Regional / California / LA Sources): 5 saved article(s).
 
 ## Useful Sources
 
-- Connect CRE (Core Multifamily News): 1 saved article(s).
-- SF YIMBY (Regional / California / LA Sources): 2 saved article(s).
-- Connect CRE Texas (Site / Parcel Source Expansion): 2 saved article(s).
-- Connect CRE South Florida (Site / Parcel Source Expansion): 2 saved article(s).
-- Connect CRE Phoenix (Site / Parcel Source Expansion): 2 saved article(s).
+- Bisnow (Core Multifamily News): 2 saved article(s).
+- Connect CRE (Core Multifamily News): 2 saved article(s).
+- SF YIMBY (Regional / California / LA Sources): 1 saved article(s).
+- Connect CRE Texas (Site / Parcel Source Expansion): 1 saved article(s).
 - Connect CRE Orange County (Site / Parcel Source Expansion): 1 saved article(s).
 - WealthManagement Real Estate (Institutional Real Estate / Capital Markets): 1 saved article(s).
 
@@ -56,7 +57,6 @@ Generated: 2026-12-11 11:56:21
 
 ## Watch List
 
-- Bisnow: 10 entries found, but no articles passed filtering.
 - Construction Dive: 10 entries found, but no articles passed filtering.
 - HousingWire: 10 entries found, but no articles passed filtering.
 - Federal Reserve - Press Releases: 20 entries found, but no articles passed filtering.
@@ -73,7 +73,7 @@ Developer / GP source coverage is available in `gp_source_coverage_report.md`.
 Validated source activation scoring is available in `source_activation_report.md`.
 - Working activated sources: 21
 - Failed critical sources: 11
-- Highest quality source this run: Yield PRO (97).
+- Highest quality source this run: Commercial Observer (90).
 
 ## Recommended Source Improvement Actions
 

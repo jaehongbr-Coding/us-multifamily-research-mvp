@@ -1,19 +1,19 @@
 # Trend Alerts
 
-Generated: 2026-12-11 11:57:03
+Generated: 2026-12-12 12:12:26
 
-- Latest run timestamp: 2026-12-11 11:56:19
-- Previous run timestamp: 2026-12-10 11:06:48
+- Latest run timestamp: 2026-12-12 12:11:44
+- Previous run timestamp: 2026-12-11 11:56:19
 
 ## Trend Metrics
 
 | Metric | Latest | Previous | Change | Percentage Change | Alert |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Total article volume | 74 | 67 | 7 | 10.4% | Stable |
-| High-priority article volume | 42 | 37 | 5 | 13.5% | Stable |
-| Market-signal article volume | 32 | 24 | 8 | 33.3% | Moderate Increase |
-| Strategy-briefing article volume | 44 | 39 | 5 | 12.8% | Stable |
+| Total article volume | 72 | 74 | -2 | -2.7% | Stable |
+| High-priority article volume | 47 | 42 | 5 | 11.9% | Stable |
+| Market-signal article volume | 33 | 32 | 1 | 3.1% | Stable |
+| Strategy-briefing article volume | 49 | 44 | 5 | 11.4% | Stable |
 
 ## Interpretation for Strategy Team
 
-- No sharp trend alert was detected, but the changes are worth monitoring across future runs.
+- All monitored volumes are stable, so the market signal environment appears stable in this run.

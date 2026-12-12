@@ -1,105 +1,103 @@
 # Deal & Project Pipeline Report
 
-Generated: 2026-12-11 11:56:33
+Generated: 2026-12-12 12:11:57
 
-- Total deal/project signals found: 60
+- Total deal/project signals found: 57
 - High deal intelligence count: 5
 
 ## Top 10 Deal / Project Signals
 
-- Acquisition - New York City / New York - JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments: Acquisition, New York City / New York, score 85. Pricing benchmark.
-- Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
-- Refinancing - Other / Unknown - JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North: Refinancing, Other / Unknown, score 85. Pricing benchmark.
-- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments: Refinancing, Florida, score 84. Capital market signal.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing, Tampa / Florida, score 95. Pricing benchmark.
+- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing, Miami / Florida, score 85. Capital market signal.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing, Miami / Florida, score 84. Capital market signal.
+- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing, National, score 84. Capital market signal.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Construction Financing, Miami / Florida, score 83. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
+- Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M: Construction Financing, Arizona, score 77. Capital market signal.
+- Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Entitlement / Permitting, Los Angeles / California, score 77. Entitlement / zoning watch.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
-- Construction Financing - Las Vegas / Nevada - Kingsbarn Realty Capital Receives $57M in Construction Financing for Multifamily Developme...: Construction Financing, Las Vegas / Nevada, score 75. Capital market signal.
-- Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: Disposition / Exit, California, score 75. Capital market signal.
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
+- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, Phoenix / Arizona, score 77. GP partnership reference.
 
 ## California / LA Deal Watch
 
-- Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: Disposition / Exit, California, score 75. Capital market signal.
-- Entitlement / Permitting - Los Angeles / California - The Affordability Crisis Nithya Raman Inherits: Entitlement / Permitting, Los Angeles / California, score 73. Entitlement / zoning watch.
-- General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley...: General Project Signal, California, score 65. Capital market signal.
+- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, Phoenix / Arizona, score 77. GP partnership reference.
+- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Acquisition, Los Angeles / California, score 75. Pricing benchmark.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles: Disposition / Exit, Los Angeles / California, score 70. Capital market signal.
+- Acquisition - Los Angeles / California - Six-Property Los Angeles Apartment Portfolio Sold in $19.65M Deal: Acquisition, Los Angeles / California, score 65. Pricing benchmark.
 - JV / Partnership - Los Angeles / California - Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston: JV / Partnership, Los Angeles / California, score 65. Pricing benchmark.
-- General Project Signal - California - James Investment Partners Secures $16.6M Refi Loan on San Diego Multifamily Property: General Project Signal, California, score 63. Capital market signal.
-- JV / Partnership - Los Angeles / California - Cityview, Groma Launch JV to Acquire Multifamily Assets in Boston, Los Angeles: JV / Partnership, Los Angeles / California, score 63. GP partnership reference.
-- Acquisition - Los Angeles / California - Six-Property Los Angeles Apartment Portfolio Sold in $19.65M Deal: Acquisition, Los Angeles / California, score 62. Pricing benchmark.
+- JV / Partnership - Los Angeles / California - Cityview, Groma Launch JV to Acquire Multifamily Assets in Boston, Los Angeles: JV / Partnership, Los Angeles / California, score 65. GP partnership reference.
+- JV / Partnership - Los Angeles / California - Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture: JV / Partnership, Los Angeles / California, score 65. Pricing benchmark.
+- General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community: General Project Signal, California, score 63. Capital market signal.
 - General Project Signal - California - Swenson Breaks Ground on $150M Affordable Housing Project in San Jose: General Project Signal, California, score 60. Entitlement / zoning watch.
-- Refinancing - California - San Diego Medical Office Condo Project Refinanced with $10M Bridge Loan: Refinancing, California, score 60. Capital market signal.
-- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Acquisition, California, score 58. Entitlement / zoning watch.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: JV / Partnership, Los Angeles / California, score 60. Pricing benchmark.
 
 ## GP / Developer Activity
 
-- Acquisition - New York City / New York - JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments: Acquisition, New York City / New York, score 85. Pricing benchmark.
-- Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
-- Refinancing - Other / Unknown - JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North: Refinancing, Other / Unknown, score 85. Pricing benchmark.
-- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments: Refinancing, Florida, score 84. Capital market signal.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing, Tampa / Florida, score 95. Pricing benchmark.
+- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing, Miami / Florida, score 85. Capital market signal.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing, Miami / Florida, score 84. Capital market signal.
+- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing, National, score 84. Capital market signal.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Construction Financing, Miami / Florida, score 83. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
+- Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M: Construction Financing, Arizona, score 77. Capital market signal.
+- Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Entitlement / Permitting, Los Angeles / California, score 77. Entitlement / zoning watch.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
-- Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: Disposition / Exit, California, score 75. Capital market signal.
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
-- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: General Project Signal, Northern Virginia / Virginia, score 73. Capital market signal.
+- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, Phoenix / Arizona, score 77. GP partnership reference.
 
 ## Financing / Refinancing Signals
 
-- Acquisition - New York City / New York - JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments: Acquisition, New York City / New York, score 85. Pricing benchmark.
-- Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
-- Refinancing - Other / Unknown - JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North: Refinancing, Other / Unknown, score 85. Pricing benchmark.
-- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments: Refinancing, Florida, score 84. Capital market signal.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing, Tampa / Florida, score 95. Pricing benchmark.
+- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing, Miami / Florida, score 85. Capital market signal.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing, Miami / Florida, score 84. Capital market signal.
+- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing, National, score 84. Capital market signal.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Construction Financing, Miami / Florida, score 83. Capital market signal.
+- Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M: Construction Financing, Arizona, score 77. Capital market signal.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
-- Construction Financing - Las Vegas / Nevada - Kingsbarn Realty Capital Receives $57M in Construction Financing for Multifamily Developme...: Construction Financing, Las Vegas / Nevada, score 75. Capital market signal.
-- Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: Disposition / Exit, California, score 75. Capital market signal.
-- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: General Project Signal, Northern Virginia / Virginia, score 73. Capital market signal.
-- Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: Refinancing, Florida, score 73. Capital market signal.
+- Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach: Construction Financing, Virginia, score 73. Capital market signal.
+- Construction Financing - Washington DC - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia: Construction Financing, Washington DC, score 73. Capital market signal.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Construction Financing, Atlanta / Georgia, score 73. Capital market signal.
 
 ## Project Pipeline / Supply Signals
 
-- Refinancing - Other / Unknown - JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North: Refinancing, Other / Unknown, score 85. Pricing benchmark.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing, Tampa / Florida, score 95. Pricing benchmark.
+- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing, National, score 84. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- Construction Financing - Las Vegas / Nevada - Kingsbarn Realty Capital Receives $57M in Construction Financing for Multifamily Developme...: Construction Financing, Las Vegas / Nevada, score 75. Capital market signal.
+- Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Entitlement / Permitting, Los Angeles / California, score 77. Entitlement / zoning watch.
+- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, Phoenix / Arizona, score 77. GP partnership reference.
+- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Acquisition, Los Angeles / California, score 75. Pricing benchmark.
+- Disposition / Exit - Seattle - Kenmore, WA Apartment Community Trades for $60M: Disposition / Exit, Seattle, score 75. Underwriting benchmark.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
-- Entitlement / Permitting - Los Angeles / California - The Affordability Crisis Nithya Raman Inherits: Entitlement / Permitting, Los Angeles / California, score 73. Entitlement / zoning watch.
 - Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
-- General Project Signal - Los Angeles / California - HVN Development plans 185 apartments at 5900 W. 85th Pl. in Westchester: General Project Signal, Los Angeles / California, score 55. Underwriting benchmark.
-- Entitlement / Permitting - Los Angeles / California - Studio complex takes shape near SoFi Stadium in Inglewood: Entitlement / Permitting, Los Angeles / California, score 54. Capital market signal.
-- General Project Signal - Santa Monica / California - Taller look revealed for high-rise at 1435 5th St. in Downtown Santa Monica: General Project Signal, Santa Monica / California, score 54. Underwriting benchmark.
-- General Project Signal - Nashville / Tennessee - Matthews Negotiates Ground Lease for 990-Unit Affordable Housing Project in Queens: General Project Signal, Nashville / Tennessee, score 50. Underwriting benchmark.
+- JV / Partnership - Dallas / Texas - Partnership to Undertake 1,050-Unit Multifamily Redevelopment Project in North Dallas: JV / Partnership, Dallas / Texas, score 63. GP partnership reference.
 
 ## BTR / Modular / Innovation Signals
 
 - Modular / Construction Innovation - Riverside / California - Menifee School District Breaks Ground on $61M Campus Expansion: Modular / Construction Innovation, Riverside / California, score 45. Construction strategy reference.
 - Operational / Property Management Tech - Other / Unknown - AI, Automation & the Future of Multifamily Finance: Operational / Property Management Tech, Other / Unknown, score 39. Monitor only.
-- Modular / Construction Innovation - National - How 2026 policy decisions are shaping modular multifamily development in 2027: Modular / Construction Innovation, National, score 25. Construction strategy reference.
 
 ## Pricing / Cap Rate / Valuation Signals
 
-- Acquisition - New York City / New York - JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments: Acquisition, New York City / New York, score 85. Pricing benchmark.
-- Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
-- Refinancing - Other / Unknown - JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North: Refinancing, Other / Unknown, score 85. Pricing benchmark.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing, Tampa / Florida, score 95. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- Refinancing - Other / Unknown - $84M Refinancing Secured for Luxury High-Rise in Chicago’s River North: Refinancing, Other / Unknown, score 72. Pricing benchmark.
+- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Acquisition, Los Angeles / California, score 75. Pricing benchmark.
 - Acquisition - Miami / Florida - Corient to Acquire $21B Multi-Family Office: Acquisition, Miami / Florida, score 65. Pricing benchmark.
+- Acquisition - Los Angeles / California - Six-Property Los Angeles Apartment Portfolio Sold in $19.65M Deal: Acquisition, Los Angeles / California, score 65. Pricing benchmark.
 - JV / Partnership - Los Angeles / California - Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston: JV / Partnership, Los Angeles / California, score 65. Pricing benchmark.
-- Acquisition - Los Angeles / California - Six-Property Los Angeles Apartment Portfolio Sold in $19.65M Deal: Acquisition, Los Angeles / California, score 62. Pricing benchmark.
+- JV / Partnership - Los Angeles / California - Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture: JV / Partnership, Los Angeles / California, score 65. Pricing benchmark.
 - Acquisition - Phoenix / Arizona - ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M: Acquisition, Phoenix / Arizona, score 61. Pricing benchmark.
-- Construction Financing - New York City / New York - Meet the Honorees: Justin Pelsinger of Charney Companies: Construction Financing, New York City / New York, score 60. Pricing benchmark.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: JV / Partnership, Los Angeles / California, score 60. Pricing benchmark.
+- Acquisition - Los Angeles / California - Renderings galore for Westwood Village Theater's planned overhaul: Acquisition, Los Angeles / California, score 50. Pricing benchmark.
 
 ## Deal / Project Signals By Residential Sector
 
-- Apartment: 26 deal/project signal(s)
-- Multifamily: 11 deal/project signal(s)
-- Mixed-Use Residential: 8 deal/project signal(s)
-- Affordable Housing: 6 deal/project signal(s)
-- General Residential: 4 deal/project signal(s)
+- Apartment: 27 deal/project signal(s)
+- Multifamily: 10 deal/project signal(s)
+- Mixed-Use Residential: 7 deal/project signal(s)
+- Affordable Housing: 4 deal/project signal(s)
+- General Residential: 3 deal/project signal(s)
+- Office-to-Residential Conversion: 3 deal/project signal(s)
 - Senior Housing: 2 deal/project signal(s)
 - Workforce Housing: 1 deal/project signal(s)
-- Student Housing: 1 deal/project signal(s)
-- Office-to-Residential Conversion: 1 deal/project signal(s)
 
 ## Canonical Deal Summary
 
@@ -110,11 +108,11 @@ Use those reports to separate repeated coverage from genuinely separate events.
 ## Relationship Graph Intelligence
 
 Developer, lender, capital partner, market, and deal edges are available in `relationship_graph_report.md`.
-- JLL -> jll: Financing Relationship, score 93.
-- JLL -> jll: Financing Relationship, score 93.
-- CBRE -> cbre: Financing Relationship, score 92.
-- Berkadia -> berkadia: Financing Relationship, score 90.
-- Walker & Dunlop -> walker & dunlop: Financing Relationship, score 88.
+- Greystar -> pgim: Financing Relationship, score 100.
+- Greystar -> pgim: Financing Relationship, score 98.
+- Greystar -> Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Financing Relationship, score 95.
+- Greystar -> Tampa: Financing Relationship, score 95.
+- Greystar -> Tampa / Florida: Financing Relationship, score 95.
 
 ## Implications for Woomi / Woomi Global
 
@@ -125,11 +123,11 @@ Developer, lender, capital partner, market, and deal edges are available in `rel
 
 ## Recommended Follow-up Actions
 
-- Pricing benchmark: read `JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments` from Connect CRE. Canonical market: New York.
-- Pricing benchmark: read `ORIX Acquires Buckhead Apartments for $83M` from Connect CRE Atlanta. Canonical market: Los Angeles.
-- Pricing benchmark: read `JLL Arranges $84M Refinancing for Luxury Apartment Tower in Chicago’s River North` from REBusiness Online. Canonical market: Other / Unknown.
-- Capital market signal: read `Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments` from Yield PRO. Canonical market: Florida.
+- Pricing benchmark: read `PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio` from REBusiness Online. Canonical market: Sun Belt.
+- Capital market signal: read `Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments` from Connect CRE Apartments. Canonical market: Sun Belt.
+- Capital market signal: read `JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal` from Yield PRO. Canonical market: Sun Belt.
+- Capital market signal: read `PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio` from Yield PRO. Canonical market: National.
 - Capital market signal: read `NR Inks $130M Construction Loan for Miami Apartments` from Connect CRE South Florida. Canonical market: Sun Belt.
 - Pricing benchmark: read `Greystar Adds 317 Units to Atlanta-Area Portfolio` from Connect CRE Atlanta. Canonical market: Los Angeles.
-- Capital market signal: read `400-Unit Mesa, AZ Apartment Community Trades for $120M` from Connect CRE Phoenix. Canonical market: Sun Belt.
-- Capital market signal: read `Kingsbarn Realty Capital Receives $57M in Construction Financing for Multifamily Development in Carson City, Nevada` from REBusiness Online. Canonical market: Los Angeles.
+- Capital market signal: read `400-Unit Mesa Arizona Apartment Community Sells for $120M` from Yield PRO. Canonical market: Arizona.
+- Entitlement / zoning watch: read `100 apartments planned at 13488 W. Maxella Ave. in Del Rey` from Urbanize LA. Canonical market: Los Angeles.

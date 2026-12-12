@@ -1,21 +1,21 @@
 # High Confidence Watchlist Report
 
-Generated: 2026-12-11 11:57:01
+Generated: 2026-12-12 12:12:25
 
-- Total high-confidence watchlist items: 40
+- Total high-confidence watchlist items: 48
 
 ## Top Institutional-Grade Opportunities
 
 - JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Institutional capital movement, quality 93, action: Review immediately.
-- Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: Refinancing opportunity, quality 93, action: Review immediately.
-- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments: Refinancing opportunity, quality 92, action: Review immediately.
-- Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: LA urban infill opportunity, quality 91, action: Review immediately.
-- General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley...: Institutional capital movement, quality 91, action: Review immediately.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing opportunity, quality 93, action: Review immediately.
+- Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M: Construction start pipeline, quality 92, action: Review immediately.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing opportunity, quality 91, action: Review immediately.
-- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: Refinancing opportunity, quality 90, action: Review immediately.
-- Disposition / Exit - New York City / New York - Marcus & Millichap Brokers Sale of Multifamily Development Site in Brooklyn’s Clinton Hill...: Institutional capital movement, quality 89, action: Review immediately.
-- Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: LA urban infill opportunity, quality 89, action: Review immediately.
-- JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult...: Institutional capital movement, quality 88, action: Review immediately.
+- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: Institutional capital movement, quality 90, action: Review immediately.
+- Disposition / Exit - Seattle - Kenmore, WA Apartment Community Trades for $60M: Institutional capital movement, quality 89, action: Review immediately.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: LA urban infill opportunity, quality 88, action: Review immediately.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles: LA urban infill opportunity, quality 88, action: Review immediately.
+- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement progression, quality 88, action: Review immediately.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing opportunity, quality 88, action: Review immediately.
 
 ## Top Institutional-Grade Risks
 
@@ -24,68 +24,68 @@ Generated: 2026-12-11 11:57:01
 ## Strongest LA / Southern California Watch Items
 
 - JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Institutional capital movement, quality 93, action: Review immediately.
-- Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: Refinancing opportunity, quality 93, action: Review immediately.
-- Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: LA urban infill opportunity, quality 91, action: Review immediately.
-- General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley...: Institutional capital movement, quality 91, action: Review immediately.
-- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: Refinancing opportunity, quality 90, action: Review immediately.
-- Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: LA urban infill opportunity, quality 89, action: Review immediately.
-- JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult...: Institutional capital movement, quality 88, action: Review immediately.
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement progression, quality 88, action: Review immediately.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing opportunity, quality 93, action: Review immediately.
+- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: Institutional capital movement, quality 90, action: Review immediately.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: LA urban infill opportunity, quality 88, action: Review immediately.
-- JV / Partnership - California - Partnership to Develop 455,500 SF Multifamily Project Within San Bernardino Community Coll...: Refinancing opportunity, quality 88, action: Review immediately.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles: LA urban infill opportunity, quality 88, action: Review immediately.
+- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement progression, quality 88, action: Review immediately.
+- Disposition / Exit - California - Burnham-Ward Properties, Intracorp to Develop Mixed-Use Project in Tustin, California: LA urban infill opportunity, quality 88, action: Review immediately.
+- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: LA urban infill opportunity, quality 88, action: Review immediately.
+- Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Entitlement progression, quality 88, action: Review immediately.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing opportunity, quality 84, action: Watch refinancing timing.
 
 ## Strongest GP / Developer Signals
 
 - JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Institutional capital movement, quality 93, action: Review immediately.
-- Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: Refinancing opportunity, quality 93, action: Review immediately.
-- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments: Refinancing opportunity, quality 92, action: Review immediately.
-- Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: LA urban infill opportunity, quality 91, action: Review immediately.
-- General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley...: Institutional capital movement, quality 91, action: Review immediately.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing opportunity, quality 93, action: Review immediately.
+- Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M: Construction start pipeline, quality 92, action: Review immediately.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing opportunity, quality 91, action: Review immediately.
-- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: Refinancing opportunity, quality 90, action: Review immediately.
-- Disposition / Exit - New York City / New York - Marcus & Millichap Brokers Sale of Multifamily Development Site in Brooklyn’s Clinton Hill...: Institutional capital movement, quality 89, action: Review immediately.
-- Acquisition - Atlanta / Georgia - ORIX Acquires Buckhead Apartments for $83M: LA urban infill opportunity, quality 89, action: Review immediately.
-- JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult...: Institutional capital movement, quality 88, action: Review immediately.
+- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: Institutional capital movement, quality 90, action: Review immediately.
+- Disposition / Exit - Seattle - Kenmore, WA Apartment Community Trades for $60M: Institutional capital movement, quality 89, action: Review immediately.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: LA urban infill opportunity, quality 88, action: Review immediately.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles: LA urban infill opportunity, quality 88, action: Review immediately.
+- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement progression, quality 88, action: Review immediately.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing opportunity, quality 88, action: Review immediately.
 
 ## Strongest Capital Flow Signals
 
 - JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Institutional capital movement, quality 93, action: Review immediately.
-- Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: Refinancing opportunity, quality 93, action: Review immediately.
-- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments: Refinancing opportunity, quality 92, action: Review immediately.
-- General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley...: Institutional capital movement, quality 91, action: Review immediately.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing opportunity, quality 93, action: Review immediately.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing opportunity, quality 91, action: Review immediately.
-- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: Refinancing opportunity, quality 90, action: Review immediately.
-- Disposition / Exit - New York City / New York - Marcus & Millichap Brokers Sale of Multifamily Development Site in Brooklyn’s Clinton Hill...: Institutional capital movement, quality 89, action: Review immediately.
-- JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult...: Institutional capital movement, quality 88, action: Review immediately.
-- Office-to-Residential Conversion - Other / Unknown - Aquarian Holdings Originates $49M Construction Loan on N.J. Senior Housing: Refinancing opportunity, quality 88, action: Review immediately.
-- JV / Partnership - California - Partnership to Develop 455,500 SF Multifamily Project Within San Bernardino Community Coll...: Refinancing opportunity, quality 88, action: Review immediately.
+- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: Institutional capital movement, quality 90, action: Review immediately.
+- Disposition / Exit - Seattle - Kenmore, WA Apartment Community Trades for $60M: Institutional capital movement, quality 89, action: Review immediately.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing opportunity, quality 88, action: Review immediately.
+- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing opportunity, quality 88, action: Review immediately.
+- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing opportunity, quality 88, action: Review immediately.
+- Disposition / Exit - New York City / New York - Spear Street Divests SoHo Office and Retail Property for $52M: Institutional capital movement, quality 87, action: Review immediately.
+- JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: Institutional capital movement, quality 86, action: Review immediately.
 
 ## Strongest Refinancing Opportunities
 
-- Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: Refinancing opportunity, quality 93, action: Review immediately.
-- Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments: Refinancing opportunity, quality 92, action: Review immediately.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing opportunity, quality 93, action: Review immediately.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing opportunity, quality 91, action: Review immediately.
-- General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital: Refinancing opportunity, quality 90, action: Review immediately.
-- Office-to-Residential Conversion - Other / Unknown - Aquarian Holdings Originates $49M Construction Loan on N.J. Senior Housing: Refinancing opportunity, quality 88, action: Review immediately.
-- JV / Partnership - California - Partnership to Develop 455,500 SF Multifamily Project Within San Bernardino Community Coll...: Refinancing opportunity, quality 88, action: Review immediately.
-- Acquisition - New York City / New York - JLL Arranges Acquisition Loan for Prospect Lefferts Gardens Apartments: Refinancing opportunity, quality 86, action: Review immediately.
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: Refinancing opportunity, quality 80, action: Watch refinancing timing.
-- Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park: Refinancing opportunity, quality 78, action: Watch refinancing timing.
-- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing opportunity, quality 76, action: Watch refinancing timing.
+- Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing opportunity, quality 88, action: Review immediately.
+- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing opportunity, quality 88, action: Review immediately.
+- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing opportunity, quality 88, action: Review immediately.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing opportunity, quality 84, action: Watch refinancing timing.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing opportunity, quality 83, action: Watch refinancing timing.
+- Northwind Group, InterVest Provide $432M Loan for Brooklyn Luxury Condo Tower: Refinancing opportunity, quality 79, action: Watch refinancing timing.
+- Construction Financing - Washington DC - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia: Refinancing opportunity, quality 78, action: Watch refinancing timing.
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing opportunity, quality 78, action: Watch refinancing timing.
 
 ## Strongest Construction-Ready Opportunities
 
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: Construction start pipeline, quality 84, action: Monitor construction execution.
-- Development Start - Houston / Texas - NewQuest Reveals Groundbreaking Date for 450K-SF Conroe Retail Center: Construction start pipeline, quality 82, action: Monitor construction execution.
-- Office-to-Residential Conversion - Los Angeles / California - Ware Malcomb Announces Construction is Complete on Weingart Greenleaf in Whittier Californ...: Construction start pipeline, quality 77, action: Monitor construction execution.
+- Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M: Construction start pipeline, quality 92, action: Review immediately.
+- Construction Financing - National - BHI Provides $45M Refi for Tay’s Jersey City Luxury Multifamily: Construction start pipeline, quality 88, action: Review immediately.
+- Construction Financing - West Palm Beach / Florida - Donald Trump Jr.’s Firm Lands $94M to Build West Palm Rental: Construction start pipeline, quality 71, action: Monitor construction execution.
 
 ## Recommended Executive Actions
 
 - Review immediately: JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community.
-- Review immediately: Refinancing - Florida - Grover Corlew Obtains $50M CMBS Loan for Orlando Central Office Park.
-- Review immediately: Refinancing - Florida - Berkadia Arranges $15.5M Take-Out Loan for Pompano Beach Apartments.
-- Review immediately: Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California.
-- Review immediately: General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley....
+- Review immediately: Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal.
+- Review immediately: Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M.
 - Review immediately: Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments.
-- Review immediately: General Project Signal - Northern Virginia / Virginia - Fed’s Latest Hike Leaves $40.9B of Apartment Loans Needing New Capital.
-- Review immediately: Disposition / Exit - New York City / New York - Marcus & Millichap Brokers Sale of Multifamily Development Site in Brooklyn’s Clinton Hill....
+- Review immediately: JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix.
+- Review immediately: Disposition / Exit - Seattle - Kenmore, WA Apartment Community Trades for $60M.
+- Review immediately: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
+- Review immediately: Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles.

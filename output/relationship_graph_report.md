@@ -1,112 +1,109 @@
 # Developer Network & Relationship Graph Report
 
-Generated: 2026-12-11 11:56:33
+Generated: 2026-12-12 12:11:57
 
-- Total relationship edges: 120
-- Most connected developer / GP: JLL (10 edge(s))
-- Most connected lender / debt provider: jll (4 edge(s))
-- Most connected market: Los Angeles / California (11 edge(s))
-- Strongest relationship edge: JLL -> jll
-- Highest Woomi relevance edge: Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M
+- Total relationship edges: 115
+- Most connected developer / GP: Greystar (15 edge(s))
+- Most connected lender / debt provider: pgim (2 edge(s))
+- Most connected market: Los Angeles / California (12 edge(s))
+- Strongest relationship edge: Greystar -> pgim
+- Highest Woomi relevance edge: Greystar -> JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix
 
 ## Top 10 Relationship Edges
 
-- JLL -> jll: Financing Relationship, New York City / New York, score 93. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 93. Track GP relationship history.
-- CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 92. Track GP relationship history.
-- Berkadia -> berkadia: Financing Relationship, Florida, score 90. Track GP relationship history.
-- Walker & Dunlop -> walker & dunlop: Financing Relationship, Miami / Florida, score 88. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 87. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 86. Track GP relationship history.
-- Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
-- Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
-- Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- Greystar -> pgim: Financing Relationship, Tampa / Florida, score 100. Track GP relationship history.
+- Greystar -> pgim: Financing Relationship, National, score 98. Track GP relationship history.
+- Greystar -> Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
+- Greystar -> Tampa: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
+- Greystar -> Tampa / Florida: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
+- JLL -> jll: Financing Relationship, Miami / Florida, score 91. Track GP relationship history.
+- Berkadia -> berkadia: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
+- Greystar -> Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Financing Relationship, National, score 90. Track GP relationship history.
+- Greystar -> U.S.: Financing Relationship, National, score 90. Track GP relationship history.
+- Greystar -> JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
 
 ## Developer / GP Relationship Map
 
-- JLL -> jll: Financing Relationship, New York City / New York, score 93. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 93. Track GP relationship history.
-- CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 92. Track GP relationship history.
-- Berkadia -> berkadia: Financing Relationship, Florida, score 90. Track GP relationship history.
-- Walker & Dunlop -> walker & dunlop: Financing Relationship, Miami / Florida, score 88. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 87. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 86. Track GP relationship history.
-- Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
-- Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
-- Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- Greystar -> pgim: Financing Relationship, Tampa / Florida, score 100. Track GP relationship history.
+- Greystar -> pgim: Financing Relationship, National, score 98. Track GP relationship history.
+- Greystar -> Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
+- Greystar -> Tampa: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
+- Greystar -> Tampa / Florida: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
+- JLL -> jll: Financing Relationship, Miami / Florida, score 91. Track GP relationship history.
+- Berkadia -> berkadia: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
+- Greystar -> Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Financing Relationship, National, score 90. Track GP relationship history.
+- Greystar -> U.S.: Financing Relationship, National, score 90. Track GP relationship history.
+- Greystar -> JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
 
 ## Lender / Debt Provider Relationship Map
 
-- JLL -> jll: Financing Relationship, New York City / New York, score 93. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 93. Track GP relationship history.
-- CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 92. Track GP relationship history.
-- Berkadia -> berkadia: Financing Relationship, Florida, score 90. Track GP relationship history.
+- Greystar -> pgim: Financing Relationship, Tampa / Florida, score 100. Track GP relationship history.
+- Greystar -> pgim: Financing Relationship, National, score 98. Track GP relationship history.
+- JLL -> jll: Financing Relationship, Miami / Florida, score 91. Track GP relationship history.
+- Berkadia -> berkadia: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
 - Walker & Dunlop -> walker & dunlop: Financing Relationship, Miami / Florida, score 88. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 87. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 86. Track GP relationship history.
-- Fannie Mae -> fannie mae: Financing Relationship, Northern Virginia / Virginia, score 84. Track GP relationship history.
-- CBRE -> cbre: Financing Relationship, Florida, score 82. Track GP relationship history.
-- General Project Signal - Other / Unknown - Northmarq Arranges $46M in Financing for Tulsa MF Development -> northmarq: Financing Relationship, Other / Unknown, score 61. Monitor lender activity.
+- JLL -> jll: Financing Relationship, New York City / New York, score 75. Track GP relationship history.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community -> cushman: Financing Relationship, Atlanta / Georgia, score 70. Monitor lender activity.
+- Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach -> northmarq: Financing Relationship, Virginia, score 70. Monitor lender activity.
+- Construction Financing - Washington DC - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia -> northmarq: Financing Relationship, Washington DC, score 70. Monitor lender activity.
 
 ## Capital Partner / Institutional Flow Map
 
-- Entitlement / Permitting - Los Angeles / California - The Affordability Crisis Nithya Raman Inherits -> ares: Entitlement / Permitting, Los Angeles / California, score 66. Monitor only.
-- Essex Realty Group -> essex: Disposition / Seller, Other / Unknown, score 59. Track GP relationship history.
 - Operational / Property Management Tech - Other / Unknown - AI, Automation & the Future of Multifamily Finance -> ares: Capital Flow, Other / Unknown, score 49. Monitor only.
 
 ## Market Relationship Map
 
+- Greystar -> Tampa: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
+- Greystar -> Tampa / Florida: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
+- Greystar -> U.S.: Financing Relationship, National, score 90. Track GP relationship history.
+- Greystar -> Phoenix: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
+- Greystar -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
-- JLL -> Brooklyn: Acquisition / Buyer, New York City / New York, score 83. Track GP relationship history.
-- JLL -> New York City / New York: Acquisition / Buyer, New York City / New York, score 83. Track GP relationship history.
-- Berkadia -> Florida: Financing Relationship, Florida, score 82. Track GP relationship history.
-- CBRE -> Atlanta: Acquisition / Buyer, Atlanta / Georgia, score 82. Track GP relationship history.
-- CBRE -> Atlanta / Georgia: Acquisition / Buyer, Atlanta / Georgia, score 82. Track GP relationship history.
-- Trammell Crow Residential -> Dallas: JV / Partnership, Dallas / Texas, score 81. Review potential JV relevance.
-- Trammell Crow Residential -> Dallas / Texas: JV / Partnership, Dallas / Texas, score 81. Review potential JV relevance.
-- Greystar -> Atlanta: Acquisition / Buyer, Atlanta / Georgia, score 80. Track GP relationship history.
+- Toll Brothers Apartment Living -> Arizona: Financing Relationship, Arizona, score 84. Track GP relationship history.
+- JLL -> Miami: Financing Relationship, Miami / Florida, score 83. Track GP relationship history.
+- JLL -> Miami / Florida: Financing Relationship, Miami / Florida, score 83. Track GP relationship history.
 
 ## California / LA Relationship Signals
 
-- Marcus & Millichap -> California: Disposition / Seller, California, score 75. Track GP relationship history.
-- Marcus & Millichap -> Disposition / Exit - California - Marcus & Millichap Brokers $8.08M Sale of Foothill Terrace in Castro Valley California: Disposition / Seller, California, score 75. Track GP relationship history.
-- IPA -> General Project Signal - California - Marcus & Millichap’s IPA Capital Markets Arranges $75M Financing for Luxury Silicon Valley...: Pricing / Valuation Signal, California, score 73. Track GP relationship history.
-- IPA -> California: Market Expansion, California, score 71. Track GP relationship history.
 - PEF Advisors -> Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Acquisition / Buyer, California, score 68. Track GP relationship history.
 - PEF Advisors -> California: Acquisition / Buyer, California, score 68. Track GP relationship history.
-- JV / Partnership - California - Partnership to Develop 455,500 SF Multifamily Project Within San Bernardino Community Coll... -> California: JV / Partnership, California, score 61. Review potential JV relevance.
+- Marcus & Millichap -> Los Angeles: Disposition / Seller, Los Angeles / California, score 66. Track GP relationship history.
+- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood -> Los Angeles: Acquisition / Buyer, Los Angeles / California, score 61. Monitor only.
 - JV / Partnership - Los Angeles / California - Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston -> Los Angeles: JV / Partnership, Los Angeles / California, score 60. Review potential JV relevance.
-- Entitlement / Permitting - Los Angeles / California - The Affordability Crisis Nithya Raman Inherits -> Los Angeles: Entitlement / Permitting, Los Angeles / California, score 58. Monitor only.
-- JV / Partnership - Los Angeles / California - Cityview, Groma Launch JV to Acquire Multifamily Assets in Boston, Los Angeles -> Los Angeles: JV / Partnership, Los Angeles / California, score 58. Review potential JV relevance.
+- JV / Partnership - Los Angeles / California - Cityview, Groma Launch JV to Acquire Multifamily Assets in Boston, Los Angeles -> Los Angeles: JV / Partnership, Los Angeles / California, score 60. Review potential JV relevance.
+- JV / Partnership - Los Angeles / California - Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture -> Los Angeles: JV / Partnership, Los Angeles / California, score 60. Review potential JV relevance.
+- General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community -> California: Market Expansion, California, score 57. Track LA / California activity.
+- Acquisition - Los Angeles / California - Six-Property Los Angeles Apartment Portfolio Sold in $19.65M Deal -> Los Angeles: Acquisition / Buyer, Los Angeles / California, score 56. Monitor only.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester -> Los Angeles: JV / Partnership, Los Angeles / California, score 56. Review potential JV relevance.
 
 ## Potential Woomi Partnership Signals
 
+- Greystar -> JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
+- Greystar -> Phoenix: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
+- Greystar -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
 - Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - Trammell Crow Residential -> Dallas: JV / Partnership, Dallas / Texas, score 81. Review potential JV relevance.
 - Trammell Crow Residential -> Dallas / Texas: JV / Partnership, Dallas / Texas, score 81. Review potential JV relevance.
 - Trammell Crow Residential -> JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: JV / Partnership, Dallas / Texas, score 81. Review potential JV relevance.
-- Trammell Crow Residential -> Dallas / Texas: JV / Partnership, Dallas / Texas, score 79. Review potential JV relevance.
-- Trammell Crow Residential -> Fort Worth: JV / Partnership, Dallas / Texas, score 79. Review potential JV relevance.
-- Trammell Crow Residential -> JV / Partnership - Dallas / Texas - Waterton and Trammell Crow Residential Partner to Acquire Development Site for Luxury Mult...: JV / Partnership, Dallas / Texas, score 79. Review potential JV relevance.
-- JV / Partnership - California - Partnership to Develop 455,500 SF Multifamily Project Within San Bernardino Community Coll... -> California: JV / Partnership, California, score 61. Review potential JV relevance.
+- JV / Partnership - Los Angeles / California - Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston -> Los Angeles: JV / Partnership, Los Angeles / California, score 60. Review potential JV relevance.
 
 ## Canonical Relationship Map
 
 | Source | Target | Relationship | Confidence |
 | --- | --- | --- | ---: |
+| Greystar | pgim | Financing Relationship | 40 |
+| Greystar | pgim | Financing Relationship | 40 |
+| Greystar | Greystar | Financing Relationship | 60 |
+| Greystar | Sun Belt | Financing Relationship | 75 |
+| Greystar | Sun Belt | Financing Relationship | 60 |
 | JLL | JLL | Financing Relationship | 75 |
-| JLL | JLL | Financing Relationship | 75 |
-| CBRE | CBRE | Financing Relationship | 75 |
 | Berkadia | Berkadia | Financing Relationship | 75 |
-| Walker & Dunlop | walker & dunlop | Financing Relationship | 40 |
-| JLL | JLL | Financing Relationship | 75 |
-| JLL | JLL | Financing Relationship | 75 |
-| Toll Brothers Apartment Living | Sun Belt | JV / Partnership | 40 |
-| Toll Brothers Apartment Living | Sun Belt | JV / Partnership | 40 |
-| Toll Brothers Apartment Living | Sun Belt | JV / Partnership | 40 |
+| Greystar | Greystar | Financing Relationship | 60 |
+| Greystar | U.S. | Financing Relationship | 40 |
+| Greystar | Sun Belt | JV / Partnership | 60 |
 
 ## Multi-Source Confirmation Summary
 
@@ -116,11 +113,11 @@ Relationship repeat strength uses unique canonical deal/event counts instead of 
 ## Emerging GP Watchlist Reference
 
 Ranked GP watchlist signals are available in `gp_watchlist_report.md`.
-- James Investment Partners: 80 (Tier 2 High Potential GP), Potential GP partnership candidate.
-- Trammell Crow Residential: 78 (Tier 2 High Potential GP), Potential GP partnership candidate.
+- Carmel Partners: 76 (Tier 2 High Potential GP), Potential GP partnership candidate.
+- Greystar: 76 (Tier 2 High Potential GP), Potential GP partnership candidate.
 - Boston Residential: 76 (Tier 2 High Potential GP), Potential GP partnership candidate.
-- Schroders Capital: 73 (Tier 2 High Potential GP), Potential GP partnership candidate.
-- CBRE: 70 (Tier 2 High Potential GP), Capital market and pricing discovery reference.
+- Trammell Crow Residential: 74 (Tier 2 High Potential GP), Potential GP partnership candidate.
+- Toll Brothers Apartment Living: 68 (Tier 3 Monitoring GP), Potential GP partnership candidate.
 
 ## GP Source Expansion Summary
 
@@ -140,23 +137,23 @@ Longitudinal memory is available in `historical_memory_report.md`.
 
 ## Recommended Executive Follow-Up
 
+- Track GP relationship history: Greystar -> pgim (Financing Relationship).
+- Track GP relationship history: Greystar -> pgim (Financing Relationship).
+- Track GP relationship history: Greystar -> Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio (Financing Relationship).
+- Track GP relationship history: Greystar -> Tampa (Financing Relationship).
+- Track GP relationship history: Greystar -> Tampa / Florida (Financing Relationship).
 - Track GP relationship history: JLL -> jll (Financing Relationship).
-- Track GP relationship history: JLL -> jll (Financing Relationship).
-- Track GP relationship history: CBRE -> cbre (Financing Relationship).
 - Track GP relationship history: Berkadia -> berkadia (Financing Relationship).
-- Track GP relationship history: Walker & Dunlop -> walker & dunlop (Financing Relationship).
-- Track GP relationship history: JLL -> jll (Financing Relationship).
-- Track GP relationship history: JLL -> jll (Financing Relationship).
-- Review potential JV relevance: Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M (JV / Partnership).
+- Track GP relationship history: Greystar -> Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio (Financing Relationship).
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 686
-- Canonical projects: 167
-- Duplicate project clusters: 111
-- Persistent assets tracked: 167
-- LA persistent asset watch items: 104
+- Raw project references: 647
+- Canonical projects: 163
+- Duplicate project clusters: 109
+- Persistent assets tracked: 163
+- LA persistent asset watch items: 93
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

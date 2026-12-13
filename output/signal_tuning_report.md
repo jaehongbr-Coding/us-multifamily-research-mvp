@@ -1,6 +1,6 @@
 # Signal Tuning Report
 
-Generated: 2026-12-12 12:11:44
+Generated: 2026-12-13 09:55:20
 
 ## Top Strategic Relevance Articles
 
@@ -8,12 +8,12 @@ Generated: 2026-12-12 12:11:44
 - 86 / richness 85: Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston (Commercial Observer, Los Angeles / California) - JV or partnership activity; institutional acquisition behavior
 - 86 / richness 85: Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester (Yield PRO, Los Angeles / California) - JV or partnership activity; institutional acquisition behavior
 - 80 / richness 85: PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio (REBusiness Online, Tampa / Florida) - institutional acquisition behavior; large-scale refinance tied to strategy
-- 78 / richness 75: PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio (Yield PRO, National) - institutional acquisition behavior; large-scale refinance tied to strategy
-- 76 / richness 100: 400-Unit Mesa Arizona Apartment Community Sells for $120M (Yield PRO, Arizona) - JV or partnership activity
 - 70 / richness 85: ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE Phoenix, Phoenix / Arizona) - institutional acquisition behavior
 - 70 / richness 85: Chiron to Sell 179 Medical Office Properties to TPG for $1.2B (Commercial Observer, Denver / Colorado) - institutional acquisition behavior
 - 70 / richness 85: Corient to Acquire $21B Multi-Family Office (WealthManagement Real Estate, Miami / Florida) - institutional acquisition behavior
 - 70 / richness 75: Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix (REBusiness Online, Phoenix / Arizona) - JV or partnership activity
+- 70 / richness 75: Partnership to Undertake 1,050-Unit Multifamily Redevelopment Project in North Dallas (REBusiness Online, Dallas / Texas) - JV or partnership activity
+- 70 / richness 75: Northwind Group, InterVest Provide $432M Loan for Brooklyn Luxury Condo Tower (Commercial Observer, New York City / New York) - JV or partnership activity
 
 ## Low Quality Evidence Candidates
 
@@ -41,8 +41,8 @@ Generated: 2026-12-12 12:11:44
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 22
-- Development / sponsor behavior articles: 40
+- Financing-oriented articles: 21
+- Development / sponsor behavior articles: 39
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

@@ -1,8 +1,8 @@
 # LA / California Entitlement Watch Report
 
-Generated: 2026-12-12 12:12:22
+Generated: 2026-12-13 09:55:43
 
-- Total LA / California entitlement watch items: 10
+- Total LA / California entitlement watch items: 9
 
 ## Top LA / California Entitlement Opportunities
 
@@ -14,7 +14,6 @@ Generated: 2026-12-12 12:12:22
 - Los Angeles: CEQA / Environmental Review, Under Review, score 30. Monitor local sponsor activity.
 - Los Angeles: Planning Approval, Under Review, score 30. Monitor local sponsor activity.
 - Los Angeles: Entitlement Approval, Unknown Stage, score 30. Track entitlement precedent.
-- Los Angeles / California: Entitlement Approval, Early Planning, score 30. Track entitlement precedent.
 - Los Angeles: CEQA / Environmental Review, Under Review, score 20. Track entitlement precedent.
 
 ## Top LA / California Entitlement Risks
@@ -28,16 +27,15 @@ Generated: 2026-12-12 12:12:22
 - Los Angeles: Entitlement Approval, Unknown Stage, score 28. Track entitlement precedent.
 - Atlanta: Entitlement Approval, Approved / Entitled, score 20. Benchmark permitting timeline.
 - Unknown: Entitlement Approval, Approved / Entitled, score 20. Benchmark permitting timeline.
-- Los Angeles / California: Entitlement Approval, Early Planning, score 20. Track entitlement precedent.
 
 ## Submarket Watch Table
 
 | Submarket | Items | Top relevance |
 | --- | ---: | ---: |
 | Los Angeles | 6 | 53 |
-| Los Angeles / California | 2 | 44 |
 | Atlanta | 1 | 51 |
 | Unknown | 1 | 49 |
+| Los Angeles / California | 1 | 44 |
 
 ## Project / Sponsor Watch
 
@@ -49,7 +47,6 @@ Generated: 2026-12-12 12:12:22
 - Los Angeles / California: Entitlement Approval, Unknown Stage, score 44. Monitor local sponsor activity.
 - Los Angeles: Planning Approval, Under Review, score 42. Monitor local sponsor activity.
 - Los Angeles: Entitlement Approval, Unknown Stage, score 42. Track entitlement precedent.
-- Los Angeles / California: Entitlement Approval, Early Planning, score 40. Track entitlement precedent.
 - Los Angeles: CEQA / Environmental Review, Under Review, score 38. Track entitlement precedent.
 
 ## Office-to-Residential Watch
@@ -79,8 +76,8 @@ Submarket-level site strategy detail is available in `submarket_intelligence_rep
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 79
-- LA lifecycle watch items: 44
-- Stage mix: Refinancing / Recapitalization: 8, Unknown Stage: 42, Early Site Signal: 8, Site Acquisition / Site Control: 8, Delivery / Opening: 10
+- Lifecycle records: 78
+- LA lifecycle watch items: 45
+- Stage mix: Refinancing / Recapitalization: 9, Unknown Stage: 45, Early Site Signal: 6, Site Acquisition / Site Control: 7, Delivery / Opening: 8
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

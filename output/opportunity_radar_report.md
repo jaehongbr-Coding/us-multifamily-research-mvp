@@ -1,13 +1,12 @@
 # Opportunity Radar Report
 
-Generated: 2026-12-12 12:12:22
+Generated: 2026-12-13 09:55:43
 
-- Total opportunities detected: 53
+- Total opportunities detected: 51
 
 ## Top 10 Opportunities
 
 - Refinancing Gap in Tampa / Florida: Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio, score 91. Add to executive opportunity review.
-- Refinancing Gap in National: Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio, score 89. Add to executive opportunity review.
 - Refinancing Gap in Miami / Florida: Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments, score 87. Add to executive opportunity review.
 - Refinancing Gap in Miami / Florida: Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal, score 87. Add to executive opportunity review.
 - Construction Financing Gap in Miami / Florida: Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments, score 86. Add to executive opportunity review.
@@ -15,13 +14,14 @@ Generated: 2026-12-12 12:12:22
 - JV / Partnership Gap in Phoenix / Arizona: JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix, score 84. Add to executive opportunity review.
 - GP Capability Partnership Opportunity in Seattle: Disposition / Exit - Seattle - Kenmore, WA Apartment Community Trades for $60M, score 83. Add to executive opportunity review.
 - LA / California Entitlement Opportunity in Los Angeles / California: Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey, score 83. Add to executive opportunity review.
-- Construction Financing Gap in Arizona: Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M, score 82. Add to executive opportunity review.
+- JV / Partnership Gap in Phoenix / Arizona: JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M, score 82. Add to executive opportunity review.
+- GP Capability Partnership Opportunity in Los Angeles / California: Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles, score 79. Map GP, capital partner, and relationship history.
 
 ## LA / California Opportunities
 
 - Acquisition Opportunity in California: Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park, score 77. Research owner, basis, pricing, and transaction history.
 - LA / California Entitlement Opportunity in California: General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community, score 64. Review entitlement, zoning, permitting, and local sponsor context.
-- LA / California Entitlement Opportunity in California: General Project Signal - California - Swenson Breaks Ground on $150M Affordable Housing Project in San Jose, score 64. Review entitlement, zoning, permitting, and local sponsor context.
+- LA / California Entitlement Opportunity in California: General Project Signal - California - Swenson Breaks Ground on $150M Affordable Housing Project in San Jose, score 63. Review entitlement, zoning, permitting, and local sponsor context.
 - LA / California Entitlement Opportunity in California: Disposition / Exit - California - Burnham-Ward Properties, Intracorp to Develop Mixed-Use Project in Tustin, California, score 61. Review entitlement, zoning, permitting, and local sponsor context.
 
 ## Acquisition / Recapitalization Opportunities
@@ -39,7 +39,6 @@ Generated: 2026-12-12 12:12:22
 ## Distressed / Rescue Capital Opportunities
 
 - Refinancing Gap in Tampa / Florida: Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio, score 91. Add to executive opportunity review.
-- Refinancing Gap in National: Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio, score 89. Add to executive opportunity review.
 - Refinancing Gap in Miami / Florida: Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments, score 87. Add to executive opportunity review.
 - Refinancing Gap in Miami / Florida: Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal, score 87. Add to executive opportunity review.
 
@@ -57,8 +56,7 @@ Generated: 2026-12-12 12:12:22
 
 - Construction Financing Gap in Miami / Florida: Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments, score 86. Add to executive opportunity review.
 - Acquisition Opportunity in Los Angeles / California: Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood, score 64. Research owner, basis, pricing, and transaction history.
-- LA / California Entitlement Opportunity in California: General Project Signal - California - Swenson Breaks Ground on $150M Affordable Housing Project in San Jose, score 64. Review entitlement, zoning, permitting, and local sponsor context.
-- LA / California Entitlement Opportunity in Los Angeles / California: Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square, score 61. Review entitlement, zoning, permitting, and local sponsor context.
+- LA / California Entitlement Opportunity in California: General Project Signal - California - Swenson Breaks Ground on $150M Affordable Housing Project in San Jose, score 63. Review entitlement, zoning, permitting, and local sponsor context.
 - Affordable / Workforce Housing Opportunity in Los Angeles / California: General Project Signal - Los Angeles / California - HVN Development plans 185 apartments at 5900 W. 85th Pl. in Westchester, score 59. Monitor for repeated signals.
 
 ## Potential GP Partnership Opportunities
@@ -97,18 +95,18 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 ## Recommended Executive Follow-up
 
 - Add to executive opportunity review: Refinancing Gap in Tampa / Florida.
-- Add to executive opportunity review: Refinancing Gap in National.
 - Add to executive opportunity review: Refinancing Gap in Miami / Florida.
 - Add to executive opportunity review: Refinancing Gap in Miami / Florida.
 - Add to executive opportunity review: Construction Financing Gap in Miami / Florida.
+- Add to executive opportunity review: Acquisition Opportunity in Atlanta / Georgia.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 79
-- LA lifecycle watch items: 44
-- Stage mix: Refinancing / Recapitalization: 8, Unknown Stage: 42, Early Site Signal: 8, Site Acquisition / Site Control: 8, Delivery / Opening: 10
+- Lifecycle records: 78
+- LA lifecycle watch items: 45
+- Stage mix: Refinancing / Recapitalization: 9, Unknown Stage: 45, Early Site Signal: 6, Site Acquisition / Site Control: 7, Delivery / Opening: 8
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -116,11 +114,11 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 79
-- Newly detected projects: 41
+- Lifecycle transitions analyzed: 78
+- Newly detected projects: 6
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 43
+- LA lifecycle transition watch items: 44
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -128,11 +126,11 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 647
-- Canonical projects: 163
-- Duplicate project clusters: 109
-- Persistent assets tracked: 163
-- LA persistent asset watch items: 93
+- Raw project references: 640
+- Canonical projects: 162
+- Duplicate project clusters: 107
+- Persistent assets tracked: 162
+- LA persistent asset watch items: 95
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -140,10 +138,10 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 163
+- Signals evaluated: 162
 - Institutional-grade signals: 18
-- High-confidence signals: 48
-- Weak/noisy signals: 91
-- High-confidence watchlist items: 48
+- High-confidence signals: 44
+- Weak/noisy signals: 95
+- High-confidence watchlist items: 44
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

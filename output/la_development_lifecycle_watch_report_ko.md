@@ -1,6 +1,6 @@
 # 한국어 LA 개발 단계 Watch
 
-- 생성 시각: 2026-12-12 12:11:44
+- 생성 시각: 2026-12-13 09:55:20
 - 참고 원문 파일: `la_development_lifecycle_watch_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -20,15 +20,15 @@
 ## 진행 / 정체 / 재등장 신호
 
 - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City: Culver City, 주거복합, 점수 78 (Mature / Operating; Mature)
+- General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community: California, 아파트, 점수 77 (Mature / Operating; Mature)
 - General Project Signal - National - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City: Culver City, 주거복합, 점수 77 (Mature / Operating; Mature)
-- General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community: California, 아파트, 점수 72 (Newly Detected Project; Unknown)
-- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: California, 아파트, 점수 67 (Newly Detected Project; Unknown)
-- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Los Angeles, 아파트, 점수 60 (Newly Detected Project; Unknown)
-- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Los Angeles, 아파트, 점수 58 (Newly Detected Project; Unknown)
+- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: California, 아파트, 점수 72 (Mature / Operating; Mature)
+- Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Los Angeles, 아파트, 점수 65 (Same Stage Persistence; Stable)
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Los Angeles, 아파트, 점수 63 (Same Stage Persistence; Stable)
+- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: Los Angeles, 아파트, 점수 58 (Newly Detected Project; Unknown)
+- Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in Charlottesville Virginia: Los Angeles, 아파트, 점수 58 (Newly Detected Project; Unknown)
+- Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Los Angeles, 아파트, 점수 50 (Same Stage Persistence; Stable)
 - JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Los Angeles, 아파트, 점수 50 (Same Stage Persistence; Stable)
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, 아파트, 점수 50 (Unknown Transition; Unknown)
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, 주거복합, 점수 49 (Unknown Transition; Unknown)
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Los Angeles, 어포더블 하우징, 점수 48 (Same Stage Persistence; Stable)
 
 ## 인허가 / 착공 / 리스업 타이밍
 

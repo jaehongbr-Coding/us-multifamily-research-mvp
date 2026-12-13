@@ -1,10 +1,10 @@
 # Developer Network & Relationship Graph Report
 
-Generated: 2026-12-12 12:11:57
+Generated: 2026-12-13 09:55:27
 
 - Total relationship edges: 115
-- Most connected developer / GP: Greystar (15 edge(s))
-- Most connected lender / debt provider: pgim (2 edge(s))
+- Most connected developer / GP: Greystar (12 edge(s))
+- Most connected lender / debt provider: northmarq (3 edge(s))
 - Most connected market: Los Angeles / California (12 edge(s))
 - Strongest relationship edge: Greystar -> pgim
 - Highest Woomi relevance edge: Greystar -> JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix
@@ -12,57 +12,58 @@ Generated: 2026-12-12 12:11:57
 ## Top 10 Relationship Edges
 
 - Greystar -> pgim: Financing Relationship, Tampa / Florida, score 100. Track GP relationship history.
-- Greystar -> pgim: Financing Relationship, National, score 98. Track GP relationship history.
 - Greystar -> Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
 - Greystar -> Tampa: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
 - Greystar -> Tampa / Florida: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
 - JLL -> jll: Financing Relationship, Miami / Florida, score 91. Track GP relationship history.
 - Berkadia -> berkadia: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
-- Greystar -> Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Financing Relationship, National, score 90. Track GP relationship history.
-- Greystar -> U.S.: Financing Relationship, National, score 90. Track GP relationship history.
 - Greystar -> JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
+- Greystar -> Phoenix: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
+- Greystar -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
+- Walker & Dunlop -> walker & dunlop: Financing Relationship, Miami / Florida, score 88. Track GP relationship history.
 
 ## Developer / GP Relationship Map
 
 - Greystar -> pgim: Financing Relationship, Tampa / Florida, score 100. Track GP relationship history.
-- Greystar -> pgim: Financing Relationship, National, score 98. Track GP relationship history.
 - Greystar -> Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
 - Greystar -> Tampa: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
 - Greystar -> Tampa / Florida: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
 - JLL -> jll: Financing Relationship, Miami / Florida, score 91. Track GP relationship history.
 - Berkadia -> berkadia: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
-- Greystar -> Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Financing Relationship, National, score 90. Track GP relationship history.
-- Greystar -> U.S.: Financing Relationship, National, score 90. Track GP relationship history.
 - Greystar -> JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
+- Greystar -> Phoenix: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
+- Greystar -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
+- Walker & Dunlop -> walker & dunlop: Financing Relationship, Miami / Florida, score 88. Track GP relationship history.
 
 ## Lender / Debt Provider Relationship Map
 
 - Greystar -> pgim: Financing Relationship, Tampa / Florida, score 100. Track GP relationship history.
-- Greystar -> pgim: Financing Relationship, National, score 98. Track GP relationship history.
 - JLL -> jll: Financing Relationship, Miami / Florida, score 91. Track GP relationship history.
 - Berkadia -> berkadia: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
 - Walker & Dunlop -> walker & dunlop: Financing Relationship, Miami / Florida, score 88. Track GP relationship history.
 - JLL -> jll: Financing Relationship, New York City / New York, score 75. Track GP relationship history.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community -> cushman: Financing Relationship, Atlanta / Georgia, score 70. Monitor lender activity.
 - Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach -> northmarq: Financing Relationship, Virginia, score 70. Monitor lender activity.
+- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C... -> northmarq: Financing Relationship, Virginia, score 70. Monitor lender activity.
 - Construction Financing - Washington DC - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia -> northmarq: Financing Relationship, Washington DC, score 70. Monitor lender activity.
 
 ## Capital Partner / Institutional Flow Map
 
 - Operational / Property Management Tech - Other / Unknown - AI, Automation & the Future of Multifamily Finance -> ares: Capital Flow, Other / Unknown, score 49. Monitor only.
+- Disposition / Exit - Other / Unknown - Essex Three-Twelve Brokers Sale of Six-Unit Multifamily Property in Chicago’s Uptown Neigh... -> essex: Disposition / Seller, Other / Unknown, score 40. Monitor only.
 
 ## Market Relationship Map
 
 - Greystar -> Tampa: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
 - Greystar -> Tampa / Florida: Financing Relationship, Tampa / Florida, score 95. Track GP relationship history.
-- Greystar -> U.S.: Financing Relationship, National, score 90. Track GP relationship history.
 - Greystar -> Phoenix: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
 - Greystar -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 89. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
-- Toll Brothers Apartment Living -> Arizona: Financing Relationship, Arizona, score 84. Track GP relationship history.
 - JLL -> Miami: Financing Relationship, Miami / Florida, score 83. Track GP relationship history.
 - JLL -> Miami / Florida: Financing Relationship, Miami / Florida, score 83. Track GP relationship history.
+- Berkadia -> Miami / Florida: Financing Relationship, Miami / Florida, score 82. Track GP relationship history.
+- Berkadia -> South Florida: Financing Relationship, Miami / Florida, score 82. Track GP relationship history.
 
 ## California / LA Relationship Signals
 
@@ -95,15 +96,15 @@ Generated: 2026-12-12 12:11:57
 | Source | Target | Relationship | Confidence |
 | --- | --- | --- | ---: |
 | Greystar | pgim | Financing Relationship | 40 |
-| Greystar | pgim | Financing Relationship | 40 |
 | Greystar | Greystar | Financing Relationship | 60 |
 | Greystar | Sun Belt | Financing Relationship | 75 |
 | Greystar | Sun Belt | Financing Relationship | 60 |
 | JLL | JLL | Financing Relationship | 75 |
 | Berkadia | Berkadia | Financing Relationship | 75 |
-| Greystar | Greystar | Financing Relationship | 60 |
-| Greystar | U.S. | Financing Relationship | 40 |
 | Greystar | Sun Belt | JV / Partnership | 60 |
+| Greystar | Sun Belt | JV / Partnership | 75 |
+| Greystar | Sun Belt | JV / Partnership | 60 |
+| Walker & Dunlop | walker & dunlop | Financing Relationship | 40 |
 
 ## Multi-Source Confirmation Summary
 
@@ -117,7 +118,7 @@ Ranked GP watchlist signals are available in `gp_watchlist_report.md`.
 - Greystar: 76 (Tier 2 High Potential GP), Potential GP partnership candidate.
 - Boston Residential: 76 (Tier 2 High Potential GP), Potential GP partnership candidate.
 - Trammell Crow Residential: 74 (Tier 2 High Potential GP), Potential GP partnership candidate.
-- Toll Brothers Apartment Living: 68 (Tier 3 Monitoring GP), Potential GP partnership candidate.
+- Waterton: 65 (Tier 3 Monitoring GP), Potential GP partnership candidate.
 
 ## GP Source Expansion Summary
 
@@ -138,22 +139,22 @@ Longitudinal memory is available in `historical_memory_report.md`.
 ## Recommended Executive Follow-Up
 
 - Track GP relationship history: Greystar -> pgim (Financing Relationship).
-- Track GP relationship history: Greystar -> pgim (Financing Relationship).
 - Track GP relationship history: Greystar -> Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio (Financing Relationship).
 - Track GP relationship history: Greystar -> Tampa (Financing Relationship).
 - Track GP relationship history: Greystar -> Tampa / Florida (Financing Relationship).
 - Track GP relationship history: JLL -> jll (Financing Relationship).
 - Track GP relationship history: Berkadia -> berkadia (Financing Relationship).
-- Track GP relationship history: Greystar -> Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio (Financing Relationship).
+- Review potential JV relevance: Greystar -> JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix (JV / Partnership).
+- Review potential JV relevance: Greystar -> Phoenix (JV / Partnership).
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 647
-- Canonical projects: 163
-- Duplicate project clusters: 109
-- Persistent assets tracked: 163
-- LA persistent asset watch items: 93
+- Raw project references: 640
+- Canonical projects: 162
+- Duplicate project clusters: 107
+- Persistent assets tracked: 162
+- LA persistent asset watch items: 95
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

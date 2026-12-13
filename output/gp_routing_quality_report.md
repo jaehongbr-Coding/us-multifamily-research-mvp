@@ -1,21 +1,21 @@
 # GP Routing Quality Report
 
-Generated: 2026-12-12 12:11:44
+Generated: 2026-12-13 09:55:20
 
 ## Summary
-- Total GP / Capital candidates: 41
-- Selected GP / Capital articles: 28
+- Total GP / Capital candidates: 42
+- Selected GP / Capital articles: 26
 - Debt Financing count: 6
-- Refinancing count: 4
-- Construction Financing count: 9
+- Refinancing count: 3
+- Construction Financing count: 10
 - Acquisition Financing count: 0
 - Equity Transaction count: 0
 - Operator Activity count: 1
-- Other / Unknown market count: 26
+- Other / Unknown market count: 25
 
 ## Routing Regression Summary
 - Market Intelligence routed articles: 11
-- Development Activity routed articles: 54
+- Development Activity routed articles: 53
 - GP / Capital Activity routed articles: 4
 - Market-protected research / macro / supply articles: 3
 - Approval / Entitlement development rows: 0
@@ -24,19 +24,18 @@ Generated: 2026-12-12 12:11:44
 - Routing rule: approval / entitlement wording takes priority over Site / Parcel when both appear.
 
 ## Activity Type Distribution
-- construction_financing: 9
-- disposition_exit: 9
+- construction_financing: 10
+- disposition_exit: 10
 - joint_venture: 8
 - debt_financing: 6
-- refinancing: 4
 - acquisition: 4
+- refinancing: 3
 - asset_management_operator_activity: 1
 
 ## Excluded from GP / Capital with Reason
 - No obvious GP / Capital keyword article was excluded.
 
 ## Top Unresolved Market Extraction Examples
-- PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio | Yield PRO | used broad market bucket: National
 - Rendering vs. Reality: Apartments at 13126 Western Ave. in Gardena | Urbanize LA | no city, state, or market keyword detected
 - Sage Real Estate Arranges Sale of 119-Unit Apartment Complex in Roselle Park, New Jersey | REBusiness Online | no city, state, or market keyword detected
 - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City | Urbanize LA | used broad market bucket: National
@@ -51,9 +50,10 @@ Generated: 2026-12-12 12:11:44
 - AI, Automation & the Future of Multifamily Finance | Multifamily Executive | no city, state, or market keyword detected
 - Multifamily Built-for-Rent Share Rises | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 - Second Quarter 2026 Multifamily Construction Data | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
+- Rent Prices Continue to Rise, While Absorption Remains Low | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 
 ## Sample Selected GP / Capital Articles
-- 400-Unit Mesa Arizona Apartment Community Sells for $120M | construction_financing | Arizona | Yield PRO
+- Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in Charlottesville Virginia | construction_financing | Virginia | Yield PRO
 - Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture | joint_venture | Los Angeles / California | Bisnow
 - Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston | joint_venture | Los Angeles / California | Commercial Observer
 - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia | construction_financing | Washington DC | Connect CRE
@@ -67,4 +67,4 @@ Generated: 2026-12-12 12:11:44
 - Cityview, Groma Launch JV to Acquire Multifamily Assets in Boston, Los Angeles | joint_venture | Los Angeles / California | Connect CRE California
 - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio | refinancing | Tampa / Florida | REBusiness Online
 - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal | refinancing | Miami / Florida | Yield PRO
-- PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio | refinancing | National | Yield PRO
+- Partnership to Undertake 1,050-Unit Multifamily Redevelopment Project in North Dallas | joint_venture | Dallas / Texas | REBusiness Online

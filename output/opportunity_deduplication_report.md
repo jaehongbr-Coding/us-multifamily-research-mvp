@@ -1,6 +1,6 @@
 # Opportunity Deduplication Report
 
-Generated: 2026-12-12 12:12:22
+Generated: 2026-12-13 09:55:43
 
 - Total duplicate clusters: 13
 - Opportunities removed via deduplication: 0
@@ -8,21 +8,20 @@ Generated: 2026-12-12 12:12:22
 
 ## Strongest Multi-Source Confirmed Opportunities
 
-- PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Tampa / Florida, 2 related row(s), opportunity score 91, distress score 69.
-- PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: National, 2 related row(s), opportunity score 89, distress score 66.
+- PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Tampa / Florida, 2 related row(s), opportunity score 91, distress score 70.
 - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Miami / Florida, 2 related row(s), opportunity score 87, distress score 67.
 - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Miami / Florida, 2 related row(s), opportunity score 87, distress score 67.
 - NR Inks $130M Construction Loan for Miami Apartments: Miami / Florida, 2 related row(s), opportunity score 86, distress score 66.
-- 400-Unit Mesa Arizona Apartment Community Sells for $120M: Arizona, 2 related row(s), opportunity score 82, distress score 59.
 - BHI Provides $45M Refi for Tay’s Jersey City Luxury Multifamily: National, 2 related row(s), opportunity score 74, distress score 54.
 - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Atlanta / Georgia, 2 related row(s), opportunity score 65, distress score 63.
+- Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in Charlottesville Virginia: Virginia, 2 related row(s), opportunity score 65, distress score 61.
 - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia: Washington DC, 2 related row(s), opportunity score 65, distress score 61.
 - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach: Virginia, 2 related row(s), opportunity score 64, distress score 61.
+- Miami Condo Developer Secures $60M Construction Loan: Miami / Florida, 2 related row(s), opportunity score 64, distress score 60.
 
 ## Repeated Refinancing Stories
 
-- PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Tampa / Florida, 2 related row(s), opportunity score 91, distress score 69.
-- PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: National, 2 related row(s), opportunity score 89, distress score 66.
+- PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Tampa / Florida, 2 related row(s), opportunity score 91, distress score 70.
 - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Miami / Florida, 2 related row(s), opportunity score 87, distress score 67.
 - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Miami / Florida, 2 related row(s), opportunity score 87, distress score 67.
 
@@ -43,7 +42,7 @@ Generated: 2026-12-12 12:12:22
 
 - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: California, 1 related row(s), opportunity score 77, distress score 0.
 - $75M in Financing Arranged for Luxury Milpitas Apartment Community: California, 1 related row(s), opportunity score 64, distress score 0.
-- Swenson Breaks Ground on $150M Affordable Housing Project in San Jose: California, 1 related row(s), opportunity score 64, distress score 0.
+- Swenson Breaks Ground on $150M Affordable Housing Project in San Jose: California, 1 related row(s), opportunity score 63, distress score 0.
 - Burnham-Ward Properties, Intracorp to Develop Mixed-Use Project in Tustin, California: California, 1 related row(s), opportunity score 61, distress score 0.
 
 ## Why This Matters

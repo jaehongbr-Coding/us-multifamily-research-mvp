@@ -1,8 +1,8 @@
 # Entitlement Intelligence Report
 
-Generated: 2026-12-12 12:12:22
+Generated: 2026-12-13 09:55:43
 
-- Total entitlement signals detected: 14
+- Total entitlement signals detected: 13
 
 ## Top Entitlement Opportunities
 
@@ -36,7 +36,6 @@ Generated: 2026-12-12 12:12:22
 - Entitlement Approval in Unknown: Approved / Entitled, entitlement_opportunity_score 55. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Los Angeles / California: Unknown Stage, entitlement_opportunity_score 35. Track construction-ready pipeline and comparable sponsor execution.
 - Planning Approval in Los Angeles: Under Review, entitlement_opportunity_score 30. Monitor entitlement status for repeated confirmation.
-- Entitlement Approval in Los Angeles / California: Early Planning, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Los Angeles: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Unknown: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 
@@ -80,8 +79,8 @@ Generated: 2026-12-12 12:12:22
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 79
-- LA lifecycle watch items: 44
-- Stage mix: Refinancing / Recapitalization: 8, Unknown Stage: 42, Early Site Signal: 8, Site Acquisition / Site Control: 8, Delivery / Opening: 10
+- Lifecycle records: 78
+- LA lifecycle watch items: 45
+- Stage mix: Refinancing / Recapitalization: 9, Unknown Stage: 45, Early Site Signal: 6, Site Acquisition / Site Control: 7, Delivery / Opening: 8
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

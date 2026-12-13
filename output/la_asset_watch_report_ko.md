@@ -1,6 +1,6 @@
 # 한국어 LA 자산 / 프로젝트 Watch
 
-- 생성 시각: 2026-12-12 12:11:44
+- 생성 시각: 2026-12-13 09:55:20
 - 참고 원문 파일: `la_asset_watch_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -11,11 +11,11 @@
 - Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Los Angeles, 어포더블 하우징, 점수 100 (Entitlement / Planning; Track entitlement docket, density bonus use, and affordability requirement)
 - Construction Financing - West Palm Beach / Florida - Donald Trump Jr.’s Firm Lands $94M to Build West Palm Rental: Los Angeles, 멀티패밀리, 점수 100 (Site Controlled; Monitor asset for repeated local confirmation)
 - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Los Angeles, 어포더블 하우징, 점수 100 (Entitlement / Planning; Track entitlement docket, density bonus use, and affordability requirement)
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Los Angeles, 어포더블 하우징, 점수 100 (Unknown; Track entitlement docket, density bonus use, and affordability requirement)
 - Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Los Angeles, 아파트, 점수 100 (Unknown; Track entitlement docket, density bonus use, and affordability requirement)
 - Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture: Los Angeles, 아파트, 점수 100 (Site Controlled; Monitor asset for repeated local confirmation)
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, 주거복합, 점수 100 (Unknown; Track entitlement docket, density bonus use, and affordability requirement)
 - JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Los Angeles, 아파트, 점수 100 (Site Controlled; Monitor asset for repeated local confirmation)
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles: Los Angeles, 멀티패밀리, 점수 98 (Unknown; Monitor asset for repeated local confirmation)
 
 ## 프로젝트 / 부지 단서
 

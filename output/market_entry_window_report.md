@@ -1,11 +1,11 @@
 # Market Entry Window Report
 
-Generated: 2026-12-12 12:12:22
+Generated: 2026-12-13 09:55:43
 
 ## Top Market Entry Windows
 
-- National / Other: score 70, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
 - California: score 66, Selective Entry Window, posture: Track entitlement / permitting pipeline.
+- National / Other: score 60, Early Signal / Prepare, posture: Monitor refinancing and distress pipeline.
 - Seattle: score 56, Early Signal / Prepare, posture: Prepare GP conversations.
 - Los Angeles: score 34, Monitor Only, posture: Prepare GP conversations.
 - Texas: score 33, Monitor Only, posture: Prepare GP conversations.
@@ -40,8 +40,8 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Recommended Entry Posture By Market
 
-- National / Other: Monitor refinancing and distress pipeline (Selective Entry Window).
 - California: Track entitlement / permitting pipeline (Selective Entry Window).
+- National / Other: Monitor refinancing and distress pipeline (Early Signal / Prepare).
 - Seattle: Prepare GP conversations (Early Signal / Prepare).
 - Los Angeles: Prepare GP conversations (Monitor Only).
 - Texas: Prepare GP conversations (Monitor Only).
@@ -51,23 +51,23 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Key Risks and Opportunities
 
-- National / Other: risks: financing stress and refinancing pressure; supply, delivery, lease-up, or concession pressure; opportunities: active opportunity radar signals; possible distress or recapitalization watch.
 - California: risks: supply, delivery, lease-up, or concession pressure; entitlement, zoning, permitting, and policy uncertainty; opportunities: active opportunity radar signals; capital-flow or institutional activity signal; core Woomi California / LA strategic relevance.
+- National / Other: risks: supply, delivery, lease-up, or concession pressure; opportunities: active opportunity radar signals; possible distress or recapitalization watch.
 - Seattle: risks: limited timing evidence; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
 - Los Angeles: risks: entitlement, zoning, permitting, and policy uncertainty; opportunities: capital-flow or institutional activity signal; core Woomi California / LA strategic relevance.
 - Texas: risks: limited timing evidence; opportunities: capital-flow or institutional activity signal.
 
 ## Executive Summary for Woomi
 
-- Top current market entry window is National / Other with a Selective Entry Window label and posture: Monitor refinancing and distress pipeline.
+- Top current market entry window is California with a Selective Entry Window label and posture: Track entitlement / permitting pipeline.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 79
-- LA lifecycle watch items: 44
-- Stage mix: Refinancing / Recapitalization: 8, Unknown Stage: 42, Early Site Signal: 8, Site Acquisition / Site Control: 8, Delivery / Opening: 10
+- Lifecycle records: 78
+- LA lifecycle watch items: 45
+- Stage mix: Refinancing / Recapitalization: 9, Unknown Stage: 45, Early Site Signal: 6, Site Acquisition / Site Control: 7, Delivery / Opening: 8
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -75,10 +75,10 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 79
-- Newly detected projects: 41
+- Lifecycle transitions analyzed: 78
+- Newly detected projects: 6
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 43
+- LA lifecycle transition watch items: 44
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 

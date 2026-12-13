@@ -1,15 +1,15 @@
 # Executive Dashboard Brief
 
-Generated: 2026-12-12 12:11:44
+Generated: 2026-12-13 09:55:20
 
 ## Executive Snapshot
 
-- Total articles reviewed: 72
-- High-confidence signals: 48
+- Total articles reviewed: 71
+- High-confidence signals: 44
 - Institutional-grade signals: 18
-- Opportunities: 53
+- Opportunities: 51
 - Distress signals: 13
-- Recommended executive focus: Review JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community and related high-confidence project signals.
+- Recommended executive focus: Review Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal and related high-confidence project signals.
 
 ## Top 5 Things to Review Today
 
@@ -46,10 +46,10 @@ Generated: 2026-12-12 12:11:44
 ## Opportunity / Distress Watch
 
 - Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in Tampa / Florida. Action: Add to executive opportunity review.
-- Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in National. Action: Add to executive opportunity review.
 - Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in Miami / Florida. Action: Add to executive opportunity review.
 - Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in Miami / Florida. Action: Add to executive opportunity review.
 - Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in Miami / Florida. Action: Add to executive opportunity review.
+- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
 
 ## Development Lifecycle Watch
 

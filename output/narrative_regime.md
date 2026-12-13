@@ -1,6 +1,6 @@
 # Narrative Regime Detection
 
-Generated: 2026-12-12 12:11:56
+Generated: 2026-12-13 09:55:26
 
 ## Detected Regime
 
@@ -13,11 +13,11 @@ Generated: 2026-12-12 12:11:56
 
 | Regime | Score |
 | --- | ---: |
-| Selective Capital Re-entry | 158 |
-| Developer Strategy Shift | 135 |
-| Financing Stress | 122 |
-| Supply Pressure | 25 |
-| Policy / Entitlement Watch | 20 |
+| Selective Capital Re-entry | 157 |
+| Developer Strategy Shift | 138 |
+| Financing Stress | 120 |
+| Supply Pressure | 22 |
+| Policy / Entitlement Watch | 15 |
 | Construction Cost Pressure | 0 |
 
 ## Regime Heatmap Reference
@@ -29,8 +29,8 @@ Regime momentum is available in `regime_momentum_report.md` when previous heatma
 | --- | ---: | --- |
 | Selective Capital Re-entry | 89 | Very Strong |
 | Financing Stress | 87 | Very Strong |
-| Policy / Entitlement Watch | 65 | Strong |
 | Developer Strategy Shift | 59 | Moderate |
+| Policy / Entitlement Watch | 51 | Moderate |
 | Supply Pressure | 34 | Weak |
 | Construction Cost Pressure | 3 | Not Detected |
 | Stable Monitoring Environment | 0 | Not Detected |
@@ -40,47 +40,47 @@ Regime momentum is available in `regime_momentum_report.md` when previous heatma
 - Strategy-briefing articles reviewed: 49
 - Market-signal articles reviewed: 33
 - Articles with extracted numbers: 33
-- Institutional player mentions: 14
+- Institutional player mentions: 13
 
 ### Strategic Angles
 
-- Developer Strategy: 25
+- Developer Strategy: 26
 - Institutional Flow: 21
-- Financing Risk: 21
-- Regulation Risk: 4
+- Financing Risk: 20
+- Regulation Risk: 3
 - Rent Growth / Demand: 3
 
 ### Market Signals
 
 - Deal Size Signal: 12
 - Rent Growth Signal: 10
-- Supply / Starts Signal: 6
-- Financing Cost Signal: 3
+- Supply / Starts Signal: 5
+- Financing Cost Signal: 4
 - Cap Rate Signal: 1
 - Vacancy Signal: 1
 
 ### Decision Uses
 
-- Track Developer Strategy: 25
+- Track Developer Strategy: 26
 - Track Institutional Capital Flow: 21
-- Track Financing Conditions: 21
-- Track Regulation Risk: 4
+- Track Financing Conditions: 20
+- Track Regulation Risk: 3
 - Track Rent / Vacancy Trend: 3
 
 ### Market Focus
 
 - Los Angeles / California: 11
 - Miami / Florida: 6
+- Other / Unknown: 5
 - Phoenix / Arizona: 4
-- Other / Unknown: 4
 - Atlanta / Georgia: 4
-- National: 3
+- New York City / New York: 3
 
 ### Action Levels
 
-- Must Read: 35
+- Must Read: 34
 - Review: 12
-- Monitor: 2
+- Monitor: 3
 
 ### Woomi Relevance
 
@@ -89,8 +89,7 @@ Regime momentum is available in `regime_momentum_report.md` when previous heatma
 
 ## Key Thematic Context
 
-- Regulation Risk is Moderate Increase (3 to 4).
-- Market signal activity is increasing, led by Cap Rate Signal (0 to 1).
+- Market signal activity is increasing, led by Financing Cost Signal (3 to 4).
 
 ## Cross-Theme Interpretation
 

@@ -1,8 +1,8 @@
 # LA / Southern California Asset Watch Report
 
-Generated: 2026-12-12 12:12:23
+Generated: 2026-12-13 09:55:44
 
-- Total LA / Southern California asset watch items: 48
+- Total LA / Southern California asset watch items: 47
 
 ## Top LA Site-Level Opportunities
 
@@ -11,23 +11,23 @@ Generated: 2026-12-12 12:12:23
 - Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
 - Construction Financing - West Palm Beach / Florida - Donald Trump Jr.’s Firm Lands $94M to Build West Palm Rental: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
 - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
 - Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
 - Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
 - JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles: Los Angeles, General Asset Signal, la_asset_opportunity_score 98.
 
 ## Top LA Site-Level Risks
 
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 56.
+- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 55.
 - Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 49.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, General Asset Signal, la_asset_risk_score 46.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, General Asset Signal, la_asset_risk_score 47.
 - Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Los Angeles, Entitlement Play, la_asset_risk_score 44.
 - Construction Financing - West Palm Beach / Florida - Donald Trump Jr.’s Firm Lands $94M to Build West Palm Rental: Los Angeles, Acquisition / Site Control, la_asset_risk_score 40.
 - General Project Signal - California - Swenson Breaks Ground on $150M Affordable Housing Project in San Jose: Los Angeles, Affordable / Density Bonus Strategy, la_asset_risk_score 39.
 - Disposition / Exit - California - Burnham-Ward Properties, Intracorp to Develop Mixed-Use Project in Tustin, California: Los Angeles, General Asset Signal, la_asset_risk_score 37.
 - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Los Angeles, Entitlement Play, la_asset_risk_score 36.
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Los Angeles, Entitlement Play, la_asset_risk_score 34.
 - High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, Entitlement Play, la_asset_risk_score 34.
 
 ## Koreatown / Wilshire Site Watch
@@ -74,17 +74,17 @@ Generated: 2026-12-12 12:12:23
 - Track entitlement docket, density bonus use, and affordability requirement: Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood.
 - Monitor asset for repeated local confirmation: Construction Financing - West Palm Beach / Florida - Donald Trump Jr.’s Firm Lands $94M to Build West Palm Rental.
 - Track entitlement docket, density bonus use, and affordability requirement: City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood.
-- Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square.
 - Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey.
 - Monitor asset for repeated local confirmation: Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture.
+- Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 79
-- LA lifecycle watch items: 44
-- Stage mix: Refinancing / Recapitalization: 8, Unknown Stage: 42, Early Site Signal: 8, Site Acquisition / Site Control: 8, Delivery / Opening: 10
+- Lifecycle records: 78
+- LA lifecycle watch items: 45
+- Stage mix: Refinancing / Recapitalization: 9, Unknown Stage: 45, Early Site Signal: 6, Site Acquisition / Site Control: 7, Delivery / Opening: 8
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -92,11 +92,11 @@ Generated: 2026-12-12 12:12:23
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 79
-- Newly detected projects: 41
+- Lifecycle transitions analyzed: 78
+- Newly detected projects: 6
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 43
+- LA lifecycle transition watch items: 44
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -104,10 +104,10 @@ Generated: 2026-12-12 12:12:23
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 647
-- Canonical projects: 163
-- Duplicate project clusters: 109
-- Persistent assets tracked: 163
-- LA persistent asset watch items: 93
+- Raw project references: 640
+- Canonical projects: 162
+- Duplicate project clusters: 107
+- Persistent assets tracked: 162
+- LA persistent asset watch items: 95
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

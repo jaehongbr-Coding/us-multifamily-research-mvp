@@ -1,6 +1,6 @@
 # Deal Fingerprint Report
 
-Generated: 2026-12-12 12:11:57
+Generated: 2026-12-13 09:55:27
 
 - Total canonical deals detected: 57
 - Duplicate clusters detected: 0
@@ -18,14 +18,14 @@ Generated: 2026-12-12 12:11:57
 
 - Refinancing - Greystar - pgim - Sun Belt: Tampa / Florida, 1 article(s), 1 source(s), confidence 100.
 - Refinancing - Berkadia - Berkadia - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
-- Refinancing - Greystar - pgim - National: National, 1 article(s), 1 source(s), confidence 100.
 - Refinancing - JLL - JLL - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - Walker & Dunlop - walker & dunlop - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
-- Construction Financing - Toll Brothers Apartment Living - Arizona: Arizona, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - Unknown - cushman - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 75.
+- Construction Financing - Unknown - northmarq - Virginia: Virginia, 1 article(s), 1 source(s), confidence 75.
 - Construction Financing - Unknown - northmarq - Virginia: Virginia, 1 article(s), 1 source(s), confidence 75.
 - Construction Financing - Unknown - northmarq - Washington DC: Washington DC, 1 article(s), 1 source(s), confidence 75.
 - Construction Financing - Unknown - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 65.
+- Construction Financing - Unknown - Sun Belt: Tampa / Florida, 1 article(s), 1 source(s), confidence 65.
 
 ## Recurring California / LA Projects
 
@@ -36,7 +36,6 @@ Generated: 2026-12-12 12:11:57
 
 ## Recurring GP / Lender Relationships
 
-- Refinancing - Greystar - pgim - National: National, 1 article(s), 1 source(s), confidence 100.
 - Refinancing - Greystar - pgim - Sun Belt: Tampa / Florida, 1 article(s), 1 source(s), confidence 100.
 - Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - Walker & Dunlop - walker & dunlop - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
@@ -46,10 +45,10 @@ Generated: 2026-12-12 12:11:57
 - Refinancing - JLL - JLL - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - IPA - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - Greystone - National: National, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
 
 ## Most Frequently Referenced Developments
 
-- Refinancing - Greystar - pgim - National: National, 1 article(s), 1 source(s), confidence 100.
 - Refinancing - Greystar - pgim - Sun Belt: Tampa / Florida, 1 article(s), 1 source(s), confidence 100.
 - Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - Walker & Dunlop - walker & dunlop - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
@@ -59,10 +58,10 @@ Generated: 2026-12-12 12:11:57
 - Refinancing - JLL - JLL - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - IPA - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - Greystone - National: National, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
 
 ## Highest-Confidence Canonical Events
 
-- Refinancing - Greystar - pgim - National: National, 1 article(s), 1 source(s), confidence 100.
 - Refinancing - Greystar - pgim - Sun Belt: Tampa / Florida, 1 article(s), 1 source(s), confidence 100.
 - Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - Walker & Dunlop - walker & dunlop - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
@@ -72,3 +71,4 @@ Generated: 2026-12-12 12:11:57
 - Refinancing - JLL - JLL - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - IPA - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - Greystone - National: National, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.

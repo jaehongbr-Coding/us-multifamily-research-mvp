@@ -1,6 +1,6 @@
 # Source Activation Report
 
-Generated: 2026-12-12 12:11:46
+Generated: 2026-12-13 09:55:22
 
 - Total sources evaluated: 163
 - Working sources: 21
@@ -28,7 +28,7 @@ Generated: 2026-12-12 12:11:46
 - NAHB Eye on Housing - Multifamily (Tier 3): Working, RSS, score 67, 14 saved article(s).
 - Connect CRE South Florida (Tier 2): Working, RSS, score 66, 3 saved article(s).
 - Connect CRE Orange County (Tier 2): Working, RSS, score 52, 1 saved article(s).
-- SF YIMBY (Tier 2): Working, RSS, score 52, 1 saved article(s).
+- Connect CRE Texas (Tier 2): Working, RSS, score 46, 1 saved article(s).
 
 ## Highest Institutional-Value Sources
 
@@ -94,7 +94,7 @@ Generated: 2026-12-12 12:11:46
 - NAHB Eye on Housing - Multifamily (Tier 3): Working, RSS, score 67, 14 saved article(s).
 - Connect CRE South Florida (Tier 2): Working, RSS, score 66, 3 saved article(s).
 - Connect CRE Orange County (Tier 2): Working, RSS, score 52, 1 saved article(s).
-- SF YIMBY (Tier 2): Working, RSS, score 52, 1 saved article(s).
+- Multifamily Executive (Tier 1): Working, RSS, score 50, 3 saved article(s).
 
 ## HTML-Only / Newsroom Sources
 
@@ -118,12 +118,12 @@ Generated: 2026-12-12 12:11:46
 | 12 | NAHB Eye on Housing - Multifamily | Tier 3 | Working | 67 | 14 | 100 |
 | 13 | Connect CRE South Florida | Tier 2 | Working | 66 | 3 | 60 |
 | 14 | Connect CRE Orange County | Tier 2 | Working | 52 | 1 | 30 |
-| 15 | SF YIMBY | Tier 2 | Working | 52 | 1 | 40 |
-| 16 | Multifamily Executive | Tier 1 | Working | 50 | 3 | 20 |
-| 17 | Connect CRE Texas | Tier 2 | Working | 46 | 1 | 20 |
-| 18 | Construction Dive | Tier 1 | Working | 45 | 0 | 0 |
-| 19 | HousingWire | Tier 1 | Working | 45 | 0 | 0 |
-| 20 | WealthManagement Real Estate | Tier 3 | Working | 43 | 1 | 8 |
+| 15 | Multifamily Executive | Tier 1 | Working | 50 | 3 | 20 |
+| 16 | Connect CRE Texas | Tier 2 | Working | 46 | 1 | 20 |
+| 17 | Construction Dive | Tier 1 | Working | 45 | 0 | 0 |
+| 18 | HousingWire | Tier 1 | Working | 45 | 0 | 0 |
+| 19 | WealthManagement Real Estate | Tier 3 | Working | 43 | 1 | 8 |
+| 20 | SF YIMBY | Tier 2 | Working | 38 | 0 | 0 |
 
 ## Recommended Activation Actions
 

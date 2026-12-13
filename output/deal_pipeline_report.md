@@ -1,22 +1,22 @@
 # Deal & Project Pipeline Report
 
-Generated: 2026-12-12 12:11:57
+Generated: 2026-12-13 09:55:27
 
 - Total deal/project signals found: 57
-- High deal intelligence count: 5
+- High deal intelligence count: 4
 
 ## Top 10 Deal / Project Signals
 
 - Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing, Tampa / Florida, score 95. Pricing benchmark.
 - Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing, Miami / Florida, score 85. Capital market signal.
 - Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing, Miami / Florida, score 84. Capital market signal.
-- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing, National, score 84. Capital market signal.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Construction Financing, Miami / Florida, score 83. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M: Construction Financing, Arizona, score 77. Capital market signal.
 - Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Entitlement / Permitting, Los Angeles / California, score 77. Entitlement / zoning watch.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
 - JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, Phoenix / Arizona, score 77. GP partnership reference.
+- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Acquisition, Los Angeles / California, score 75. Pricing benchmark.
+- Disposition / Exit - Seattle - Kenmore, WA Apartment Community Trades for $60M: Disposition / Exit, Seattle, score 75. Underwriting benchmark.
 
 ## California / LA Deal Watch
 
@@ -36,39 +36,39 @@ Generated: 2026-12-12 12:11:57
 - Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing, Tampa / Florida, score 95. Pricing benchmark.
 - Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing, Miami / Florida, score 85. Capital market signal.
 - Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing, Miami / Florida, score 84. Capital market signal.
-- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing, National, score 84. Capital market signal.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Construction Financing, Miami / Florida, score 83. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M: Construction Financing, Arizona, score 77. Capital market signal.
 - Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Entitlement / Permitting, Los Angeles / California, score 77. Entitlement / zoning watch.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
 - JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, Phoenix / Arizona, score 77. GP partnership reference.
+- Disposition / Exit - Seattle - Kenmore, WA Apartment Community Trades for $60M: Disposition / Exit, Seattle, score 75. Underwriting benchmark.
+- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
 
 ## Financing / Refinancing Signals
 
 - Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing, Tampa / Florida, score 95. Pricing benchmark.
 - Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing, Miami / Florida, score 85. Capital market signal.
 - Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing, Miami / Florida, score 84. Capital market signal.
-- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing, National, score 84. Capital market signal.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Construction Financing, Miami / Florida, score 83. Capital market signal.
-- Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M: Construction Financing, Arizona, score 77. Capital market signal.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
 - Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach: Construction Financing, Virginia, score 73. Capital market signal.
 - Construction Financing - Washington DC - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia: Construction Financing, Washington DC, score 73. Capital market signal.
+- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: Construction Financing, Virginia, score 73. Capital market signal.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Construction Financing, Atlanta / Georgia, score 73. Capital market signal.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles: Disposition / Exit, Los Angeles / California, score 70. Capital market signal.
 
 ## Project Pipeline / Supply Signals
 
 - Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing, Tampa / Florida, score 95. Pricing benchmark.
-- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing, National, score 84. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
 - Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey: Entitlement / Permitting, Los Angeles / California, score 77. Entitlement / zoning watch.
 - JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, Phoenix / Arizona, score 77. GP partnership reference.
 - Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Acquisition, Los Angeles / California, score 75. Pricing benchmark.
 - Disposition / Exit - Seattle - Kenmore, WA Apartment Community Trades for $60M: Disposition / Exit, Seattle, score 75. Underwriting benchmark.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
+- Disposition / Exit - Los Angeles / California - SoCal's priciest zip codes, Downtown Inglewood struggles, and more: Disposition / Exit, Los Angeles / California, score 71. Underwriting benchmark.
 - JV / Partnership - Dallas / Texas - Partnership to Undertake 1,050-Unit Multifamily Redevelopment Project in North Dallas: JV / Partnership, Dallas / Texas, score 63. GP partnership reference.
+- Acquisition - Other / Unknown - Sage Real Estate Arranges Sale of 119-Unit Apartment Complex in Roselle Park, New Jersey: Acquisition, Other / Unknown, score 62. Underwriting benchmark.
 
 ## BTR / Modular / Innovation Signals
 
@@ -90,10 +90,10 @@ Generated: 2026-12-12 12:11:57
 
 ## Deal / Project Signals By Residential Sector
 
-- Apartment: 27 deal/project signal(s)
+- Apartment: 29 deal/project signal(s)
 - Multifamily: 10 deal/project signal(s)
-- Mixed-Use Residential: 7 deal/project signal(s)
-- Affordable Housing: 4 deal/project signal(s)
+- Mixed-Use Residential: 6 deal/project signal(s)
+- Affordable Housing: 3 deal/project signal(s)
 - General Residential: 3 deal/project signal(s)
 - Office-to-Residential Conversion: 3 deal/project signal(s)
 - Senior Housing: 2 deal/project signal(s)
@@ -109,10 +109,10 @@ Use those reports to separate repeated coverage from genuinely separate events.
 
 Developer, lender, capital partner, market, and deal edges are available in `relationship_graph_report.md`.
 - Greystar -> pgim: Financing Relationship, score 100.
-- Greystar -> pgim: Financing Relationship, score 98.
 - Greystar -> Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Financing Relationship, score 95.
 - Greystar -> Tampa: Financing Relationship, score 95.
 - Greystar -> Tampa / Florida: Financing Relationship, score 95.
+- JLL -> jll: Financing Relationship, score 91.
 
 ## Implications for Woomi / Woomi Global
 
@@ -126,8 +126,8 @@ Developer, lender, capital partner, market, and deal edges are available in `rel
 - Pricing benchmark: read `PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio` from REBusiness Online. Canonical market: Sun Belt.
 - Capital market signal: read `Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments` from Connect CRE Apartments. Canonical market: Sun Belt.
 - Capital market signal: read `JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal` from Yield PRO. Canonical market: Sun Belt.
-- Capital market signal: read `PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio` from Yield PRO. Canonical market: National.
 - Capital market signal: read `NR Inks $130M Construction Loan for Miami Apartments` from Connect CRE South Florida. Canonical market: Sun Belt.
 - Pricing benchmark: read `Greystar Adds 317 Units to Atlanta-Area Portfolio` from Connect CRE Atlanta. Canonical market: Los Angeles.
-- Capital market signal: read `400-Unit Mesa Arizona Apartment Community Sells for $120M` from Yield PRO. Canonical market: Arizona.
 - Entitlement / zoning watch: read `100 apartments planned at 13488 W. Maxella Ave. in Del Rey` from Urbanize LA. Canonical market: Los Angeles.
+- Capital market signal: read `400-Unit Mesa, AZ Apartment Community Trades for $120M` from Connect CRE Phoenix. Canonical market: Sun Belt.
+- GP partnership reference: read `Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix` from REBusiness Online. Canonical market: Sun Belt.

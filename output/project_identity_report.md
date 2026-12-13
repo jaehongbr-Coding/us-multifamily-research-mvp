@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-12 12:12:25
+Generated: 2026-12-13 09:55:46
 
-- Total raw project references: 647
-- Total canonical projects: 163
-- Duplicate project clusters: 109
-- High-confidence project identities: 647
+- Total raw project references: 640
+- Total canonical projects: 162
+- Duplicate project clusters: 107
+- High-confidence project identities: 640
 - Low-confidence identities needing review: 0
-- LA / California project references: 415
+- LA / California project references: 386
 
 ## Top Repeated Projects
 
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
-- Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square: 53 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: 54 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: 54 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: 54 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: 54 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: 54 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: 54 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: 54 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: 54 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: 54 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: 54 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

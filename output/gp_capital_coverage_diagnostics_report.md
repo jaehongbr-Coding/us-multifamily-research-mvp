@@ -1,24 +1,24 @@
 # GP / Capital Coverage Diagnostics
 
-Generated: 2026-12-12 12:11:44
+Generated: 2026-12-13 09:55:20
 
 ## Summary
 
-- GP / Capital candidate articles: 41
-- Selected GP / Capital articles: 28
-- Excluded by repeat penalty: 6
+- GP / Capital candidate articles: 42
+- Selected GP / Capital articles: 26
+- Excluded by repeat penalty: 7
 - Excluded by integrity issue: 2
 
 ## Top Candidate Sources
 
-- Yield PRO: 6 candidate(s), 5 selected, activities: refinancing:2; construction_financing:1; debt_financing:1; disposition_exit:1; joint_venture:1.
 - REBusiness Online: 6 candidate(s), 4 selected, activities: joint_venture:2; disposition_exit:2; construction_financing:1; refinancing:1.
+- Yield PRO: 6 candidate(s), 4 selected, activities: construction_financing:2; disposition_exit:2; refinancing:1; joint_venture:1.
 - Commercial Observer: 5 candidate(s), 5 selected, activities: construction_financing:3; joint_venture:1; disposition_exit:1.
 - Connect CRE Apartments: 4 candidate(s), 3 selected, activities: construction_financing:1; refinancing:1; joint_venture:1; disposition_exit:1.
 - Connect CRE California: 3 candidate(s), 2 selected, activities: debt_financing:1; joint_venture:1; disposition_exit:1.
+- Urbanize LA: 3 candidate(s), 0 selected, activities: debt_financing:3.
 - Connect CRE South Florida: 2 candidate(s), 2 selected, activities: construction_financing:2.
 - Connect CRE: 2 candidate(s), 1 selected, activities: construction_financing:1; disposition_exit:1.
-- Urbanize LA: 2 candidate(s), 1 selected, activities: debt_financing:2.
 - Connect CRE Atlanta: 2 candidate(s), 0 selected, activities: acquisition:1; disposition_exit:1.
 - Connect CRE Phoenix: 2 candidate(s), 0 selected, activities: joint_venture:1; disposition_exit:1.
 

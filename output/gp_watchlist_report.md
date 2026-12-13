@@ -1,8 +1,8 @@
 # Emerging GP Ranking & Watchlist Report
 
-Generated: 2026-12-12 12:11:57
+Generated: 2026-12-13 09:55:27
 
-- GP/developer candidates reviewed: 23
+- GP/developer candidates reviewed: 22
 - Tier 1 Strategic GPs: 0
 - Tier 2 High Potential GPs: 4
 
@@ -12,12 +12,12 @@ Generated: 2026-12-12 12:11:57
 - Greystar: 76 (Tier 2 High Potential GP), Phoenix / Arizona, California / LA strategic positioning.
 - Boston Residential: 76 (Tier 2 High Potential GP), Los Angeles / California, California / LA strategic positioning.
 - Trammell Crow Residential: 74 (Tier 2 High Potential GP), Dallas / Texas, California / LA strategic positioning.
-- Toll Brothers Apartment Living: 68 (Tier 3 Monitoring GP), Arizona, Institutional-backed regional expansion.
 - Waterton: 65 (Tier 3 Monitoring GP), Dallas / Texas, Selective residential growth.
-- Canyon Partners Real Estate: 65 (Tier 3 Monitoring GP), Arizona, Institutional-backed regional expansion.
 - EBSCO Real Estate: 64 (Tier 3 Monitoring GP), Atlanta / Georgia, Distressed opportunity positioning.
+- Toll Brothers Apartment Living: 63 (Tier 3 Monitoring GP), Phoenix / Arizona, Selective residential growth.
 - Northwind Group: 63 (Tier 3 Monitoring GP), New York City / New York, Distressed opportunity positioning.
 - Build West Palm Rental Residential: 62 (Tier 3 Monitoring GP), West Palm Beach / Florida, Distressed opportunity positioning.
+- Bell Partners: 61 (Tier 3 Monitoring GP), Other / Unknown, Selective residential growth.
 
 ## Tier 1 Strategic GP
 
@@ -62,12 +62,12 @@ Generated: 2026-12-12 12:11:57
 - Greystar: score 76, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - Boston Residential: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
 - Trammell Crow Residential: score 74, Tier 2 High Potential GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
-- Toll Brothers Apartment Living: score 68, Tier 3 Monitoring GP, Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - Waterton: score 65, Tier 3 Monitoring GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
-- Canyon Partners Real Estate: score 65, Tier 3 Monitoring GP, Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - EBSCO Real Estate: score 64, Tier 3 Monitoring GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- Toll Brothers Apartment Living: score 63, Tier 3 Monitoring GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - Northwind Group: score 63, Tier 3 Monitoring GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
 - Build West Palm Rental Residential: score 62, Tier 3 Monitoring GP, West Palm Beach / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
+- Bell Partners: score 61, Tier 3 Monitoring GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## Potential Woomi Partnership Candidates
 
@@ -75,12 +75,12 @@ Generated: 2026-12-12 12:11:57
 - Greystar: score 76, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - Boston Residential: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
 - Trammell Crow Residential: score 74, Tier 2 High Potential GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
-- Toll Brothers Apartment Living: score 68, Tier 3 Monitoring GP, Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - Waterton: score 65, Tier 3 Monitoring GP, Dallas / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
-- Canyon Partners Real Estate: score 65, Tier 3 Monitoring GP, Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - EBSCO Real Estate: score 64, Tier 3 Monitoring GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
+- Toll Brothers Apartment Living: score 63, Tier 3 Monitoring GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - Northwind Group: score 63, Tier 3 Monitoring GP, New York City / New York, Potential GP partnership candidate. Track JV and capital partner activity.
 - Build West Palm Rental Residential: score 62, Tier 3 Monitoring GP, West Palm Beach / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
+- Bell Partners: score 61, Tier 3 Monitoring GP, Other / Unknown, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## GP Source Expansion Summary
 
@@ -113,7 +113,7 @@ Market entry window scoring is available in `market_entry_window_report.md`.
 - Greystar: Track JV and capital partner activity (Medium confidence).
 - Boston Residential: Track JV and capital partner activity (Low confidence).
 - Trammell Crow Residential: Track JV and capital partner activity (Medium confidence).
-- Toll Brothers Apartment Living: Track JV and capital partner activity (High confidence).
+- Waterton: Track JV and capital partner activity (Medium confidence).
 
 ## Recommended Strategic Follow-up Actions
 
@@ -121,19 +121,19 @@ Market entry window scoring is available in `market_entry_window_report.md`.
 - Greystar: Track JV and capital partner activity.
 - Boston Residential: Track JV and capital partner activity.
 - Trammell Crow Residential: Track JV and capital partner activity.
-- Toll Brothers Apartment Living: Track JV and capital partner activity.
 - Waterton: Track JV and capital partner activity.
-- Canyon Partners Real Estate: Track JV and capital partner activity.
 - EBSCO Real Estate: Track JV and capital partner activity.
+- Toll Brothers Apartment Living: Track JV and capital partner activity.
+- Northwind Group: Track JV and capital partner activity.
 
 
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 163
+- Signals evaluated: 162
 - Institutional-grade signals: 18
-- High-confidence signals: 48
-- Weak/noisy signals: 91
-- High-confidence watchlist items: 48
+- High-confidence signals: 44
+- Weak/noisy signals: 95
+- High-confidence watchlist items: 44
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

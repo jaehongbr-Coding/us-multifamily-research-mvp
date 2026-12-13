@@ -1,17 +1,17 @@
 # LA Development Lifecycle Watch Report
 
-Generated: 2026-12-12 12:12:25
+Generated: 2026-12-13 09:55:46
 
-- Total LA lifecycle watch items: 44
+- Total LA lifecycle watch items: 45
 
 ## LA Lifecycle Stage Distribution
 
-- Unknown Stage: 21
-- Early Site Signal: 8
+- Unknown Stage: 22
+- Early Site Signal: 6
 - Site Acquisition / Site Control: 6
+- Refinancing / Recapitalization: 4
 - Delivery / Opening: 4
 - Entitlement Under Review: 3
-- Refinancing / Recapitalization: 2
 
 ## Koreatown / Wilshire Lifecycle Watch
 
@@ -64,11 +64,11 @@ Generated: 2026-12-12 12:12:25
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 79
-- Newly detected projects: 41
+- Lifecycle transitions analyzed: 78
+- Newly detected projects: 6
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 43
+- LA lifecycle transition watch items: 44
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -76,10 +76,10 @@ Generated: 2026-12-12 12:12:25
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 647
-- Canonical projects: 163
-- Duplicate project clusters: 109
-- Persistent assets tracked: 163
-- LA persistent asset watch items: 93
+- Raw project references: 640
+- Canonical projects: 162
+- Duplicate project clusters: 107
+- Persistent assets tracked: 162
+- LA persistent asset watch items: 95
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

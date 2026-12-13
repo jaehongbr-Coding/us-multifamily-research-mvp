@@ -1,16 +1,16 @@
 # Development Lifecycle Report
 
-Generated: 2026-12-12 12:12:25
+Generated: 2026-12-13 09:55:46
 
-- Total lifecycle records: 79
+- Total lifecycle records: 78
 
 ## Lifecycle Stage Distribution
 
-- Unknown Stage: 42
-- Delivery / Opening: 10
-- Refinancing / Recapitalization: 8
-- Early Site Signal: 8
-- Site Acquisition / Site Control: 8
+- Unknown Stage: 45
+- Refinancing / Recapitalization: 9
+- Delivery / Opening: 8
+- Site Acquisition / Site Control: 7
+- Early Site Signal: 6
 - Entitlement Under Review: 3
 
 ## Top Development Timing Opportunities
@@ -21,23 +21,23 @@ Generated: 2026-12-12 12:12:25
 - JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Site Acquisition / Site Control, Dallas, lifecycle_opportunity_score 100.
 - JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: Delivery / Opening, Phoenix, lifecycle_opportunity_score 100.
 - Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing / Recapitalization, Tampa, lifecycle_opportunity_score 99.
-- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing / Recapitalization, U.S., lifecycle_opportunity_score 98.
 - Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing / Recapitalization, South Florida, lifecycle_opportunity_score 96.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing / Recapitalization, South Florida, lifecycle_opportunity_score 94.
 - 400-Unit Mesa, AZ Apartment Community Trades for $120M: Unknown Stage, Phoenix, lifecycle_opportunity_score 93.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles: Unknown Stage, Los Angeles, lifecycle_opportunity_score 93.
 
 ## Top Lifecycle Risks
 
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization, Atlanta, lifecycle_risk_score 61.
+- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: Refinancing / Recapitalization, Virginia, lifecycle_risk_score 60.
 - Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 60.
 - Construction Financing - Washington DC - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia: Refinancing / Recapitalization, Virginia, lifecycle_risk_score 60.
 - Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing / Recapitalization, Tampa, lifecycle_risk_score 53.
-- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing / Recapitalization, U.S., lifecycle_risk_score 53.
+- Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in Charlottesville Virginia: Refinancing / Recapitalization, Charlotte, lifecycle_risk_score 53.
 - Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing / Recapitalization, Miami, lifecycle_risk_score 52.
 - Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 52.
+- Construction Financing - Tampa / Florida - Tampa Apartment Development Team Secures $81M Construction Financing: Unknown Stage, Tampa, lifecycle_risk_score 52.
 - Construction Financing - New York City / New York - Northwind Group, InterVest Provide $432M Loan for Brooklyn Luxury Condo Tower: Unknown Stage, Brooklyn, lifecycle_risk_score 52.
-- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 51.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Unknown Stage, Atlanta, lifecycle_risk_score 45.
 
 ## Projects Under Entitlement / Planning
 
@@ -52,8 +52,6 @@ Generated: 2026-12-12 12:12:25
 ## Delivery / Lease-Up Signals
 
 - JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: Delivery / Opening, Phoenix, lifecycle_opportunity_score 100.
-- Construction Financing - Arizona - 400-Unit Mesa Arizona Apartment Community Sells for $120M: Delivery / Opening, Arizona, lifecycle_opportunity_score 89.
-- 400-Unit Mesa Arizona Apartment Community Sells for $120M: Delivery / Opening, Unknown, lifecycle_opportunity_score 87.
 - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City: Delivery / Opening, Culver City, lifecycle_opportunity_score 80.
 - General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community: Delivery / Opening, California, lifecycle_opportunity_score 79.
 - General Project Signal - National - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City: Delivery / Opening, Unknown, lifecycle_opportunity_score 78.
@@ -69,10 +67,11 @@ Generated: 2026-12-12 12:12:25
 ## Refinancing / Recapitalization Lifecycle Signals
 
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization, Atlanta, lifecycle_risk_score 61.
+- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: Refinancing / Recapitalization, Virginia, lifecycle_risk_score 60.
 - Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 60.
 - Construction Financing - Washington DC - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia: Refinancing / Recapitalization, Virginia, lifecycle_risk_score 60.
 - Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio: Refinancing / Recapitalization, Tampa, lifecycle_risk_score 53.
-- Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio: Refinancing / Recapitalization, U.S., lifecycle_risk_score 53.
+- Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in Charlottesville Virginia: Refinancing / Recapitalization, Charlotte, lifecycle_risk_score 53.
 - Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal: Refinancing / Recapitalization, Miami, lifecycle_risk_score 52.
 - Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 52.
 - Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 51.
@@ -90,18 +89,18 @@ Generated: 2026-12-12 12:12:25
 - Monitor lifecycle signal for repeated confirmation: JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community.
 - Benchmark delivery, lease-up, occupancy, and rent assumptions: JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix.
 - Track lender, maturity, debt terms, and recapitalization need: Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio.
-- Track lender, maturity, debt terms, and recapitalization need: Refinancing - National - PGIM Provides $465M Refinancing of Eight-Property Greystar Multifamily Portfolio.
 - Track lender, maturity, debt terms, and recapitalization need: Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments.
+- Track lender, maturity, debt terms, and recapitalization need: Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 79
-- Newly detected projects: 41
+- Lifecycle transitions analyzed: 78
+- Newly detected projects: 6
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 43
+- LA lifecycle transition watch items: 44
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -109,11 +108,11 @@ Generated: 2026-12-12 12:12:25
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 647
-- Canonical projects: 163
-- Duplicate project clusters: 109
-- Persistent assets tracked: 163
-- LA persistent asset watch items: 93
+- Raw project references: 640
+- Canonical projects: 162
+- Duplicate project clusters: 107
+- Persistent assets tracked: 162
+- LA persistent asset watch items: 95
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -121,10 +120,10 @@ Generated: 2026-12-12 12:12:25
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 163
+- Signals evaluated: 162
 - Institutional-grade signals: 18
-- High-confidence signals: 48
-- Weak/noisy signals: 91
-- High-confidence watchlist items: 48
+- High-confidence signals: 44
+- Weak/noisy signals: 95
+- High-confidence watchlist items: 44
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

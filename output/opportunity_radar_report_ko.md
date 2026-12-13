@@ -1,13 +1,12 @@
 # 한국어 기회 레이더 리포트
 
-- 생성 시각: 2026-12-12 12:11:44
+- 생성 시각: 2026-12-13 09:55:20
 - 참고 원문 파일: `opportunity_radar_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 주요 기회 신호
 
 - Refinancing Gap: Tampa / Florida, 멀티패밀리, 점수 91 (Immediate Opportunity Watch; Add to executive opportunity review)
-- Refinancing Gap: 전국, 멀티패밀리, 점수 89 (Immediate Opportunity Watch; Add to executive opportunity review)
 - Refinancing Gap: Miami / Florida, 아파트, 점수 87 (Immediate Opportunity Watch; Add to executive opportunity review)
 - Refinancing Gap: Miami / Florida, 아파트, 점수 87 (Immediate Opportunity Watch; Add to executive opportunity review)
 - Construction Financing Gap: Miami / Florida, 워크포스 하우징, 점수 86 (Immediate Opportunity Watch; Add to executive opportunity review)
@@ -15,7 +14,8 @@
 - JV / Partnership Gap: Phoenix / Arizona, 아파트, 점수 84 (Immediate Opportunity Watch; Add to executive opportunity review)
 - GP Capability Partnership Opportunity: Seattle, 아파트, 점수 83 (Immediate Opportunity Watch; Add to executive opportunity review)
 - LA / California Entitlement Opportunity: Los Angeles / California, 아파트, 점수 83 (Immediate Opportunity Watch; Add to executive opportunity review)
-- Construction Financing Gap: Arizona, 아파트, 점수 82 (Immediate Opportunity Watch; Add to executive opportunity review)
+- JV / Partnership Gap: Phoenix / Arizona, 아파트, 점수 82 (Immediate Opportunity Watch; Add to executive opportunity review)
+- GP Capability Partnership Opportunity: Los Angeles / California, 멀티패밀리, 점수 79 (Strategic Opportunity Watch; Map GP, capital partner, and relationship history)
 
 ## LA / California 기회
 

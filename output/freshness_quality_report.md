@@ -1,11 +1,11 @@
 # Freshness Quality Report
 
-Generated: 2026-12-12 12:11:46
+Generated: 2026-12-13 09:55:22
 
 ## Freshness Summary
 
-- Total articles reviewed: 72
-- fresh_0_3d: 53
+- Total articles reviewed: 71
+- fresh_0_3d: 52
 - recent_4_14d: 5
 - stale_15_30d: 0
 - old_31d_plus: 14
@@ -13,20 +13,20 @@ Generated: 2026-12-12 12:11:46
 
 ## Old Articles Excluded From Representative Evidence
 
-- Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily, 2026-07-27): published date parsed; article age 138 day(s)
-- Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 18 day(s)
-- Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily, 2026-08-26): published date parsed; article age 108 day(s)
-- Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily, 2026-08-28): published date parsed; article age 106 day(s)
-- Shorter Apartment Construction Time in 2025 (NAHB Eye on Housing - Multifamily, 2026-09-07): published date parsed; article age 96 day(s)
-- AI, Automation & the Future of Multifamily Finance (Multifamily Executive, 2026-11-19): published date parsed; article age 23 day(s)
-- Multifamily Built-for-Rent Share Rises (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 18 day(s)
-- Second Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily, 2026-08-25): published date parsed; article age 109 day(s)
-- Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily, 2026-05-29): published date parsed; article age 197 day(s)
-- Perimeter Center Rental Community Goes for $120M (Connect CRE Atlanta, 2026-11-03): published date parsed; article age 39 day(s)
-- Multifamily Developer Confidence Weakens in Third Quarter (NAHB Eye on Housing - Multifamily, 2026-11-05): published date parsed; article age 37 day(s)
-- Multifamily Developer Confidence Weakens in Second Quarter (NAHB Eye on Housing - Multifamily, 2026-08-06): published date parsed; article age 128 day(s)
-- HBGI Q1 2026: Single-Family Construction Slips Across All Geographies (NAHB Eye on Housing - Multifamily, 2026-06-02): published date parsed; article age 193 day(s)
-- HBGI Q2 2026: Single-Family Construction Contracts Broadly While Multifamily Expands (NAHB Eye on Housing - Multifamily, 2026-09-01): published date parsed; article age 102 day(s)
+- Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily, 2026-07-27): published date parsed; article age 139 day(s)
+- Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 19 day(s)
+- Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily, 2026-08-26): published date parsed; article age 109 day(s)
+- Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily, 2026-08-28): published date parsed; article age 107 day(s)
+- Shorter Apartment Construction Time in 2025 (NAHB Eye on Housing - Multifamily, 2026-09-07): published date parsed; article age 97 day(s)
+- AI, Automation & the Future of Multifamily Finance (Multifamily Executive, 2026-11-19): published date parsed; article age 24 day(s)
+- Multifamily Built-for-Rent Share Rises (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 19 day(s)
+- Second Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily, 2026-08-25): published date parsed; article age 110 day(s)
+- Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily, 2026-05-29): published date parsed; article age 198 day(s)
+- Perimeter Center Rental Community Goes for $120M (Connect CRE Atlanta, 2026-11-03): published date parsed; article age 40 day(s)
+- Multifamily Developer Confidence Weakens in Third Quarter (NAHB Eye on Housing - Multifamily, 2026-11-05): published date parsed; article age 38 day(s)
+- Multifamily Developer Confidence Weakens in Second Quarter (NAHB Eye on Housing - Multifamily, 2026-08-06): published date parsed; article age 129 day(s)
+- HBGI Q1 2026: Single-Family Construction Slips Across All Geographies (NAHB Eye on Housing - Multifamily, 2026-06-02): published date parsed; article age 194 day(s)
+- HBGI Q2 2026: Single-Family Construction Contracts Broadly While Multifamily Expands (NAHB Eye on Housing - Multifamily, 2026-09-01): published date parsed; article age 103 day(s)
 
 ## Old Articles Excluded From Development Activity Top Exposure
 

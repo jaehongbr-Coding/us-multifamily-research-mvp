@@ -1,6 +1,6 @@
 # Source Health Report
 
-Generated: 2026-12-12 12:11:46
+Generated: 2026-12-13 09:55:22
 
 - Total sources attempted: 163
 - Working sources: 22
@@ -27,7 +27,6 @@ Generated: 2026-12-12 12:11:46
 
 - Bisnow (Core Multifamily News): 2 saved article(s).
 - Connect CRE (Core Multifamily News): 2 saved article(s).
-- SF YIMBY (Regional / California / LA Sources): 1 saved article(s).
 - Connect CRE Texas (Site / Parcel Source Expansion): 1 saved article(s).
 - Connect CRE Orange County (Site / Parcel Source Expansion): 1 saved article(s).
 - WealthManagement Real Estate (Institutional Real Estate / Capital Markets): 1 saved article(s).
@@ -60,6 +59,7 @@ Generated: 2026-12-12 12:11:46
 - Construction Dive: 10 entries found, but no articles passed filtering.
 - HousingWire: 10 entries found, but no articles passed filtering.
 - Federal Reserve - Press Releases: 20 entries found, but no articles passed filtering.
+- SF YIMBY: 5 entries found, but no articles passed filtering.
 
 ## GP Source Expansion Summary
 

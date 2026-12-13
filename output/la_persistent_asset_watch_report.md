@@ -1,8 +1,8 @@
 # LA Persistent Asset Watch Report
 
-Generated: 2026-12-12 12:12:25
+Generated: 2026-12-13 09:55:46
 
-- Total LA persistent asset watch items: 93
+- Total LA persistent asset watch items: 95
 
 ## Priority LA Asset Watch Items
 
@@ -13,9 +13,9 @@ Generated: 2026-12-12 12:12:25
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, Unknown Stage, Track repeat project updates.
 - JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: California, Delivery / Opening, Track repeat project updates.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
+- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
 - Disposition / Exit - California - Burnham-Ward Properties, Intracorp to Develop Mixed-Use Project in Tustin, California: California, Delivery / Opening, Track repeat project updates.
 - JV / Partnership - Los Angeles / California - Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester: Los Angeles, Entitlement Under Review, Track repeat project updates.
-- Entitlement / Permitting - Other / Unknown - Boston’s South End Landmark District Commission Gives Nod to Mixed-Use Redevelopment: Los Angeles, Delivery / Opening, Track repeat project updates.
 
 ## Koreatown / Wilshire Persistent Assets
 
@@ -40,13 +40,14 @@ Generated: 2026-12-12 12:12:25
 ## Stalled / Delayed LA Asset Watch
 
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
+- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
 
 ## Construction / Delivery Transition Watch
 
 - JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: California, Delivery / Opening, Track repeat project updates.
 - Disposition / Exit - California - Burnham-Ward Properties, Intracorp to Develop Mixed-Use Project in Tustin, California: California, Delivery / Opening, Track repeat project updates.
 - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City: Culver City, Delivery / Opening, Track repeat project updates.
-- Entitlement / Permitting - Other / Unknown - Boston’s South End Landmark District Commission Gives Nod to Mixed-Use Redevelopment: Los Angeles, Delivery / Opening, Track repeat project updates.
+- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: Los Angeles, Delivery / Opening, Track repeat project updates.
 
 ## Recommended Local Follow-up Actions
 
@@ -55,6 +56,6 @@ Generated: 2026-12-12 12:12:25
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Refinancing - Miami / Florida - JLL Arranges $66M Refinancing for The Kavista in The Village of El Portal.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
-- Monitor for repeated project updates: Entitlement / Permitting - Los Angeles / California - Fresh look for proposed mixed-use project at 4135 Wilshire Blvd. in Windsor Square.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers $16.09M Sale of 75-Unit Multifamily Property in Los Angeles.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units.
+- Monitor for repeated project updates: General Project Signal - National - Mixed-use project nears completion at 3727 S. Robertson Blvd. in Culver City.

@@ -1,26 +1,26 @@
 # US Multifamily Daily Strategy Briefing
 
-Generated: 2026-12-12 12:11:46
+Generated: 2026-12-13 09:55:22
 
 ## Hero Market View
 
-이번 run에서는 Los Angeles / California 관찰을 중심으로 개발 / 인허가 activity이 반복 관찰되는 모습입니다. 동시에 financing / refinancing 부담도 보조 신호로 확인됩니다. 오늘 새 evidence에서는 JV / partnership 신호 · platform 또는 sponsor 확장 · 인허가 / entitlement 흐름이 함께 관찰됩니다. 투자 결론보다는 source 다양성, 실제 거래/개발 evidence, 반복 노출 여부를 함께 확인해야 합니다. 전일과 동일한 구조적 신호가 유지되지만, 대표 evidence 구성은 fresh signal 중심으로 재점검했습니다.
+오늘 시장은 Los Angeles / California 관찰을 중심으로 개발 / 인허가 activity이 반복 관찰되는 모습입니다. 동시에 financing / refinancing 부담도 보조 신호로 확인됩니다. 오늘 새 evidence에서는 JV / partnership 신호 · platform 또는 sponsor 확장 · 인허가 / entitlement 흐름이 함께 관찰됩니다. 투자 결론보다는 source 다양성, 실제 거래/개발 evidence, 반복 노출 여부를 함께 확인해야 합니다.
 
 ## Why It Matters
 
-- 개발 / 인허가 activity 관련 기사가 9건 포착됐고, source 다양성은 6개로 측정됩니다.
+- 개발 / 인허가 activity 관련 기사가 7건 포착됐고, source 다양성은 5개로 측정됩니다.
 - Daily Mentioned Market은 Los Angeles / California이지만, 단순 기사 수보다 source 다양성, 반복 여부, duplicate risk를 함께 봐야 합니다.
 - 다만 보수적으로 해석해도 해당 signal은 오늘 briefing에서 우선 확인할 만합니다.
 
 ## Key Market Signals
 
-- 개발 / 인허가 activity: 9 article(s), 6 source(s), 3 market(s), stable, confidence: moderate confidence.
-- financing / refinancing 부담: 34 article(s), 13 source(s), 15 market(s), stable, confidence: moderate confidence.
-- 기관 자본 흐름: 29 article(s), 13 source(s), 12 market(s), weakening, confidence: moderate confidence.
+- 개발 / 인허가 activity: 7 article(s), 5 source(s), 3 market(s), stable, confidence: moderate confidence.
+- financing / refinancing 부담: 35 article(s), 13 source(s), 13 market(s), stable, confidence: moderate confidence.
+- 기관 자본 흐름: 30 article(s), 13 source(s), 11 market(s), stable, confidence: moderate confidence.
 
 ## Market Interpretation
 
-- Capital flow: 29건의 자본 흐름 signal이 포착됐고 13개 source가 확인됩니다.
+- Capital flow: 30건의 자본 흐름 signal이 포착됐고 13개 source가 확인됩니다.
 - Development: 개발 / 인허가 signal이 Los Angeles / California 중심으로 반복 관찰됩니다.
 - Financing: refinancing 및 debt 관련 signal이 stable 상태로 관찰됩니다.
 - Supply / demand: 20건 포착됐지만 watch only로 관리합니다.
@@ -35,15 +35,15 @@ Generated: 2026-12-12 12:11:46
 
 - Daily Mentioned Market: Los Angeles / California
 - Weekly Momentum Market: Los Angeles / California
-- Weekly Momentum Driver: financing / refinancing 부담, 기관 자본 흐름, 개발 / 인허가 activity
-- Total saved articles: 72
+- Weekly Momentum Driver: financing / refinancing 부담, 기관 자본 흐름, 공급 / 임대시장 압력
+- Total saved articles: 71
 - Market-signal article count: 33
 - Strategy-briefing article count: 49
 
 ## Representative Evidence
 
-- Japan-Based REIT Buys Seattle Office-to-Residential Conversion for $30M (Connect CRE Apartments, Seattle): JV or partnership activity; institutional acquisition behavior
-- Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester (Yield PRO, Los Angeles / California): JV or partnership activity; institutional acquisition behavior
-- PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio (REBusiness Online, Tampa / Florida): institutional acquisition behavior; large-scale refinance tied to strategy
-- Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix (REBusiness Online, Phoenix / Arizona): JV or partnership activity
-- Partnership to Undertake 1,050-Unit Multifamily Redevelopment Project in North Dallas (REBusiness Online, Dallas / Texas): JV or partnership activity
+- Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston (Commercial Observer, Los Angeles / California): JV or partnership activity; institutional acquisition behavior
+- Corient to Acquire $21B Multi-Family Office (WealthManagement Real Estate, Miami / Florida): institutional acquisition behavior
+- ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE Phoenix, Phoenix / Arizona): institutional acquisition behavior
+- Sage Real Estate Arranges Sale of 119-Unit Apartment Complex in Roselle Park, New Jersey (REBusiness Online, Other / Unknown): institutional acquisition behavior
+- Chiron to Sell 179 Medical Office Properties to TPG for $1.2B (Commercial Observer, Denver / Colorado): institutional acquisition behavior

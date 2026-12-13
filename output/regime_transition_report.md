@@ -1,13 +1,13 @@
 # Regime Transition Report
 
-Generated: 2026-12-12 12:12:26
+Generated: 2026-12-13 09:55:47
 
 ## Summary
 
 - Current primary regime: Selective Capital Re-entry
 - Previous primary regime: Selective Capital Re-entry
 - Regime changed: No
-- Consecutive runs in current regime: 10
+- Consecutive runs in current regime: 11
 - Confidence direction: stable
 - Market signals direction: stable
 - Transition label: Persistent Regime
@@ -16,11 +16,11 @@ Generated: 2026-12-12 12:12:26
 
 | Run Timestamp | Primary Regime | Secondary Regime | Confidence | Market Signals | Top Strategic Angle | Top Market Focus | Top Market Signal |
 | --- | --- | --- | --- | ---: | --- | --- | --- |
-| 2026-12-08 08:01:56 | Selective Capital Re-entry | Developer Strategy Shift | High | 34 | Developer Strategy | Other / Unknown | Rent Growth Signal |
 | 2026-12-09 07:30:13 | Selective Capital Re-entry | Developer Strategy Shift | High | 27 | Developer Strategy | Los Angeles / California | Rent Growth Signal |
 | 2026-12-10 11:06:48 | Selective Capital Re-entry | Developer Strategy Shift | Medium | 24 | Developer Strategy | California | Rent Growth Signal |
 | 2026-12-11 11:56:19 | Selective Capital Re-entry | Developer Strategy Shift | High | 32 | Developer Strategy | Los Angeles / California | Deal Size Signal |
 | 2026-12-12 12:11:44 | Selective Capital Re-entry | Developer Strategy Shift | High | 33 | Developer Strategy | Los Angeles / California | Deal Size Signal |
+| 2026-12-13 09:55:20 | Selective Capital Re-entry | Developer Strategy Shift | High | 33 | Developer Strategy | Los Angeles / California | Deal Size Signal |
 
 ## Historical Persistence Summary
 

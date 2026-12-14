@@ -1,6 +1,6 @@
 # 한국어 GP Watchlist
 
-- 생성 시각: 2026-12-13 09:55:20
+- 생성 시각: 2026-12-14 10:30:40
 - 참고 원문 파일: `gp_watchlist_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -8,22 +8,22 @@
 
 - Carmel Partners: 기타 / 미확인, 일반 주거, 점수 76 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - Greystar: 기타 / 미확인, 일반 주거, 점수 76 (Tier 2 High Potential GP; Potential GP partnership candidate)
-- Boston Residential: 기타 / 미확인, 일반 주거, 점수 76 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - Trammell Crow Residential: 기타 / 미확인, 일반 주거, 점수 74 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - Waterton: 기타 / 미확인, 일반 주거, 점수 65 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - EBSCO Real Estate: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Toll Brothers Apartment Living: 기타 / 미확인, 일반 주거, 점수 63 (Tier 3 Monitoring GP; Potential GP partnership candidate)
-- Northwind Group: 기타 / 미확인, 일반 주거, 점수 63 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Build West Palm Rental Residential: 기타 / 미확인, 일반 주거, 점수 62 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Bell Partners: 기타 / 미확인, 일반 주거, 점수 61 (Tier 3 Monitoring GP; Potential GP partnership candidate)
+- PEF Advisors: 기타 / 미확인, 일반 주거, 점수 57 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
+- High Street Residential: 기타 / 미확인, 일반 주거, 점수 54 (Emerging Watchlist; Capital market and pricing discovery reference)
 
 ## 기관자본 연결성
 
 - Carmel Partners: 기타 / 미확인, 아파트, 점수 100 (Development Capital Deployment; Potential JV / Partnership Signal)
 - Greystar: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; Potential JV / Partnership Signal)
-- Boston Residential: 기타 / 미확인, 아파트, 점수 99 (Capital Inflow; Potential JV / Partnership Signal)
 - Toll Brothers Apartment Living: 기타 / 미확인, 아파트, 점수 98 (Capital Outflow / Exit; Potential JV / Partnership Signal)
 - Trammell Crow Residential: 기타 / 미확인, 아파트, 점수 98 (Capital Inflow; Potential JV / Partnership Signal)
+- Waterton: 기타 / 미확인, 아파트, 점수 98 (Capital Inflow; Potential JV / Partnership Signal)
 
 ## JV / Partnership 가능성
 

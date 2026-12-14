@@ -1,8 +1,8 @@
 # Deal Fingerprint Report
 
-Generated: 2026-12-13 09:55:27
+Generated: 2026-12-14 10:30:46
 
-- Total canonical deals detected: 57
+- Total canonical deals detected: 53
 - Duplicate clusters detected: 0
 - California / LA recurring project count: 4
 
@@ -18,7 +18,6 @@ Generated: 2026-12-13 09:55:27
 
 - Refinancing - Greystar - pgim - Sun Belt: Tampa / Florida, 1 article(s), 1 source(s), confidence 100.
 - Refinancing - Berkadia - Berkadia - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
-- Refinancing - JLL - JLL - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - Walker & Dunlop - walker & dunlop - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - Unknown - cushman - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 75.
 - Construction Financing - Unknown - northmarq - Virginia: Virginia, 1 article(s), 1 source(s), confidence 75.
@@ -26,6 +25,7 @@ Generated: 2026-12-13 09:55:27
 - Construction Financing - Unknown - northmarq - Washington DC: Washington DC, 1 article(s), 1 source(s), confidence 75.
 - Construction Financing - Unknown - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 65.
 - Construction Financing - Unknown - Sun Belt: Tampa / Florida, 1 article(s), 1 source(s), confidence 65.
+- Construction Financing - Unknown - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 65.
 
 ## Recurring California / LA Projects
 
@@ -42,10 +42,10 @@ Generated: 2026-12-13 09:55:27
 - Disposition / Exit - Greystar - Seattle: Seattle, 1 article(s), 1 source(s), confidence 90.
 - Disposition / Exit - JLL - New York: New York City / New York, 1 article(s), 1 source(s), confidence 90.
 - Refinancing - Berkadia - Berkadia - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
-- Refinancing - JLL - JLL - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - IPA - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - Greystone - National: National, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
+- Entitlement / Permitting - Carmel Partners - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
+- Entitlement / Permitting - High Street Residential - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 
 ## Most Frequently Referenced Developments
 
@@ -55,10 +55,10 @@ Generated: 2026-12-13 09:55:27
 - Disposition / Exit - Greystar - Seattle: Seattle, 1 article(s), 1 source(s), confidence 90.
 - Disposition / Exit - JLL - New York: New York City / New York, 1 article(s), 1 source(s), confidence 90.
 - Refinancing - Berkadia - Berkadia - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
-- Refinancing - JLL - JLL - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - IPA - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - Greystone - National: National, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
+- Entitlement / Permitting - Carmel Partners - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
+- Entitlement / Permitting - High Street Residential - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 
 ## Highest-Confidence Canonical Events
 
@@ -68,7 +68,7 @@ Generated: 2026-12-13 09:55:27
 - Disposition / Exit - Greystar - Seattle: Seattle, 1 article(s), 1 source(s), confidence 90.
 - Disposition / Exit - JLL - New York: New York City / New York, 1 article(s), 1 source(s), confidence 90.
 - Refinancing - Berkadia - Berkadia - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
-- Refinancing - JLL - JLL - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - IPA - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - Greystone - National: National, 1 article(s), 1 source(s), confidence 80.
-- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
+- Entitlement / Permitting - Carmel Partners - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
+- Entitlement / Permitting - High Street Residential - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.

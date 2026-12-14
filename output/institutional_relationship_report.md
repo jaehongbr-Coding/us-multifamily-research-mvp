@@ -1,19 +1,19 @@
 # Institutional Relationship & Capital Flow Report
 
-Generated: 2026-12-13 09:55:27
+Generated: 2026-12-14 10:30:46
 
 ## Top Institutional Relationship Signals
 
 - Carmel Partners: score 100, Development Capital Deployment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Greystar: score 100, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Boston Residential: score 99, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Toll Brothers Apartment Living: score 98, Capital Outflow / Exit, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Trammell Crow Residential: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Waterton: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Marcus & Millichap: score 96, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - EBSCO Real Estate: score 91, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Bell Partners: score 86, Development Capital Deployment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - High Street Residential: score 86, Development Capital Deployment, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
+- SAGE: score 86, Capital Inflow, Pricing Discovery Signal. Track capital deployment and pricing signals.
+- Berkadia: score 83, Refinancing / Recapitalization, GP Capability Benchmark Signal. Track refinancing or recapitalization pipeline.
 
 ## Tier 1 Firm Watch
 
@@ -23,8 +23,6 @@ Generated: 2026-12-13 09:55:27
 
 - Carmel Partners: score 100, Development Capital Deployment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Greystar: score 100, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Boston Residential: score 99, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Marcus & Millichap: score 96, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - High Street Residential: score 86, Development Capital Deployment, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - PEF Advisors: score 74, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 
@@ -32,36 +30,33 @@ Generated: 2026-12-13 09:55:27
 
 - Carmel Partners: score 100, Development Capital Deployment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Greystar: score 100, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Boston Residential: score 99, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Toll Brothers Apartment Living: score 98, Capital Outflow / Exit, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Trammell Crow Residential: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Waterton: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Marcus & Millichap: score 96, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - Bell Partners: score 86, Development Capital Deployment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - High Street Residential: score 86, Development Capital Deployment, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - SAGE: score 86, Capital Inflow, Pricing Discovery Signal. Track capital deployment and pricing signals.
+- PEF Advisors: score 74, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
+- IPA: score 72, Capital Inflow, Pricing Discovery Signal. Track capital deployment and pricing signals.
 
 ## JV / Partnership Signals
 
 - Carmel Partners: score 100, Development Capital Deployment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Greystar: score 100, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Boston Residential: score 99, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Toll Brothers Apartment Living: score 98, Capital Outflow / Exit, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Trammell Crow Residential: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Waterton: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - EBSCO Real Estate: score 91, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Bell Partners: score 86, Development Capital Deployment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Northwind Group: score 85, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Build West Palm Rental Residential: score 83, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 
 ## Competitive Benchmark Signals
 
-- Marcus & Millichap: score 96, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - High Street Residential: score 86, Development Capital Deployment, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
-- JLL: score 84, Capital Outflow / Exit, GP Capability Benchmark Signal. Monitor only.
 - Berkadia: score 83, Refinancing / Recapitalization, GP Capability Benchmark Signal. Track refinancing or recapitalization pipeline.
 - Walker & Dunlop: score 81, Refinancing / Recapitalization, GP Capability Benchmark Signal. Track refinancing or recapitalization pipeline.
 - PEF Advisors: score 74, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
+- JLL: score 58, Capital Outflow / Exit, GP Capability Benchmark Signal. Monitor only.
 
 ## Pricing Discovery Signals
 
@@ -75,41 +70,41 @@ Generated: 2026-12-13 09:55:27
 | --- | --- | --- | --- | --- | --- | --- |
 | Carmel Partners | Los Angeles / California | Regional / California / LA Sources | entitlement; JV / partnership; market expansion; operational technology / AI adoption | Development Capital Deployment | Potential JV / Partnership Signal | potential JV partnership signal |
 | Greystar | Atlanta / Georgia; Phoenix / Arizona; Seattle; Tampa / Florida | Site / Parcel Source Expansion | acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
-| Boston Residential | Los Angeles / California | Core Multifamily News | acquisition; disposition / exit; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
 | Toll Brothers Apartment Living | Phoenix / Arizona | Site / Parcel Source Expansion | disposition / exit; JV / partnership; operational technology / AI adoption | Capital Outflow / Exit | Potential JV / Partnership Signal | potential JV partnership signal |
 | Trammell Crow Residential | Dallas / Texas | Site / Parcel Source Expansion | acquisition; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
 | Waterton | Dallas / Texas | Site / Parcel Source Expansion | acquisition; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
-| Marcus & Millichap | Los Angeles / California | Core Multifamily News | acquisition; disposition / exit; operational technology / AI adoption | Capital Inflow | GP Capability Benchmark Signal | competitive pressure indicator |
 | EBSCO Real Estate | Atlanta / Georgia | Site / Parcel Source Expansion | refinancing; JV / partnership; operational technology / AI adoption | Refinancing / Recapitalization | Potential JV / Partnership Signal | potential JV partnership signal |
 | Bell Partners | National; Other / Unknown | Core Multifamily News | development start; JV / partnership; operational technology / AI adoption | Development Capital Deployment | Potential JV / Partnership Signal | potential JV partnership signal |
 | High Street Residential | Atlanta / Georgia | Site / Parcel Source Expansion | entitlement; operational technology / AI adoption | Development Capital Deployment | GP Capability Benchmark Signal | competitive pressure indicator |
+| SAGE | Other / Unknown | Site / Parcel Source Expansion | acquisition; disposition / exit | Capital Inflow | Pricing Discovery Signal | pricing discovery reference |
+| Berkadia | Miami / Florida | Site / Parcel Source Expansion | refinancing; operational technology / AI adoption | Refinancing / Recapitalization | GP Capability Benchmark Signal | competitive pressure indicator |
 
 ## Deal / Project Intelligence
 
 Deal and project-level extraction is available in `deal_pipeline_report.md`.
 - Refinancing in Tampa / Florida: Unknown / Unknown / pgim.
 - Refinancing in Miami / Florida: Unknown / Unknown / berkadia.
-- Refinancing in Miami / Florida: Unknown / Unknown / jll.
 - Construction Financing in Miami / Florida: Unknown / Unknown / walker & dunlop.
+- Acquisition in Phoenix / Arizona: Unknown / Unknown / northmarq.
 - Construction Financing in Atlanta / Georgia: Unknown / Unknown / cushman.
 
 ## Relationship Graph Intelligence
 
 Capital partner, lender, GP, and market edges are available in `relationship_graph_report.md`.
 - Greystar -> pgim: Financing Relationship.
-- JLL -> jll: Financing Relationship.
 - Berkadia -> berkadia: Financing Relationship.
 - Walker & Dunlop -> walker & dunlop: Financing Relationship.
 - JLL -> jll: Financing Relationship.
+- Acquisition - Phoenix / Arizona - Northmarq Arranges $26.85M Sale $16.6M Acquisition Financing for The Place on Wickertree A... -> northmarq: Financing Relationship.
 
 ## High-Scoring GP Watchlist Reference
 
 Emerging GP watchlist rankings are available in `gp_watchlist_report.md`.
 - Carmel Partners: 76 (Tier 2 High Potential GP), Strong partnership signal.
 - Greystar: 76 (Tier 2 High Potential GP), Strong partnership signal.
-- Boston Residential: 76 (Tier 2 High Potential GP), Strong partnership signal.
 - Trammell Crow Residential: 74 (Tier 2 High Potential GP), Strong partnership signal.
 - Waterton: 65 (Tier 3 Monitoring GP), Strong partnership signal.
+- EBSCO Real Estate: 64 (Tier 3 Monitoring GP), Strong partnership signal.
 
 ## GP Source Expansion Summary
 
@@ -146,21 +141,21 @@ Market entry window scoring is available in `market_entry_window_report.md`.
 
 - Carmel Partners: Map potential GP / JV relationship and monitor partnership activity
 - Greystar: Map potential GP / JV relationship and monitor partnership activity
-- Boston Residential: Map potential GP / JV relationship and monitor partnership activity
 - Toll Brothers Apartment Living: Map potential GP / JV relationship and monitor partnership activity
 - Trammell Crow Residential: Map potential GP / JV relationship and monitor partnership activity
 - Waterton: Map potential GP / JV relationship and monitor partnership activity
-- Marcus & Millichap: Review California / LA capital and developer activity
 - EBSCO Real Estate: Map potential GP / JV relationship and monitor partnership activity
+- Bell Partners: Map potential GP / JV relationship and monitor partnership activity
+- High Street Residential: Review California / LA capital and developer activity
 
 
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 162
-- Institutional-grade signals: 18
-- High-confidence signals: 44
-- Weak/noisy signals: 95
-- High-confidence watchlist items: 44
+- Signals evaluated: 155
+- Institutional-grade signals: 16
+- High-confidence signals: 39
+- Weak/noisy signals: 97
+- High-confidence watchlist items: 39
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

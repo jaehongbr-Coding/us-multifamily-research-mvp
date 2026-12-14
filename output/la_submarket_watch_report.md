@@ -1,15 +1,14 @@
 # LA / Southern California Submarket Watch Report
 
-Generated: 2026-12-13 09:55:43
+Generated: 2026-12-14 10:30:59
 
-- Total LA / Southern California submarkets detected: 9
+- Total LA / Southern California submarkets detected: 8
 
 ## Top LA / Southern California Submarkets
 
 - Los Angeles: opportunity 100, risk 44, Monitor only.
 - Inglewood: opportunity 75, risk 40, Monitor only.
 - Hollywood: opportunity 69, risk 58, Hollywood / transit-oriented housing watch.
-- Culver City: opportunity 54, risk 30, Monitor only.
 - California: opportunity 32, risk 20, Monitor only.
 - Orange County: opportunity 20, risk 30, Orange County suburban apartment watch.
 - Riverside: opportunity 20, risk 30, Inland Empire BTR / rental housing watch.
@@ -59,11 +58,11 @@ Generated: 2026-12-13 09:55:43
 - Track local planning docket and entitlement precedent: Los Angeles / Monitor only.
 - Track local planning docket and entitlement precedent: Inglewood / Monitor only.
 - Track local planning docket and entitlement precedent: Hollywood / Hollywood / transit-oriented housing watch.
-- Review potential acquisition pipeline: Culver City / Monitor only.
 - Monitor only: California / Monitor only.
 - Monitor only: Orange County / Orange County suburban apartment watch.
 - Monitor only: Riverside / Inland Empire BTR / rental housing watch.
 - Monitor only: Inland Empire / Inland Empire BTR / rental housing watch.
+- Monitor only: Irvine / Orange County suburban apartment watch.
 
 ## Asset / Parcel Intelligence Reference
 
@@ -73,8 +72,8 @@ Asset / parcel-level site clues are available in `asset_parcel_intelligence_repo
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 78
-- LA lifecycle watch items: 45
-- Stage mix: Refinancing / Recapitalization: 9, Unknown Stage: 45, Early Site Signal: 6, Site Acquisition / Site Control: 7, Delivery / Opening: 8
+- Lifecycle records: 74
+- LA lifecycle watch items: 42
+- Stage mix: Unknown Stage: 42, Early Site Signal: 7, Site Acquisition / Site Control: 7, Delivery / Opening: 5, Refinancing / Recapitalization: 9
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

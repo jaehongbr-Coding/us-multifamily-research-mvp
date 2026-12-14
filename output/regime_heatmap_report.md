@@ -1,19 +1,19 @@
 # Regime Heatmap Report
 
-Generated: 2026-12-13 09:55:26
+Generated: 2026-12-14 10:30:45
 
 Scores are calibrated with capped weighted components, so final_score is less likely to saturate at 100 unless the supporting signals are very strong.
 
 - Top regime by final_score: Selective Capital Re-entry (89)
-- Second regime by final_score: Financing Stress (87)
+- Second regime by final_score: Financing Stress (81)
 
 ## Full Regime Score Table
 
 | Regime | Raw Score | Normalized Score | Final Score | Strength | Supporting Signals |
 | --- | ---: | ---: | ---: | --- | --- |
-| Selective Capital Re-entry | 134 | 89 | 89 | Very Strong | Institutional Flow articles: 21; Deal Size Signal articles: 12; Institutional player mentions: 13 |
-| Financing Stress | 130 | 87 | 87 | Very Strong | Financing Risk articles: 20; Financing/cap-rate market signals: 5; Financing matched-keyword articles: 23 |
-| Developer Strategy Shift | 88 | 59 | 59 | Moderate | Developer Strategy articles: 26; Developer matched-keyword articles: 11; Must Read articles: 34 |
+| Selective Capital Re-entry | 134 | 89 | 89 | Very Strong | Institutional Flow articles: 16; Deal Size Signal articles: 9; Institutional player mentions: 13 |
+| Financing Stress | 121 | 81 | 81 | Very Strong | Financing Risk articles: 19; Financing/cap-rate market signals: 5; Financing matched-keyword articles: 20 |
+| Developer Strategy Shift | 88 | 59 | 59 | Moderate | Developer Strategy articles: 27; Developer matched-keyword articles: 11; Must Read articles: 31 |
 | Policy / Entitlement Watch | 76 | 51 | 51 | Moderate | Regulation Risk articles: 3; Policy matched-keyword articles: 4; California / Los Angeles focus count: 3 |
 | Supply Pressure | 51 | 34 | 34 | Weak | Supply Pressure articles: 0; Supply/vacancy/concession signals: 6; Supply matched-keyword articles: 0 |
 | Construction Cost Pressure | 4 | 3 | 3 | Not Detected | Cost Control articles: 0; Construction Cost Signal articles: 0; Cost matched-keyword articles: 1 |

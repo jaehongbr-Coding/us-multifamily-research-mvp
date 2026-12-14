@@ -1,0 +1,8 @@
+﻿run_date,run_id,run_timestamp,regime,previous_score,latest_score,score_change,momentum_label
+2026-12-14,20261214-103040-dc658378,2026-12-14 10:30:40,Selective Capital Re-entry,89,89,0,Stable
+2026-12-14,20261214-103040-dc658378,2026-12-14 10:30:40,Financing Stress,87,81,-6,Weakening
+2026-12-14,20261214-103040-dc658378,2026-12-14 10:30:40,Developer Strategy Shift,59,59,0,Stable
+2026-12-14,20261214-103040-dc658378,2026-12-14 10:30:40,Policy / Entitlement Watch,51,51,0,Stable
+2026-12-14,20261214-103040-dc658378,2026-12-14 10:30:40,Supply Pressure,34,34,0,Stable
+2026-12-14,20261214-103040-dc658378,2026-12-14 10:30:40,Construction Cost Pressure,3,3,0,Stable
+2026-12-14,20261214-103040-dc658378,2026-12-14 10:30:40,Stable Monitoring Environment,0,0,0,Stable

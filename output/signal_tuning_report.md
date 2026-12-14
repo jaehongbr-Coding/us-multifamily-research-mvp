@@ -1,19 +1,19 @@
 # Signal Tuning Report
 
-Generated: 2026-12-13 09:55:20
+Generated: 2026-12-14 10:30:40
 
 ## Top Strategic Relevance Articles
 
 - 90 / richness 100: Japan-Based REIT Buys Seattle Office-to-Residential Conversion for $30M (Connect CRE Apartments, Seattle) - JV or partnership activity; institutional acquisition behavior
-- 86 / richness 85: Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston (Commercial Observer, Los Angeles / California) - JV or partnership activity; institutional acquisition behavior
-- 86 / richness 85: Cityview and Groma Form Joint Venture and Close First $17.1M Acquisition in Dorchester (Yield PRO, Los Angeles / California) - JV or partnership activity; institutional acquisition behavior
 - 80 / richness 85: PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio (REBusiness Online, Tampa / Florida) - institutional acquisition behavior; large-scale refinance tied to strategy
-- 70 / richness 85: ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE Phoenix, Phoenix / Arizona) - institutional acquisition behavior
+- 70 / richness 85: Northmarq Arranges $26.85M Sale $16.6M Acquisition Financing for The Place on Wickertree Apartments in Phoenix (Yield PRO, Phoenix / Arizona) - institutional acquisition behavior
+- 70 / richness 85: ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Yield PRO, Phoenix / Arizona) - institutional acquisition behavior
 - 70 / richness 85: Chiron to Sell 179 Medical Office Properties to TPG for $1.2B (Commercial Observer, Denver / Colorado) - institutional acquisition behavior
 - 70 / richness 85: Corient to Acquire $21B Multi-Family Office (WealthManagement Real Estate, Miami / Florida) - institutional acquisition behavior
 - 70 / richness 75: Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix (REBusiness Online, Phoenix / Arizona) - JV or partnership activity
 - 70 / richness 75: Partnership to Undertake 1,050-Unit Multifamily Redevelopment Project in North Dallas (REBusiness Online, Dallas / Texas) - JV or partnership activity
-- 70 / richness 75: Northwind Group, InterVest Provide $432M Loan for Brooklyn Luxury Condo Tower (Commercial Observer, New York City / New York) - JV or partnership activity
+- 67 / richness 70: Sage Real Estate Arranges Sale of 119-Unit Apartment Complex in Roselle Park, New Jersey (REBusiness Online, Other / Unknown) - institutional acquisition behavior
+- 67 / richness 70: PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park (Connect CRE Orange County, California) - institutional acquisition behavior
 
 ## Low Quality Evidence Candidates
 
@@ -38,11 +38,12 @@ Generated: 2026-12-13 09:55:20
 - low_value_promotional: AI, Automation & the Future of Multifamily Finance (Multifamily Executive) - promotional/event keyword: whitepaper
 - low_value_promotional: Building Workforce Readiness for Multifamily Properties (Multifamily Executive) - promotional/event keyword: whitepaper
 - suspicious_duplicate: Renderings galore for Westwood Village Theater's planned overhaul (Urbanize LA) - source-feed signal bleed suspected
+- suspicious_duplicate: Eight homes planned at 12439 Dahlia Avenue in El Monte (Urbanize LA) - source-feed signal bleed suspected
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 21
-- Development / sponsor behavior articles: 39
+- Financing-oriented articles: 20
+- Development / sponsor behavior articles: 37
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

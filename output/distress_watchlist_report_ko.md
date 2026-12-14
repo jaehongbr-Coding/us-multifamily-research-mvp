@@ -1,6 +1,6 @@
 # 한국어 스트레스 / 부실 Watchlist
 
-- 생성 시각: 2026-12-13 09:55:20
+- 생성 시각: 2026-12-14 10:30:40
 - 참고 원문 파일: `distress_watchlist_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -8,28 +8,27 @@
 
 - refinancing stress: Tampa / Florida, 멀티패밀리, 점수 70 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
 - refinancing stress: Miami / Florida, 아파트, 점수 67 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
-- refinancing stress: Miami / Florida, 아파트, 점수 67 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
 
 ## 공사금융 갭
 
 - construction loan gap: Miami / Florida, 워크포스 하우징, 점수 66 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
 - construction loan gap: Atlanta / Georgia, 아파트, 점수 63 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
-- construction loan gap: Virginia, 주거복합, 점수 61 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
-- construction loan gap: Virginia, 아파트, 점수 61 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
-- construction loan gap: Washington DC, 아파트, 점수 61 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
+- construction loan gap: Virginia, 주거복합, 점수 62 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
+- construction loan gap: Virginia, 아파트, 점수 62 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
+- construction loan gap: Washington DC, 아파트, 점수 62 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
 
 ## 부실 / 지연 프로젝트
 
 - refinancing stress: Tampa / Florida, 멀티패밀리, 점수 70 (High Distress Watch)
 - refinancing stress: Miami / Florida, 아파트, 점수 67 (High Distress Watch)
-- refinancing stress: Miami / Florida, 아파트, 점수 67 (High Distress Watch)
 - construction loan gap: Miami / Florida, 워크포스 하우징, 점수 66 (High Distress Watch)
 - construction loan gap: Atlanta / Georgia, 아파트, 점수 63 (High Distress Watch)
-- construction loan gap: Virginia, 주거복합, 점수 61 (High Distress Watch)
-- construction loan gap: Virginia, 아파트, 점수 61 (High Distress Watch)
-- construction loan gap: Washington DC, 아파트, 점수 61 (High Distress Watch)
+- construction loan gap: Virginia, 주거복합, 점수 62 (High Distress Watch)
+- construction loan gap: Virginia, 아파트, 점수 62 (High Distress Watch)
+- construction loan gap: Washington DC, 아파트, 점수 62 (High Distress Watch)
 - construction loan gap: Miami / Florida, 아파트, 점수 60 (High Distress Watch)
-- construction loan gap: New York City / New York, 멀티패밀리, 점수 55 (Monitor)
+- construction loan gap: Miami / Florida, 멀티패밀리, 점수 59 (Monitor)
+- construction loan gap: Tampa / Florida, 아파트, 점수 55 (Monitor)
 
 ## 우미 관점 기회 가능성
 

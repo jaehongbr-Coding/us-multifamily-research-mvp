@@ -1,18 +1,18 @@
 # Routing Balance Report
 
 - Market Intelligence count: 11
-- Development Activity count: 53
-- GP / Capital Activity count: 4
+- Development Activity count: 51
+- GP / Capital Activity count: 3
 - Excluded count: 2
 - Rent/Demand candidate count: 6
-- Project anchor article count: 47
-- Development-excluded transaction article count: 6
+- Project anchor article count: 46
+- Development-excluded transaction article count: 5
 - Low-value promotional excluded count: 2
 - Site / Parcel positive candidates count: 3
-- Site / Parcel excluded transaction count: 1
+- Site / Parcel excluded transaction count: 0
 - Source missing count: 0
 - Market missing count: 0
-- Stage missing count: 49
+- Stage missing count: 48
 
 ## Rent/Demand Titles
 - Rent Growth — Not Capital Markets — Will Carry NYC Multifamily in 2027
@@ -32,12 +32,11 @@
 - Donald Trump Jr.’s Firm Lands $94M to Build West Palm Rental | Development Activity | site/parcel signal with project anchor: to build
 
 ## Site / Parcel Excluded Transaction Examples
-- Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture | Development Activity | operating-asset transaction guard
+- None
 
 ## Sample Validation
+- Northmarq Arranges $26.85M Sale $16.6M Acquisition Financing for The Place on Wickertree Apartments in Phoenix | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 226-unit; address/street: 20003 n. 23rd ave; project/asset term: apartments; project financing tied to anchor: acquisition financing)
 - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in Charlottesville Virginia | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 100-unit; address/street: 281 colonnade dr; project/asset term: development; project financing tied to anchor: construction loan)
-- Los Angeles, Boston Investment Firms Enter $750M Multifamily Joint Venture | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 64-unit; address/street: 1943 dorchester ave; execution milestone: to build)
-- Cityview, Groma Launch $750M Multifamily Venture Targeting L.A., Boston | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (execution milestone: targeting)
 - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 284-unit; project/asset term: development; project financing tied to anchor: construction loan)
 - SoCal's priciest zip codes, Downtown Inglewood struggles, and more | Development Activity | rent_demand=No | development_project_anchor: Construction Start (unit/site count: 11 apartments; execution milestone: groundbreaking; project/asset term: project)
 - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (unit/site count: 250 apartments; address/street: 250 apartments at 1350 n. western ave; execution milestone: proposed; site/parcel signal: site; project/asset term: project)
@@ -45,3 +44,4 @@
 - HVN Development plans 185 apartments at 5900 W. 85th Pl. in Westchester | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (unit/site count: 185 apartments; execution milestone: proposed; project/asset term: project)
 - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 334-unit; execution milestone: opened; project/asset term: development)
 - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 284-unit; address/street: 4554 virginia beach blvd; project/asset term: project; project financing tied to anchor: construction loan)
+- Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 335-unit; project/asset term: community; project financing tied to anchor: construction loan)

@@ -1,39 +1,34 @@
 # Distress Watchlist Report
 
-Generated: 2026-12-14 10:30:59
+Generated: 2026-12-15 16:26:50
 
-- Total distress signals: 12
+- Total distress signals: 9
 
 ## Top Distress Watch Items
 
-- refinancing stress in Tampa / Florida: Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio, score 70. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - refinancing stress in Miami / Florida: Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments, score 67. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments, score 66. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - construction loan gap in Atlanta / Georgia: Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community, score 63. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Virginia: Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Virginia: Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C..., score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Washington DC: Construction Financing - Washington DC - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Georgia: Construction Financing - Georgia - Cushman & Wakefield Arranges $97.1M in Construction Financing for Mixed-Use Project in Alp..., score 61. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Joint Venture Receives $94M Construction Loan for Multifamily Development in West Palm Bea..., score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan, score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Terra & 1789 Secure $94M Construction Loan for 405-Unit West Palm Beach Multifamily Develo..., score 59. Monitor for repeated distress signals.
-- construction loan gap in Tampa / Florida: Construction Financing - Tampa / Florida - Tampa Apartment Development Team Secures $81M Construction Financing, score 55. Monitor for repeated distress signals.
+- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Terra, 1789 Land $94M Loan For WPB Apartments: The South Florida Deal Sheet, score 57. Monitor for repeated distress signals.
+- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Landau Properties Receives $432M in Construction Financing for Brooklyn Mixed-Use Project, score 56. Monitor for repeated distress signals.
+- recapitalization need in Other / Unknown: Recapitalization - Other / Unknown - Jonathan Rose Companies Preserves Affordable Housing at Three Detroit-Area Communities Thr..., score 51. Monitor for repeated distress signals.
 
 ## Refinancing Stress Watch
 
-- refinancing stress in Tampa / Florida: Refinancing - Tampa / Florida - PGIM Provides $464.8M in Financing to Greystar for Multi-State Multifamily Portfolio, score 70. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - refinancing stress in Miami / Florida: Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments, score 67. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 
 ## Construction Financing Gap Watch
 
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments, score 66. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - construction loan gap in Atlanta / Georgia: Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community, score 63. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Virginia: Construction Financing - Virginia - Northmarq Arranges $93.3M Construction Loan for Multifamily Project in Virginia Beach, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Virginia: Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C..., score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Washington DC: Construction Financing - Washington DC - Northmarq Arranges $93M Construction Loan for Multifamily Development in Virginia, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Georgia: Construction Financing - Georgia - Cushman & Wakefield Arranges $97.1M in Construction Financing for Mixed-Use Project in Alp..., score 61. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Joint Venture Receives $94M Construction Loan for Multifamily Development in West Palm Bea..., score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan, score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Terra & 1789 Secure $94M Construction Loan for 405-Unit West Palm Beach Multifamily Develo..., score 59. Monitor for repeated distress signals.
-- construction loan gap in Tampa / Florida: Construction Financing - Tampa / Florida - Tampa Apartment Development Team Secures $81M Construction Financing, score 55. Monitor for repeated distress signals.
-- construction loan gap in National: Construction Financing - National - BHI Provides $45M Refi for Tay’s Jersey City Luxury Multifamily, score 54. Monitor for repeated distress signals.
-- construction loan gap in West Palm Beach / Florida: Construction Financing - West Palm Beach / Florida - Donald Trump Jr.’s Firm Lands $94M to Build West Palm Rental, score 52. Monitor for repeated distress signals.
+- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Terra, 1789 Land $94M Loan For WPB Apartments: The South Florida Deal Sheet, score 57. Monitor for repeated distress signals.
+- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Landau Properties Receives $432M in Construction Financing for Brooklyn Mixed-Use Project, score 56. Monitor for repeated distress signals.
 
 ## Stalled Project Watch
 
@@ -55,13 +50,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Market Concentration of Distress Signals
 
-- Miami / Florida: 4 distress signal(s)
-- Tampa / Florida: 2 distress signal(s)
-- Virginia: 2 distress signal(s)
+- Miami / Florida: 5 distress signal(s)
 - Atlanta / Georgia: 1 distress signal(s)
-- Washington DC: 1 distress signal(s)
-- National: 1 distress signal(s)
-- West Palm Beach / Florida: 1 distress signal(s)
+- Georgia: 1 distress signal(s)
+- New York City / New York: 1 distress signal(s)
+- Other / Unknown: 1 distress signal(s)
 
 ## Implications for Woomi / Woomi Global
 
@@ -69,19 +62,19 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Recommended Next Actions
 
-- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: refinancing stress in Tampa / Florida.
 - Track debt maturity, lender exposure, sponsor stress, and recapitalization options: refinancing stress in Miami / Florida.
 - Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in Miami / Florida.
 - Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in Atlanta / Georgia.
-- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in Virginia.
+- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in Georgia.
+- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in Miami / Florida.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 74
-- LA lifecycle watch items: 42
-- Stage mix: Unknown Stage: 42, Early Site Signal: 7, Site Acquisition / Site Control: 7, Delivery / Opening: 5, Refinancing / Recapitalization: 9
+- Lifecycle records: 81
+- LA lifecycle watch items: 44
+- Stage mix: Unknown Stage: 50, Site Acquisition / Site Control: 13, Early Site Signal: 3, Refinancing / Recapitalization: 6, Entitlement Under Review: 4
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -89,11 +82,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 74
-- Newly detected projects: 8
+- Lifecycle transitions analyzed: 81
+- Newly detected projects: 51
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 41
+- LA lifecycle transition watch items: 42
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -101,11 +94,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 604
-- Canonical projects: 155
-- Duplicate project clusters: 100
-- Persistent assets tracked: 155
-- LA persistent asset watch items: 97
+- Raw project references: 654
+- Canonical projects: 181
+- Duplicate project clusters: 114
+- Persistent assets tracked: 181
+- LA persistent asset watch items: 122
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -113,10 +106,10 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 155
-- Institutional-grade signals: 16
-- High-confidence signals: 39
-- Weak/noisy signals: 97
-- High-confidence watchlist items: 39
+- Signals evaluated: 181
+- Institutional-grade signals: 18
+- High-confidence signals: 49
+- Weak/noisy signals: 107
+- High-confidence watchlist items: 49
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

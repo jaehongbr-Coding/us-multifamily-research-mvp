@@ -1,26 +1,26 @@
 ﻿run_date,run_id,source_name,attempted_url_or_feed,status,article_count_fetched,site_parcel_candidate_count,reason_if_unavailable
-2026-12-14,20261214-103040-dc658378,REBusiness Online,https://rebusinessonline.com/feed/atom/,no relevant articles,20,0,No saved Site / Parcel candidates detected
-2026-12-14,20261214-103040-dc658378,Connect CRE Apartments,https://www.connectcre.com/feed?property-sector=apartments,no relevant articles,10,0,No saved Site / Parcel candidates detected
-2026-12-14,20261214-103040-dc658378,Connect CRE Texas,https://www.connectcre.com/feed?story-market=texas,success,10,1,
-2026-12-14,20261214-103040-dc658378,Connect CRE South Florida,https://www.connectcre.com/feed?story-market=south-florida,no relevant articles,10,0,No saved Site / Parcel candidates detected
-2026-12-14,20261214-103040-dc658378,Connect CRE Phoenix,https://www.connectcre.com/feed?story-market=phoenix,no relevant articles,10,0,No saved Site / Parcel candidates detected
-2026-12-14,20261214-103040-dc658378,Connect CRE Atlanta,https://www.connectcre.com/feed?story-market=atlanta,success,10,1,
-2026-12-14,20261214-103040-dc658378,Connect CRE Charlotte,https://www.connectcre.com/feed?story-market=charlotte,error,0,0,RSS parsing issue: status=404; <unknown>:22:51: not well-formed (invalid token)
-2026-12-14,20261214-103040-dc658378,Connect CRE Orange County,https://www.connectcre.com/feed?story-market=orange-county,no relevant articles,10,0,No saved Site / Parcel candidates detected
-2026-12-14,20261214-103040-dc658378,CRE Daily,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,Institutional Property Advisors,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,JLL Newsroom,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,CBRE Newsroom,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,Cushman & Wakefield Newsroom,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,Marcus & Millichap Newsroom,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,Dallas Business Journal,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,Austin Business Journal,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,South Florida Business Journal,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,Phoenix Business Journal,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,Atlanta Business Chronicle,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,Charlotte Business Journal,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,Los Angeles Business Journal,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,San Francisco Business Times,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,Orange County Business Journal,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,Denver Business Journal,,skipped,0,0,No public feed URL configured
-2026-12-14,20261214-103040-dc658378,Nashville Business Journal,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,REBusiness Online,https://rebusinessonline.com/feed/atom/,success,20,1,
+2026-12-15,20261215-162624-8aca7d0e,Connect CRE Apartments,https://www.connectcre.com/feed?property-sector=apartments,no relevant articles,10,0,No saved Site / Parcel candidates detected
+2026-12-15,20261215-162624-8aca7d0e,Connect CRE Texas,https://www.connectcre.com/feed?story-market=texas,no relevant articles,10,0,No saved Site / Parcel candidates detected
+2026-12-15,20261215-162624-8aca7d0e,Connect CRE South Florida,https://www.connectcre.com/feed?story-market=south-florida,no relevant articles,10,0,No saved Site / Parcel candidates detected
+2026-12-15,20261215-162624-8aca7d0e,Connect CRE Phoenix,https://www.connectcre.com/feed?story-market=phoenix,no relevant articles,10,0,No saved Site / Parcel candidates detected
+2026-12-15,20261215-162624-8aca7d0e,Connect CRE Atlanta,https://www.connectcre.com/feed?story-market=atlanta,success,10,1,
+2026-12-15,20261215-162624-8aca7d0e,Connect CRE Charlotte,https://www.connectcre.com/feed?story-market=charlotte,error,0,0,RSS parsing issue: status=404; <unknown>:22:51: not well-formed (invalid token)
+2026-12-15,20261215-162624-8aca7d0e,Connect CRE Orange County,https://www.connectcre.com/feed?story-market=orange-county,no relevant articles,10,0,No saved Site / Parcel candidates detected
+2026-12-15,20261215-162624-8aca7d0e,CRE Daily,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,Institutional Property Advisors,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,JLL Newsroom,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,CBRE Newsroom,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,Cushman & Wakefield Newsroom,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,Marcus & Millichap Newsroom,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,Dallas Business Journal,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,Austin Business Journal,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,South Florida Business Journal,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,Phoenix Business Journal,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,Atlanta Business Chronicle,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,Charlotte Business Journal,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,Los Angeles Business Journal,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,San Francisco Business Times,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,Orange County Business Journal,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,Denver Business Journal,,skipped,0,0,No public feed URL configured
+2026-12-15,20261215-162624-8aca7d0e,Nashville Business Journal,,skipped,0,0,No public feed URL configured

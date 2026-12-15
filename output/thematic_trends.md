@@ -1,57 +1,62 @@
 # Thematic Trends
 
-Generated: 2026-12-14 10:30:45
+Generated: 2026-12-15 16:26:30
 
-- Previous archive used: output/runs/2026-12-13
-- Latest strategy-briefing articles: 45
-- Latest market-signal articles: 29
+- Previous archive used: output/runs/2026-12-14
+- Latest strategy-briefing articles: 46
+- Latest market-signal articles: 38
 
 ## Key Thematic Alerts
 
-- Market signal activity is increasing, led by Financing Cost Signal (4 to 5).
+- Institutional Flow is Sharp Increase (16 to 24).
+- Market signal activity is increasing, led by Deal Size Signal (9 to 16).
 
 ## Theme Count Details
 
 | Category | Theme | Latest | Previous | Change | Percentage Change | Alert |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
-| Action Level | Must Read | 31 | 34 | -3 | -8.8% | Stable |
-| Action Level | Review | 11 | 12 | -1 | -8.3% | Stable |
-| Action Level | Monitor | 3 | 3 | 0 | 0.0% | Stable |
-| Decision Use | Track Developer Strategy | 27 | 26 | 1 | 3.8% | Stable |
-| Decision Use | Track Financing Conditions | 19 | 20 | -1 | -5.0% | Stable |
-| Decision Use | Track Institutional Capital Flow | 16 | 21 | -5 | -23.8% | Moderate Decrease |
+| Action Level | Must Read | 33 | 31 | 2 | 6.5% | Stable |
+| Action Level | Review | 8 | 11 | -3 | -27.3% | Moderate Decrease |
+| Action Level | Monitor | 5 | 3 | 2 | 66.7% | Sharp Increase |
+| Decision Use | Track Developer Strategy | 27 | 27 | 0 | 0.0% | Stable |
+| Decision Use | Track Institutional Capital Flow | 24 | 16 | 8 | 50.0% | Sharp Increase |
+| Decision Use | Track Financing Conditions | 22 | 19 | 3 | 15.8% | Stable |
 | Decision Use | Track Regulation Risk | 3 | 3 | 0 | 0.0% | Stable |
-| Decision Use | Track Rent / Vacancy Trend | 3 | 3 | 0 | 0.0% | Stable |
-| Market Focus | Los Angeles / California | 7 | 11 | -4 | -36.4% | Moderate Decrease |
-| Market Focus | Miami / Florida | 6 | 6 | 0 | 0.0% | Stable |
-| Market Focus | Other / Unknown | 5 | 5 | 0 | 0.0% | Stable |
-| Market Focus | Phoenix / Arizona | 5 | 4 | 1 | 25.0% | Moderate Increase |
-| Market Focus | Atlanta / Georgia | 4 | 4 | 0 | 0.0% | Stable |
+| Decision Use | Track Rent / Vacancy Trend | 1 | 3 | -2 | -66.7% | Sharp Decrease |
+| Market Focus | Other / Unknown | 9 | 5 | 4 | 80.0% | Sharp Increase |
+| Market Focus | Miami / Florida | 7 | 6 | 1 | 16.7% | Stable |
+| Market Focus | Phoenix / Arizona | 6 | 5 | 1 | 20.0% | Moderate Increase |
+| Market Focus | Atlanta / Georgia | 5 | 4 | 1 | 25.0% | Moderate Increase |
 | Market Focus | California | 3 | 3 | 0 | 0.0% | Stable |
-| Market Focus | Dallas / Texas | 2 | 2 | 0 | 0.0% | Stable |
-| Market Focus | New York City / New York | 2 | 3 | -1 | -33.3% | Moderate Decrease |
-| Market Focus | Seattle | 2 | 2 | 0 | 0.0% | Stable |
-| Market Focus | Tampa / Florida | 2 | 2 | 0 | 0.0% | Stable |
-| Market Focus | Virginia | 2 | 2 | 0 | 0.0% | Stable |
-| Market Focus | Denver / Colorado | 1 | 1 | 0 | 0.0% | Stable |
-| Market Focus | National | 1 | 2 | -1 | -50.0% | Sharp Decrease |
-| Market Focus | San Francisco / California | 1 | 0 | 1 | 100.0% | New Theme |
-| Market Focus | Washington DC | 1 | 1 | 0 | 0.0% | Stable |
-| Market Focus | West Palm Beach / Florida | 1 | 1 | 0 | 0.0% | Stable |
-| Market Signal | Deal Size Signal | 9 | 12 | -3 | -25.0% | Moderate Decrease |
-| Market Signal | Rent Growth Signal | 9 | 10 | -1 | -10.0% | Stable |
-| Market Signal | Financing Cost Signal | 5 | 4 | 1 | 25.0% | Moderate Increase |
-| Market Signal | Supply / Starts Signal | 5 | 5 | 0 | 0.0% | Stable |
-| Market Signal | Vacancy Signal | 1 | 1 | 0 | 0.0% | Stable |
-| Market Signal | Cap Rate Signal | 0 | 1 | -1 | -100.0% | Sharp Decrease |
-| Strategic Angle | Developer Strategy | 27 | 26 | 1 | 3.8% | Stable |
-| Strategic Angle | Financing Risk | 19 | 20 | -1 | -5.0% | Stable |
-| Strategic Angle | Institutional Flow | 16 | 21 | -5 | -23.8% | Moderate Decrease |
+| Market Focus | Los Angeles / California | 3 | 7 | -4 | -57.1% | Sharp Decrease |
+| Market Focus | New York City / New York | 3 | 2 | 1 | 50.0% | Sharp Increase |
+| Market Focus | Colorado | 2 | 0 | 2 | 100.0% | New Theme |
+| Market Focus | New York | 2 | 0 | 2 | 100.0% | New Theme |
+| Market Focus | Florida | 1 | 0 | 1 | 100.0% | New Theme |
+| Market Focus | Georgia | 1 | 0 | 1 | 100.0% | New Theme |
+| Market Focus | National | 1 | 1 | 0 | 0.0% | Stable |
+| Market Focus | San Francisco / California | 1 | 1 | 0 | 0.0% | Stable |
+| Market Focus | Santa Monica / California | 1 | 0 | 1 | 100.0% | New Theme |
+| Market Focus | Seattle | 1 | 2 | -1 | -50.0% | Sharp Decrease |
+| Market Focus | Dallas / Texas | 0 | 2 | -2 | -100.0% | Sharp Decrease |
+| Market Focus | Denver / Colorado | 0 | 1 | -1 | -100.0% | Sharp Decrease |
+| Market Focus | Tampa / Florida | 0 | 2 | -2 | -100.0% | Sharp Decrease |
+| Market Focus | Virginia | 0 | 2 | -2 | -100.0% | Sharp Decrease |
+| Market Focus | Washington DC | 0 | 1 | -1 | -100.0% | Sharp Decrease |
+| Market Focus | West Palm Beach / Florida | 0 | 1 | -1 | -100.0% | Sharp Decrease |
+| Market Signal | Deal Size Signal | 16 | 9 | 7 | 77.8% | Sharp Increase |
+| Market Signal | Rent Growth Signal | 13 | 9 | 4 | 44.4% | Moderate Increase |
+| Market Signal | Supply / Starts Signal | 8 | 5 | 3 | 60.0% | Sharp Increase |
+| Market Signal | Financing Cost Signal | 1 | 5 | -4 | -80.0% | Sharp Decrease |
+| Market Signal | Vacancy Signal | 0 | 1 | -1 | -100.0% | Sharp Decrease |
+| Strategic Angle | Developer Strategy | 27 | 27 | 0 | 0.0% | Stable |
+| Strategic Angle | Institutional Flow | 24 | 16 | 8 | 50.0% | Sharp Increase |
+| Strategic Angle | Financing Risk | 22 | 19 | 3 | 15.8% | Stable |
 | Strategic Angle | Regulation Risk | 3 | 3 | 0 | 0.0% | Stable |
-| Strategic Angle | Rent Growth / Demand | 3 | 3 | 0 | 0.0% | Stable |
-| Woomi Relevance | High relevance to US residential developer strategy | 37 | 40 | -3 | -7.5% | Stable |
-| Woomi Relevance | Medium relevance to market monitoring | 8 | 9 | -1 | -11.1% | Stable |
+| Strategic Angle | Rent Growth / Demand | 1 | 3 | -2 | -66.7% | Sharp Decrease |
+| Woomi Relevance | High relevance to US residential developer strategy | 41 | 37 | 4 | 10.8% | Stable |
+| Woomi Relevance | Medium relevance to market monitoring | 5 | 8 | -3 | -37.5% | Moderate Decrease |
 
 ## Interpretation for Strategy Team
 
-- No major thematic acceleration was detected, so continue monitoring for repeated patterns.
+- Institutional Flow increased, which may provide pricing signals from major capital players.

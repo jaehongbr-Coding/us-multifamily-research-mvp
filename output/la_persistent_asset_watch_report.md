@@ -1,21 +1,21 @@
 # LA Persistent Asset Watch Report
 
-Generated: 2026-12-14 10:31:01
+Generated: 2026-12-15 16:26:52
 
-- Total LA persistent asset watch items: 97
+- Total LA persistent asset watch items: 122
 
 ## Priority LA Asset Watch Items
 
-- JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, Unknown Stage, Track repeat project updates.
+- Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Southern California, Unknown Stage, Track repeat project updates.
+- Disposition / Exit - California - Marcus & Millichap Arranges $6.6M Sale of Ohio Villas Apartments in San Diego: Los Angeles, Unknown Stage, Track repeat project updates.
+- General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica: Los Angeles, Early Site Signal, Track repeat project updates.
+- Office-to-Residential Conversion - New York - Adaptive Reuse of Regional Pfizer HQ Lands $64M Financing: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
+- Acquisition - Atlanta / Georgia - Elmington Group Picks Up Nashville Apartments for $70.25M: Los Angeles, Unknown Stage, Track repeat project updates.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, Unknown Stage, Track repeat project updates.
-- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: California, Delivery / Opening, Track repeat project updates.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Los Angeles, Unknown Stage, Track repeat project updates.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
-- Disposition / Exit - California - Burnham-Ward Properties, Intracorp to Develop Mixed-Use Project in Tustin, California: California, Delivery / Opening, Track repeat project updates.
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Los Angeles, Entitlement Under Review, Track repeat project updates.
-- Acquisition - Phoenix / Arizona - Northmarq Arranges $26.85M Sale $16.6M Acquisition Financing for The Place on Wickertree A...: Los Angeles, Unknown Stage, Track repeat project updates.
-- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: California, Unknown Stage, Track repeat project updates.
+- General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community: California, Stabilized / Operating, Track repeat project updates.
+- Construction Financing - Miami / Florida - Terra, 1789 Land $94M Loan For WPB Apartments: The South Florida Deal Sheet: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
 
 ## Koreatown / Wilshire Persistent Assets
 
@@ -31,7 +31,14 @@ Generated: 2026-12-14 10:31:01
 
 ## Pasadena Persistent Assets
 
-- None detected.
+- General Project Signal - Colorado - Affordable housing breaks ground at 1756 Colorado Blvd. in Pasadena: Pasadena, Unknown Stage, Monitor only.
+- Office-to-Residential Conversion - Colorado - New look for 90-unit development at 253 S. Los Robles Ave. in Pasadena: Pasadena, Unknown Stage, Monitor only.
+- Office-to-Residential Conversion - Colorado - New look for 90-unit development at 253 S. Los Robles Ave. in Pasadena: Pasadena, Unknown Stage, Track repeat project updates.
+- Affordable housing breaks ground at 1756 Colorado Blvd. in Pasadena: Pasadena, Unknown Stage, Track local sponsor execution.
+- New look for 90-unit development at 253 S. Los Robles Ave. in Pasadena: Pasadena, Unknown Stage, Track local sponsor execution.
+- Office-to-Residential Conversion - Colorado - New look for 90-unit development at 253 S. Los Robles Ave. in Pasadena: Pasadena, Unknown Stage, Track repeat project updates.
+- Office-to-Residential Conversion - Colorado - New look for 90-unit development at 253 S. Los Robles Ave. in Pasadena: Pasadena, Unknown Stage, Track repeat project updates.
+- Office-to-Residential Conversion - Colorado - New look for 90-unit development at 253 S. Los Robles Ave. in Pasadena: Pasadena, Unknown Stage, Monitor only.
 
 ## Orange County Persistent Assets
 
@@ -40,21 +47,19 @@ Generated: 2026-12-14 10:31:01
 ## Stalled / Delayed LA Asset Watch
 
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
+- Construction Financing - Miami / Florida - Terra, 1789 Land $94M Loan For WPB Apartments: The South Florida Deal Sheet: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
 
 ## Construction / Delivery Transition Watch
 
-- JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: California, Delivery / Opening, Track repeat project updates.
-- Disposition / Exit - California - Burnham-Ward Properties, Intracorp to Develop Mixed-Use Project in Tustin, California: California, Delivery / Opening, Track repeat project updates.
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: Los Angeles, Delivery / Opening, Track repeat project updates.
+- None detected.
 
 ## Recommended Local Follow-up Actions
 
 - Monitor for repeated project updates: Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood.
-- Monitor for repeated project updates: Entitlement / Permitting - Los Angeles / California - 100 apartments planned at 13488 W. Maxella Ave. in Del Rey.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: JV / Partnership - Dallas / Texas - Waterton, Trammell Crow to Build 302-Unit Fort Worth Rental Community.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - California - Marcus & Millichap Arranges $6.6M Sale of Ohio Villas Apartments in San Diego.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Office-to-Residential Conversion - New York - Adaptive Reuse of Regional Pfizer HQ Lands $64M Financing.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Atlanta / Georgia - Elmington Group Picks Up Nashville Apartments for $70.25M.
+- Monitor for repeated project updates: General Project Signal - Colorado - Affordable housing breaks ground at 1756 Colorado Blvd. in Pasadena.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix.
-- Monitor for repeated project updates: Construction Financing - West Palm Beach / Florida - Donald Trump Jr.’s Firm Lands $94M to Build West Palm Rental.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community.

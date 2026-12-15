@@ -2,16 +2,16 @@
 
 ## Project-First Routing Summary
 
-- Market Intelligence count: 11
-- Development Activity count: 51
-- GP / Capital Activity count: 3
-- Project anchor article count: 46
+- Market Intelligence count: 10
+- Development Activity count: 56
+- GP / Capital Activity count: 6
+- Project anchor article count: 53
 
 ## Regression Samples
 
 - MISSING | expected Development Activity | PCCP, Alliance Residential Snap Up Garden-Style Riverside Complex
 - MISSING | expected Development Activity | Alta Developers Lands $91.8M Construction Loan for Miami Apartments
-- PASS | expected Development Activity | actual Development Activity | Swenson Breaks Ground on $150M Affordable Housing Project in San Jose | anchor=True | reason=development_project_anchor: Construction Start (unit/site count: 272-unit; execution milestone: breaks ground; project/asset term: project)
+- PASS | expected Development Activity | actual Development Activity | Affordable housing breaks ground at 1756 Colorado Blvd. in Pasadena | anchor=True | reason=development_project_anchor: Construction Start (address/street: 1756 colorado blvd; execution milestone: breaks ground; project/asset term: development)
 - MISSING | expected Development Activity | Basis Investment Group Secures $43M Financing for Newly Built Philadelphia MF
 - MISSING | expected Development Activity | JLL Arranges $252M Financing for Huntington Beach Seniors Project
 - MISSING | expected Development Activity | Portman Targeting Duluth for Mixed-Use Project

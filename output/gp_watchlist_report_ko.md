@@ -1,37 +1,37 @@
 # 한국어 GP Watchlist
 
-- 생성 시각: 2026-12-14 10:30:40
+- 생성 시각: 2026-12-15 16:26:24
 - 참고 원문 파일: `gp_watchlist_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 주요 GP Watchlist
 
-- Carmel Partners: 기타 / 미확인, 일반 주거, 점수 76 (Tier 2 High Potential GP; Potential GP partnership candidate)
-- Greystar: 기타 / 미확인, 일반 주거, 점수 76 (Tier 2 High Potential GP; Potential GP partnership candidate)
-- Trammell Crow Residential: 기타 / 미확인, 일반 주거, 점수 74 (Tier 2 High Potential GP; Potential GP partnership candidate)
-- Waterton: 기타 / 미확인, 일반 주거, 점수 65 (Tier 3 Monitoring GP; Potential GP partnership candidate)
+- Fannie Mae: 기타 / 미확인, 일반 주거, 점수 81 (Tier 2 High Potential GP; Potential GP partnership candidate)
+- Greystar: 기타 / 미확인, 일반 주거, 점수 68 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
+- Marcus & Millichap: 기타 / 미확인, 일반 주거, 점수 67 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
+- Advertisement Advertisement IHP Capital Partners: 기타 / 미확인, 일반 주거, 점수 67 (Tier 3 Monitoring GP; Potential GP partnership candidate)
+- JLL: 기타 / 미확인, 일반 주거, 점수 66 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
+- Kennedy Wilson: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; LA / California developer strategy watch)
+- Avenue Realty Capital: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - EBSCO Real Estate: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
+- Freddie Mac: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Toll Brothers Apartment Living: 기타 / 미확인, 일반 주거, 점수 63 (Tier 3 Monitoring GP; Potential GP partnership candidate)
-- Build West Palm Rental Residential: 기타 / 미확인, 일반 주거, 점수 62 (Tier 3 Monitoring GP; Potential GP partnership candidate)
-- Bell Partners: 기타 / 미확인, 일반 주거, 점수 61 (Tier 3 Monitoring GP; Potential GP partnership candidate)
-- PEF Advisors: 기타 / 미확인, 일반 주거, 점수 57 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
-- High Street Residential: 기타 / 미확인, 일반 주거, 점수 54 (Emerging Watchlist; Capital market and pricing discovery reference)
 
 ## 기관자본 연결성
 
-- Carmel Partners: 기타 / 미확인, 아파트, 점수 100 (Development Capital Deployment; Potential JV / Partnership Signal)
-- Greystar: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; Potential JV / Partnership Signal)
+- Fannie Mae: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; Potential JV / Partnership Signal)
+- Kennedy Wilson: 기타 / 미확인, 어포더블 하우징, 점수 100 (Operational / Platform Investment; GP Capability Benchmark Signal)
+- Marcus & Millichap: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; GP Capability Benchmark Signal)
 - Toll Brothers Apartment Living: 기타 / 미확인, 아파트, 점수 98 (Capital Outflow / Exit; Potential JV / Partnership Signal)
-- Trammell Crow Residential: 기타 / 미확인, 아파트, 점수 98 (Capital Inflow; Potential JV / Partnership Signal)
-- Waterton: 기타 / 미확인, 아파트, 점수 98 (Capital Inflow; Potential JV / Partnership Signal)
+- Greystar: 기타 / 미확인, 아파트, 점수 93 (Capital Inflow; GP Capability Benchmark Signal)
 
 ## JV / Partnership 가능성
 
-- Greystar → JV / Partnership - Phoenix / Arizona - Transwestern, Griffin Capital Open 334-Unit Olivine Apartment Community in Phoenix: JV / Partnership, 점수 89
-- Greystar → Phoenix: JV / Partnership, 점수 89
-- Greystar → Phoenix / Arizona: JV / Partnership, 점수 89
 - Toll Brothers Apartment Living → JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, 점수 86
 - Toll Brothers Apartment Living → Phoenix: JV / Partnership, 점수 86
+- Toll Brothers Apartment Living → Phoenix / Arizona: JV / Partnership, 점수 86
+- JV / Partnership - Los Angeles / California - Cityview, Groma Launch JV to Acquire Multifamily Assets in Boston, Los Angeles → Los Angeles: JV / Partnership, 점수 60
+- JV / Partnership - Los Angeles / California - Cityview, Groma Launch JV to Acquire Multifamily Assets in Boston, Los Angeles → Los Angeles / California: JV / Partnership, 점수 60
 
 ## 우미 파트너십 관점
 

@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-14 10:31:01
+Generated: 2026-12-15 16:26:52
 
-- Total raw project references: 604
-- Total canonical projects: 155
-- Duplicate project clusters: 100
-- High-confidence project identities: 604
+- Total raw project references: 654
+- Total canonical projects: 181
+- Duplicate project clusters: 114
+- High-confidence project identities: 654
 - Low-confidence identities needing review: 0
-- LA / California project references: 374
+- LA / California project references: 389
 
 ## Top Repeated Projects
 
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: 55 occurrence(s), confidence 80.
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: 55 occurrence(s), confidence 80.
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: 55 occurrence(s), confidence 80.
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: 55 occurrence(s), confidence 80.
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: 55 occurrence(s), confidence 80.
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: 55 occurrence(s), confidence 80.
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: 55 occurrence(s), confidence 80.
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: 55 occurrence(s), confidence 80.
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: 55 occurrence(s), confidence 80.
-- Construction Financing - Virginia - Northmarq Secures $30M Construction Loan for 100-Unit Class A Multifamily Development in C...: 55 occurrence(s), confidence 80.
+- Construction Financing - New York City / New York - Landau Properties Receives $432M in Construction Financing for Brooklyn Mixed-Use Project: 40 occurrence(s), confidence 80.
+- Construction Financing - New York City / New York - Landau Properties Receives $432M in Construction Financing for Brooklyn Mixed-Use Project: 40 occurrence(s), confidence 80.
+- Construction Financing - New York City / New York - Landau Properties Receives $432M in Construction Financing for Brooklyn Mixed-Use Project: 40 occurrence(s), confidence 80.
+- Construction Financing - New York City / New York - Landau Properties Receives $432M in Construction Financing for Brooklyn Mixed-Use Project: 40 occurrence(s), confidence 80.
+- Construction Financing - New York City / New York - Landau Properties Receives $432M in Construction Financing for Brooklyn Mixed-Use Project: 40 occurrence(s), confidence 80.
+- Construction Financing - New York City / New York - Landau Properties Receives $432M in Construction Financing for Brooklyn Mixed-Use Project: 40 occurrence(s), confidence 80.
+- Construction Financing - New York City / New York - Landau Properties Receives $432M in Construction Financing for Brooklyn Mixed-Use Project: 40 occurrence(s), confidence 80.
+- Construction Financing - New York City / New York - Landau Properties Receives $432M in Construction Financing for Brooklyn Mixed-Use Project: 40 occurrence(s), confidence 80.
+- Construction Financing - New York City / New York - Landau Properties Receives $432M in Construction Financing for Brooklyn Mixed-Use Project: 40 occurrence(s), confidence 80.
+- Construction Financing - New York City / New York - Landau Properties Receives $432M in Construction Financing for Brooklyn Mixed-Use Project: 40 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

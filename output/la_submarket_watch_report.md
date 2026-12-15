@@ -1,17 +1,19 @@
 # LA / Southern California Submarket Watch Report
 
-Generated: 2026-12-14 10:30:59
+Generated: 2026-12-15 16:26:50
 
-- Total LA / Southern California submarkets detected: 8
+- Total LA / Southern California submarkets detected: 11
 
 ## Top LA / Southern California Submarkets
 
-- Los Angeles: opportunity 100, risk 44, Monitor only.
-- Inglewood: opportunity 75, risk 40, Monitor only.
+- Pasadena: opportunity 90, risk 55, Pasadena entitlement precedent watch.
+- Los Angeles: opportunity 90, risk 44, Monitor only.
 - Hollywood: opportunity 69, risk 58, Hollywood / transit-oriented housing watch.
-- California: opportunity 32, risk 20, Monitor only.
+- Santa Monica: opportunity 64, risk 30, Monitor only.
+- Inglewood: opportunity 20, risk 30, Monitor only.
 - Orange County: opportunity 20, risk 30, Orange County suburban apartment watch.
 - Riverside: opportunity 20, risk 30, Inland Empire BTR / rental housing watch.
+- California: opportunity 16, risk 20, Monitor only.
 - Inland Empire: opportunity 12, risk 30, Inland Empire BTR / rental housing watch.
 - Irvine: opportunity 12, risk 30, Orange County suburban apartment watch.
 
@@ -29,7 +31,7 @@ Generated: 2026-12-14 10:30:59
 
 ## Pasadena / Entitlement Precedent Watch
 
-- None detected.
+- Pasadena: opportunity 90, risk 55, Pasadena entitlement precedent watch.
 
 ## Long Beach / Mixed-Use Watch
 
@@ -51,18 +53,19 @@ Generated: 2026-12-14 10:30:59
 
 ## LA CEQA / Entitlement Risk Watch
 
+- Pasadena: opportunity 90, risk 55, Pasadena entitlement precedent watch.
 - Hollywood: opportunity 69, risk 58, Hollywood / transit-oriented housing watch.
 
 ## Recommended Local Follow-up Actions
 
+- Track local planning docket and entitlement precedent: Pasadena / Pasadena entitlement precedent watch.
 - Track local planning docket and entitlement precedent: Los Angeles / Monitor only.
-- Track local planning docket and entitlement precedent: Inglewood / Monitor only.
 - Track local planning docket and entitlement precedent: Hollywood / Hollywood / transit-oriented housing watch.
-- Monitor only: California / Monitor only.
+- Review potential acquisition pipeline: Santa Monica / Monitor only.
+- Monitor only: Inglewood / Monitor only.
 - Monitor only: Orange County / Orange County suburban apartment watch.
 - Monitor only: Riverside / Inland Empire BTR / rental housing watch.
-- Monitor only: Inland Empire / Inland Empire BTR / rental housing watch.
-- Monitor only: Irvine / Orange County suburban apartment watch.
+- Monitor only: California / Monitor only.
 
 ## Asset / Parcel Intelligence Reference
 
@@ -72,8 +75,8 @@ Asset / parcel-level site clues are available in `asset_parcel_intelligence_repo
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 74
-- LA lifecycle watch items: 42
-- Stage mix: Unknown Stage: 42, Early Site Signal: 7, Site Acquisition / Site Control: 7, Delivery / Opening: 5, Refinancing / Recapitalization: 9
+- Lifecycle records: 81
+- LA lifecycle watch items: 44
+- Stage mix: Unknown Stage: 50, Site Acquisition / Site Control: 13, Early Site Signal: 3, Refinancing / Recapitalization: 6, Entitlement Under Review: 4
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

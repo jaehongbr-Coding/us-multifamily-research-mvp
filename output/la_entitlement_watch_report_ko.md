@@ -1,6 +1,6 @@
 # 한국어 LA / California 인허가 Watch
 
-- 생성 시각: 2026-12-15 16:26:24
+- 생성 시각: 2026-12-16 10:06:10
 - 참고 원문 파일: `la_entitlement_watch_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -12,7 +12,6 @@
 - Office-to-Residential Conversion - Colorado - New look for 90-unit development at 253 S. Los Robles Ave. in Pasadena: Colorado, 오피스-주거 전환, 점수 47 (Unknown Stage; Track local planning docket, sponsor, submarket, and entitlement precedent)
 - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Los Angeles, 어포더블 하우징, 점수 42 (Under Review; Track local planning docket, sponsor, submarket, and entitlement precedent)
 - Entitlement / Permitting - National - Permits Filed For 1217 52nd Avenue in Melrose, Oakland: 전국, 아파트, 점수 40 (Early Planning; Track local planning docket, sponsor, submarket, and entitlement precedent)
-- Office-to-Residential Conversion - New York - Adaptive Reuse of Regional Pfizer HQ Lands $64M Financing: New York, 시니어 하우징, 점수 35 (Unknown Stage; Track local planning docket, sponsor, submarket, and entitlement precedent)
 - Eight homes planned at 12439 Dahlia Avenue in El Monte: Los Angeles, 일반 주거, 점수 29 (Unknown Stage; Track local planning docket, sponsor, submarket, and entitlement precedent)
 - Acquisition - Los Angeles / California - Eight homes planned at 12439 Dahlia Avenue in El Monte: Los Angeles, 일반 주거, 점수 29 (Unknown Stage; Track local planning docket, sponsor, submarket, and entitlement precedent)
 

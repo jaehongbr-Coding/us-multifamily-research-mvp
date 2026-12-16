@@ -1,0 +1,61 @@
+﻿run_date,run_id,file_name,file_type,category,generated_status,row_count_or_section_count,last_updated,short_description,recommended_reader
+2026-12-16,20261216-100610-2ddb481f,articles.csv,CSV,Raw Collection,Generated,79,2026-12-16 10:06:11,All saved articles above the relevance threshold.,Strategy Team
+2026-12-16,20261216-100610-2ddb481f,high_priority_articles.csv,CSV,Strategy Briefing,Generated,46,2026-12-16 10:06:11,Must Read and Review articles.,Executive
+2026-12-16,20261216-100610-2ddb481f,market_signals.csv,CSV,Strategy Briefing,Generated,37,2026-12-16 10:06:11,Articles with numeric market signals.,Strategy Team
+2026-12-16,20261216-100610-2ddb481f,strategy_briefing.csv,CSV,Strategy Briefing,Generated,51,2026-12-16 10:06:11,Core briefing dataset for strategic review.,Executive
+2026-12-16,20261216-100610-2ddb481f,daily_strategy_briefing.md,Markdown,Strategy Briefing,Generated,8,2026-12-16 10:06:11,Human-readable daily strategy briefing.,Executive
+2026-12-16,20261216-100610-2ddb481f,weekly_strategy_memo.md,Markdown,Strategy Briefing,Generated,39,2026-12-16 10:06:40,"Weekly memo with trends, regimes, and strategic implications.",Executive
+2026-12-16,20261216-100610-2ddb481f,executive_dashboard_brief.md,Markdown,Executive Dashboard,Generated,11,2026-12-16 10:06:40,Concise dashboard-ready executive brief.,Executive
+2026-12-16,20261216-100610-2ddb481f,executive_dashboard_brief_ko.md,Markdown,Executive Dashboard,Generated,7,2026-12-16 10:06:40,Korean executive dashboard briefing.,Executive
+2026-12-16,20261216-100610-2ddb481f,weekly_strategy_memo_ko.md,Markdown,Strategy Briefing,Generated,6,2026-12-16 10:06:40,Korean weekly strategy memo.,Executive
+2026-12-16,20261216-100610-2ddb481f,executive_priority_brief_ko.md,Markdown,Executive Dashboard,Generated,4,2026-12-16 10:06:40,Korean executive priority brief.,Executive
+2026-12-16,20261216-100610-2ddb481f,opportunity_radar_report_ko.md,Markdown,Opportunity / Distress,Generated,5,2026-12-16 10:06:40,Korean opportunity radar report.,Investment Team
+2026-12-16,20261216-100610-2ddb481f,distress_watchlist_report_ko.md,Markdown,Opportunity / Distress,Generated,5,2026-12-16 10:06:40,Korean distress watchlist report.,Investment Team
+2026-12-16,20261216-100610-2ddb481f,high_confidence_watchlist_report_ko.md,Markdown,Quality Control,Generated,4,2026-12-16 10:06:40,Korean high-confidence watchlist report.,Executive
+2026-12-16,20261216-100610-2ddb481f,la_asset_watch_report_ko.md,Markdown,Deal / Asset Intelligence,Generated,5,2026-12-16 10:06:40,Korean LA asset watch report.,US Local Team
+2026-12-16,20261216-100610-2ddb481f,la_entitlement_watch_report_ko.md,Markdown,Entitlement / Lifecycle Intelligence,Generated,5,2026-12-16 10:06:40,Korean LA entitlement watch report.,US Local Team
+2026-12-16,20261216-100610-2ddb481f,la_development_lifecycle_watch_report_ko.md,Markdown,Entitlement / Lifecycle Intelligence,Generated,4,2026-12-16 10:06:40,Korean LA development lifecycle watch report.,US Local Team
+2026-12-16,20261216-100610-2ddb481f,gp_watchlist_report_ko.md,Markdown,GP / Institutional Intelligence,Generated,5,2026-12-16 10:06:40,Korean GP watchlist report.,Strategy Team
+2026-12-16,20261216-100610-2ddb481f,korean_reporting_index.md,Markdown,Strategy Briefing,Generated,4,2026-12-16 10:06:40,Index and reading order for Korean reports.,Executive
+2026-12-16,20261216-100610-2ddb481f,dashboard_summary.csv,CSV,Executive Dashboard,Generated,1,2026-12-16 10:06:40,One-row run summary for future dashboard metrics.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,dashboard_cards.csv,CSV,Executive Dashboard,Generated,38,2026-12-16 10:06:40,Dashboard-ready card data.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,dashboard_watchlists.csv,CSV,Executive Dashboard,Generated,98,2026-12-16 10:06:40,Dashboard-ready watchlist data.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,high_confidence_watchlist.csv,CSV,Quality Control,Generated,47,2026-12-16 10:06:39,Highest-confidence strategic signals.,Executive
+2026-12-16,20261216-100610-2ddb481f,signal_quality.csv,CSV,Quality Control,Generated,173,2026-12-16 10:06:39,Signal confidence and false-positive risk scoring.,Strategy Team
+2026-12-16,20261216-100610-2ddb481f,source_health.csv,CSV,Source Management,Generated,163,2026-12-16 10:06:11,Feed status and source usefulness.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,source_coverage_report.csv,CSV,Source Management,Generated,25,2026-12-16 10:06:18,Site / Parcel feed coverage diagnostics.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,costar_intake_report.csv,CSV,Source Management,Generated,1,2026-12-16 10:06:18,Diagnostics for manually exported CoStar intake files.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,source_activation.csv,CSV,Source Management,Generated,163,2026-12-16 10:06:11,Validated source activation and source quality scoring.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,source_health_report.md,Markdown,Source Management,Generated,9,2026-12-16 10:06:11,Readable source health report.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,source_coverage_report.md,Markdown,Source Management,Generated,4,2026-12-16 10:06:18,Readable Site / Parcel source coverage report.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,costar_intake_report.md,Markdown,Source Management,Generated,4,2026-12-16 10:06:18,Readable CoStar manual intake diagnostics.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,source_activation_report.md,Markdown,Source Management,Generated,11,2026-12-16 10:06:11,Readable source activation report.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,opportunity_radar.csv,CSV,Opportunity / Distress,Generated,56,2026-12-16 10:06:39,"Acquisition, recapitalization, JV, and market-entry opportunities.",Investment Team
+2026-12-16,20261216-100610-2ddb481f,distress_watchlist.csv,CSV,Opportunity / Distress,Generated,10,2026-12-16 10:06:39,"Refinancing stress, stalled project, and distress signals.",Investment Team
+2026-12-16,20261216-100610-2ddb481f,deal_pipeline.csv,CSV,Deal / Asset Intelligence,Generated,61,2026-12-16 10:06:39,Extracted deal and project pipeline signals.,Investment Team
+2026-12-16,20261216-100610-2ddb481f,asset_parcel_intelligence.csv,CSV,Deal / Asset Intelligence,Generated,84,2026-12-16 10:06:39,"Asset, parcel, address, sponsor, and site-level clues.",Development Team
+2026-12-16,20261216-100610-2ddb481f,la_asset_watch.csv,CSV,Deal / Asset Intelligence,Generated,42,2026-12-16 10:06:37,LA and Southern California asset watchlist.,US Local Team
+2026-12-16,20261216-100610-2ddb481f,project_identity.csv,CSV,Deal / Asset Intelligence,Generated,663,2026-12-16 10:06:39,Canonical project identity resolution.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,persistent_asset_memory.csv,CSV,Historical Memory,Generated,173,2026-12-16 10:06:39,Persistent project memory across runs.,Development Team
+2026-12-16,20261216-100610-2ddb481f,la_persistent_asset_watch.csv,CSV,Historical Memory,Generated,99,2026-12-16 10:06:39,Persistent LA and Southern California asset watch.,US Local Team
+2026-12-16,20261216-100610-2ddb481f,entitlement_intelligence.csv,CSV,Entitlement / Lifecycle Intelligence,Generated,13,2026-12-16 10:06:36,"Zoning, permitting, entitlement, and approval signals.",Development Team
+2026-12-16,20261216-100610-2ddb481f,la_entitlement_watch.csv,CSV,Entitlement / Lifecycle Intelligence,Generated,8,2026-12-16 10:06:36,LA and California entitlement watchlist.,US Local Team
+2026-12-16,20261216-100610-2ddb481f,development_lifecycle.csv,CSV,Entitlement / Lifecycle Intelligence,Generated,84,2026-12-16 10:06:39,Development lifecycle stage classification.,Development Team
+2026-12-16,20261216-100610-2ddb481f,lifecycle_transition.csv,CSV,Entitlement / Lifecycle Intelligence,Generated,84,2026-12-16 10:06:39,Lifecycle progression and stall tracking.,Development Team
+2026-12-16,20261216-100610-2ddb481f,timing_intelligence.csv,CSV,Entitlement / Lifecycle Intelligence,Generated,44,2026-12-16 10:06:36,"Timing signals for refinancing, delivery, permitting, and entry windows.",Strategy Team
+2026-12-16,20261216-100610-2ddb481f,market_entry_window.csv,CSV,Strategy Briefing,Generated,8,2026-12-16 10:06:36,Market entry window scoring by region.,Investment Team
+2026-12-16,20261216-100610-2ddb481f,gp_watchlist.csv,CSV,GP / Institutional Intelligence,Generated,30,2026-12-16 10:06:19,Emerging GP ranking and watchlist.,Strategy Team
+2026-12-16,20261216-100610-2ddb481f,gp_intelligence.csv,CSV,GP / Institutional Intelligence,Generated,30,2026-12-16 10:06:19,Developer and GP intelligence signals.,Strategy Team
+2026-12-16,20261216-100610-2ddb481f,institutional_relationships.csv,CSV,GP / Institutional Intelligence,Generated,30,2026-12-16 10:06:19,Institutional relationship and capital-flow scoring.,Strategy Team
+2026-12-16,20261216-100610-2ddb481f,relationship_graph.csv,CSV,GP / Institutional Intelligence,Generated,120,2026-12-16 10:06:39,"Developer, lender, capital partner, and market relationship edges.",Strategy Team
+2026-12-16,20261216-100610-2ddb481f,regional_intelligence.csv,CSV,Strategy Briefing,Generated,13,2026-12-16 10:06:19,Market and regional intelligence summary.,US Local Team
+2026-12-16,20261216-100610-2ddb481f,residential_sector_intelligence.csv,CSV,Strategy Briefing,Generated,11,2026-12-16 10:06:19,Residential sector coverage beyond multifamily.,Strategy Team
+2026-12-16,20261216-100610-2ddb481f,historical_memory.csv,CSV,Historical Memory,Generated,15107,2026-12-16 10:06:19,Recurring entities and signals across runs.,Strategy Team
+2026-12-16,20261216-100610-2ddb481f,capital_flow_memory.csv,CSV,Historical Memory,Generated,3034,2026-12-16 10:06:19,Capital-flow memory and lender recurrence tracking.,Finance / Treasury
+2026-12-16,20261216-100610-2ddb481f,relationship_persistence.csv,CSV,Historical Memory,Generated,3895,2026-12-16 10:06:19,"Recurring GP, lender, and capital relationships.",Strategy Team
+2026-12-16,20261216-100610-2ddb481f,pipeline_manifest.csv,CSV,Quality Control,Generated,60,2026-12-16 10:06:40,Index of major outputs and their status.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,pipeline_manifest.md,Markdown,Quality Control,Generated,3,2026-12-16 10:06:40,Human-readable pipeline output index.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,pipeline_health.csv,CSV,Quality Control,Generated,141,2026-12-16 10:06:40,Machine-readable pipeline health checks.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,pipeline_health_report.md,Markdown,Quality Control,Generated,6,2026-12-16 10:06:40,Human-readable pipeline health report.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,error_log.csv,CSV,Quality Control,Generated,4608,2026-12-16 10:06:40,Append-only log of non-fatal warnings and errors.,Technical / Maintenance
+2026-12-16,20261216-100610-2ddb481f,run_summary.md,Markdown,Quality Control,Generated,5,2026-12-16 10:06:40,Short beginner-friendly summary of the latest run.,Executive

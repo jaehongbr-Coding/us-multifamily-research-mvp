@@ -1,15 +1,15 @@
 # Executive Dashboard Brief
 
-Generated: 2026-12-15 16:26:24
+Generated: 2026-12-16 10:06:10
 
 ## Executive Snapshot
 
-- Total articles reviewed: 75
-- High-confidence signals: 49
-- Institutional-grade signals: 18
-- Opportunities: 55
-- Distress signals: 9
-- Recommended executive focus: Review Office-to-Residential Conversion - New York - Adaptive Reuse of Regional Pfizer HQ Lands $64M Financing and related high-confidence project signals.
+- Total articles reviewed: 79
+- High-confidence signals: 47
+- Institutional-grade signals: 16
+- Opportunities: 56
+- Distress signals: 10
+- Recommended executive focus: Review General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica and related high-confidence project signals.
 
 ## Top 5 Things to Review Today
 
@@ -32,8 +32,8 @@ Generated: 2026-12-15 16:26:24
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Track local sponsor activity Action: Review parcel clue, entitlement path, sponsor, and comparable sites.
 - Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
 - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Track site control precedent Action: Track entitlement docket, density bonus use, and affordability requirement.
-- Disposition / Exit - California - Marcus & Millichap Arranges $6.6M Sale of Ohio Villas Apartments in San Diego: Track local sponsor activity Action: Review parcel clue, entitlement path, sponsor, and comparable sites.
 - General Project Signal - Colorado - Affordable housing breaks ground at 1756 Colorado Blvd. in Pasadena: Benchmark density bonus use Action: Track entitlement docket, density bonus use, and affordability requirement.
+- General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
 
 ## GP / Capital Partner Watch
 
@@ -41,14 +41,14 @@ Generated: 2026-12-15 16:26:24
 - Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
 - Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
 - Fannie Mae: Institutional-backed regional expansion Action: Track JV and capital partner activity.
-- Greystar: California / LA strategic positioning Action: Review LA / California development activity.
+- Local Partnership: California / LA strategic positioning Action: Track JV and capital partner activity.
 
 ## Opportunity / Distress Watch
 
 - Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in California. Action: Add to executive opportunity review.
-- LA / California Entitlement Opportunity: LA / California Entitlement Opportunity may create a pricing, capital, partnership, or pipeline opening in California. Action: Add to executive opportunity review.
 - Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in Miami / Florida. Action: Add to executive opportunity review.
 - Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in Miami / Florida. Action: Add to executive opportunity review.
+- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Miami / Florida. Action: Add to executive opportunity review.
 - Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Other / Unknown. Action: Add to executive opportunity review.
 
 ## Development Lifecycle Watch
@@ -56,8 +56,8 @@ Generated: 2026-12-15 16:26:24
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Track local sponsor activity Action: Review parcel clue, entitlement path, sponsor, and comparable sites.
 - Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
 - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Track site control precedent Action: Track entitlement docket, density bonus use, and affordability requirement.
-- Disposition / Exit - California - Marcus & Millichap Arranges $6.6M Sale of Ohio Villas Apartments in San Diego: Track local sponsor activity Action: Review parcel clue, entitlement path, sponsor, and comparable sites.
 - General Project Signal - Colorado - Affordable housing breaks ground at 1756 Colorado Blvd. in Pasadena: Benchmark density bonus use Action: Track entitlement docket, density bonus use, and affordability requirement.
+- General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica: Track local sponsor activity Action: Monitor asset for repeated local confirmation.
 
 ## Capital Flow Watch
 
@@ -67,7 +67,7 @@ Generated: 2026-12-15 16:26:24
 
 ## Source Health Notes
 
-- Critical source validation warnings: 15 source(s) failed validation. Action: Review failed critical feeds and manual-review queue.
+- Critical source validation warnings: 16 source(s) failed validation. Action: Review failed critical feeds and manual-review queue.
 
 ## Recommended Management Actions
 

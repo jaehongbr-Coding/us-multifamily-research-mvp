@@ -1,29 +1,29 @@
 # US Multifamily Daily Strategy Briefing
 
-Generated: 2026-12-15 16:26:25
+Generated: 2026-12-16 10:06:11
 
 ## Hero Market View
 
-오늘 시장은 Miami / Florida 관찰을 중심으로 financing / refinancing 부담이 강화되는 모습입니다. 동시에 개발 / 인허가 activity도 보조 신호로 확인됩니다. 오늘 새 evidence에서는 JV / partnership 신호 · platform 또는 sponsor 확장 · 인허가 / entitlement 흐름이 함께 관찰됩니다. 투자 결론보다는 source 다양성, 실제 거래/개발 evidence, 반복 노출 여부를 함께 확인해야 합니다.
+오늘 시장은 Los Angeles / California 관찰을 중심으로 financing / refinancing 부담이 강화되는 모습입니다. 동시에 개발 / 인허가 activity도 보조 신호로 확인됩니다. 오늘 새 evidence에서는 JV / partnership 신호 · 인허가 / entitlement 흐름 · office-to-residential 전환이 함께 관찰됩니다. 투자 결론보다는 source 다양성, 실제 거래/개발 evidence, 반복 노출 여부를 함께 확인해야 합니다.
 
 ## Why It Matters
 
-- financing / refinancing 부담 관련 기사가 37건 포착됐고, source 다양성은 15개로 측정됩니다.
-- Daily Mentioned Market은 Miami / Florida이지만, 단순 기사 수보다 source 다양성, 반복 여부, duplicate risk를 함께 봐야 합니다.
+- financing / refinancing 부담 관련 기사가 41건 포착됐고, source 다양성은 15개로 측정됩니다.
+- Daily Mentioned Market은 Los Angeles / California이지만, 단순 기사 수보다 source 다양성, 반복 여부, duplicate risk를 함께 봐야 합니다.
 - 다만 보수적으로 해석해도 해당 signal은 오늘 briefing에서 우선 확인할 만합니다.
 
 ## Key Market Signals
 
-- financing / refinancing 부담: 37 article(s), 15 source(s), 12 market(s), strengthening, confidence: moderate confidence.
-- 개발 / 인허가 activity: 9 article(s), 6 source(s), 6 market(s), stable, confidence: moderate confidence.
-- 기관 자본 흐름: 36 article(s), 15 source(s), 12 market(s), strengthening, confidence: watch only.
+- financing / refinancing 부담: 41 article(s), 15 source(s), 11 market(s), strengthening, confidence: moderate confidence.
+- 개발 / 인허가 activity: 10 article(s), 6 source(s), 6 market(s), stable, confidence: moderate confidence.
+- 기관 자본 흐름: 41 article(s), 16 source(s), 12 market(s), strengthening, confidence: watch only.
 
 ## Market Interpretation
 
-- Capital flow: 36건 포착됐지만 watch only로 관리합니다.
-- Development: 개발 / 인허가 signal이 Los Angeles / California 중심으로 반복 관찰됩니다.
+- Capital flow: 41건 포착됐지만 watch only로 관리합니다.
+- Development: 개발 / 인허가 signal이 Other / Unknown 중심으로 반복 관찰됩니다.
 - Financing: refinancing 및 debt 관련 signal이 strengthening 상태로 관찰됩니다.
-- Supply / demand: 23건 포착됐지만 insufficient data로 관리합니다.
+- Supply / demand: 24건 포착됐지만 insufficient data로 관리합니다.
 
 ## Woomi Checkpoints
 
@@ -33,17 +33,17 @@ Generated: 2026-12-15 16:26:25
 
 ## Market Coverage Diagnostics
 
-- Daily Mentioned Market: Miami / Florida
-- Weekly Momentum Market: Miami / Florida
-- Weekly Momentum Driver: financing / refinancing 부담, 기관 자본 흐름, 개발 / 인허가 activity
-- Total saved articles: 75
-- Market-signal article count: 38
-- Strategy-briefing article count: 46
+- Daily Mentioned Market: Los Angeles / California
+- Weekly Momentum Market: Los Angeles / California
+- Weekly Momentum Driver: 기관 자본 흐름, financing / refinancing 부담, 공급 / 임대시장 압력
+- Total saved articles: 79
+- Market-signal article count: 37
+- Strategy-briefing article count: 51
 
 ## Representative Evidence
 
-- Northmarq Arranges $15.4M in Acquisition Financing for 155-Unit Multifamily Property in Mankato Minnesota (Yield PRO, Other / Unknown): platform or fund activity; institutional acquisition behavior
-- Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments (Connect CRE, Miami / Florida): sponsor expansion; entitlement persistence
-- TPG Lends $157M on Stamford, Conn. Office-to-Resi Conversion (Commercial Observer, Other / Unknown): JV or partnership activity; institutional acquisition behavior
-- Northmarq Arranges $26.8M Sale of Multifamily Property in Phoenix (REBusiness Online, Phoenix / Arizona): institutional acquisition behavior
-- Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M (Connect CRE Apartments, California): institutional acquisition behavior
+- Local Partnership Acquires 75-Unit Multifamily Property in Los Angeles (REBusiness Online, Los Angeles / California): JV or partnership activity; institutional acquisition behavior
+- Monday Properties JV Snags $157M for Stamford Office Conversion (Connect CRE, New York): JV or partnership activity; institutional acquisition behavior
+- Torchlight Investors Buys $245M Non-Performing Loan of Santa Monica Multifamily (Commercial Observer, Santa Monica / California): institutional acquisition behavior
+- Marcus & Millichap Brokers $10.3M Sale of Manhattan Apartment Building (REBusiness Online, New York City / New York): institutional acquisition behavior
+- Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro Detroit (REBusiness Online, Other / Unknown): institutional acquisition behavior; large-scale refinance tied to strategy

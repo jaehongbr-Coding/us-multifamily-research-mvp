@@ -1,8 +1,8 @@
 # Timing Intelligence Report
 
-Generated: 2026-12-15 16:26:50
+Generated: 2026-12-16 10:06:36
 
-- Total timing signals detected: 39
+- Total timing signals detected: 44
 
 ## Top Timing Signals
 
@@ -10,20 +10,24 @@ Generated: 2026-12-15 16:26:50
 - Acquisition Window in California: No explicit timing reference, score 75, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Construction Completion / Delivery in California: No explicit timing reference, score 71, Biweekly monitoring. Monitor delivery, lease-up, concession, and supply pipeline timing.
 - Refinancing / Maturity Window in Miami / Florida: No explicit timing reference, score 71, Biweekly monitoring. Track maturity, refinancing options, lender appetite, and recapitalization timing.
+- Refinancing / Maturity Window in Phoenix / Arizona: No explicit timing reference, score 71, Biweekly monitoring. Track maturity, refinancing options, lender appetite, and recapitalization timing.
+- Refinancing / Maturity Window in Sun Belt: No explicit timing reference, score 71, Biweekly monitoring. Track maturity, refinancing options, lender appetite, and recapitalization timing.
+- Recapitalization Timing in Other / Unknown: No explicit timing reference, score 69, Biweekly monitoring. Prepare sponsor, lender, and rescue-capital watchlist.
+- Acquisition Window in Miami / Florida: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Other / Unknown: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
-- Acquisition Window in Phoenix / Arizona: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Phoenix / Arizona: No explicit timing reference, score 66, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
-- Entitlement / Permitting in Los Angeles / California: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
-- Entitlement / Permitting in Miami / Florida: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
-- Office-to-Residential Conversion Timing in New York: No explicit timing reference, score 65, Biweekly monitoring. Monitor sector-specific platform timing and potential partnership relevance.
 
 ## Refinancing / Maturity Timing Watch
 
 - Refinancing / Maturity Window in Miami / Florida: No explicit timing reference, score 71, Biweekly monitoring. Track maturity, refinancing options, lender appetite, and recapitalization timing.
+- Refinancing / Maturity Window in Phoenix / Arizona: No explicit timing reference, score 71, Biweekly monitoring. Track maturity, refinancing options, lender appetite, and recapitalization timing.
+- Refinancing / Maturity Window in Sun Belt: No explicit timing reference, score 71, Biweekly monitoring. Track maturity, refinancing options, lender appetite, and recapitalization timing.
+- Refinancing / Maturity Window in Denver / Colorado: No explicit timing reference, score 66, Biweekly monitoring. Track maturity, refinancing options, lender appetite, and recapitalization timing.
 
 ## Construction Start / Delivery Watch
 
 - Construction Completion / Delivery in California: No explicit timing reference, score 71, Biweekly monitoring. Monitor delivery, lease-up, concession, and supply pipeline timing.
+- Construction Completion / Delivery in Santa Monica / California: No explicit timing reference, score 63, Monthly monitoring. Monitor delivery, lease-up, concession, and supply pipeline timing.
 - Construction Completion / Delivery in Other / Unknown: No explicit timing reference, score 57, Monthly monitoring. Monitor delivery, lease-up, concession, and supply pipeline timing.
 - Construction Start in Other / Unknown: No explicit timing reference, score 50, Monthly monitoring. Monitor delivery, lease-up, concession, and supply pipeline timing.
 
@@ -31,23 +35,24 @@ Generated: 2026-12-15 16:26:50
 
 - Entitlement / Permitting in Other / Unknown: in 2025, score 78, Weekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Los Angeles / California: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
-- Entitlement / Permitting in Miami / Florida: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
+- Entitlement / Permitting in Miami / Florida: No explicit timing reference, score 62, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Atlanta / Georgia: No explicit timing reference, score 60, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in National: No explicit timing reference, score 57, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
+- Entitlement / Permitting in Other / Unknown: No explicit timing reference, score 56, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Los Angeles / California: No explicit timing reference, score 46, Monitor Only monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 
 ## Acquisition / Capital Re-entry Timing Watch
 
 - Acquisition Window in California: No explicit timing reference, score 75, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
+- Recapitalization Timing in Other / Unknown: No explicit timing reference, score 69, Biweekly monitoring. Prepare sponsor, lender, and rescue-capital watchlist.
+- Acquisition Window in Miami / Florida: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Other / Unknown: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
-- Acquisition Window in Phoenix / Arizona: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Phoenix / Arizona: No explicit timing reference, score 66, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
-- Acquisition Window in New York City / New York: No explicit timing reference, score 64, Monthly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
+- Acquisition Window in New York City / New York: No explicit timing reference, score 65, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
+- Acquisition Window in Other / Unknown: No explicit timing reference, score 62, Monthly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Phoenix / Arizona: No explicit timing reference, score 62, Monthly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
-- Acquisition Window in Atlanta / Georgia: No explicit timing reference, score 61, Monthly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
-- Acquisition Window in New York City / New York: No explicit timing reference, score 58, Monthly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Atlanta / Georgia: No explicit timing reference, score 57, Monthly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
-- Acquisition Window in California: No explicit timing reference, score 56, Monthly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
+- Acquisition Window in Santa Monica / California: No explicit timing reference, score 57, Monthly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 
 ## LA / California Timing Signals
 
@@ -61,8 +66,8 @@ Generated: 2026-12-15 16:26:50
 
 ## Recommended Monitoring Cadence
 
-- Monthly: 22 timing signal(s)
-- Biweekly: 10 timing signal(s)
+- Monthly: 23 timing signal(s)
+- Biweekly: 14 timing signal(s)
 - Monitor Only: 6 timing signal(s)
 - Weekly: 1 timing signal(s)
 
@@ -76,9 +81,9 @@ Generated: 2026-12-15 16:26:50
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 81
-- LA lifecycle watch items: 44
-- Stage mix: Unknown Stage: 50, Site Acquisition / Site Control: 13, Early Site Signal: 3, Refinancing / Recapitalization: 6, Entitlement Under Review: 4
+- Lifecycle records: 84
+- LA lifecycle watch items: 43
+- Stage mix: Unknown Stage: 54, Early Site Signal: 2, Refinancing / Recapitalization: 7, Delivery / Opening: 8, Site Acquisition / Site Control: 8
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -86,10 +91,10 @@ Generated: 2026-12-15 16:26:50
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 81
-- Newly detected projects: 51
+- Lifecycle transitions analyzed: 84
+- Newly detected projects: 36
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 42
+- LA lifecycle transition watch items: 40
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 

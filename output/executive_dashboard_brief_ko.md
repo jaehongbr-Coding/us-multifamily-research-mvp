@@ -1,14 +1,14 @@
 # 한국어 경영진 대시보드 브리핑
 
-- 생성 시각: 2026-12-16 10:06:10
+- 생성 시각: 2026-12-17 03:02:36
 - 참고 원문 파일: `executive_dashboard_brief.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 오늘의 핵심 브리핑
 
 경영진 대시보드 기준 핵심 신호 38건을 요약했습니다. 본 리포트는 유료 API 없이 규칙 기반으로 작성되며, 우미 / 우미글로벌의 미국 주거 개발 전략 관점에서 우선순위와 후속 조치를 빠르게 확인하기 위한 자료입니다.
-- 저장 기사 수: 79
-- 높은 신뢰도 신호: 47
+- 저장 기사 수: 80
+- 높은 신뢰도 신호: 50
 - 대시보드 카드: 38
 - 최우선 카드: Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital
 - 추천 경영진 포커스: Review General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica and related high-confidence project signals.
@@ -17,16 +17,16 @@
 
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital: Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital, 아파트, 점수 100 (Capital Flow; Track capital flow pattern and related relationships)
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Los Angeles, 아파트, 점수 100 (LA Asset Watch; Review parcel clue, entitlement path, sponsor, and comparable sites)
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Los Angeles, 어포더블 하우징, 점수 100 (LA Asset Watch; Track entitlement docket, density bonus use, and affordability requirement)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Capital Flow; Track capital flow pattern and related relationships)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Capital Flow; Track capital flow pattern and related relationships)
+- Entitlement / Permitting - Los Angeles / California - 232 apartments on the rise at 2859 W. Francis Ave. in Westlake: Los Angeles, 어포더블 하우징, 점수 100 (LA Asset Watch; Track entitlement docket, density bonus use, and affordability requirement)
 
 ## LA / California Watch
 
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Los Angeles, 아파트, 점수 100 (Review parcel clue, entitlement path, sponsor, and comparable sites)
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Los Angeles, 어포더블 하우징, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
-- City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Los Angeles, 어포더블 하우징, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
+- Entitlement / Permitting - Los Angeles / California - 232 apartments on the rise at 2859 W. Francis Ave. in Westlake: Los Angeles, 어포더블 하우징, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
 - General Project Signal - Colorado - Affordable housing breaks ground at 1756 Colorado Blvd. in Pasadena: Los Angeles, 어포더블 하우징, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
+- General Project Signal - Santa Monica / California - 54-unit affordable housing complex underway at 29125 Agoura Rd.: Los Angeles, 어포더블 하우징, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
 - General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica: Los Angeles, 어포더블 하우징, 점수 100 (Monitor asset for repeated local confirmation)
 
 ## GP / Capital Partner Watch
@@ -35,15 +35,15 @@
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Track capital flow pattern and related relationships)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Track capital flow pattern and related relationships)
 - Fannie Mae: 기타 / 미확인, 아파트, 점수 81 (Track JV and capital partner activity)
-- Local Partnership: Los Angeles / California, 아파트, 점수 75 (Track JV and capital partner activity)
+- Avenue Realty Capital: Connecticut, 아파트, 점수 68 (Track JV and capital partner activity)
 
 ## Opportunity / Distress Watch
 
 - Acquisition Opportunity: California, 아파트, 점수 92 (Add to executive opportunity review)
-- Refinancing Gap: Miami / Florida, 아파트, 점수 89 (Add to executive opportunity review)
-- Construction Financing Gap: Miami / Florida, 워크포스 하우징, 점수 87 (Add to executive opportunity review)
-- Acquisition Opportunity: Miami / Florida, 아파트, 점수 85 (Add to executive opportunity review)
-- Acquisition Opportunity: 기타 / 미확인, 아파트, 점수 85 (Add to executive opportunity review)
+- Construction Financing Gap: Connecticut, 아파트, 점수 92 (Add to executive opportunity review)
+- Acquisition Opportunity: 기타 / 미확인, 아파트, 점수 87 (Add to executive opportunity review)
+- Refinancing Gap: Miami / Florida, 아파트, 점수 87 (Add to executive opportunity review)
+- Office-to-Residential Conversion Opportunity: New York, 오피스-주거 전환, 점수 85 (Add to executive opportunity review)
 
 ## 추천 경영진 액션
 

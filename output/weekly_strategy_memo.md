@@ -1,20 +1,20 @@
 # US Multifamily Weekly Strategy Memo
 
-Generated: 2026-12-16 10:06:11
+Generated: 2026-12-17 03:02:37
 
-- Total articles reviewed: 79
-- High-priority article count: 46
-- Market-signal article count: 37
-- Strategy-briefing article count: 51
+- Total articles reviewed: 80
+- High-priority article count: 48
+- Market-signal article count: 35
+- Strategy-briefing article count: 52
 - LLM prompt pack: llm_prompt_pack.md
 
 ## Executive Takeaways
 
-- The most common strategic theme is Developer Strategy, suggesting this should be the first weekly review lens.
+- The most common strategic theme is Institutional Flow, suggesting this should be the first weekly review lens.
 - The most common market focus is Other / Unknown, based on the current strategy-briefing article set.
-- The memo includes 36 Must Read article(s) and 43 high-Woomi-relevance article(s).
+- The memo includes 33 Must Read article(s) and 42 high-Woomi-relevance article(s).
 - The most common numeric market signal is Deal Size Signal, based on market-signal articles.
-- Repeated decision-use labels include Track Developer Strategy, Track Institutional Capital Flow, Track Financing Conditions.
+- Repeated decision-use labels include Track Institutional Capital Flow, Track Developer Strategy, Track Financing Conditions.
 
 ## Trend Alert Summary
 
@@ -143,70 +143,69 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Key Themes This Week
 
-- Developer Strategy: 29 article(s). Top example: Monday Properties JV Snags $157M for Stamford Office Conversion.
-- Institutional Flow: 25 article(s). Top example: Local Partnership Acquires 75-Unit Multifamily Property in Los Angeles.
-- Financing Risk: 23 article(s). Top example: Monday Properties JV Snags $157M for Stamford Office Conversion.
-- Regulation Risk: 5 article(s). Top example: Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro Detroit.
+- Institutional Flow: 27 article(s). Top example: Amonte Living Acquires 99-Unit Seattle Apartment Community for $22.4M.
+- Developer Strategy: 27 article(s). Top example: Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut.
+- Financing Risk: 17 article(s). Top example: Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut.
+- Regulation Risk: 4 article(s). Top example: Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments.
 
 ## Financing & Capital Markets
 
-- Monday Properties JV Snags $157M for Stamford Office Conversion (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $157m, $157 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/monday-properties-jv-snags-157m-for-stamford-office-conversion/)
-- Torchlight Investors Buys $245M Non-Performing Loan of Santa Monica Multifamily (Commercial Observer, Core Multifamily News, score 77, Review): Monitor financing conditions because the article includes acquisition, loan, multifamily and $245m, $245 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/torchlight-investors-buys-245m-non-performing-loan-santa-monica-multifamily/)
-- Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro Detroit (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, affordable housing, apartment and $31.2m, $31.2 million, 251 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/jonathan-rose-to-invest-31-2m-for-preservation-of-545-affordable-housing-units-in-metro-detroit/)
-- Northmarq Arranges $15M Financing for 155-Unit Multifamily Property in MN (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $15m, $15.4 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/northmarq-arranges-15m-financing-for-155-unit-multifamily-property-in-mn/)
-- Jefferson Apartment Group Closes Another Q4 Refinance Deal (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, cbre, construction and $68.5 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/j-optimist-park-refi/)
+- Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, construction and $157m, $157 million, 463 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/joint-venture-receives-157m-construction-loan-for-multifamily-redevelopment-in-stamford-connecticut/)
+- Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $15.4m, $15.4 million, 155 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/northmarq-provides-15-4m-in-acquisition-financing-for-minnesota-multifamily-property/)
+- Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M (Connect CRE California, Regional / California / LA Sources, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $31.1m, $31.1 million, $230,370, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/faulkner-and-jsb-capital-buy-east-bay-apartment-community-for-31-1m/)
 - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M (Connect CRE Phoenix, Site / Parcel Source Expansion, score 98, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $26.9m, $26.85 million, $118,805, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/oak-residential-partners-affiliate-buys-phoenix-apartment-community-for-26-9m/)
-- W&D Arranges $71.1M Refinance for Denver-Area Multifamily Community (Yield PRO, Core Multifamily News, score 88, Must Read): Monitor financing conditions because the article includes capital markets, garden-style, loan and $71.1m, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/timberline-farms/)
-- Torchlight Investors Acquires Note Secured By Santa Monica Apartments For $245M (Bisnow, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, developer and $245m, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.bisnow.com/news/los-angeles/multifamily/torchlight-investors-acquires-nonperforming-note-secured-by-santa-monica-apartments-for-245m)
+- Lightstone Capital Refis North Carolina Apartments With $24M Loan (Commercial Observer, Core Multifamily News, score 90, Must Read): Monitor financing conditions because the article includes apartment, apartments, loan and $24m, $24 million, $3.2 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/lightstone-capital-cary-north-carolina-apartments/)
 - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments (Connect CRE South Florida, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, berkadia and $15.5m, $15.5 million, $18 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/berkadia-arranges-15-5m-refinancing-for-pompano-beach-apartments/)
-- Confluence Companies Scores $71.1M Refi on Arvada Apartment Community (Connect CRE, Core Multifamily News, score 99, Must Read): Monitor financing conditions because the article includes apartment, apartments, financing and $71.1m, $71.1 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/confluence-companies-scores-71-1m-refi-on-arvada-apartment-community/)
+- Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community (Connect CRE Atlanta, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $97.1m, $97.1 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/portman-led-team-procures-97-1m-construction-loan-for-alpharetta-rental-community/)
+- Marcus & Millichap Arranges Sale and Financing of 64-Unit Soho Apartments in Dallas Texas (Yield PRO, Core Multifamily News, score 96, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and no specific number, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/soho-apartments-in-dallas/)
+- Drew Capital Arranges $70M in Financing for Newark Apartment Complex (REBusiness Online, Site / Parcel Source Expansion, score 96, Must Read): Monitor financing conditions because the article includes affordable housing, apartment, apartments and $70m, $70 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/drew-capital-arranges-70m-in-financing-for-newark-apartment-complex/)
+- Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale (Connect CRE Apartments, Site / Parcel Source Expansion, score 88, Must Read): Monitor financing conditions because the article includes apartment, apartments, financing and 99%, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/marcus-millichap-brokers-sale-arranges-financing-for-lake-highlands-apartment-sale/)
 
 ## Supply / Demand Signals
 
-- Marcus & Millichap Brokers $10.3M Sale of Manhattan Apartment Building (REBusiness Online, Site / Parcel Source Expansion, score 95, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in New York City / New York. [Link](https://rebusinessonline.com/marcus-millichap-brokers-10-3m-sale-of-manhattan-apartment-building/)
-- Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro Detroit (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, affordable housing, apartment and $31.2m, $31.2 million, 251 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/jonathan-rose-to-invest-31-2m-for-preservation-of-545-affordable-housing-units-in-metro-detroit/)
-- Jonathan Rose Companies Preserves Affordable Housing at Three Detroit-Area Communities Through Major Rehabilitation and Long-Term Financing (Yield PRO, Core Multifamily News, score 54, Monitor): Monitor financing conditions because the article includes affordable housing, development, financing and $31.2 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/autumn-ridge-village/)
-- Bergen County Luxury Multifamily Community Trades for $25.37M (Yield PRO, Core Multifamily News, score 87, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Other / Unknown. [Link](https://yieldpro.com/2026/12/new-bridge-crossing/)
+- Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, construction and $157m, $157 million, 463 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/joint-venture-receives-157m-construction-loan-for-multifamily-redevelopment-in-stamford-connecticut/)
+- Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments (Connect CRE South Florida, Site / Parcel Source Expansion, score 94, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Miami / Florida. [Link](https://www.connectcre.com/stories/kolter-using-live-local-act-for-302-boca-raton-workforce-apartments/)
+- 3Point Capital Acquires 126-Unit Notch8 Apartments in Tacoma, Washington (REBusiness Online, Site / Parcel Source Expansion, score 81, Review): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Seattle. [Link](https://rebusinessonline.com/3point-capital-acquires-126-unit-notch8-apartments-in-tacoma-washington/)
+- Wisconsin Investor Buys Broward County Rental for $107M (Commercial Observer, Core Multifamily News, score 77, Review): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Other / Unknown. [Link](https://commercialobserver.com/2026/12/priderock-capital-partners-mlg-capital-pembroke-pines-landings-apartments/)
+- Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $15.4m, $15.4 million, 155 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/northmarq-provides-15-4m-in-acquisition-financing-for-minnesota-multifamily-property/)
+- 232 apartments on the rise at 2859 W. Francis Ave. in Westlake (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://la.urbanize.city/post/232-apartments-rise-2859-w-francis-ave-westlake)
 - Socialist Affordable Housing Haven Heads to Foreclosure Sale by Flagstar Bank (Commercial Observer, Core Multifamily News, score 84, Review): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Other / Unknown. [Link](https://commercialobserver.com/2026/12/bronx-park-east-foreclosure-sale-flagstar-bank/)
-- Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino (Urbanize LA, Regional / California / LA Sources, score 80, Review): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Other / Unknown. [Link](https://la.urbanize.city/post/apartment-tower-mercedes-benz-dealership-pitched-16741-ventura-blvd-encino)
 - New look for 90-unit development at 253 S. Los Robles Ave. in Pasadena (Urbanize LA, Regional / California / LA Sources, score 55, Monitor): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Colorado. [Link](https://la.urbanize.city/post/new-look-90-unit-development-253-s-los-robles-ave-pasadena)
 - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community (Connect CRE Atlanta, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $97.1m, $97.1 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/portman-led-team-procures-97-1m-construction-loan-for-alpharetta-rental-community/)
-- Milhaus Spending $132M on High-End Bee Cave Rental Community (Connect CRE Texas, Site / Parcel Source Expansion, score 85, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Austin / Texas. [Link](https://www.connectcre.com/stories/milhaus-spending-132m-on-high-end-bee-cave-rental-community/)
-- Greystar, Merrimack College Complete Two Student Housing Projects in Metro Boston (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes construction, development, financing and 180 units, 54 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/greystar-merrimack-college-complete-two-student-housing-projects-in-metro-boston/)
+- Drew Capital Arranges $70M in Financing for Newark Apartment Complex (REBusiness Online, Site / Parcel Source Expansion, score 96, Must Read): Monitor financing conditions because the article includes affordable housing, apartment, apartments and $70m, $70 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/drew-capital-arranges-70m-in-financing-for-newark-apartment-complex/)
 
 ## Policy & Regulation Watch
 
-- Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro Detroit (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, affordable housing, apartment and $31.2m, $31.2 million, 251 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/jonathan-rose-to-invest-31-2m-for-preservation-of-545-affordable-housing-units-in-metro-detroit/)
-- Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino (Urbanize LA, Regional / California / LA Sources, score 80, Review): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Other / Unknown. [Link](https://la.urbanize.city/post/apartment-tower-mercedes-benz-dealership-pitched-16741-ventura-blvd-encino)
 - Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments (Connect CRE South Florida, Site / Parcel Source Expansion, score 94, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Miami / Florida. [Link](https://www.connectcre.com/stories/kolter-using-live-local-act-for-302-boca-raton-workforce-apartments/)
-- City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Los Angeles / California. [Link](https://la.urbanize.city/post/city-planning-commission-greenlights-250-apartments-1350-n-western-ave-hollywood)
+- 232 apartments on the rise at 2859 W. Francis Ave. in Westlake (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://la.urbanize.city/post/232-apartments-rise-2859-w-francis-ave-westlake)
+- Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino (Urbanize LA, Regional / California / LA Sources, score 80, Review): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Other / Unknown. [Link](https://la.urbanize.city/post/apartment-tower-mercedes-benz-dealership-pitched-16741-ventura-blvd-encino)
 - High Street Greenlit for 350 Atlanta Apartment Units (Connect CRE Atlanta, Site / Parcel Source Expansion, score 88, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Atlanta / Georgia. [Link](https://www.connectcre.com/stories/high-street-greenlit-for-350-atlanta-apartment-units/)
 
 ## Institutional Flow / Deals
 
-- Local Partnership Acquires 75-Unit Multifamily Property in Los Angeles (REBusiness Online, Site / Parcel Source Expansion, score 98, Must Read): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://rebusinessonline.com/local-partnership-acquires-75-unit-multifamily-property-in-los-angeles/)
-- Monday Properties JV Snags $157M for Stamford Office Conversion (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $157m, $157 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/monday-properties-jv-snags-157m-for-stamford-office-conversion/)
-- Torchlight Investors Buys $245M Non-Performing Loan of Santa Monica Multifamily (Commercial Observer, Core Multifamily News, score 77, Review): Monitor financing conditions because the article includes acquisition, loan, multifamily and $245m, $245 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/torchlight-investors-buys-245m-non-performing-loan-santa-monica-multifamily/)
-- Marcus & Millichap Brokers $10.3M Sale of Manhattan Apartment Building (REBusiness Online, Site / Parcel Source Expansion, score 95, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in New York City / New York. [Link](https://rebusinessonline.com/marcus-millichap-brokers-10-3m-sale-of-manhattan-apartment-building/)
-- Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro Detroit (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, affordable housing, apartment and $31.2m, $31.2 million, 251 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/jonathan-rose-to-invest-31-2m-for-preservation-of-545-affordable-housing-units-in-metro-detroit/)
-- Northmarq Arranges $15M Financing for 155-Unit Multifamily Property in MN (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $15m, $15.4 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/northmarq-arranges-15m-financing-for-155-unit-multifamily-property-in-mn/)
-- Jefferson Apartment Group Closes Another Q4 Refinance Deal (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, cbre, construction and $68.5 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/j-optimist-park-refi/)
+- Amonte Living Acquires 99-Unit Seattle Apartment Community for $22.4M (Connect CRE Apartments, Site / Parcel Source Expansion, score 81, Review): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://www.connectcre.com/stories/amonte-living-acquires-99-unit-seattle-apartment-community-for-22-4m/)
+- Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, construction and $157m, $157 million, 463 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/joint-venture-receives-157m-construction-loan-for-multifamily-redevelopment-in-stamford-connecticut/)
+- 3Point Capital Acquires 126-Unit Notch8 Apartments in Tacoma, Washington (REBusiness Online, Site / Parcel Source Expansion, score 81, Review): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Seattle. [Link](https://rebusinessonline.com/3point-capital-acquires-126-unit-notch8-apartments-in-tacoma-washington/)
+- Wisconsin Investor Buys Broward County Rental for $107M (Commercial Observer, Core Multifamily News, score 77, Review): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Other / Unknown. [Link](https://commercialobserver.com/2026/12/priderock-capital-partners-mlg-capital-pembroke-pines-landings-apartments/)
+- Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $15.4m, $15.4 million, 155 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/northmarq-provides-15-4m-in-acquisition-financing-for-minnesota-multifamily-property/)
+- American Landmark Acquires 350-Unit Apartment Community in Grand Prairie, Texas (REBusiness Online, Site / Parcel Source Expansion, score 87, Must Read): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://rebusinessonline.com/american-landmark-acquires-350-unit-apartment-community-in-grand-prairie-texas/)
+- Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M (Connect CRE California, Regional / California / LA Sources, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $31.1m, $31.1 million, $230,370, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/faulkner-and-jsb-capital-buy-east-bay-apartment-community-for-31-1m/)
 - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M (Connect CRE Phoenix, Site / Parcel Source Expansion, score 98, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $26.9m, $26.85 million, $118,805, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/oak-residential-partners-affiliate-buys-phoenix-apartment-community-for-26-9m/)
-- W&D Arranges $71.1M Refinance for Denver-Area Multifamily Community (Yield PRO, Core Multifamily News, score 88, Must Read): Monitor financing conditions because the article includes capital markets, garden-style, loan and $71.1m, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/timberline-farms/)
 - Wealthspire Adds $6B GenTrust in Multi-Family Office Push (WealthManagement Real Estate, Institutional Real Estate / Capital Markets, score 67, Monitor): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://www.wealthmanagement.com/ria-news/wealthspire-adds-gentrust-in-multi-family-office-push)
+- Essex Three-Twelve Brokers Sale of Bucktown Multifamily Property (Connect CRE Apartments, Site / Parcel Source Expansion, score 91, Must Read): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://www.connectcre.com/stories/essex-three-twelve-brokers-sale-of-bucktown-multifamily-property/)
 
 ## Developer Strategy / Innovation
 
-- Monday Properties JV Snags $157M for Stamford Office Conversion (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $157m, $157 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/monday-properties-jv-snags-157m-for-stamford-office-conversion/)
-- Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro Detroit (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, affordable housing, apartment and $31.2m, $31.2 million, 251 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/jonathan-rose-to-invest-31-2m-for-preservation-of-545-affordable-housing-units-in-metro-detroit/)
-- Northmarq Arranges $15M Financing for 155-Unit Multifamily Property in MN (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $15m, $15.4 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/northmarq-arranges-15m-financing-for-155-unit-multifamily-property-in-mn/)
-- Jefferson Apartment Group Closes Another Q4 Refinance Deal (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, cbre, construction and $68.5 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/j-optimist-park-refi/)
-- 3D Investments Spends $23M on Res Community in L.A.’s NoHo Arts District (Connect CRE Apartments, Site / Parcel Source Expansion, score 72, Review): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://www.connectcre.com/stories/3d-investments-spends-23m-on-res-community-in-l-a-s-noho-arts-district/)
-- Torchlight Investors Acquires Note Secured By Santa Monica Apartments For $245M (Bisnow, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, developer and $245m, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.bisnow.com/news/los-angeles/multifamily/torchlight-investors-acquires-nonperforming-note-secured-by-santa-monica-apartments-for-245m)
+- Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, construction and $157m, $157 million, 463 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/joint-venture-receives-157m-construction-loan-for-multifamily-redevelopment-in-stamford-connecticut/)
+- Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments (Connect CRE South Florida, Site / Parcel Source Expansion, score 94, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Miami / Florida. [Link](https://www.connectcre.com/stories/kolter-using-live-local-act-for-302-boca-raton-workforce-apartments/)
+- Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $15.4m, $15.4 million, 155 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/northmarq-provides-15-4m-in-acquisition-financing-for-minnesota-multifamily-property/)
+- Redmond Active Adult Community Fetches $112.5M (Connect CRE, Core Multifamily News, score 93, Must Read): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://www.connectcre.com/stories/redmond-active-adult-community-fetches-112-5m/)
+- Alliance Residential to Develop 320-Unit Apartment Community in Chamblee, Georgia (REBusiness Online, Site / Parcel Source Expansion, score 78, Review): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://rebusinessonline.com/alliance-residential-to-develop-320-unit-apartment-community-in-chamblee-georgia/)
 - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments (Connect CRE South Florida, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, berkadia and $15.5m, $15.5 million, $18 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/berkadia-arranges-15-5m-refinancing-for-pompano-beach-apartments/)
 - 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment (Connect CRE Phoenix, Site / Parcel Source Expansion, score 85, Must Read): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://www.connectcre.com/stories/334-unit-luxury-apartment-community-opens-at-phoenix-mall-redevelopment/)
-- Jonathan Rose Companies Preserves Affordable Housing at Three Detroit-Area Communities Through Major Rehabilitation and Long-Term Financing (Yield PRO, Core Multifamily News, score 54, Monitor): Monitor financing conditions because the article includes affordable housing, development, financing and $31.2 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/autumn-ridge-village/)
-- $75M in Financing Arranged for Luxury Milpitas Apartment Community (Connect CRE California, Regional / California / LA Sources, score 100, Must Read): Monitor financing conditions because the article includes apartment, development, financing and 98%, $75m, $75 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/75m-in-financing-arranged-for-luxury-milpitas-apartment-community/)
+- 3D Investments Spends $23M on Res Community in L.A.’s NoHo Arts District (Connect CRE California, Regional / California / LA Sources, score 82, Review): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://www.connectcre.com/stories/3d-investments-spends-23m-on-res-community-in-l-a-s-noho-arts-district/)
+- Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin (Connect CRE California, Regional / California / LA Sources, score 88, Must Read): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://www.connectcre.com/stories/burnham-ward-intracorp-break-ground-on-16-acre-mixed-use-project-in-tustin/)
+- 232 apartments on the rise at 2859 W. Francis Ave. in Westlake (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://la.urbanize.city/post/232-apartments-rise-2859-w-francis-ave-westlake)
 
 ## Implications for Woomi / US Residential Developer Strategy
 
@@ -216,55 +215,56 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Recommended Follow-up Actions
 
-- Read full article: Local Partnership Acquires 75-Unit Multifamily Property in Los Angeles (REBusiness Online)
-- Read full article: Monday Properties JV Snags $157M for Stamford Office Conversion (Connect CRE)
-- Add to weekly strategy memo: Torchlight Investors Buys $245M Non-Performing Loan of Santa Monica Multifamily (Commercial Observer)
-- Read full article: Marcus & Millichap Brokers $10.3M Sale of Manhattan Apartment Building (REBusiness Online)
-- Read full article: Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro Detroit (REBusiness Online)
-- Read full article: Northmarq Arranges $15M Financing for 155-Unit Multifamily Property in MN (Connect CRE)
-- Read full article: Jefferson Apartment Group Closes Another Q4 Refinance Deal (Yield PRO)
+- Add to weekly strategy memo: Amonte Living Acquires 99-Unit Seattle Apartment Community for $22.4M (Connect CRE Apartments)
+- Read full article: Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut (REBusiness Online)
+- Read full article: Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments (Connect CRE South Florida)
+- Track source for follow-up: 3Point Capital Acquires 126-Unit Notch8 Apartments in Tacoma, Washington (REBusiness Online)
+- Track source for follow-up: Wisconsin Investor Buys Broward County Rental for $107M (Commercial Observer)
+- Read full article: Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property (REBusiness Online)
+- Read full article: American Landmark Acquires 350-Unit Apartment Community in Grand Prairie, Texas (REBusiness Online)
+- Read full article: Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M (Connect CRE California)
 - Read full article: Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M (Connect CRE Phoenix)
-- Read full article: W&D Arranges $71.1M Refinance for Denver-Area Multifamily Community (Yield PRO)
 - Add to weekly strategy memo: Wealthspire Adds $6B GenTrust in Multi-Family Office Push (WealthManagement Real Estate)
-- Track source for follow-up: 3D Investments Spends $23M on Res Community in L.A.’s NoHo Arts District (Connect CRE Apartments)
-- Read full article: Torchlight Investors Acquires Note Secured By Santa Monica Apartments For $245M (Bisnow)
+- Read full article: Lightstone Capital Refis North Carolina Apartments With $24M Loan (Commercial Observer)
+- Read full article: Essex Three-Twelve Brokers Sale of Bucktown Multifamily Property (Connect CRE Apartments)
+- Read full article: Redmond Active Adult Community Fetches $112.5M (Connect CRE)
+- Read full article: Lincoln Property, Prospect Ridge Buy 108-Unit 515 Ninth Avenue for $54M (Commercial Observer)
+- Track source for follow-up: Alliance Residential to Develop 320-Unit Apartment Community in Chamblee, Georgia (REBusiness Online)
+- Add to weekly strategy memo: Institutional Property Advisors Closes $41M Three-Property Apartment Portfolio Sale in Coastal New Haven County (Yield PRO)
 - Read full article: Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments (Connect CRE South Florida)
-- Read full article: Confluence Companies Scores $71.1M Refi on Arvada Apartment Community (Connect CRE)
 - Read full article: 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment (Connect CRE Phoenix)
-- Read full article: Kidder Mathews Arranges $1.35M Sale of Highland Flats a 13-Unit Apartment Complex in Pasco Washington (Yield PRO)
-- Read full article: Berkadia Originates $16.97M Acquisition Loan for Austin Texas Apartments (Yield PRO)
-- Add to weekly strategy memo: Jonathan Rose Companies Preserves Affordable Housing at Three Detroit-Area Communities Through Major Rehabilitation and Long-Term Financing (Yield PRO)
-- Read full article: $75M in Financing Arranged for Luxury Milpitas Apartment Community (Connect CRE California)
-- Read full article: Bergen County Luxury Multifamily Community Trades for $25.37M (Yield PRO)
+- Track source for follow-up: 3D Investments Spends $23M on Res Community in L.A.’s NoHo Arts District (Connect CRE California)
+- Read full article: Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin (Connect CRE California)
+- Read full article: 232 apartments on the rise at 2859 W. Francis Ave. in Westlake (Urbanize LA)
+- Read full article: Jarbou Ronnisch Construction Breaks Ground on Detroit Multifamily Development (Connect CRE Apartments)
 - Track source for follow-up: Socialist Affordable Housing Haven Heads to Foreclosure Sale by Flagstar Bank (Commercial Observer)
-- Track source for follow-up: Permits Filed For 1217 52nd Avenue in Melrose, Oakland (SF YIMBY)
-- Track source for follow-up: McShane Construction to Bring 40 Affordable Apartments for Adults 55 and Over to Channahon Illinois (Yield PRO)
-- Track source for follow-up: Nauset Construction Completes Luxury Chestnut Hill Mixed-Use (Connect CRE)
-- Read full article: Atto Properties Advances $118M Mixed-Use Development in L.A.’s Koreatown (Connect CRE)
-- Track source for follow-up: Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino (Urbanize LA)
-- Add to weekly strategy memo: Settlement Housing Fund, Hudson Companies Buy Bronx Multifamily Building (Commercial Observer)
+- Track source for follow-up: Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood (Yield PRO)
+- Read full article: Third Lake Development Lands Kissimmee Site for 246-Unit Multifamily Project (Connect CRE Apartments)
+- Add to weekly strategy memo: David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 50 Years of Family Ownership (Yield PRO)
+- Add to weekly strategy memo: Essex Three-Twelve Brokers Sale of Six-Unit Multifamily Property in Bucktown (Yield PRO)
 - Add to weekly strategy memo: New look for 90-unit development at 253 S. Los Robles Ave. in Pasadena (Urbanize LA)
 - Read full article: Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community (Connect CRE Atlanta)
-- Read full article: U.S. Poised for CRE Recovery in 2027, Led by Alternative Sectors: Brookfield (Commercial Observer)
-- Read full article: Milhaus Spending $132M on High-End Bee Cave Rental Community (Connect CRE Texas)
-- Read full article: Greystar, Merrimack College Complete Two Student Housing Projects in Metro Boston (REBusiness Online)
-- Track source for follow-up: Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise Valley Mall (Connect CRE Apartments)
-- Read full article: Jones Street Completes Financing for Class A Multifamily in South Boston (Connect CRE Apartments)
+- Read full article: Marcus & Millichap Arranges Sale and Financing of 64-Unit Soho Apartments in Dallas Texas (Yield PRO)
+- Read full article: Drew Capital Arranges $70M in Financing for Newark Apartment Complex (REBusiness Online)
+- Read full article: Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale (Connect CRE Apartments)
+- Read full article: Marcus & Millichap Arranges Sale of 102-Unit Multifamily Property in Chippewa Falls Wisconsin (Yield PRO)
+- Read full article: Atto Properties Advances $118M Mixed-Use Development in L.A.’s Koreatown (Connect CRE California)
+- Track source for follow-up: Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino (Urbanize LA)
+- Add to weekly strategy memo: Settlement Housing Fund, Hudson Companies Buy Bronx Multifamily Building (Commercial Observer)
+- Track source for follow-up: Housing Planned At 2003 Broadway, Curtis Park, Sacramento (SF YIMBY)
+- Read full article: The 10 Largest CMBS Financings of 2026 (Commercial Observer)
 - Read full article: Affordable housing breaks ground at 1756 Colorado Blvd. in Pasadena (Urbanize LA)
-- Track source for follow-up: Fed increases pressure on more apartment loans: CRED iQ (Multifamily Dive)
-- Read full article: Formal Application For 55 Lapu-Lapu Street, SoMa, San Francisco (SF YIMBY)
+- Read full article: Milhaus Spending $132M on High-End Bee Cave Rental Community (Connect CRE Texas)
+- Track source for follow-up: Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise Valley Mall (Connect CRE Phoenix)
+- Read full article: 54-unit affordable housing complex underway at 29125 Agoura Rd. (Urbanize LA)
 - Read full article: Meeting Today For Financing Oak Hill Apartments, San Quentin (SF YIMBY)
-- Read full article: Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments (Connect CRE South Florida)
-- Read full article: TPG Lends $157M on Stamford, Conn., Office-to-Resi Conversion (Commercial Observer)
-- Read full article: Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M (Connect CRE California)
+- Track source for follow-up: Walker Webcast: Cityview’s Sean Burton on Multifamily Investment Opportunities and Working with Policymakers (Connect CRE)
+- Read full article: Monday Properties JV Snags $157M for Stamford Office Conversion (Connect CRE Apartments)
+- Add to weekly strategy memo: Torchlight Investors Buys $245M Non-Performing Loan of Santa Monica Multifamily (Commercial Observer)
 - Read full article: ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE Phoenix)
-- Add to weekly strategy memo: Corient to Acquire $21B Multi-Family Office (WealthManagement Real Estate)
 - Read full article: 400-Unit Mesa, AZ Apartment Community Trades for $120M (Connect CRE Phoenix)
-- Read full article: City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood (Urbanize LA)
 - Read full article: Miami Condo Developer Secures $60M Construction Loan (Connect CRE South Florida)
 - Add to weekly strategy memo: Greystar Adds 317 Units to Atlanta-Area Portfolio (Connect CRE Atlanta)
-- Read full article: NR Inks $130M Construction Loan for Miami Apartments (Connect CRE South Florida)
-- Read full article: SoCal's priciest zip codes, Downtown Inglewood struggles, and more (Urbanize LA)
 - Read full article: High Street Greenlit for 350 Atlanta Apartment Units (Connect CRE Atlanta)
 - Read full article: Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica (Urbanize LA)
 
@@ -272,9 +272,9 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 84
-- LA lifecycle watch items: 43
-- Stage mix: Unknown Stage: 54, Early Site Signal: 2, Refinancing / Recapitalization: 7, Delivery / Opening: 8, Site Acquisition / Site Control: 8
+- Lifecycle records: 89
+- LA lifecycle watch items: 47
+- Stage mix: Unknown Stage: 60, Early Site Signal: 2, Site Acquisition / Site Control: 11, Refinancing / Recapitalization: 6, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -282,11 +282,11 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 84
-- Newly detected projects: 36
+- Lifecycle transitions analyzed: 89
+- Newly detected projects: 41
 - Forward progression projects: 0
-- Possible stalled projects: 0
-- LA lifecycle transition watch items: 40
+- Possible stalled projects: 1
+- LA lifecycle transition watch items: 44
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -294,11 +294,11 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 663
-- Canonical projects: 173
-- Duplicate project clusters: 112
-- Persistent assets tracked: 173
-- LA persistent asset watch items: 99
+- Raw project references: 687
+- Canonical projects: 186
+- Duplicate project clusters: 119
+- Persistent assets tracked: 186
+- LA persistent asset watch items: 109
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -306,11 +306,11 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 173
+- Signals evaluated: 186
 - Institutional-grade signals: 16
-- High-confidence signals: 47
-- Weak/noisy signals: 104
-- High-confidence watchlist items: 47
+- High-confidence signals: 50
+- Weak/noisy signals: 114
+- High-confidence watchlist items: 50
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 
 
@@ -319,7 +319,7 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 ## Dashboard Summary
 
 - Dashboard cards: 38
-- Dashboard watchlist items: 98
+- Dashboard watchlist items: 94
 - Recommended focus: Review General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica and related high-confidence project signals.
 - Start with `executive_dashboard_brief.md`, then review `dashboard_cards.csv` and `dashboard_watchlists.csv` for future dashboard inputs.
 

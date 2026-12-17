@@ -1,66 +1,63 @@
 # Development Lifecycle Report
 
-Generated: 2026-12-16 10:06:39
+Generated: 2026-12-17 03:02:59
 
-- Total lifecycle records: 84
+- Total lifecycle records: 89
 
 ## Lifecycle Stage Distribution
 
-- Unknown Stage: 54
-- Delivery / Opening: 8
-- Site Acquisition / Site Control: 8
-- Refinancing / Recapitalization: 7
-- Entitlement Under Review: 4
+- Unknown Stage: 60
+- Site Acquisition / Site Control: 11
+- Refinancing / Recapitalization: 6
+- Delivery / Opening: 5
 - Early Site Signal: 2
+- Vertical Construction: 2
+- Entitlement Under Review: 2
 - Distressed / Stalled: 1
 
 ## Top Development Timing Opportunities
 
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Unknown Stage, Southern California, lifecycle_opportunity_score 100.
 - General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica: Early Site Signal, Santa Monica, lifecycle_opportunity_score 100.
-- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing / Recapitalization, South Florida, lifecycle_opportunity_score 97.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Unknown Stage, Atlanta, lifecycle_opportunity_score 97.
-- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing / Recapitalization, South Florida, lifecycle_opportunity_score 94.
+- Disposition / Exit - Dallas / Texas - Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale: Site Acquisition / Site Control, Dallas, lifecycle_opportunity_score 100.
+- Construction Financing - Connecticut - Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford,...: Refinancing / Recapitalization, Connecticut, lifecycle_opportunity_score 99.
+- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing / Recapitalization, South Florida, lifecycle_opportunity_score 96.
+- General Project Signal - Santa Monica / California - 54-unit affordable housing complex underway at 29125 Agoura Rd.: Unknown Stage, National, lifecycle_opportunity_score 96.
+- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Unknown Stage, Atlanta, lifecycle_opportunity_score 95.
+- General Project Signal - Las Vegas / Nevada - The 10 Largest CMBS Financings of 2026: Unknown Stage, Las Vegas, lifecycle_opportunity_score 95.
+- Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut: Refinancing / Recapitalization, Unknown, lifecycle_opportunity_score 94.
 - 400-Unit Mesa, AZ Apartment Community Trades for $120M: Unknown Stage, Phoenix, lifecycle_opportunity_score 93.
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Unknown Stage, Atlanta, lifecycle_opportunity_score 93.
-- General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: Unknown Stage, Phoenix, lifecycle_opportunity_score 91.
-- Refinancing - Denver / Colorado - W&D Arranges $71.1M Refinance for Denver-Area Multifamily Community: Delivery / Opening, Denver, lifecycle_opportunity_score 89.
-- Local Partnership Acquires 75-Unit Multifamily Property in Los Angeles: Site Acquisition / Site Control, Hollywood, lifecycle_opportunity_score 88.
 
 ## Top Lifecycle Risks
 
 - Disposition / Exit - Other / Unknown - Socialist Affordable Housing Haven Heads to Foreclosure Sale by Flagstar Bank: Distressed / Stalled, Unknown, lifecycle_risk_score 92.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization, Atlanta, lifecycle_risk_score 61.
 - Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 60.
-- Refinancing - Phoenix / Arizona - Confluence Companies Scores $71.1M Refi on Arvada Apartment Community: Refinancing / Recapitalization, Phoenix, lifecycle_risk_score 60.
-- Recapitalization - Other / Unknown - Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro D...: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 60.
-- Recapitalization - Other / Unknown - Jonathan Rose Companies Preserves Affordable Housing at Three Detroit-Area Communities Thr...: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 54.
+- Refinancing - Miami / Florida - Lightstone Capital Refis North Carolina Apartments With $24M Loan: Refinancing / Recapitalization, Raleigh, lifecycle_risk_score 59.
+- Construction Financing - Connecticut - Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford,...: Refinancing / Recapitalization, Connecticut, lifecycle_risk_score 53.
 - Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 52.
-- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 52.
-- Acquisition - Miami / Florida - Berkadia Originates $16.97M Acquisition Loan for Austin Texas Apartments: Unknown Stage, Miami, lifecycle_risk_score 46.
-- Construction Financing - Sun Belt - Jefferson Apartment Group Closes Another Q4 Refinance Deal: Unknown Stage, Charlotte, lifecycle_risk_score 45.
+- Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 44.
+- Acquisition - California - Redmond Active Adult Community Fetches $112.5M: Unknown Stage, Seattle, lifecycle_risk_score 34.
+- Office-to-Residential Conversion - Other / Unknown - Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood: Unknown Stage, Unknown, lifecycle_risk_score 34.
+- Office-to-Residential Conversion - Colorado - New look for 90-unit development at 253 S. Los Robles Ave. in Pasadena: Unknown Stage, Colorado, lifecycle_risk_score 33.
 
 ## Projects Under Entitlement / Planning
 
 - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Under Review, Atlanta, lifecycle_opportunity_score 82.
-- City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Entitlement Under Review, Hollywood, lifecycle_opportunity_score 81.
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Entitlement Under Review, Los Angeles, lifecycle_opportunity_score 79.
 - Eight homes planned at 12439 Dahlia Avenue in El Monte: Entitlement Under Review, Los Angeles, lifecycle_opportunity_score 65.
 
 ## Construction-Ready / Construction-Start Signals
 
-- None detected.
+- Hillpointe Brings 288 Attainable Homes to Louisville with First Development in the City: Vertical Construction, Unknown, lifecycle_opportunity_score 85.
+- Development Start - Louisville / Kentucky - Hillpointe Brings 288 Attainable Homes to Louisville with First Development in the City: Vertical Construction, Louisville, lifecycle_opportunity_score 63.
 
 ## Delivery / Lease-Up Signals
 
-- Refinancing - Denver / Colorado - W&D Arranges $71.1M Refinance for Denver-Area Multifamily Community: Delivery / Opening, Denver, lifecycle_opportunity_score 89.
-- General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community: Delivery / Opening, California, lifecycle_opportunity_score 79.
-- Acquisition - Santa Monica / California - Torchlight Investors Acquires Note Secured By Santa Monica Apartments For $245M: Delivery / Opening, Santa Monica, lifecycle_opportunity_score 78.
-- Disposition / Exit - Other / Unknown - Bergen County Luxury Multifamily Community Trades for $25.37M: Delivery / Opening, Unknown, lifecycle_opportunity_score 78.
 - Acquisition - Santa Monica / California - Torchlight Investors Buys $245M Non-Performing Loan of Santa Monica Multifamily: Delivery / Opening, Santa Monica, lifecycle_opportunity_score 76.
-- Nauset Construction Completes Luxury Chestnut Hill Mixed-Use: Delivery / Opening, Unknown, lifecycle_opportunity_score 53.
-- 477-Unit West Side Square Opens Its Doors in Marion Neighborhood of Jersey City: Delivery / Opening, Jersey City, lifecycle_opportunity_score 53.
+- Apartment Prices Fall as Income Rises, Creating Opening: Delivery / Opening, Los Angeles, lifecycle_opportunity_score 53.
+- Essex Three-Twelve Brokers Sale of Bucktown Multifamily Property: Delivery / Opening, Unknown, lifecycle_opportunity_score 49.
 - 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment: Delivery / Opening, Phoenix, lifecycle_opportunity_score 49.
+- Disposition / Exit - Other / Unknown - Essex Three-Twelve Brokers Sale of Bucktown Multifamily Property: Delivery / Opening, Unknown, lifecycle_opportunity_score 38.
 
 ## Distressed / Stalled Lifecycle Signals
 
@@ -70,11 +67,10 @@ Generated: 2026-12-16 10:06:39
 
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization, Atlanta, lifecycle_risk_score 61.
 - Construction Financing - Miami / Florida - Miami Condo Developer Secures $60M Construction Loan: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 60.
-- Refinancing - Phoenix / Arizona - Confluence Companies Scores $71.1M Refi on Arvada Apartment Community: Refinancing / Recapitalization, Phoenix, lifecycle_risk_score 60.
-- Recapitalization - Other / Unknown - Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro D...: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 60.
-- Recapitalization - Other / Unknown - Jonathan Rose Companies Preserves Affordable Housing at Three Detroit-Area Communities Thr...: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 54.
+- Refinancing - Miami / Florida - Lightstone Capital Refis North Carolina Apartments With $24M Loan: Refinancing / Recapitalization, Raleigh, lifecycle_risk_score 59.
+- Construction Financing - Connecticut - Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford,...: Refinancing / Recapitalization, Connecticut, lifecycle_risk_score 53.
 - Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 52.
-- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Refinancing / Recapitalization, South Florida, lifecycle_risk_score 52.
+- Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut: Refinancing / Recapitalization, Unknown, lifecycle_risk_score 44.
 
 ## Implications for Woomi / Woomi Global
 
@@ -85,22 +81,22 @@ Generated: 2026-12-16 10:06:39
 
 - Monitor lifecycle signal for repeated confirmation: Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M.
 - Monitor lifecycle signal for repeated confirmation: General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica.
+- Monitor lifecycle signal for repeated confirmation: Disposition / Exit - Dallas / Texas - Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale.
+- Track lender, maturity, debt terms, and recapitalization need: Construction Financing - Connecticut - Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford,....
 - Track lender, maturity, debt terms, and recapitalization need: Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments.
+- Monitor lifecycle signal for repeated confirmation: General Project Signal - Santa Monica / California - 54-unit affordable housing complex underway at 29125 Agoura Rd..
 - Monitor lifecycle signal for repeated confirmation: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
-- Track lender, maturity, debt terms, and recapitalization need: Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments.
-- Monitor lifecycle signal for repeated confirmation: 400-Unit Mesa, AZ Apartment Community Trades for $120M.
-- Monitor lifecycle signal for repeated confirmation: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units.
-- Monitor lifecycle signal for repeated confirmation: General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise....
+- Monitor lifecycle signal for repeated confirmation: General Project Signal - Las Vegas / Nevada - The 10 Largest CMBS Financings of 2026.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 84
-- Newly detected projects: 36
+- Lifecycle transitions analyzed: 89
+- Newly detected projects: 41
 - Forward progression projects: 0
-- Possible stalled projects: 0
-- LA lifecycle transition watch items: 40
+- Possible stalled projects: 1
+- LA lifecycle transition watch items: 44
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -108,11 +104,11 @@ Generated: 2026-12-16 10:06:39
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 663
-- Canonical projects: 173
-- Duplicate project clusters: 112
-- Persistent assets tracked: 173
-- LA persistent asset watch items: 99
+- Raw project references: 687
+- Canonical projects: 186
+- Duplicate project clusters: 119
+- Persistent assets tracked: 186
+- LA persistent asset watch items: 109
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -120,10 +116,10 @@ Generated: 2026-12-16 10:06:39
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 173
+- Signals evaluated: 186
 - Institutional-grade signals: 16
-- High-confidence signals: 47
-- Weak/noisy signals: 104
-- High-confidence watchlist items: 47
+- High-confidence signals: 50
+- Weak/noisy signals: 114
+- High-confidence watchlist items: 50
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-16 10:06:39
+Generated: 2026-12-17 03:02:59
 
-- Total raw project references: 663
-- Total canonical projects: 173
-- Duplicate project clusters: 112
-- High-confidence project identities: 663
+- Total raw project references: 687
+- Total canonical projects: 186
+- Duplicate project clusters: 119
+- High-confidence project identities: 687
 - Low-confidence identities needing review: 0
-- LA / California project references: 324
+- LA / California project references: 367
 
 ## Top Repeated Projects
 
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: 59 occurrence(s), confidence 80.
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: 59 occurrence(s), confidence 80.
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: 59 occurrence(s), confidence 80.
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: 59 occurrence(s), confidence 80.
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: 59 occurrence(s), confidence 80.
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: 59 occurrence(s), confidence 80.
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: 59 occurrence(s), confidence 80.
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: 59 occurrence(s), confidence 80.
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: 59 occurrence(s), confidence 80.
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: 59 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

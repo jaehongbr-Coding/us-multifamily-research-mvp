@@ -1,73 +1,72 @@
 # Deal & Project Pipeline Report
 
-Generated: 2026-12-16 10:06:19
+Generated: 2026-12-17 03:02:43
 
-- Total deal/project signals found: 61
-- High deal intelligence count: 8
+- Total deal/project signals found: 62
+- High deal intelligence count: 6
 
 ## Top 10 Deal / Project Signals
 
+- Construction Financing - Connecticut - Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford,...: Construction Financing, Connecticut, score 95. Pricing benchmark.
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Acquisition, California, score 93. Pricing benchmark.
-- Acquisition - Miami / Florida - Berkadia Originates $16.97M Acquisition Loan for Austin Texas Apartments: Acquisition, Miami / Florida, score 85. Pricing benchmark.
-- Construction Financing - Sun Belt - Jefferson Apartment Group Closes Another Q4 Refinance Deal: Construction Financing, Sun Belt, score 85. Capital market signal.
+- Acquisition - Other / Unknown - Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property: Acquisition, Other / Unknown, score 85. Pricing benchmark.
 - Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing, Miami / Florida, score 85. Capital market signal.
 - Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Acquisition, Phoenix / Arizona, score 84. Pricing benchmark.
-- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Construction Financing, Miami / Florida, score 83. Capital market signal.
 - Office-to-Residential Conversion - New York - Monday Properties JV Snags $157M for Stamford Office Conversion: Office-to-Residential Conversion, New York, score 81. Pricing benchmark.
-- Refinancing - Denver / Colorado - W&D Arranges $71.1M Refinance for Denver-Area Multifamily Community: Refinancing, Denver / Colorado, score 81. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
+- General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica: General Project Signal, Santa Monica / California, score 74. Underwriting benchmark.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Construction Financing, Atlanta / Georgia, score 73. Capital market signal.
 
 ## California / LA Deal Watch
 
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Acquisition, California, score 93. Pricing benchmark.
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Acquisition, Los Angeles / California, score 75. Pricing benchmark.
-- JV / Partnership - Los Angeles / California - Local Partnership Acquires 75-Unit Multifamily Property in Los Angeles: JV / Partnership, Los Angeles / California, score 74. Pricing benchmark.
-- General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community: General Project Signal, California, score 63. Capital market signal.
+- Acquisition - California - Redmond Active Adult Community Fetches $112.5M: Acquisition, California, score 71. Pricing benchmark.
+- Acquisition - Los Angeles / California - 3D Investments Spends $23M on Res Community in L.A.’s NoHo Arts District: Acquisition, Los Angeles / California, score 59. Pricing benchmark.
 - Acquisition - Los Angeles / California - Eight homes planned at 12439 Dahlia Avenue in El Monte: Acquisition, Los Angeles / California, score 58. Pricing benchmark.
 - Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Acquisition, California, score 58. Entitlement / zoning watch.
 - Acquisition - Santa Monica / California - Torchlight Investors Buys $245M Non-Performing Loan of Santa Monica Multifamily: Acquisition, Santa Monica / California, score 57. Pricing benchmark.
-- Acquisition - Los Angeles / California - 3D Investments Spends $23M on Res Community in L.A.’s NoHo Arts District: Acquisition, Los Angeles / California, score 55. Pricing benchmark.
-- General Project Signal - Los Angeles / California - Atto Properties Advances $118M Mixed-Use Development in L.A.’s Koreatown: General Project Signal, Los Angeles / California, score 51. Underwriting benchmark.
+- Disposition / Exit - California - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin: Disposition / Exit, California, score 55. Entitlement / zoning watch.
+- General Project Signal - Los Angeles / California - Atto Properties Advances $118M Mixed-Use Development in L.A.’s Koreatown: General Project Signal, Los Angeles / California, score 53. Underwriting benchmark.
 
 ## GP / Developer Activity
 
+- Construction Financing - Connecticut - Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford,...: Construction Financing, Connecticut, score 95. Pricing benchmark.
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Acquisition, California, score 93. Pricing benchmark.
-- Acquisition - Miami / Florida - Berkadia Originates $16.97M Acquisition Loan for Austin Texas Apartments: Acquisition, Miami / Florida, score 85. Pricing benchmark.
-- Construction Financing - Sun Belt - Jefferson Apartment Group Closes Another Q4 Refinance Deal: Construction Financing, Sun Belt, score 85. Capital market signal.
+- Acquisition - Other / Unknown - Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property: Acquisition, Other / Unknown, score 85. Pricing benchmark.
 - Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing, Miami / Florida, score 85. Capital market signal.
 - Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Acquisition, Phoenix / Arizona, score 84. Pricing benchmark.
-- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Construction Financing, Miami / Florida, score 83. Capital market signal.
 - Office-to-Residential Conversion - New York - Monday Properties JV Snags $157M for Stamford Office Conversion: Office-to-Residential Conversion, New York, score 81. Pricing benchmark.
-- Refinancing - Denver / Colorado - W&D Arranges $71.1M Refinance for Denver-Area Multifamily Community: Refinancing, Denver / Colorado, score 81. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
+- General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica: General Project Signal, Santa Monica / California, score 74. Underwriting benchmark.
+- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
 
 ## Financing / Refinancing Signals
 
+- Construction Financing - Connecticut - Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford,...: Construction Financing, Connecticut, score 95. Pricing benchmark.
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Acquisition, California, score 93. Pricing benchmark.
-- Acquisition - Miami / Florida - Berkadia Originates $16.97M Acquisition Loan for Austin Texas Apartments: Acquisition, Miami / Florida, score 85. Pricing benchmark.
-- Construction Financing - Sun Belt - Jefferson Apartment Group Closes Another Q4 Refinance Deal: Construction Financing, Sun Belt, score 85. Capital market signal.
+- Acquisition - Other / Unknown - Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property: Acquisition, Other / Unknown, score 85. Pricing benchmark.
 - Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing, Miami / Florida, score 85. Capital market signal.
 - Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Acquisition, Phoenix / Arizona, score 84. Pricing benchmark.
-- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Construction Financing, Miami / Florida, score 83. Capital market signal.
 - Office-to-Residential Conversion - New York - Monday Properties JV Snags $157M for Stamford Office Conversion: Office-to-Residential Conversion, New York, score 81. Pricing benchmark.
-- Refinancing - Denver / Colorado - W&D Arranges $71.1M Refinance for Denver-Area Multifamily Community: Refinancing, Denver / Colorado, score 81. Capital market signal.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
-- Acquisition - Other / Unknown - Northmarq Arranges $15M Financing for 155-Unit Multifamily Property in MN: Acquisition, Other / Unknown, score 75. Pricing benchmark.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Construction Financing, Atlanta / Georgia, score 73. Capital market signal.
+- Acquisition - California - Redmond Active Adult Community Fetches $112.5M: Acquisition, California, score 71. Pricing benchmark.
+- General Project Signal - Las Vegas / Nevada - The 10 Largest CMBS Financings of 2026: General Project Signal, Las Vegas / Nevada, score 71. Capital market signal.
 
 ## Project Pipeline / Supply Signals
 
+- Construction Financing - Connecticut - Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford,...: Construction Financing, Connecticut, score 95. Pricing benchmark.
+- Acquisition - Other / Unknown - Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property: Acquisition, Other / Unknown, score 85. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Acquisition, Los Angeles / California, score 75. Pricing benchmark.
-- JV / Partnership - Other / Unknown - Greystar, Merrimack College Complete Two Student Housing Projects in Metro Boston: JV / Partnership, Other / Unknown, score 75. GP partnership reference.
 - General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica: General Project Signal, Santa Monica / California, score 74. Underwriting benchmark.
-- JV / Partnership - Los Angeles / California - Local Partnership Acquires 75-Unit Multifamily Property in Los Angeles: JV / Partnership, Los Angeles / California, score 74. Pricing benchmark.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
-- Disposition / Exit - Los Angeles / California - SoCal's priciest zip codes, Downtown Inglewood struggles, and more: Disposition / Exit, Los Angeles / California, score 71. Underwriting benchmark.
-- Acquisition - Other / Unknown - Marcus & Millichap Arranges $4.4M Sale of Multifamily Property in Richfield, Minnesota: Acquisition, Other / Unknown, score 65. Pricing benchmark.
-- Recapitalization - Other / Unknown - Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro D...: Recapitalization, Other / Unknown, score 65. Pricing benchmark.
-- Acquisition - Seattle - 3Point Capital Buys 126-Unit Tacoma Multifamily Community for $17.5M: Acquisition, Seattle, score 63. Pricing benchmark.
+- General Project Signal - Santa Monica / California - 54-unit affordable housing complex underway at 29125 Agoura Rd.: General Project Signal, Santa Monica / California, score 67. Underwriting benchmark.
+- Entitlement / Permitting - Los Angeles / California - 232 apartments on the rise at 2859 W. Francis Ave. in Westlake: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
+- Entitlement / Permitting - Miami / Florida - Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments: Entitlement / Permitting, Miami / Florida, score 63. Entitlement / zoning watch.
+- Acquisition - Los Angeles / California - Eight homes planned at 12439 Dahlia Avenue in El Monte: Acquisition, Los Angeles / California, score 58. Pricing benchmark.
+- Acquisition - Other / Unknown - Wisconsin Investor Buys Broward County Rental for $107M: Acquisition, Other / Unknown, score 57. Pricing benchmark.
 
 ## BTR / Modular / Innovation Signals
 
@@ -76,28 +75,26 @@ Generated: 2026-12-16 10:06:19
 
 ## Pricing / Cap Rate / Valuation Signals
 
+- Construction Financing - Connecticut - Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford,...: Construction Financing, Connecticut, score 95. Pricing benchmark.
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Acquisition, California, score 93. Pricing benchmark.
-- Acquisition - Miami / Florida - Berkadia Originates $16.97M Acquisition Loan for Austin Texas Apartments: Acquisition, Miami / Florida, score 85. Pricing benchmark.
+- Acquisition - Other / Unknown - Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property: Acquisition, Other / Unknown, score 85. Pricing benchmark.
 - Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Acquisition, Phoenix / Arizona, score 84. Pricing benchmark.
 - Office-to-Residential Conversion - New York - Monday Properties JV Snags $157M for Stamford Office Conversion: Office-to-Residential Conversion, New York, score 81. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Acquisition, Los Angeles / California, score 75. Pricing benchmark.
-- Acquisition - New York City / New York - Marcus & Millichap Brokers $10.3M Sale of Manhattan Apartment Building: Acquisition, New York City / New York, score 75. Pricing benchmark.
-- Acquisition - Other / Unknown - Northmarq Arranges $15M Financing for 155-Unit Multifamily Property in MN: Acquisition, Other / Unknown, score 75. Pricing benchmark.
-- JV / Partnership - Los Angeles / California - Local Partnership Acquires 75-Unit Multifamily Property in Los Angeles: JV / Partnership, Los Angeles / California, score 74. Pricing benchmark.
-- Acquisition - Miami / Florida - Corient to Acquire $21B Multi-Family Office: Acquisition, Miami / Florida, score 65. Pricing benchmark.
+- Acquisition - New York City / New York - Lincoln Property, Prospect Ridge Buy 108-Unit 515 Ninth Avenue for $54M: Acquisition, New York City / New York, score 72. Pricing benchmark.
+- Acquisition - California - Redmond Active Adult Community Fetches $112.5M: Acquisition, California, score 71. Pricing benchmark.
+- Acquisition - Phoenix / Arizona - ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M: Acquisition, Phoenix / Arizona, score 61. Pricing benchmark.
+- Acquisition - Los Angeles / California - 3D Investments Spends $23M on Res Community in L.A.’s NoHo Arts District: Acquisition, Los Angeles / California, score 59. Pricing benchmark.
 
 ## Deal / Project Signals By Residential Sector
 
-- Apartment: 31 deal/project signal(s)
-- Affordable Housing: 10 deal/project signal(s)
-- Multifamily: 9 deal/project signal(s)
-- Mixed-Use Residential: 3 deal/project signal(s)
+- Apartment: 35 deal/project signal(s)
+- Affordable Housing: 9 deal/project signal(s)
+- Multifamily: 7 deal/project signal(s)
+- Mixed-Use Residential: 4 deal/project signal(s)
+- Senior Housing: 4 deal/project signal(s)
 - Office-to-Residential Conversion: 2 deal/project signal(s)
-- General Residential: 2 deal/project signal(s)
-- Senior Housing: 2 deal/project signal(s)
-- Workforce Housing: 1 deal/project signal(s)
-- Student Housing: 1 deal/project signal(s)
+- General Residential: 1 deal/project signal(s)
 
 ## Canonical Deal Summary
 
@@ -109,7 +106,7 @@ Use those reports to separate repeated coverage from genuinely separate events.
 
 Developer, lender, capital partner, market, and deal edges are available in `relationship_graph_report.md`.
 - Fannie Mae -> fannie mae: Financing Relationship, score 100.
-- Greystar -> essex: JV / Partnership, score 96.
+- JLL -> jll: Financing Relationship, score 98.
 - Fannie Mae -> Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Acquisition / Buyer, score 95.
 - Fannie Mae -> California: Acquisition / Buyer, score 95.
 - Fannie Mae -> Southern California: Acquisition / Buyer, score 95.
@@ -123,11 +120,11 @@ Developer, lender, capital partner, market, and deal edges are available in `rel
 
 ## Recommended Follow-up Actions
 
+- Pricing benchmark: read `Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut` from REBusiness Online. Canonical market: Connecticut.
 - Pricing benchmark: read `Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M` from Connect CRE California. Canonical market: California.
-- Pricing benchmark: read `Berkadia Originates $16.97M Acquisition Loan for Austin Texas Apartments` from Yield PRO. Canonical market: Sun Belt.
-- Capital market signal: read `Jefferson Apartment Group Closes Another Q4 Refinance Deal` from Yield PRO. Canonical market: Sun Belt.
+- Pricing benchmark: read `Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property` from REBusiness Online. Canonical market: Other / Unknown.
 - Capital market signal: read `Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments` from Connect CRE South Florida. Canonical market: Sun Belt.
 - Pricing benchmark: read `Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M` from Connect CRE Phoenix. Canonical market: Sun Belt.
-- Capital market signal: read `NR Inks $130M Construction Loan for Miami Apartments` from Connect CRE South Florida. Canonical market: Sun Belt.
-- Pricing benchmark: read `Monday Properties JV Snags $157M for Stamford Office Conversion` from Connect CRE. Canonical market: New York.
-- Capital market signal: read `W&D Arranges $71.1M Refinance for Denver-Area Multifamily Community` from Yield PRO. Canonical market: Denver / Colorado.
+- Pricing benchmark: read `Monday Properties JV Snags $157M for Stamford Office Conversion` from Connect CRE Apartments. Canonical market: New York.
+- Pricing benchmark: read `Greystar Adds 317 Units to Atlanta-Area Portfolio` from Connect CRE Atlanta. Canonical market: Los Angeles.
+- Capital market signal: read `400-Unit Mesa, AZ Apartment Community Trades for $120M` from Connect CRE Phoenix. Canonical market: Sun Belt.

@@ -1,18 +1,18 @@
 # Routing Balance Report
 
-- Market Intelligence count: 11
-- Development Activity count: 58
-- GP / Capital Activity count: 8
-- Excluded count: 2
+- Market Intelligence count: 10
+- Development Activity count: 61
+- GP / Capital Activity count: 6
+- Excluded count: 3
 - Rent/Demand candidate count: 5
-- Project anchor article count: 53
-- Development-excluded transaction article count: 9
-- Low-value promotional excluded count: 2
-- Site / Parcel positive candidates count: 3
+- Project anchor article count: 58
+- Development-excluded transaction article count: 5
+- Low-value promotional excluded count: 3
+- Site / Parcel positive candidates count: 4
 - Site / Parcel excluded transaction count: 0
 - Source missing count: 0
 - Market missing count: 0
-- Stage missing count: 58
+- Stage missing count: 59
 
 ## Rent/Demand Titles
 - Multifamily Absorption Rate Jumps to Three-Year High
@@ -22,25 +22,27 @@
 - Multifamily Developer Confidence Weakens in Second Quarter
 
 ## Excluded Promotional Articles
+- Walker Webcast: Cityview’s Sean Burton on Multifamily Investment Opportunities and Working with Policymakers | promotional/event keyword: webcast
 - AI, Automation & the Future of Multifamily Finance | promotional/event keyword: whitepaper
 - Building Workforce Readiness for Multifamily Properties | promotional/event keyword: whitepaper
 
 ## Site / Parcel Included Examples
 - High Street Greenlit for 350 Atlanta Apartment Units | Development Activity | site/parcel signal with project anchor: acres + development/site signal
-- McShane Construction to Bring 40 Affordable Apartments for Adults 55 and Over to Channahon Illinois | Development Activity | site/parcel signal with project anchor: to build
+- Third Lake Development Lands Kissimmee Site for 246-Unit Multifamily Project | Development Activity | site/parcel signal with project anchor: parcel
+- Alliance Residential to Develop 320-Unit Apartment Community in Chamblee, Georgia | Development Activity | site/parcel signal with project anchor: acres + development/site signal
 - 73 homes coming to Lakewood and Glendora | Development Activity | site/parcel signal with project anchor: to build
 
 ## Site / Parcel Excluded Transaction Examples
 - None
 
 ## Sample Validation
-- Berkadia Originates $16.97M Acquisition Loan for Austin Texas Apartments | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 217-unit; project/asset term: community)
-- Jefferson Apartment Group Closes Another Q4 Refinance Deal | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 350-unit; execution milestone: delivered; project/asset term: community; project financing tied to anchor: construction financing; named asset/project hint: j optimist park)
-- Torchlight Investors Acquires Note Secured By Santa Monica Apartments For $245M | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 249-unit; project/asset term: apartments)
-- TPG Lends $157M on Stamford, Conn., Office-to-Resi Conversion | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 463 apartments; address/street: 900 long ridge road; project/asset term: apartments; project financing tied to anchor: construction financing)
+- 232 apartments on the rise at 2859 W. Francis Ave. in Westlake | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (unit/site count: 232 apartments; address/street: 2859 w. francis ave; site/parcel signal: site; project/asset term: project)
+- 54-unit affordable housing complex underway at 29125 Agoura Rd. | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (unit/site count: 54-unit; address/street: 29125 agoura rd; project/asset term: community)
+- Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 155 units; project/asset term: development; project financing tied to anchor: acquisition financing)
+- Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (address/street: 900 long ridge road; project/asset term: development; project financing tied to anchor: construction loan)
 - Monday Properties JV Snags $157M for Stamford Office Conversion | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 463-unit; address/street: 900 long ridge rd; project/asset term: development; project financing tied to anchor: construction financing)
-- Northmarq Arranges $15M Financing for 155-Unit Multifamily Property in MN | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 155-unit; address/street: 2040 prairie rose drive; project/asset term: development; project financing tied to anchor: acquisition financing)
-- SoCal's priciest zip codes, Downtown Inglewood struggles, and more | Development Activity | rent_demand=No | development_project_anchor: Construction Start (unit/site count: 11 apartments; execution milestone: groundbreaking; project/asset term: project)
-- City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (unit/site count: 250 apartments; address/street: 250 apartments at 1350 n. western ave; execution milestone: proposed; site/parcel signal: site; project/asset term: project)
-- Greystar, Merrimack College Complete Two Student Housing Projects in Metro Boston | Development Activity | rent_demand=No | development milestone or entitlement signal has display priority
-- Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro Detroit | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 153 units; project/asset term: development)
+- Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 128-unit; project/asset term: community)
+- Miami Condo Developer Secures $60M Construction Loan | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (project/asset term: development; project financing tied to anchor: construction loan)
+- 400-Unit Mesa, AZ Apartment Community Trades for $120M | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 400-unit; address/street: 10141 e. williams field rd; project/asset term: community)
+- Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 335-unit; project/asset term: community; project financing tied to anchor: construction loan)
+- Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 135-unit; project/asset term: community)

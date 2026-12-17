@@ -1,11 +1,11 @@
 # Persistent Asset Memory Report
 
-Generated: 2026-12-16 10:06:39
+Generated: 2026-12-17 03:02:59
 
-- Total persistent assets tracked: 173
-- Newly detected assets: 143
+- Total persistent assets tracked: 186
+- Newly detected assets: 156
 - Progressing assets: 0
-- Possible stalled assets: 5
+- Possible stalled assets: 6
 
 ## Highest Priority Asset Watch Items
 
@@ -13,38 +13,38 @@ Generated: 2026-12-16 10:06:39
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Priority Asset Watch, Unknown Stage, score 90.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Priority Asset Watch, Unknown Stage, score 87.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Priority Asset Watch, Unknown Stage, score 87.
-- General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community: Priority Asset Watch, Delivery / Opening, score 86.
-- General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: Priority Asset Watch, Unknown Stage, score 85.
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Priority Asset Watch, Entitlement Under Review, score 83.
-- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Priority Asset Watch, Unknown Stage, score 80.
-- Entitlement / Permitting - National - Permits Filed For 1217 52nd Avenue in Melrose, Oakland: Priority Asset Watch, Site Acquisition / Site Control, score 78.
-- 73 homes coming to Lakewood and Glendora: Priority Asset Watch, Site Acquisition / Site Control, score 76.
+- General Project Signal - Las Vegas / Nevada - The 10 Largest CMBS Financings of 2026: Priority Asset Watch, Unknown Stage, score 87.
+- General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: Priority Asset Watch, Unknown Stage, score 86.
+- Disposition / Exit - Dallas / Texas - Marcus & Millichap Arranges Sale and Financing of 64-Unit Soho Apartments in Dallas Texas: Priority Asset Watch, Site Acquisition / Site Control, score 84.
+- Disposition / Exit - California - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin: Priority Asset Watch, Site Acquisition / Site Control, score 82.
+- General Project Signal - Los Angeles / California - Atto Properties Advances $118M Mixed-Use Development in L.A.’s Koreatown: Priority Asset Watch, Early Site Signal, score 82.
+- Acquisition - Atlanta / Georgia - Alliance Residential to Develop 320-Unit Apartment Community in Chamblee, Georgia: Priority Asset Watch, Site Acquisition / Site Control, score 82.
 
 ## Assets With Repeated Financing Signals
 
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Priority Asset Watch, Unknown Stage, score 90.
-- Acquisition - Other / Unknown - Northmarq Arranges $15M Financing for 155-Unit Multifamily Property in MN: Priority Asset Watch, Unknown Stage, score 75.
+- Construction Financing - Connecticut - Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford,...: Priority Asset Watch, Refinancing / Recapitalization, score 79.
+- Acquisition - Other / Unknown - Northmarq Provides $15.4M in Acquisition Financing for Minnesota Multifamily Property: Priority Asset Watch, Unknown Stage, score 76.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Strategic Asset Watch, Refinancing / Recapitalization, score 74.
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Strategic Asset Watch, Unknown Stage, score 74.
-- Acquisition - Miami / Florida - Berkadia Originates $16.97M Acquisition Loan for Austin Texas Apartments: Strategic Asset Watch, Unknown Stage, score 73.
-- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Strategic Asset Watch, Refinancing / Recapitalization, score 73.
+- Office-to-Residential Conversion - Other / Unknown - Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood: Strategic Asset Watch, Unknown Stage, score 74.
 - Entitlement / Permitting - Miami / Florida - Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments: Strategic Asset Watch, Refinancing / Recapitalization, score 72.
-- Refinancing - Phoenix / Arizona - Confluence Companies Scores $71.1M Refi on Arvada Apartment Community: Strategic Asset Watch, Refinancing / Recapitalization, score 72.
-- Construction Financing - Miami / Florida - NR Inks $130M Construction Loan for Miami Apartments: Strategic Asset Watch, Refinancing / Recapitalization, score 71.
-- Refinancing - Denver / Colorado - W&D Arranges $71.1M Refinance for Denver-Area Multifamily Community: Strategic Asset Watch, Delivery / Opening, score 70.
+- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Strategic Asset Watch, Refinancing / Recapitalization, score 72.
+- Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Strategic Asset Watch, Unknown Stage, score 70.
+- Acquisition - Santa Monica / California - Torchlight Investors Buys $245M Non-Performing Loan of Santa Monica Multifamily: Strategic Asset Watch, Delivery / Opening, score 66.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Strategic Asset Watch, Entitlement Under Review, score 60.
 
 ## Assets With Repeated Entitlement Signals
 
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Priority Asset Watch, Unknown Stage, score 87.
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Priority Asset Watch, Entitlement Under Review, score 83.
-- Entitlement / Permitting - National - Permits Filed For 1217 52nd Avenue in Melrose, Oakland: Priority Asset Watch, Site Acquisition / Site Control, score 78.
-- Office-to-Residential Conversion - New York - Monday Properties JV Snags $157M for Stamford Office Conversion: Priority Asset Watch, Unknown Stage, score 76.
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Priority Asset Watch, Entitlement Under Review, score 75.
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Strategic Asset Watch, Unknown Stage, score 74.
+- Entitlement / Permitting - Los Angeles / California - 232 apartments on the rise at 2859 W. Francis Ave. in Westlake: Priority Asset Watch, Unknown Stage, score 78.
+- Office-to-Residential Conversion - New York - Monday Properties JV Snags $157M for Stamford Office Conversion: Priority Asset Watch, Unknown Stage, score 77.
+- General Project Signal - Los Angeles / California - Atto Properties Advances $118M Mixed-Use Development in L.A.’s Koreatown: Priority Asset Watch, Site Acquisition / Site Control, score 75.
+- Apartment Prices Fall as Income Rises, Creating Opening: Priority Asset Watch, Delivery / Opening, score 75.
+- Office-to-Residential Conversion - Other / Unknown - Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood: Strategic Asset Watch, Unknown Stage, score 74.
 - Entitlement / Permitting - Miami / Florida - Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments: Strategic Asset Watch, Refinancing / Recapitalization, score 72.
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: Strategic Asset Watch, Site Acquisition / Site Control, score 65.
-- Recapitalization - Other / Unknown - Jonathan Rose to Invest $31.2M for Preservation of 545 Affordable Housing Units in Metro D...: Strategic Asset Watch, Unknown Stage, score 64.
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: Strategic Asset Watch, Site Acquisition / Site Control, score 60.
+- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: Strategic Asset Watch, Unknown Stage, score 68.
+- Wisconsin Investor Buys Broward County Rental for $107M: Strategic Asset Watch, Unknown Stage, score 66.
+- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: Strategic Asset Watch, Unknown Stage, score 65.
 
 ## Recurring Asset Signals
 
@@ -52,12 +52,12 @@ Generated: 2026-12-16 10:06:39
 - Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: Priority Asset Watch, Unknown Stage, score 90.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Priority Asset Watch, Unknown Stage, score 87.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Priority Asset Watch, Unknown Stage, score 87.
-- General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community: Priority Asset Watch, Delivery / Opening, score 86.
-- General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: Priority Asset Watch, Unknown Stage, score 85.
-- Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood: Priority Asset Watch, Entitlement Under Review, score 83.
-- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Priority Asset Watch, Unknown Stage, score 80.
-- Entitlement / Permitting - National - Permits Filed For 1217 52nd Avenue in Melrose, Oakland: Priority Asset Watch, Site Acquisition / Site Control, score 78.
-- 73 homes coming to Lakewood and Glendora: Priority Asset Watch, Site Acquisition / Site Control, score 76.
+- General Project Signal - Las Vegas / Nevada - The 10 Largest CMBS Financings of 2026: Priority Asset Watch, Unknown Stage, score 87.
+- General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: Priority Asset Watch, Unknown Stage, score 86.
+- Disposition / Exit - Dallas / Texas - Marcus & Millichap Arranges Sale and Financing of 64-Unit Soho Apartments in Dallas Texas: Priority Asset Watch, Site Acquisition / Site Control, score 84.
+- Disposition / Exit - California - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin: Priority Asset Watch, Site Acquisition / Site Control, score 82.
+- General Project Signal - Los Angeles / California - Atto Properties Advances $118M Mixed-Use Development in L.A.’s Koreatown: Priority Asset Watch, Early Site Signal, score 82.
+- Acquisition - Atlanta / Georgia - Alliance Residential to Develop 320-Unit Apartment Community in Chamblee, Georgia: Priority Asset Watch, Site Acquisition / Site Control, score 82.
 
 ## Implications for Woomi / Woomi Global
 
@@ -70,19 +70,19 @@ Generated: 2026-12-16 10:06:39
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - California - Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: General Project Signal - California - $75M in Financing Arranged for Luxury Milpitas Apartment Community.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: General Project Signal - Las Vegas / Nevada - The 10 Largest CMBS Financings of 2026.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise....
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Los Angeles / California - City Planning Commission greenlights 250 apartments at 1350 N. Western Ave. in Hollywood.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - Dallas / Texas - Marcus & Millichap Arranges Sale and Financing of 64-Unit Soho Apartments in Dallas Texas.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - California - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin.
 
 
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 173
+- Signals evaluated: 186
 - Institutional-grade signals: 16
-- High-confidence signals: 47
-- Weak/noisy signals: 104
-- High-confidence watchlist items: 47
+- High-confidence signals: 50
+- Weak/noisy signals: 114
+- High-confidence watchlist items: 50
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-17 03:02:59
+Generated: 2026-12-18 01:58:23
 
-- Total raw project references: 687
-- Total canonical projects: 186
-- Duplicate project clusters: 119
-- High-confidence project identities: 687
+- Total raw project references: 622
+- Total canonical projects: 163
+- Duplicate project clusters: 108
+- High-confidence project identities: 622
 - Low-confidence identities needing review: 0
-- LA / California project references: 367
+- LA / California project references: 341
 
 ## Top Repeated Projects
 
-- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - David Betesh of ICON Real Estate Advisors Arranges Cliffside Park Multifamily Sale After 5...: 60 occurrence(s), confidence 80.
+- Entitlement / Permitting - Other / Unknown - State-Mandated Rezonings Have Unlocked Housing Development This Year In Boston's Suburbs: 40 occurrence(s), confidence 80.
+- Entitlement / Permitting - Other / Unknown - State-Mandated Rezonings Have Unlocked Housing Development This Year In Boston's Suburbs: 40 occurrence(s), confidence 80.
+- Entitlement / Permitting - Other / Unknown - State-Mandated Rezonings Have Unlocked Housing Development This Year In Boston's Suburbs: 40 occurrence(s), confidence 80.
+- Entitlement / Permitting - Other / Unknown - State-Mandated Rezonings Have Unlocked Housing Development This Year In Boston's Suburbs: 40 occurrence(s), confidence 80.
+- Entitlement / Permitting - Other / Unknown - State-Mandated Rezonings Have Unlocked Housing Development This Year In Boston's Suburbs: 40 occurrence(s), confidence 80.
+- Entitlement / Permitting - Other / Unknown - State-Mandated Rezonings Have Unlocked Housing Development This Year In Boston's Suburbs: 40 occurrence(s), confidence 80.
+- Entitlement / Permitting - Other / Unknown - State-Mandated Rezonings Have Unlocked Housing Development This Year In Boston's Suburbs: 40 occurrence(s), confidence 80.
+- Entitlement / Permitting - Other / Unknown - State-Mandated Rezonings Have Unlocked Housing Development This Year In Boston's Suburbs: 40 occurrence(s), confidence 80.
+- Entitlement / Permitting - Other / Unknown - State-Mandated Rezonings Have Unlocked Housing Development This Year In Boston's Suburbs: 40 occurrence(s), confidence 80.
+- Entitlement / Permitting - Other / Unknown - State-Mandated Rezonings Have Unlocked Housing Development This Year In Boston's Suburbs: 40 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

@@ -1,32 +1,32 @@
 # LLM Prompt Quality Report
 
-Generated: 2026-12-17 03:02:43
+Generated: 2026-12-18 01:58:05
 
-- Total prompts reviewed: 52
-- Average prompt quality score: 91.7
-- Excellent prompts: 41
-- Good prompts: 11
+- Total prompts reviewed: 47
+- Average prompt quality score: 93.7
+- Excellent prompts: 42
+- Good prompts: 5
 - Needs Improvement prompts: 0
 - Poor prompts: 0
 
 ## Top 5 Strongest Prompts
 
-- 98 (Excellent): Amonte Living Acquires 99-Unit Seattle Apartment Community for $22.4M
-- 98 (Excellent): Joint Venture Receives $157M Construction Loan for Multifamily Redevelopment in Stamford, Connecticut
-- 98 (Excellent): Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments
-- 98 (Excellent): 3Point Capital Acquires 126-Unit Notch8 Apartments in Tacoma, Washington
-- 98 (Excellent): Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M
+- 98 (Excellent): Seattle Social Housing Developer Closes $68M West Seattle Apartment Buy
+- 98 (Excellent): Doral JV Eyeing Nearly 900 Apartment Units
+- 98 (Excellent): ORIX Inks $83M Loan to Buy Buckhead Apartment Property
+- 98 (Excellent): Fairstead Acquires Houston Affordable Apartments, Upgrades on Way
+- 98 (Excellent): Diamond Bar LA Fitness Property Sells for $16.47M in Sale-Leaseback Deal
 
 ## Top 5 Weakest Prompts
 
-- 74 (Good): Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood - Missing: missing extracted numbers; missing market focus; missing market signal
-- 74 (Good): Marcus & Millichap Arranges Sale of 102-Unit Multifamily Property in Chippewa Falls Wisconsin - Missing: missing extracted numbers; missing market focus; missing market signal
-- 82 (Good): American Landmark Acquires 350-Unit Apartment Community in Grand Prairie, Texas - Missing: missing extracted numbers; missing market signal
-- 82 (Good): Alliance Residential to Develop 320-Unit Apartment Community in Chamblee, Georgia - Missing: missing extracted numbers; missing market signal
+- 74 (Good): Tishman Speyer Enters UK BTR Market: The London Deal Sheet - Missing: missing extracted numbers; missing market focus; missing market signal
 - 82 (Good): 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment - Missing: missing extracted numbers; missing market signal
+- 82 (Good): Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin - Missing: missing extracted numbers; missing market signal
+- 82 (Good): 3 multifamily projects start in Seattle, Chicago, Tennessee - Missing: missing extracted numbers; missing market signal
+- 82 (Good): Housing Planned At 2003 Broadway, Curtis Park, Sacramento - Missing: missing extracted numbers; missing market signal
 
 ## Common Missing Context Issues
 
-- missing market signal: 20
-- missing market focus: 12
-- missing extracted numbers: 9
+- missing market signal: 13
+- missing market focus: 7
+- missing extracted numbers: 5

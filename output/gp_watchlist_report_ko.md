@@ -1,37 +1,37 @@
 # 한국어 GP Watchlist
 
-- 생성 시각: 2026-12-17 03:02:36
+- 생성 시각: 2026-12-18 01:58:00
 - 참고 원문 파일: `gp_watchlist_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 주요 GP Watchlist
 
-- Fannie Mae: 기타 / 미확인, 일반 주거, 점수 81 (Tier 2 High Potential GP; Potential GP partnership candidate)
-- Avenue Realty Capital: 기타 / 미확인, 일반 주거, 점수 68 (Tier 3 Monitoring GP; Potential GP partnership candidate)
-- JLL: 기타 / 미확인, 일반 주거, 점수 68 (Tier 3 Monitoring GP; Potential GP partnership candidate)
-- Greystar: 기타 / 미확인, 일반 주거, 점수 68 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
-- Advertisement Advertisement IHP Capital Partners: 기타 / 미확인, 일반 주거, 점수 67 (Tier 3 Monitoring GP; Potential GP partnership candidate)
+- Fannie Mae: 기타 / 미확인, 일반 주거, 점수 80 (Tier 2 High Potential GP; Potential GP partnership candidate)
+- Greystar: 기타 / 미확인, 일반 주거, 점수 75 (Tier 2 High Potential GP; Potential GP partnership candidate)
+- CBRE: 기타 / 미확인, 일반 주거, 점수 68 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
+- Marcus & Millichap: 기타 / 미확인, 일반 주거, 점수 66 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
 - Kennedy Wilson: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; LA / California developer strategy watch)
 - EBSCO Real Estate: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Freddie Mac: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Toll Brothers Apartment Living: 기타 / 미확인, 일반 주거, 점수 63 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Bell Partners: 기타 / 미확인, 일반 주거, 점수 61 (Tier 3 Monitoring GP; Potential GP partnership candidate)
+- Multifamily Broward County Investments: 기타 / 미확인, 일반 주거, 점수 60 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 
 ## 기관자본 연결성
 
-- Fannie Mae: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; Potential JV / Partnership Signal)
+- Greystar: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; Potential JV / Partnership Signal)
 - Kennedy Wilson: 기타 / 미확인, 어포더블 하우징, 점수 100 (Operational / Platform Investment; GP Capability Benchmark Signal)
 - Marcus & Millichap: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; GP Capability Benchmark Signal)
-- Avenue Realty Capital: 기타 / 미확인, 아파트, 점수 98 (Capital Inflow; Potential JV / Partnership Signal)
-- JLL: 기타 / 미확인, 아파트, 점수 98 (Capital Inflow; Potential JV / Partnership Signal)
+- Fannie Mae: 기타 / 미확인, 아파트, 점수 99 (Capital Inflow; Potential JV / Partnership Signal)
+- Toll Brothers Apartment Living: 기타 / 미확인, 아파트, 점수 98 (Capital Outflow / Exit; Potential JV / Partnership Signal)
 
 ## JV / Partnership 가능성
 
+- Greystar → JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: JV / Partnership, 점수 89
+- Greystar → Miami / Florida: JV / Partnership, 점수 89
+- Greystar → South Florida: JV / Partnership, 점수 89
 - Toll Brothers Apartment Living → JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, 점수 86
 - Toll Brothers Apartment Living → Phoenix: JV / Partnership, 점수 86
-- Toll Brothers Apartment Living → Phoenix / Arizona: JV / Partnership, 점수 86
-- JV / Partnership - Los Angeles / California - 73 homes coming to Lakewood and Glendora → Los Angeles / California: JV / Partnership, 점수 48
-- JV / Partnership - Other / Unknown - Why Cityview partnered with a tech-focused firm to buy in Boston, LA → JV / Partnership - Other / Unknown - Why Cityview partnered with a tech-focused firm to buy in Boston, LA: JV / Partnership, 점수 37
 
 ## 우미 파트너십 관점
 

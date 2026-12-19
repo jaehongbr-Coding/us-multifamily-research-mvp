@@ -1,6 +1,6 @@
 # CoStar Manual Intake Report
 
-Generated: 2026-12-18 01:58:05
+Generated: 2026-12-19 01:55:56
 
 This report covers manually exported CoStar files placed in `input/costar/`.
 The collector does not scrape CoStar, automate login, or bypass paywalls.

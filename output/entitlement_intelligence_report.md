@@ -1,59 +1,60 @@
 # Entitlement Intelligence Report
 
-Generated: 2026-12-18 01:58:21
+Generated: 2026-12-19 01:56:30
 
-- Total entitlement signals detected: 15
+- Total entitlement signals detected: 16
 
 ## Top Entitlement Opportunities
 
 - Entitlement Approval in Atlanta: Approved / Entitled, entitlement_opportunity_score 60. Track construction-ready pipeline and comparable sponsor execution.
 - Zoning / Rezoning in Los Angeles: Approved / Entitled, entitlement_opportunity_score 55. Monitor entitlement status for repeated confirmation.
+- Entitlement Approval in Los Angeles: Approved / Entitled, entitlement_opportunity_score 55. Track construction-ready pipeline and comparable sponsor execution.
+- Entitlement Approval in Los Angeles: Approved / Entitled, entitlement_opportunity_score 55. Track construction-ready pipeline and comparable sponsor execution.
 - Density Bonus / TOC in Los Angeles: Unknown Stage, entitlement_opportunity_score 53. Benchmark density bonus / TOC use and project economics.
-- Density Bonus / TOC in Los Angeles: Unknown Stage, entitlement_opportunity_score 53. Benchmark density bonus / TOC use and project economics.
-- CEQA / Environmental Review in California: Under Review, entitlement_opportunity_score 50. Track local planning filings, approval body, sponsor, and entitlement precedent.
 - Entitlement Approval in Sacramento: Early Planning, entitlement_opportunity_score 45. Track local planning filings, approval body, sponsor, and entitlement precedent.
-- CEQA / Environmental Review in Other / Unknown: Under Review, entitlement_opportunity_score 35. Monitor CEQA timeline, appeals, and environmental review milestones.
+- CEQA / Environmental Review in Los Angeles: Under Review, entitlement_opportunity_score 35. Monitor CEQA timeline, appeals, and environmental review milestones.
 - CEQA / Environmental Review in Los Angeles: Under Review, entitlement_opportunity_score 30. Monitor CEQA timeline, appeals, and environmental review milestones.
-- Zoning / Rezoning in Los Angeles: Unknown Stage, entitlement_opportunity_score 30. Monitor entitlement status for repeated confirmation.
+- Entitlement Approval in Los Angeles: Early Planning, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Los Angeles / California: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 
 ## Top Entitlement Risks
 
-- CEQA / Environmental Review in California: Under Review, entitlement_risk_score 65. Track local planning filings, approval body, sponsor, and entitlement precedent.
-- CEQA / Environmental Review in Other / Unknown: Under Review, entitlement_risk_score 65. Monitor CEQA timeline, appeals, and environmental review milestones.
 - CEQA / Environmental Review in Los Angeles: Under Review, entitlement_risk_score 65. Monitor CEQA timeline, appeals, and environmental review milestones.
-- Zoning / Rezoning in Los Angeles: Unknown Stage, entitlement_risk_score 43. Monitor entitlement status for repeated confirmation.
+- CEQA / Environmental Review in Los Angeles: Under Review, entitlement_risk_score 65. Monitor CEQA timeline, appeals, and environmental review milestones.
 - Zoning / Rezoning in Los Angeles: Approved / Entitled, entitlement_risk_score 35. Monitor entitlement status for repeated confirmation.
-- Density Bonus / TOC in Los Angeles: Unknown Stage, entitlement_risk_score 28. Benchmark density bonus / TOC use and project economics.
+- Entitlement Approval in Los Angeles: Approved / Entitled, entitlement_risk_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Density Bonus / TOC in Los Angeles: Unknown Stage, entitlement_risk_score 28. Benchmark density bonus / TOC use and project economics.
 - Entitlement Approval in Los Angeles / California: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in South Florida: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
+- Entitlement Approval in Unknown: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
+- Entitlement Approval in Unknown: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Unknown: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
 
 ## Planning / Approval Signals
 
 - Entitlement Approval in Atlanta: Approved / Entitled, entitlement_opportunity_score 60. Track construction-ready pipeline and comparable sponsor execution.
+- Entitlement Approval in Los Angeles: Approved / Entitled, entitlement_opportunity_score 55. Track construction-ready pipeline and comparable sponsor execution.
+- Entitlement Approval in Los Angeles: Approved / Entitled, entitlement_opportunity_score 55. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Sacramento: Early Planning, entitlement_opportunity_score 45. Track local planning filings, approval body, sponsor, and entitlement precedent.
+- Entitlement Approval in Los Angeles: Early Planning, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Los Angeles / California: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in South Florida: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Nyc: Early Planning, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in Unknown: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Unknown: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Unknown: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 
 ## Density Bonus / TOC Signals
 
 - Density Bonus / TOC in Los Angeles: Unknown Stage, entitlement_opportunity_score 53. Benchmark density bonus / TOC use and project economics.
-- Density Bonus / TOC in Los Angeles: Unknown Stage, entitlement_opportunity_score 53. Benchmark density bonus / TOC use and project economics.
 
 ## CEQA / Environmental Review Signals
 
-- CEQA / Environmental Review in California: Under Review, entitlement_risk_score 65. Track local planning filings, approval body, sponsor, and entitlement precedent.
-- CEQA / Environmental Review in Other / Unknown: Under Review, entitlement_risk_score 65. Monitor CEQA timeline, appeals, and environmental review milestones.
+- CEQA / Environmental Review in Los Angeles: Under Review, entitlement_risk_score 65. Monitor CEQA timeline, appeals, and environmental review milestones.
 - CEQA / Environmental Review in Los Angeles: Under Review, entitlement_risk_score 65. Monitor CEQA timeline, appeals, and environmental review milestones.
 
 ## Affordable Housing Requirement Signals
 
+- Entitlement Approval in Los Angeles: Approved / Entitled, entitlement_opportunity_score 55. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in South Florida: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 
 ## Office-to-Residential Conversion Signals
@@ -68,12 +69,12 @@ Generated: 2026-12-18 01:58:21
 
 ## Recommended Entitlement Follow-up Actions
 
-- Track local planning filings, approval body, sponsor, and entitlement precedent: CEQA / Environmental Review in California.
-- Monitor CEQA timeline, appeals, and environmental review milestones: CEQA / Environmental Review in Other / Unknown.
+- Monitor CEQA timeline, appeals, and environmental review milestones: CEQA / Environmental Review in Los Angeles.
 - Monitor CEQA timeline, appeals, and environmental review milestones: CEQA / Environmental Review in Los Angeles.
 - Track construction-ready pipeline and comparable sponsor execution: Entitlement Approval in Atlanta.
 - Monitor entitlement status for repeated confirmation: Zoning / Rezoning in Los Angeles.
-- Benchmark density bonus / TOC use and project economics: Density Bonus / TOC in Los Angeles.
+- Track construction-ready pipeline and comparable sponsor execution: Entitlement Approval in Los Angeles.
+- Track construction-ready pipeline and comparable sponsor execution: Entitlement Approval in Los Angeles.
 - Benchmark density bonus / TOC use and project economics: Density Bonus / TOC in Los Angeles.
 - Track local planning filings, approval body, sponsor, and entitlement precedent: Entitlement Approval in Sacramento.
 
@@ -81,8 +82,8 @@ Generated: 2026-12-18 01:58:21
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 77
-- LA lifecycle watch items: 44
-- Stage mix: Unknown Stage: 53, Early Site Signal: 1, Site Acquisition / Site Control: 9, Refinancing / Recapitalization: 7, Entitlement Under Review: 4
+- Lifecycle records: 94
+- LA lifecycle watch items: 49
+- Stage mix: Early Site Signal: 3, Site Acquisition / Site Control: 15, Unknown Stage: 55, Refinancing / Recapitalization: 8, Delivery / Opening: 9
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

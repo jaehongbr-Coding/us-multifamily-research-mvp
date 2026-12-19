@@ -1,45 +1,51 @@
 # Opportunity Deduplication Report
 
-Generated: 2026-12-18 01:58:21
+Generated: 2026-12-19 01:56:30
 
-- Total duplicate clusters: 6
+- Total duplicate clusters: 11
 - Opportunities removed via deduplication: 0
 - Distress inflation prevented: 0
 
 ## Strongest Multi-Source Confirmed Opportunities
 
-- Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Miami / Florida, 2 related row(s), opportunity score 88, distress score 67.
-- Continuum Partners Receives $30.7M Loan For Refinancing of Office, Retail Building in Denver: Denver / Colorado, 2 related row(s), opportunity score 80, distress score 61.
+- JLL Capital Markets Arranges $49.1M Refinancing for The Vantage Apartments in Jacksonville: Florida, 2 related row(s), opportunity score 89, distress score 67.
+- Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Colorado: Colorado, 2 related row(s), opportunity score 88, distress score 65.
+- Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Miami / Florida, 2 related row(s), opportunity score 87, distress score 67.
+- Synergy Receives $92.1M Loan for Refinancing of Downtown Boston Office Building: Other / Unknown, 2 related row(s), opportunity score 82, distress score 58.
 - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Atlanta / Georgia, 2 related row(s), opportunity score 66, distress score 63.
-- Miami Condo Developer Secures $60M Construction Loan: Miami / Florida, 2 related row(s), opportunity score 64, distress score 60.
-- PGIM Provides Loan for Refinancing of 121-Unit Seniors Housing Property in Westchester, New York: New York City / New York, 2 related row(s), opportunity score 64, distress score 60.
-- Lightstone Capital Refis North Carolina Apartments With $24M Loan: Miami / Florida, 2 related row(s), opportunity score 63, distress score 59.
+- M&T Realty Capital Provides $31.9M Bridge Loan for New Haven Apartment Building: Connecticut, 2 related row(s), opportunity score 62, distress score 61.
+- Nora District Developer Starts Work on West Palm Beach Apartments: Miami / Florida, 2 related row(s), opportunity score 61, distress score 57.
+- Nora District Owners in West Palm Land $190M to Build Rental: West Palm Beach / Florida, 2 related row(s), opportunity score 61, distress score 57.
+- Shapack, CRG Receive $100M Loan for Refinancing of Chicago Apartment Tower: National, 2 related row(s), opportunity score 61, distress score 56.
+- Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: National, 2 related row(s), opportunity score 60, distress score 56.
 
 ## Repeated Refinancing Stories
 
-- Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Miami / Florida, 2 related row(s), opportunity score 88, distress score 67.
-- Continuum Partners Receives $30.7M Loan For Refinancing of Office, Retail Building in Denver: Denver / Colorado, 2 related row(s), opportunity score 80, distress score 61.
-- PGIM Provides Loan for Refinancing of 121-Unit Seniors Housing Property in Westchester, New York: New York City / New York, 2 related row(s), opportunity score 64, distress score 60.
-- Lightstone Capital Refis North Carolina Apartments With $24M Loan: Miami / Florida, 2 related row(s), opportunity score 63, distress score 59.
+- JLL Capital Markets Arranges $49.1M Refinancing for The Vantage Apartments in Jacksonville: Florida, 2 related row(s), opportunity score 89, distress score 67.
+- Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Colorado: Colorado, 2 related row(s), opportunity score 88, distress score 65.
+- Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Miami / Florida, 2 related row(s), opportunity score 87, distress score 67.
+- Synergy Receives $92.1M Loan for Refinancing of Downtown Boston Office Building: Other / Unknown, 2 related row(s), opportunity score 82, distress score 58.
+- M&T Realty Capital Provides $31.9M Bridge Loan for New Haven Apartment Building: Connecticut, 2 related row(s), opportunity score 62, distress score 61.
+- Shapack, CRG Receive $100M Loan for Refinancing of Chicago Apartment Tower: National, 2 related row(s), opportunity score 61, distress score 56.
+- Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: National, 2 related row(s), opportunity score 60, distress score 56.
 
 ## Repeated GP Partnership Stories
 
 - Doral JV Eyeing Nearly 900 Apartment Units: Miami / Florida, 1 related row(s), opportunity score 83, distress score 0.
 - 400-Unit Mesa, AZ Apartment Community Trades for $120M: Phoenix / Arizona, 1 related row(s), opportunity score 82, distress score 0.
-- CLK Properties Picks Up 192-Unit Savannah Rental Property: Atlanta / Georgia, 1 related row(s), opportunity score 81, distress score 0.
-- Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale: Dallas / Texas, 1 related row(s), opportunity score 78, distress score 0.
-- Marcus & Millichap Brokers Southeastern Wisconsin Multifamily Asset Sale: Southeast, 1 related row(s), opportunity score 78, distress score 0.
-- Institutional Property Advisors Closes $41M Three-Property Apartment Portfolio Sale in Coastal New Haven County: Connecticut, 1 related row(s), opportunity score 75, distress score 0.
+- JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey: Other / Unknown, 1 related row(s), opportunity score 81, distress score 0.
+- JLL Capital Markets Arranged Two Loans in the Enlightenment Plaza Master Development: Los Angeles / California, 1 related row(s), opportunity score 80, distress score 0.
+- Marcus & Millichap Brokers $4.85M Sale of Multifamily Property in New York City Suburb: New York City / New York, 1 related row(s), opportunity score 78, distress score 0.
+- Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale: Dallas / Texas, 1 related row(s), opportunity score 77, distress score 0.
 - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise Valley Mall: Phoenix / Arizona, 1 related row(s), opportunity score 74, distress score 0.
-- JLL's Equity REIT Putting $175M Into Its New Debt Fund: National, 1 related row(s), opportunity score 72, distress score 0.
-- Why Cityview partnered with a tech-focused firm to buy in Boston, LA: Other / Unknown, 1 related row(s), opportunity score 51, distress score 0.
+- Marcus & Millichap Brokers Sale of Three-Property Multifamily Portfolio in North Carolina: Virginia, 1 related row(s), opportunity score 74, distress score 0.
+- Brookfield's $1B REIT Writes Down Property Values As Rate Hikes Bite: New York City / New York, 1 related row(s), opportunity score 71, distress score 0.
+- IPA Brokers Sale and Arranges Financing for 380-Unit Fort Worth Multifamily Property: Dallas / Texas, 1 related row(s), opportunity score 70, distress score 0.
 
 ## California / LA Duplicate Project Tracking
 
-- Faulkner and JSB Capital Buy East Bay Apartment Community for $31.1M: California, 1 related row(s), opportunity score 92, distress score 0.
-- Marcus & Millichap Brokers $10.7M Sale of 55-Unit Whittier West Apartments in Whittier California: California, 1 related row(s), opportunity score 87, distress score 0.
 - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: California, 1 related row(s), opportunity score 77, distress score 0.
-- Permits Filed For 2632 28th Street in Curtis Park, Sacramento: California, 1 related row(s), opportunity score 67, distress score 0.
+- Permits Filed For 2632 28th Street in Curtis Park, Sacramento: California, 1 related row(s), opportunity score 66, distress score 0.
 - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin: California, 1 related row(s), opportunity score 61, distress score 0.
 
 ## Why This Matters

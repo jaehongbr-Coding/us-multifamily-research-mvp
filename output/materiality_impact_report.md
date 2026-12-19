@@ -1,6 +1,6 @@
 # Materiality / Impact Report
 
-Generated: 2026-12-18 01:58:05
+Generated: 2026-12-19 01:55:56
 
 - Top materiality regime: Developer Strategy Shift (100)
 - Top impact regime: Developer Strategy Shift (100)

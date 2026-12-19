@@ -1,56 +1,56 @@
 # Regional Intelligence Report
 
-Generated: 2026-12-18 01:58:05
+Generated: 2026-12-19 01:55:58
 
 ## Top 5 Markets By Relevance
 
-- California: Core Watch Market, 17 article(s), average relevance 85.9.
-- Los Angeles: Core Watch Market, 13 article(s), average relevance 85.3.
-- National / Other: General Monitoring, 30 article(s), average relevance 68.6.
-- Southeast: Strategic Watch Market, 9 article(s), average relevance 86.8.
-- Arizona: Strategic Watch Market, 5 article(s), average relevance 90.6.
+- California: Core Watch Market, 20 article(s), average relevance 85.5.
+- Los Angeles: Core Watch Market, 14 article(s), average relevance 88.8.
+- National / Other: General Monitoring, 38 article(s), average relevance 71.7.
+- Florida: Strategic Watch Market, 9 article(s), average relevance 91.8.
+- New York: General Monitoring, 9 article(s), average relevance 80.7.
 
 ## LA / California Focus
 
-- California: 17 article(s), 9 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
-- Los Angeles: 13 article(s), 8 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
+- California: 20 article(s), 10 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
+- Los Angeles: 14 article(s), 10 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
 
 ## Sun Belt / Texas / Southeast
 
-- Southeast: 9 article(s), 7 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
+- Florida: 9 article(s), 6 market signal(s), Strategic Watch Market. Watch GP / developer partnership opportunities.
+- Southeast: 8 article(s), 5 market signal(s), Strategic Watch Market. Track institutional capital activity.
+- Texas: 5 article(s), 3 market signal(s), Strategic Watch Market. Track institutional capital activity.
 - Arizona: 5 article(s), 2 market signal(s), Strategic Watch Market. Track institutional capital activity.
 - Phoenix: 5 article(s), 2 market signal(s), Strategic Watch Market. Track institutional capital activity.
-- Florida: 6 article(s), 2 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
-- Texas: 3 article(s), 3 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
-- Austin: 2 article(s), 2 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
-- Dallas: 2 article(s), 2 market signal(s), Strategic Watch Market. Track institutional capital activity.
+- Dallas: 3 article(s), 2 market signal(s), Strategic Watch Market. Track institutional capital activity.
+- Austin: 2 article(s), 1 market signal(s), Strategic Watch Market. Track institutional capital activity.
 
 ## Coastal Markets
 
-- New York: 6 article(s), 4 market signal(s), General Monitoring. Review development underwriting assumptions.
-- Seattle: 3 article(s), 1 market signal(s), Strategic Watch Market. Track institutional capital activity.
+- New York: 9 article(s), 7 market signal(s), General Monitoring. Track institutional capital activity.
+- Seattle: 6 article(s), 4 market signal(s), Strategic Watch Market. Track institutional capital activity.
 
 ## National Market Signals
 
-- National / Other: 30 article(s), 7 market signal(s), General Monitoring. Monitor supply pipeline and concessions.
+- National / Other: 38 article(s), 7 market signal(s), General Monitoring. Monitor supply pipeline and concessions.
 
 ## Deal / Project Intelligence
 
 Market-level deal and project signals are available in `deal_pipeline_report.md`.
-- California: Acquisition, Pricing benchmark.
-- California: Disposition / Exit, Capital market signal.
+- Florida: Refinancing, Capital market signal.
 - California: Entitlement / Permitting, Entitlement / zoning watch.
-- Southeast: Disposition / Exit, Capital market signal.
 - California: Acquisition, Entitlement / zoning watch.
+- California: Disposition / Exit, Entitlement / zoning watch.
+- Florida: General Project Signal, Capital market signal.
 
 ## Relationship Graph Intelligence
 
 Market-level relationship edges are available in `relationship_graph_report.md`.
-- California: Fannie Mae -> California (Acquisition / Buyer).
-- California: Fannie Mae -> Southern California (Acquisition / Buyer).
 - Miami / Florida: Greystar -> Miami / Florida (JV / Partnership).
 - Miami / Florida: Greystar -> South Florida (JV / Partnership).
 - Phoenix / Arizona: Toll Brothers Apartment Living -> Phoenix (JV / Partnership).
+- Phoenix / Arizona: Toll Brothers Apartment Living -> Phoenix / Arizona (JV / Partnership).
+- Florida: JLL -> Florida (Financing Relationship).
 
 ## Canonical Deal Summary
 
@@ -75,9 +75,9 @@ Opportunity deduplication is available in `opportunity_deduplication_report.md`.
 
 - California: Track LA / California entitlement and zoning updates
 - Los Angeles: Track LA / California entitlement and zoning updates
-- Southeast: Review development underwriting assumptions
+- Florida: Watch GP / developer partnership opportunities
+- Southeast: Track institutional capital activity
+- Texas: Track institutional capital activity
 - Arizona: Track institutional capital activity
 - Phoenix: Track institutional capital activity
-- Florida: Review development underwriting assumptions
-- Texas: Review development underwriting assumptions
-- Austin: Review development underwriting assumptions
+- Seattle: Track institutional capital activity

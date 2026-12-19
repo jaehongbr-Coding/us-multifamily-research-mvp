@@ -1,29 +1,29 @@
 # 한국어 GP Watchlist
 
-- 생성 시각: 2026-12-18 01:58:00
+- 생성 시각: 2026-12-19 01:55:46
 - 참고 원문 파일: `gp_watchlist_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 주요 GP Watchlist
 
-- Fannie Mae: 기타 / 미확인, 일반 주거, 점수 80 (Tier 2 High Potential GP; Potential GP partnership candidate)
+- Freddie Mac: 기타 / 미확인, 일반 주거, 점수 76 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - Greystar: 기타 / 미확인, 일반 주거, 점수 75 (Tier 2 High Potential GP; Potential GP partnership candidate)
-- CBRE: 기타 / 미확인, 일반 주거, 점수 68 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
-- Marcus & Millichap: 기타 / 미확인, 일반 주거, 점수 66 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
+- JLL: 기타 / 미확인, 일반 주거, 점수 75 (Tier 2 High Potential GP; Potential GP partnership candidate)
+- CBRE: 기타 / 미확인, 일반 주거, 점수 70 (Tier 2 High Potential GP; Capital market and pricing discovery reference)
+- CIBC Bank: 기타 / 미확인, 일반 주거, 점수 65 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Kennedy Wilson: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; LA / California developer strategy watch)
 - EBSCO Real Estate: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
-- Freddie Mac: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
+- Fulton Market District Shapack Partners: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Toll Brothers Apartment Living: 기타 / 미확인, 일반 주거, 점수 63 (Tier 3 Monitoring GP; Potential GP partnership candidate)
-- Bell Partners: 기타 / 미확인, 일반 주거, 점수 61 (Tier 3 Monitoring GP; Potential GP partnership candidate)
-- Multifamily Broward County Investments: 기타 / 미확인, 일반 주거, 점수 60 (Tier 3 Monitoring GP; Potential GP partnership candidate)
+- Marcus & Millichap: 기타 / 미확인, 일반 주거, 점수 61 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
 
 ## 기관자본 연결성
 
+- Freddie Mac: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; Potential JV / Partnership Signal)
 - Greystar: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; Potential JV / Partnership Signal)
 - Kennedy Wilson: 기타 / 미확인, 어포더블 하우징, 점수 100 (Operational / Platform Investment; GP Capability Benchmark Signal)
-- Marcus & Millichap: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; GP Capability Benchmark Signal)
-- Fannie Mae: 기타 / 미확인, 아파트, 점수 99 (Capital Inflow; Potential JV / Partnership Signal)
-- Toll Brothers Apartment Living: 기타 / 미확인, 아파트, 점수 98 (Capital Outflow / Exit; Potential JV / Partnership Signal)
+- Marcus & Millichap: 기타 / 미확인, 멀티패밀리, 점수 100 (Capital Inflow; GP Capability Benchmark Signal)
+- Walker & Dunlop: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; GP Capability Benchmark Signal)
 
 ## JV / Partnership 가능성
 

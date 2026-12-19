@@ -1,9 +1,9 @@
 # GP Source Coverage Report
 
-Generated: 2026-12-18 01:58:01
+Generated: 2026-12-19 01:55:48
 
 - GP/developer coverage sources tracked: 115
-- Working GP/developer sources: 1
+- Working GP/developer sources: 2
 - Placeholder/manual review sources: 104
 - Critical missing GP sources: 34
 

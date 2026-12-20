@@ -1,6 +1,6 @@
 # Deal Fingerprint Report
 
-Generated: 2026-12-19 01:55:58
+Generated: 2026-12-20 01:43:15
 
 - Total canonical deals detected: 71
 - Duplicate clusters detected: 0
@@ -38,36 +38,36 @@ Generated: 2026-12-19 01:55:58
 - Acquisition - CBRE - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Freddie Mac - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
-- General Project Signal - JLL - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 90.
 - Refinancing - Berkadia - Berkadia - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
 - Refinancing - JLL - JLL - Florida: Florida, 1 article(s), 1 source(s), confidence 90.
 - Refinancing - Walker & Dunlop - walker & dunlop - Colorado: Colorado, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Marcus & Millichap - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
 - Acquisition - Walker & Dunlop - Sun Belt: Austin / Texas, 1 article(s), 1 source(s), confidence 80.
 - Disposition / Exit - Marcus & Millichap - New York: New York City / New York, 1 article(s), 1 source(s), confidence 80.
+- Entitlement / Permitting - High Street Residential - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 
 ## Most Frequently Referenced Developments
 
 - Acquisition - CBRE - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Freddie Mac - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
-- General Project Signal - JLL - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 90.
 - Refinancing - Berkadia - Berkadia - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
 - Refinancing - JLL - JLL - Florida: Florida, 1 article(s), 1 source(s), confidence 90.
 - Refinancing - Walker & Dunlop - walker & dunlop - Colorado: Colorado, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Marcus & Millichap - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
 - Acquisition - Walker & Dunlop - Sun Belt: Austin / Texas, 1 article(s), 1 source(s), confidence 80.
 - Disposition / Exit - Marcus & Millichap - New York: New York City / New York, 1 article(s), 1 source(s), confidence 80.
+- Entitlement / Permitting - High Street Residential - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 
 ## Highest-Confidence Canonical Events
 
 - Acquisition - CBRE - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Freddie Mac - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
-- General Project Signal - JLL - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 90.
 - Refinancing - Berkadia - Berkadia - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 90.
 - Refinancing - JLL - JLL - Florida: Florida, 1 article(s), 1 source(s), confidence 90.
 - Refinancing - Walker & Dunlop - walker & dunlop - Colorado: Colorado, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Marcus & Millichap - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
 - Acquisition - Walker & Dunlop - Sun Belt: Austin / Texas, 1 article(s), 1 source(s), confidence 80.
 - Disposition / Exit - Marcus & Millichap - New York: New York City / New York, 1 article(s), 1 source(s), confidence 80.
+- Entitlement / Permitting - High Street Residential - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.

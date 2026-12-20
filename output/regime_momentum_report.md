@@ -1,6 +1,6 @@
 # Regime Momentum Report
 
-Generated: 2026-12-19 01:55:56
+Generated: 2026-12-20 01:43:14
 
 - Top regime by final_score: Selective Capital Re-entry (89)
 - Second regime by final_score: Financing Stress (87)
@@ -12,10 +12,10 @@ Generated: 2026-12-19 01:55:56
 | --- | ---: | ---: | ---: | --- |
 | Selective Capital Re-entry | 89 | 89 | 0 | Stable |
 | Financing Stress | 87 | 87 | 0 | Stable |
-| Policy / Entitlement Watch | 67 | 63 | -4 | Stable |
+| Policy / Entitlement Watch | 63 | 63 | 0 | Stable |
+| Supply Pressure | 43 | 61 | 18 | Accelerating |
 | Developer Strategy Shift | 59 | 59 | 0 | Stable |
-| Supply Pressure | 52 | 43 | -9 | Weakening |
-| Construction Cost Pressure | 0 | 0 | 0 | Stable |
+| Construction Cost Pressure | 0 | 3 | 3 | Stable |
 | Stable Monitoring Environment | 0 | 0 | 0 | Stable |
 
 ## Concentration Interpretation
@@ -24,4 +24,5 @@ Generated: 2026-12-19 01:55:56
 
 ## Implications for Woomi / Woomi Global
 
+- Supply Pressure is accelerating, so monitor lease-up, concessions, vacancy, and new starts more closely.
 - The dominant regime spread is small, so the market environment looks mixed and should not be interpreted as one clear narrative.

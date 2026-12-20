@@ -1,22 +1,22 @@
 # GP Routing Quality Report
 
-Generated: 2026-12-19 01:55:46
+Generated: 2026-12-20 01:43:07
 
 ## Summary
-- Total GP / Capital candidates: 55
-- Selected GP / Capital articles: 39
+- Total GP / Capital candidates: 53
+- Selected GP / Capital articles: 35
 - Debt Financing count: 7
 - Refinancing count: 6
 - Construction Financing count: 5
 - Acquisition Financing count: 0
 - Equity Transaction count: 0
 - Operator Activity count: 2
-- Other / Unknown market count: 38
+- Other / Unknown market count: 40
 
 ## Routing Regression Summary
-- Market Intelligence routed articles: 16
-- Development Activity routed articles: 69
-- GP / Capital Activity routed articles: 7
+- Market Intelligence routed articles: 15
+- Development Activity routed articles: 71
+- GP / Capital Activity routed articles: 6
 - Market-protected research / macro / supply articles: 5
 - Approval / Entitlement development rows: 0
 - Site / Parcel development rows: 0
@@ -24,8 +24,8 @@ Generated: 2026-12-19 01:55:46
 - Routing rule: approval / entitlement wording takes priority over Site / Parcel when both appear.
 
 ## Activity Type Distribution
-- acquisition: 15
-- disposition_exit: 14
+- acquisition: 14
+- disposition_exit: 13
 - debt_financing: 7
 - refinancing: 6
 - construction_financing: 5
@@ -35,6 +35,7 @@ Generated: 2026-12-19 01:55:46
 - reit_activity: 1
 
 ## Excluded from GP / Capital with Reason
+- Essex Realty Group Announces $2.875M Sale of 13-Unit Multifamily Property in North Park | Yield PRO | asset strategy / development routing
 - Circa 922 Becomes Draper and Kramers Third Acquisition in 2026 and Second Chicago-Area Portfolio Addition This Year | Yield PRO | asset strategy / development routing
 
 ## Top Unresolved Market Extraction Examples
@@ -42,6 +43,7 @@ Generated: 2026-12-19 01:55:46
 - Jarbou Ronnisch Breaks Ground on $8.6M Multifamily Development in Detroit | REBusiness Online | no city, state, or market keyword detected
 - JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey | REBusiness Online | no city, state, or market keyword detected
 - Mixed-use building underway at 7111 W. Manchester Ave. in Westchester | Urbanize LA | no city, state, or market keyword detected
+- Building Permit Filed For 1223 33rd Avenue, Oakland | SF YIMBY | no city, state, or market keyword detected
 - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District | Connect CRE | used broad market bucket: National
 - Softer Markets, Slower Starts: Rates, Supply and the Road Ahead | NMHC News | used broad market bucket: National
 - Multifamily transactions nose-dived 47% YOY in November | Multifamily Dive | no city, state, or market keyword detected
@@ -52,7 +54,6 @@ Generated: 2026-12-19 01:55:46
 - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino | Urbanize LA | no city, state, or market keyword detected
 - Draper and Kramer Acquires Apartments in Chicago’s West Loop | Connect CRE Apartments | no city, state, or market keyword detected
 - Multifamily Absorption Rate Jumps to Three-Year High | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
-- Multifamily Absorption Rate Remains Below 50% | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 
 ## Sample Selected GP / Capital Articles
 - JLL Capital Markets Arranges $49.1M Refinancing for The Vantage Apartments in Jacksonville | refinancing | Florida | Yield PRO

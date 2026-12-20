@@ -1,6 +1,6 @@
 # Deal & Project Pipeline Report
 
-Generated: 2026-12-19 01:55:58
+Generated: 2026-12-20 01:43:15
 
 - Total deal/project signals found: 71
 - High deal intelligence count: 5
@@ -16,7 +16,7 @@ Generated: 2026-12-19 01:55:58
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
 - JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: JV / Partnership, Miami / Florida, score 77. GP partnership reference.
 - Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects: Entitlement / Permitting, Los Angeles / California, score 75. Entitlement / zoning watch.
-- General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica: General Project Signal, Santa Monica / California, score 74. Underwriting benchmark.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Construction Financing, Atlanta / Georgia, score 73. Capital market signal.
 
 ## California / LA Deal Watch
 
@@ -24,12 +24,12 @@ Generated: 2026-12-19 01:55:58
 - Entitlement / Permitting - California - Permits Filed For 2632 28th Street in Curtis Park, Sacramento: Entitlement / Permitting, California, score 73. Entitlement / zoning watch.
 - Acquisition - Austin / Texas - Haven Housing Acquires 346-Unit Apartment Community in Metro Austin: Acquisition, Austin / Texas, score 70. Monitor only.
 - Acquisition - Los Angeles / California - L.A. County Land Bank to acquire property at 900 Fair Oaks Ave. in South Pasadena: Acquisition, Los Angeles / California, score 67. Pricing benchmark.
-- General Project Signal - Los Angeles / California - JLL Capital Markets Arranged Two Loans in the Enlightenment Plaza Master Development: General Project Signal, Los Angeles / California, score 67. Capital market signal.
 - Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
 - Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Acquisition, California, score 58. Entitlement / zoning watch.
 - Disposition / Exit - California - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin: Disposition / Exit, California, score 55. Entitlement / zoning watch.
 - General Project Signal - Los Angeles / California - Atto Properties Advances $118M Mixed-Use Development in L.A.’s Koreatown: General Project Signal, Los Angeles / California, score 53. Underwriting benchmark.
 - Acquisition - Los Angeles / California - Diamond Bar LA Fitness Property Sells for $16.47M in Sale-Leaseback Deal: Acquisition, Los Angeles / California, score 51. Pricing benchmark.
+- JV / Partnership - San Francisco / California - TruAmerica Multifamily and Blake Griggs Partner on 291-Unit Development Near Bay Area’s Li...: JV / Partnership, San Francisco / California, score 48. GP partnership reference.
 
 ## GP / Developer Activity
 
@@ -41,8 +41,8 @@ Generated: 2026-12-19 01:55:58
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
 - JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: JV / Partnership, Miami / Florida, score 77. GP partnership reference.
-- General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica: General Project Signal, Santa Monica / California, score 74. Underwriting benchmark.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
+- Acquisition - Austin / Texas - Haven Housing Acquires 346-Unit Apartment Community in Metro Austin: Acquisition, Austin / Texas, score 70. Monitor only.
 
 ## Financing / Refinancing Signals
 
@@ -55,16 +55,16 @@ Generated: 2026-12-19 01:55:58
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Construction Financing, Atlanta / Georgia, score 73. Capital market signal.
 - Construction Financing - West Palm Beach / Florida - Nora District Owners in West Palm Land $190M to Build Rental: Construction Financing, West Palm Beach / Florida, score 69. Capital market signal.
 - Acquisition - New York City / New York - EMP Capital Buys Queens Development Site for $27M: Acquisition, New York City / New York, score 68. Pricing benchmark.
-- General Project Signal - Los Angeles / California - JLL Capital Markets Arranged Two Loans in the Enlightenment Plaza Master Development: General Project Signal, Los Angeles / California, score 67. Capital market signal.
+- Acquisition - Seattle - Kidder Mathews Arranges Off-Market Sale of 448-Unit Bellevue Washington Apartment Communit...: Acquisition, Seattle, score 65. Pricing benchmark.
 
 ## Project Pipeline / Supply Signals
 
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
 - Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects: Entitlement / Permitting, Los Angeles / California, score 75. Entitlement / zoning watch.
-- General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica: General Project Signal, Santa Monica / California, score 74. Underwriting benchmark.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
 - Entitlement / Permitting - California - Permits Filed For 2632 28th Street in Curtis Park, Sacramento: Entitlement / Permitting, California, score 73. Entitlement / zoning watch.
 - Acquisition - New York City / New York - New Empire Group Acquires Three Manhattan Development Sites for $122M: Acquisition, New York City / New York, score 71. Pricing benchmark.
+- Disposition / Exit - Miami / Florida - OC Streetcar completion nears, Destination Crenshaw lawsuit, and more: Disposition / Exit, Miami / Florida, score 71. Underwriting benchmark.
 - Acquisition - New York City / New York - EMP Capital Buys Queens Development Site for $27M: Acquisition, New York City / New York, score 68. Pricing benchmark.
 - Acquisition - Los Angeles / California - L.A. County Land Bank to acquire property at 900 Fair Oaks Ave. in South Pasadena: Acquisition, Los Angeles / California, score 67. Pricing benchmark.
 - General Project Signal - Santa Monica / California - 54-unit affordable housing complex underway at 29125 Agoura Rd.: General Project Signal, Santa Monica / California, score 67. Underwriting benchmark.
@@ -90,11 +90,11 @@ Generated: 2026-12-19 01:55:58
 
 ## Deal / Project Signals By Residential Sector
 
-- Apartment: 36 deal/project signal(s)
-- Multifamily: 13 deal/project signal(s)
-- Affordable Housing: 12 deal/project signal(s)
+- Apartment: 39 deal/project signal(s)
+- Affordable Housing: 13 deal/project signal(s)
+- Multifamily: 10 deal/project signal(s)
 - Mixed-Use Residential: 5 deal/project signal(s)
-- General Residential: 4 deal/project signal(s)
+- General Residential: 3 deal/project signal(s)
 - Senior Housing: 1 deal/project signal(s)
 
 ## Canonical Deal Summary
@@ -106,11 +106,11 @@ Use those reports to separate repeated coverage from genuinely separate events.
 ## Relationship Graph Intelligence
 
 Developer, lender, capital partner, market, and deal edges are available in `relationship_graph_report.md`.
-- Freddie Mac -> freddie mac: Financing Relationship, score 93.
-- JLL -> jll: Financing Relationship, score 93.
 - CBRE -> cbre: Financing Relationship, score 92.
-- Kennedy Wilson -> kennedy wilson: Capital Flow, score 91.
+- Freddie Mac -> freddie mac: Financing Relationship, score 92.
+- JLL -> jll: Financing Relationship, score 92.
 - Walker & Dunlop -> walker & dunlop: Financing Relationship, score 91.
+- Berkadia -> berkadia: Financing Relationship, score 90.
 
 ## Implications for Woomi / Woomi Global
 

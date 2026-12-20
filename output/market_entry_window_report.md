@@ -1,15 +1,15 @@
 # Market Entry Window Report
 
-Generated: 2026-12-19 01:56:30
+Generated: 2026-12-20 01:43:35
 
 ## Top Market Entry Windows
 
 - Florida: score 81, Active Watch Window, posture: Actively source opportunities.
-- National / Other: score 67, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
+- National / Other: score 66, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
 - California: score 62, Early Signal / Prepare, posture: Track entitlement / permitting pipeline.
-- Seattle: score 60, Early Signal / Prepare, posture: Prepare GP conversations.
+- Seattle: score 59, Early Signal / Prepare, posture: Prepare GP conversations.
 - Los Angeles: score 33, Monitor Only, posture: Monitor only.
-- Texas: score 32, Monitor Only, posture: Prepare GP conversations.
+- Texas: score 32, Monitor Only, posture: Monitor only.
 - New York: score 30, Monitor Only, posture: Monitor only.
 - Sun Belt: score 29, Not Attractive Now, posture: Monitor only.
 
@@ -21,7 +21,7 @@ Generated: 2026-12-19 01:56:30
 ## Sun Belt Entry Window
 
 - Florida: score 81, Active Watch Window, posture: Actively source opportunities.
-- Texas: score 32, Monitor Only, posture: Prepare GP conversations.
+- Texas: score 32, Monitor Only, posture: Monitor only.
 - Sun Belt: score 29, Not Attractive Now, posture: Monitor only.
 
 ## New York / Refinancing Stress Window
@@ -45,7 +45,7 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 - California: Track entitlement / permitting pipeline (Early Signal / Prepare).
 - Seattle: Prepare GP conversations (Early Signal / Prepare).
 - Los Angeles: Monitor only (Monitor Only).
-- Texas: Prepare GP conversations (Monitor Only).
+- Texas: Monitor only (Monitor Only).
 - New York: Monitor only (Monitor Only).
 - Sun Belt: Monitor only (Not Attractive Now).
 
@@ -67,7 +67,7 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 - Lifecycle records: 94
 - LA lifecycle watch items: 49
-- Stage mix: Early Site Signal: 3, Site Acquisition / Site Control: 15, Unknown Stage: 55, Refinancing / Recapitalization: 8, Delivery / Opening: 9
+- Stage mix: Site Acquisition / Site Control: 15, Unknown Stage: 55, Refinancing / Recapitalization: 8, Building Permit / Construction Permit: 2, Delivery / Opening: 8
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -76,7 +76,7 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 ## Lifecycle Transition Summary
 
 - Lifecycle transitions analyzed: 94
-- Newly detected projects: 47
+- Newly detected projects: 7
 - Forward progression projects: 0
 - Possible stalled projects: 0
 - LA lifecycle transition watch items: 43

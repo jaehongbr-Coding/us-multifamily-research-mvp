@@ -1,6 +1,6 @@
 # Timing Intelligence Report
 
-Generated: 2026-12-19 01:56:30
+Generated: 2026-12-20 01:43:35
 
 - Total timing signals detected: 56
 
@@ -45,8 +45,8 @@ Generated: 2026-12-19 01:56:30
 - Entitlement / Permitting in New York City / New York: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Other / Unknown: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Other / Unknown: No explicit timing reference, score 64, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
+- Entitlement / Permitting in Other / Unknown: No explicit timing reference, score 64, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Miami / Florida: No explicit timing reference, score 62, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
-- Entitlement / Permitting in Atlanta / Georgia: No explicit timing reference, score 60, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 
 ## Acquisition / Capital Re-entry Timing Watch
 
@@ -89,7 +89,7 @@ Generated: 2026-12-19 01:56:30
 
 - Lifecycle records: 94
 - LA lifecycle watch items: 49
-- Stage mix: Early Site Signal: 3, Site Acquisition / Site Control: 15, Unknown Stage: 55, Refinancing / Recapitalization: 8, Delivery / Opening: 9
+- Stage mix: Site Acquisition / Site Control: 15, Unknown Stage: 55, Refinancing / Recapitalization: 8, Building Permit / Construction Permit: 2, Delivery / Opening: 8
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -98,7 +98,7 @@ Generated: 2026-12-19 01:56:30
 ## Lifecycle Transition Summary
 
 - Lifecycle transitions analyzed: 94
-- Newly detected projects: 47
+- Newly detected projects: 7
 - Forward progression projects: 0
 - Possible stalled projects: 0
 - LA lifecycle transition watch items: 43

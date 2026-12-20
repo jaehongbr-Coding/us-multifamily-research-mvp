@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-19 01:56:35
+Generated: 2026-12-20 01:43:39
 
-- Total raw project references: 769
-- Total canonical projects: 209
-- Duplicate project clusters: 142
-- High-confidence project identities: 769
+- Total raw project references: 760
+- Total canonical projects: 212
+- Duplicate project clusters: 140
+- High-confidence project identities: 760
 - Low-confidence identities needing review: 0
-- LA / California project references: 386
+- LA / California project references: 370
 
 ## Top Repeated Projects
 
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 45 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 45 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 45 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 45 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 45 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 45 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 45 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 45 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 45 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 45 occurrence(s), confidence 80.
+- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
+- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
+- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
+- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
+- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
+- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
+- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
+- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
+- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
+- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

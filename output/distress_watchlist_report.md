@@ -1,6 +1,6 @@
 # Distress Watchlist Report
 
-Generated: 2026-12-19 01:56:30
+Generated: 2026-12-20 01:43:35
 
 - Total distress signals: 11
 
@@ -15,7 +15,7 @@ Generated: 2026-12-19 01:56:30
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments, score 57. Monitor for repeated distress signals.
 - construction loan gap in West Palm Beach / Florida: Construction Financing - West Palm Beach / Florida - Nora District Owners in West Palm Land $190M to Build Rental, score 57. Monitor for repeated distress signals.
 - construction loan gap in National: Construction Financing - National - Shapack, CRG Receive $100M Loan for Refinancing of Chicago Apartment Tower, score 56. Monitor for repeated distress signals.
-- refinancing stress in National: Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District, score 56. Monitor for repeated distress signals.
+- refinancing stress in National: Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District, score 55. Monitor for repeated distress signals.
 
 ## Refinancing Stress Watch
 
@@ -23,7 +23,7 @@ Generated: 2026-12-19 01:56:30
 - refinancing stress in Miami / Florida: Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments, score 67. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - refinancing stress in Colorado: Refinancing - Colorado - Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Co..., score 65. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - refinancing stress in Other / Unknown: Refinancing - Other / Unknown - Synergy Receives $92.1M Loan for Refinancing of Downtown Boston Office Building, score 58. Monitor for repeated distress signals.
-- refinancing stress in National: Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District, score 56. Monitor for repeated distress signals.
+- refinancing stress in National: Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District, score 55. Monitor for repeated distress signals.
 
 ## Construction Financing Gap Watch
 
@@ -80,7 +80,7 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 - Lifecycle records: 94
 - LA lifecycle watch items: 49
-- Stage mix: Early Site Signal: 3, Site Acquisition / Site Control: 15, Unknown Stage: 55, Refinancing / Recapitalization: 8, Delivery / Opening: 9
+- Stage mix: Site Acquisition / Site Control: 15, Unknown Stage: 55, Refinancing / Recapitalization: 8, Building Permit / Construction Permit: 2, Delivery / Opening: 8
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -89,7 +89,7 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 ## Lifecycle Transition Summary
 
 - Lifecycle transitions analyzed: 94
-- Newly detected projects: 47
+- Newly detected projects: 7
 - Forward progression projects: 0
 - Possible stalled projects: 0
 - LA lifecycle transition watch items: 43
@@ -100,11 +100,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 769
-- Canonical projects: 209
-- Duplicate project clusters: 142
-- Persistent assets tracked: 209
-- LA persistent asset watch items: 115
+- Raw project references: 760
+- Canonical projects: 212
+- Duplicate project clusters: 140
+- Persistent assets tracked: 212
+- LA persistent asset watch items: 117
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -112,10 +112,10 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 209
-- Institutional-grade signals: 20
+- Signals evaluated: 212
+- Institutional-grade signals: 16
 - High-confidence signals: 62
-- Weak/noisy signals: 119
+- Weak/noisy signals: 126
 - High-confidence watchlist items: 62
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

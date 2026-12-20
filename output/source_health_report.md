@@ -1,6 +1,6 @@
 # Source Health Report
 
-Generated: 2026-12-19 01:55:48
+Generated: 2026-12-20 01:43:09
 
 - Total sources attempted: 163
 - Working sources: 23
@@ -12,12 +12,13 @@ Generated: 2026-12-19 01:55:48
 
 - Multifamily Dive (Core Multifamily News): 4 saved article(s).
 - Multifamily Executive (Core Multifamily News): 3 saved article(s).
-- Yield PRO (Core Multifamily News): 9 saved article(s).
+- Yield PRO (Core Multifamily News): 8 saved article(s).
 - Bisnow (Core Multifamily News): 3 saved article(s).
 - Commercial Observer (Core Multifamily News): 5 saved article(s).
 - NAHB Eye on Housing - Multifamily (Public Agency / Housing Data): 14 saved article(s).
 - NMHC News (Institutional Real Estate / Capital Markets): 5 saved article(s).
 - Urbanize LA (Regional / California / LA Sources): 9 saved article(s).
+- SF YIMBY (Regional / California / LA Sources): 3 saved article(s).
 - REBusiness Online (Site / Parcel Source Expansion): 14 saved article(s).
 - Connect CRE Apartments (Site / Parcel Source Expansion): 7 saved article(s).
 - Connect CRE South Florida (Site / Parcel Source Expansion): 5 saved article(s).
@@ -29,7 +30,6 @@ Generated: 2026-12-19 01:55:48
 ## Useful Sources
 
 - Connect CRE (Core Multifamily News): 2 saved article(s).
-- SF YIMBY (Regional / California / LA Sources): 2 saved article(s).
 - Connect CRE Texas (Site / Parcel Source Expansion): 2 saved article(s).
 - Connect CRE Orange County (Site / Parcel Source Expansion): 1 saved article(s).
 

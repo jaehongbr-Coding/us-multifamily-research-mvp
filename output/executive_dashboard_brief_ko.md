@@ -1,6 +1,6 @@
 # 한국어 경영진 대시보드 브리핑
 
-- 생성 시각: 2026-12-19 01:55:46
+- 생성 시각: 2026-12-20 01:43:07
 - 참고 원문 파일: `executive_dashboard_brief.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -11,39 +11,39 @@
 - 높은 신뢰도 신호: 62
 - 대시보드 카드: 38
 - 최우선 카드: Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital
-- 추천 경영진 포커스: Review General Project Signal - Santa Monica / California - Kennedy Wilson plans 100 apartments at 1543 7th St. in Santa Monica and related high-confidence project signals.
+- 추천 경영진 포커스: Review Refinancing - Florida - JLL Capital Markets Arranges $49.1M Refinancing for The Vantage Apartments in Jacksonville and related high-confidence project signals.
 
 ## 우선 확인 Top 5
 
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital: Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital, 아파트, 점수 100 (Capital Flow; Track capital flow pattern and related relationships)
-- Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Los Angeles, 아파트, 점수 100 (LA Asset Watch; Monitor asset for repeated local confirmation)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Capital Flow; Track capital flow pattern and related relationships)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Capital Flow; Track capital flow pattern and related relationships)
 - Construction Financing - West Palm Beach / Florida - Nora District Owners in West Palm Land $190M to Build Rental: Los Angeles, 멀티패밀리, 점수 100 (LA Asset Watch; Monitor asset for repeated local confirmation)
+- Entitlement / Permitting - California - Permits Filed For 2632 28th Street in Curtis Park, Sacramento: Los Angeles, 아파트, 점수 100 (LA Asset Watch; Review parcel clue, entitlement path, sponsor, and comparable sites)
 
 ## LA / California Watch
 
-- Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Los Angeles, 아파트, 점수 100 (Monitor asset for repeated local confirmation)
 - Construction Financing - West Palm Beach / Florida - Nora District Owners in West Palm Land $190M to Build Rental: Los Angeles, 멀티패밀리, 점수 100 (Monitor asset for repeated local confirmation)
 - Entitlement / Permitting - California - Permits Filed For 2632 28th Street in Curtis Park, Sacramento: Los Angeles, 아파트, 점수 100 (Review parcel clue, entitlement path, sponsor, and comparable sites)
 - Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Los Angeles, 어포더블 하우징, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
 - Entitlement / Permitting - Los Angeles / California - 232 apartments on the rise at 2859 W. Francis Ave. in Westlake: Los Angeles, 어포더블 하우징, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
+- Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects: Los Angeles, 어포더블 하우징, 점수 100 (Track entitlement docket, density bonus use, and affordability requirement)
 
 ## GP / Capital Partner Watch
 
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital: Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital, 아파트, 점수 100 (Track capital flow pattern and related relationships)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Track capital flow pattern and related relationships)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Track capital flow pattern and related relationships)
-- Freddie Mac: Phoenix / Arizona, 아파트, 점수 76 (Track JV and capital partner activity)
 - Greystar: Miami / Florida, 아파트, 점수 75 (Track JV and capital partner activity)
+- CBRE: Atlanta / Georgia, 아파트, 점수 68 (Review LA / California development activity)
 
 ## Opportunity / Distress Watch
 
-- Refinancing Gap: Florida, 아파트, 점수 89 (Add to executive opportunity review)
 - Refinancing Gap: Colorado, 아파트, 점수 88 (Add to executive opportunity review)
+- Refinancing Gap: Florida, 아파트, 점수 88 (Add to executive opportunity review)
 - Refinancing Gap: Miami / Florida, 아파트, 점수 87 (Add to executive opportunity review)
 - Acquisition Opportunity: Atlanta / Georgia, 아파트, 점수 85 (Add to executive opportunity review)
-- Acquisition Opportunity: Phoenix / Arizona, 아파트, 점수 85 (Add to executive opportunity review)
+- Acquisition Opportunity: Atlanta / Georgia, 아파트, 점수 84 (Add to executive opportunity review)
 
 ## 추천 경영진 액션
 

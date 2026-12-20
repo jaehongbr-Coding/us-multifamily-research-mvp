@@ -1,6 +1,6 @@
 # 한국어 스트레스 / 부실 Watchlist
 
-- 생성 시각: 2026-12-19 01:55:46
+- 생성 시각: 2026-12-20 01:43:07
 - 참고 원문 파일: `distress_watchlist_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -31,7 +31,7 @@
 - construction loan gap: Miami / Florida, 아파트, 점수 57 (Monitor)
 - construction loan gap: West Palm Beach / Florida, 멀티패밀리, 점수 57 (Monitor)
 - construction loan gap: 전국, 아파트, 점수 56 (Monitor)
-- refinancing stress: 전국, 아파트, 점수 56 (Monitor)
+- refinancing stress: 전국, 아파트, 점수 55 (Monitor)
 
 ## 우미 관점 기회 가능성
 

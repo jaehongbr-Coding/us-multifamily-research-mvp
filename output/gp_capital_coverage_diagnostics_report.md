@@ -1,18 +1,18 @@
 # GP / Capital Coverage Diagnostics
 
-Generated: 2026-12-19 01:55:46
+Generated: 2026-12-20 01:43:07
 
 ## Summary
 
-- GP / Capital candidate articles: 55
-- Selected GP / Capital articles: 39
+- GP / Capital candidate articles: 53
+- Selected GP / Capital articles: 35
 - Excluded by repeat penalty: 8
 - Excluded by integrity issue: 2
 
 ## Top Candidate Sources
 
 - REBusiness Online: 10 candidate(s), 8 selected, activities: refinancing:3; debt_financing:2; disposition_exit:2; construction_financing:1; joint_venture:1.
-- Yield PRO: 8 candidate(s), 6 selected, activities: disposition_exit:4; refinancing:1; joint_venture:1; debt_financing:1; acquisition:1.
+- Yield PRO: 6 candidate(s), 2 selected, activities: disposition_exit:3; refinancing:1; joint_venture:1; debt_financing:1.
 - Connect CRE Apartments: 4 candidate(s), 4 selected, activities: acquisition:3; construction_financing:1.
 - Commercial Observer: 4 candidate(s), 3 selected, activities: construction_financing:2; disposition_exit:1; capital_raise:1.
 - Bisnow: 3 candidate(s), 3 selected, activities: disposition_exit:1; acquisition:1; reit_activity:1.

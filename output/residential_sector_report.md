@@ -1,33 +1,34 @@
 # Residential Sector Coverage Report
 
-Generated: 2026-12-20 01:43:15
+Generated: 2026-12-21 01:52:22
 
-- Active residential sectors: 6
+- Active residential sectors: 7
 
 ## Sector Coverage Summary
 
-- Apartment: 52 article(s), 31 high-priority, 39 deal/project, Core Strategy Sector.
+- Apartment: 48 article(s), 28 high-priority, 35 deal/project, Core Strategy Sector.
 - Affordable Housing: 14 article(s), 13 high-priority, 13 deal/project, Strategic Expansion Sector.
-- Multifamily: 18 article(s), 7 high-priority, 10 deal/project, Core Strategy Sector.
+- Multifamily: 16 article(s), 5 high-priority, 8 deal/project, Core Strategy Sector.
+- Student Housing: 2 article(s), 0 high-priority, 2 deal/project, Strategic Expansion Sector.
 - Mixed-Use Residential: 6 article(s), 5 high-priority, 5 deal/project, Monitoring Sector.
-- Senior Housing: 3 article(s), 1 high-priority, 1 deal/project, Monitoring Sector.
+- Senior Housing: 4 article(s), 2 high-priority, 2 deal/project, Monitoring Sector.
 - General Residential: 3 article(s), 0 high-priority, 3 deal/project, Monitoring Sector.
 
 ## Top Residential Sectors By Relevance
 
-- Apartment: Core Strategy Sector, average relevance 82.8, dominant market Other / Unknown.
-- Affordable Housing: Strategic Expansion Sector, average relevance 91.8, dominant market Los Angeles / California.
-- Multifamily: Core Strategy Sector, average relevance 68.9, dominant market Other / Unknown.
+- Apartment: Core Strategy Sector, average relevance 82.1, dominant market Other / Unknown.
+- Affordable Housing: Strategic Expansion Sector, average relevance 90.9, dominant market Los Angeles / California.
+- Multifamily: Core Strategy Sector, average relevance 68.1, dominant market Other / Unknown.
+- Student Housing: Strategic Expansion Sector, average relevance 60.0, dominant market Florida.
 - Mixed-Use Residential: Monitoring Sector, average relevance 83.7, dominant market New York City / New York.
-- Senior Housing: Monitoring Sector, average relevance 67.7, dominant market Tennessee.
+- Senior Housing: Monitoring Sector, average relevance 70.5, dominant market Tennessee.
 - General Residential: Monitoring Sector, average relevance 56.7, dominant market Los Angeles / California.
 - BTR / Single-Family Rental: Monitoring Sector, average relevance 0, dominant market None detected.
-- Manufactured Housing: Monitoring Sector, average relevance 0, dominant market None detected.
 
 ## Multifamily / Apartment
 
-- Apartment: 52 article(s), 39 deal/project signal(s), Core Strategy Sector. Keep in weekly developer strategy review.
-- Multifamily: 18 article(s), 10 deal/project signal(s), Core Strategy Sector. Keep in weekly developer strategy review.
+- Apartment: 48 article(s), 35 deal/project signal(s), Core Strategy Sector. Keep in weekly developer strategy review.
+- Multifamily: 16 article(s), 8 deal/project signal(s), Core Strategy Sector. Keep in weekly developer strategy review.
 
 ## BTR / SFR
 
@@ -35,11 +36,11 @@ Generated: 2026-12-20 01:43:15
 
 ## Student Housing
 
-- Student Housing: 0 article(s), 0 deal/project signal(s), Monitoring Sector. Monitor university-market demand and partnership signals.
+- Student Housing: 2 article(s), 2 deal/project signal(s), Strategic Expansion Sector. Monitor university-market demand and partnership signals.
 
 ## Senior Housing
 
-- Senior Housing: 3 article(s), 1 deal/project signal(s), Monitoring Sector. Monitor senior housing demand and operating model signals.
+- Senior Housing: 4 article(s), 2 deal/project signal(s), Monitoring Sector. Monitor senior housing demand and operating model signals.
 
 ## Affordable / Workforce Housing
 
@@ -59,11 +60,11 @@ Generated: 2026-12-20 01:43:15
 - Apartment: Keep in weekly developer strategy review
 - Affordable Housing: Add to sector watchlist
 - Multifamily: Keep in weekly developer strategy review
+- Student Housing: Monitor university-market demand and partnership signals
 - Mixed-Use Residential: Add to sector watchlist
 - Senior Housing: Monitor senior housing demand and operating model signals
 - General Residential: Add to sector watchlist
 - BTR / Single-Family Rental: Monitor BTR / SFR operators, capital flows, and target markets
 - Manufactured Housing: Add to sector watchlist
 - Office-to-Residential Conversion: Track conversion feasibility, policy support, and construction cost assumptions
-- Student Housing: Monitor university-market demand and partnership signals
 - Workforce Housing: Add to sector watchlist

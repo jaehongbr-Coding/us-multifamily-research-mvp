@@ -1,19 +1,19 @@
 # Signal Tuning Report
 
-Generated: 2026-12-20 01:43:07
+Generated: 2026-12-21 01:52:11
 
 ## Top Strategic Relevance Articles
 
-- 100 / richness 100: TruAmerica Multifamily and Blake Griggs Partner on 291-Unit Development Near Bay Area’s Life-Science Hub40 (Yield PRO, San Francisco / California) - JV or partnership activity; entitlement persistence; institutional acquisition behavior
 - 86 / richness 85: Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development (REBusiness Online, Tampa / Florida) - JV or partnership activity; institutional acquisition behavior
 - 85 / richness 70: Cresset Acquires Kovarik & Kim in First CPA Deal (WealthManagement Real Estate, Seattle) - sponsor expansion; institutional acquisition behavior
 - 83 / richness 60: Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments (Connect CRE South Florida, Miami / Florida) - sponsor expansion; entitlement persistence
 - 74 / richness 100: Seattle Social Housing Developer Closes $68M West Seattle Apartment Buy (Connect CRE Apartments, Seattle) - institutional acquisition behavior
+- 74 / richness 100: Fairstead Closes on $70M Acquisition and Rehabilitation in Houston (Yield PRO, Houston / Texas) - institutional acquisition behavior
 - 74 / richness 100: New Empire Group Acquires Three Manhattan Development Sites for $122M (REBusiness Online, New York City / New York) - institutional acquisition behavior
 - 72 / richness 85: Doral JV Eyeing Nearly 900 Apartment Units (Connect CRE South Florida, Miami / Florida) - JV or partnership activity
+- 72 / richness 85: Gilbane Reaches Financial Close on $105M Florida Polytechnic University Student Housing and Dining Project (Yield PRO, Florida) - JV or partnership activity
 - 70 / richness 85: ORIX Inks $83M Loan to Buy Buckhead Apartment Property (Connect CRE Atlanta, Atlanta / Georgia) - institutional acquisition behavior
 - 70 / richness 85: Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M (Connect CRE Phoenix, Phoenix / Arizona) - institutional acquisition behavior
-- 70 / richness 85: Fairstead Acquires Houston Affordable Apartments, Upgrades on Way (Connect CRE Texas, Houston / Texas) - institutional acquisition behavior
 
 ## Low Quality Evidence Candidates
 
@@ -41,8 +41,8 @@ Generated: 2026-12-20 01:43:07
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 28
-- Development / sponsor behavior articles: 52
+- Financing-oriented articles: 25
+- Development / sponsor behavior articles: 53
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

@@ -1,6 +1,6 @@
 # LLM Prompt Pack for US Multifamily Strategy Analysis
 
-Generated: 2026-12-20 01:43:14
+Generated: 2026-12-21 01:52:21
 
 ## Instructions
 
@@ -8,26 +8,26 @@ This file prepares prompts for a future GPT-based analysis layer.
 The current MVP does not call a paid LLM API.
 Copy one prompt at a time into an LLM, or use this file later as input for an API workflow.
 
-Prompt count: 61
+Prompt count: 58
 
-## Prompt 1: Seattle Social Housing Developer Closes $68M West Seattle Apartment Buy
+## Prompt 1: Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development
 
-- Quality score: 98
-- Quality label: Excellent
-- Missing context: None
+- Quality score: 82
+- Quality label: Good
+- Missing context: missing extracted numbers; missing market signal
 
 ```text
 You are a strategic research analyst for Woomi / Woomi Global.
 Analyze the following US multifamily housing article for developer strategy.
 
 Article context:
-- Title: Seattle Social Housing Developer Closes $68M West Seattle Apartment Buy
-- Source: Connect CRE Apartments
-- URL: https://www.connectcre.com/stories/seattle-social-housing-developer-closes-68m-west-seattle-apartment-buy/
-- Market focus: Seattle
+- Title: Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development
+- Source: REBusiness Online
+- URL: https://rebusinessonline.com/middleburg-acquires-10-2-acres-in-metro-tampa-plans-266-unit-multifamily-development/
+- Market focus: Tampa / Florida
 - Strategic angle: Institutional Flow; Developer Strategy
-- Market signal: Deal Size Signal
-- Extracted numbers: $68m; $68 million; $349,000
+- Market signal: No Clear Numeric Signal
+- Extracted numbers: None detected
 - Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
 - Woomi relevance: High relevance to US residential developer strategy
 
@@ -38,7 +38,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 2: Doral JV Eyeing Nearly 900 Apartment Units
+## Prompt 2: Fairstead Closes on $70M Acquisition and Rehabilitation in Houston
 
 - Quality score: 98
 - Quality label: Excellent
@@ -49,70 +49,70 @@ You are a strategic research analyst for Woomi / Woomi Global.
 Analyze the following US multifamily housing article for developer strategy.
 
 Article context:
-- Title: Doral JV Eyeing Nearly 900 Apartment Units
-- Source: Connect CRE South Florida
-- URL: https://www.connectcre.com/stories/doral-jv-eyeing-nearly-900-apartment-units/
-- Market focus: Miami / Florida
+- Title: Fairstead Closes on $70M Acquisition and Rehabilitation in Houston
+- Source: Yield PRO
+- URL: https://yieldpro.com/2026/12/sterlingshire-apartments/
+- Market focus: Houston / Texas
 - Strategic angle: Institutional Flow
+- Market signal: Deal Size Signal
+- Extracted numbers: $70m; $70 million
+- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
+- Woomi relevance: High relevance to US residential developer strategy
+
+Please answer in concise bullet points:
+1. Why does this article matter for a US multifamily developer?
+2. What is the implication for Woomi / Woomi Global?
+3. What risk or opportunity does this indicate?
+4. What follow-up question should the strategy team ask?
+```
+
+## Prompt 3: Gilbane Reaches Financial Close on $105M Florida Polytechnic University Student Housing and Dining Project
+
+- Quality score: 98
+- Quality label: Excellent
+- Missing context: None
+
+```text
+You are a strategic research analyst for Woomi / Woomi Global.
+Analyze the following US multifamily housing article for developer strategy.
+
+Article context:
+- Title: Gilbane Reaches Financial Close on $105M Florida Polytechnic University Student Housing and Dining Project
+- Source: Yield PRO
+- URL: https://yieldpro.com/2026/12/florida-poly/
+- Market focus: Florida
+- Strategic angle: Developer Strategy
+- Market signal: Deal Size Signal
+- Extracted numbers: $105m; $105 million; $95.6 million
+- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
+- Woomi relevance: High relevance to US residential developer strategy
+
+Please answer in concise bullet points:
+1. Why does this article matter for a US multifamily developer?
+2. What is the implication for Woomi / Woomi Global?
+3. What risk or opportunity does this indicate?
+4. What follow-up question should the strategy team ask?
+```
+
+## Prompt 4: New Empire Group Acquires Three Manhattan Development Sites for $122M
+
+- Quality score: 98
+- Quality label: Excellent
+- Missing context: None
+
+```text
+You are a strategic research analyst for Woomi / Woomi Global.
+Analyze the following US multifamily housing article for developer strategy.
+
+Article context:
+- Title: New Empire Group Acquires Three Manhattan Development Sites for $122M
+- Source: REBusiness Online
+- URL: https://rebusinessonline.com/new-empire-group-acquires-three-manhattan-development-sites-for-122m/
+- Market focus: New York City / New York
+- Strategic angle: Institutional Flow; Developer Strategy
 - Market signal: Supply / Starts Signal
-- Extracted numbers: $20.03 million
-- Strategic implication: Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Miami / Florida.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 3: ORIX Inks $83M Loan to Buy Buckhead Apartment Property
-
-- Quality score: 98
-- Quality label: Excellent
-- Missing context: None
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: ORIX Inks $83M Loan to Buy Buckhead Apartment Property
-- Source: Connect CRE Atlanta
-- URL: https://www.connectcre.com/stories/orix-inks-83m-loan-to-buy-buckhead-apartment-property/
-- Market focus: Atlanta / Georgia
-- Strategic angle: Financing Risk; Institutional Flow
-- Market signal: Deal Size Signal
-- Extracted numbers: 96%; $83m; $180 million; $83 million
-- Strategic implication: Monitor financing conditions because the article includes acquisition, apartment, apartments and 96%, $83m, $180 million, which may affect construction loans, refinancing risk, and exit cap rates.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 4: Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M
-
-- Quality score: 98
-- Quality label: Excellent
-- Missing context: None
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M
-- Source: Connect CRE Phoenix
-- URL: https://www.connectcre.com/stories/oak-residential-partners-affiliate-buys-phoenix-apartment-community-for-26-9m/
-- Market focus: Phoenix / Arizona
-- Strategic angle: Financing Risk; Institutional Flow
-- Market signal: Deal Size Signal
-- Extracted numbers: $26.9m; $26.85 million; $118,805; $16.6 million
-- Strategic implication: Monitor financing conditions because the article includes acquisition, apartment, apartments and $26.9m, $26.85 million, $118,805, which may affect construction loans, refinancing risk, and exit cap rates.
+- Extracted numbers: $122m; $122 million; $33.5 million; $38 million; $51 million; 100 units
+- Strategic implication: Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in New York City / New York.
 - Woomi relevance: High relevance to US residential developer strategy
 
 Please answer in concise bullet points:
@@ -150,63 +150,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 6: Briar Capital Management Acquires $232M Multifamily Portfolio
-
-- Quality score: 98
-- Quality label: Excellent
-- Missing context: None
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: Briar Capital Management Acquires $232M Multifamily Portfolio
-- Source: Connect CRE Apartments
-- URL: https://www.connectcre.com/stories/briar-capital-management-acquires-232m-multifamily-portfolio/
-- Market focus: Washington DC
-- Strategic angle: Institutional Flow
-- Market signal: Deal Size Signal
-- Extracted numbers: $232m; $232 million
-- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 7: Wealthspire Adds $6B GenTrust in Multi-Family Office Push
-
-- Quality score: 98
-- Quality label: Excellent
-- Missing context: None
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: Wealthspire Adds $6B GenTrust in Multi-Family Office Push
-- Source: WealthManagement Real Estate
-- URL: https://www.wealthmanagement.com/ria-news/wealthspire-adds-gentrust-in-multi-family-office-push
-- Market focus: New York
-- Strategic angle: Institutional Flow
-- Market signal: Deal Size Signal
-- Extracted numbers: $6b
-- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 8: Diamond Bar LA Fitness Property Sells for $16.47M in Sale-Leaseback Deal
+## Prompt 6: Diamond Bar LA Fitness Property Sells for $16.47M in Sale-Leaseback Deal
 
 - Quality score: 98
 - Quality label: Excellent
@@ -234,35 +178,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 9: The Multifamily Group Brokers Sale of 112-Unit Multifamily Community Heritage Ridge Apartments Located in Oklahoma City Oklahoma
-
-- Quality score: 98
-- Quality label: Excellent
-- Missing context: None
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: The Multifamily Group Brokers Sale of 112-Unit Multifamily Community Heritage Ridge Apartments Located in Oklahoma City Oklahoma
-- Source: Yield PRO
-- URL: https://yieldpro.com/2026/12/heritage-ridge/
-- Market focus: Dallas / Texas
-- Strategic angle: Rent Growth / Demand; Institutional Flow
-- Market signal: Vacancy Signal
-- Extracted numbers: 95%
-- Strategic implication: Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Dallas / Texas.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 10: Haven Housing Acquires 346-Unit Apartment Community in Metro Austin
+## Prompt 7: Haven Housing Acquires 346-Unit Apartment Community in Metro Austin
 
 - Quality score: 82
 - Quality label: Good
@@ -290,7 +206,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 11: Marcus & Millichap Arranges $27M Sale of Wisconsin Multifamily Property
+## Prompt 8: Marcus & Millichap Arranges $27M Sale of Wisconsin Multifamily Property
 
 - Quality score: 90
 - Quality label: Excellent
@@ -318,7 +234,35 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 12: Draper and Kramer Acquires Apartments in Chicago’s West Loop
+## Prompt 9: Shapack and CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District
+
+- Quality score: 90
+- Quality label: Excellent
+- Missing context: missing market signal
+
+```text
+You are a strategic research analyst for Woomi / Woomi Global.
+Analyze the following US multifamily housing article for developer strategy.
+
+Article context:
+- Title: Shapack and CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District
+- Source: Yield PRO
+- URL: https://yieldpro.com/2026/12/stead-220/
+- Market focus: National
+- Strategic angle: Financing Risk; Developer Strategy
+- Market signal: No Clear Numeric Signal
+- Extracted numbers: $100m; $100 million; $84 million
+- Strategic implication: Monitor financing conditions because the article includes apartment, construction, developer and $100m, $100 million, $84 million, which may affect construction loans, refinancing risk, and exit cap rates.
+- Woomi relevance: Medium relevance to market monitoring
+
+Please answer in concise bullet points:
+1. Why does this article matter for a US multifamily developer?
+2. What is the implication for Woomi / Woomi Global?
+3. What risk or opportunity does this indicate?
+4. What follow-up question should the strategy team ask?
+```
+
+## Prompt 10: Draper and Kramer Acquires Apartments in Chicago’s West Loop
 
 - Quality score: 74
 - Quality label: Good
@@ -346,7 +290,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 13: Shapack, CRG Receive $100M Loan for Refinancing of Chicago Apartment Tower
+## Prompt 11: Shapack, CRG Receive $100M Loan for Refinancing of Chicago Apartment Tower
 
 - Quality score: 90
 - Quality label: Excellent
@@ -374,7 +318,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 14: Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Colorado
+## Prompt 12: Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Colorado
 
 - Quality score: 90
 - Quality label: Excellent
@@ -402,35 +346,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 15: Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District
-
-- Quality score: 90
-- Quality label: Excellent
-- Missing context: missing market signal
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District
-- Source: Connect CRE
-- URL: https://www.connectcre.com/stories/shapack-crg-secure-100m-refinance-for-stead-220-in-chicagos-fulton-market-district/
-- Market focus: National
-- Strategic angle: Developer Strategy
-- Market signal: No Clear Numeric Signal
-- Extracted numbers: $100m; $100 million
-- Strategic implication: Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 16: 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment
+## Prompt 13: 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment
 
 - Quality score: 82
 - Quality label: Good
@@ -458,7 +374,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 17: United American Land Plans 812 Apartments in Downtown Brooklyn
+## Prompt 14: United American Land Plans 812 Apartments in Downtown Brooklyn
 
 - Quality score: 90
 - Quality label: Excellent
@@ -486,7 +402,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 18: Jarbou Ronnisch Breaks Ground on $8.6M Multifamily Development in Detroit
+## Prompt 15: Jarbou Ronnisch Breaks Ground on $8.6M Multifamily Development in Detroit
 
 - Quality score: 90
 - Quality label: Excellent
@@ -514,63 +430,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 19: Building Permit Filed For 1223 33rd Avenue, Oakland
-
-- Quality score: 82
-- Quality label: Good
-- Missing context: missing market focus; missing market signal
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: Building Permit Filed For 1223 33rd Avenue, Oakland
-- Source: SF YIMBY
-- URL: https://sfyimby.com/2026/12/building-permit-filed-for-1223-33rd-avenue-oakland.html
-- Market focus: Other / Unknown
-- Strategic angle: Developer Strategy
-- Market signal: No Clear Numeric Signal
-- Extracted numbers: $31 million; 81 apartments
-- Strategic implication: Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 20: Kidder Mathews Arranges Off-Market Sale of 448-Unit Bellevue Washington Apartment Community
-
-- Quality score: 98
-- Quality label: Excellent
-- Missing context: None
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: Kidder Mathews Arranges Off-Market Sale of 448-Unit Bellevue Washington Apartment Community
-- Source: Yield PRO
-- URL: https://yieldpro.com/2026/12/15201-15216-ne-16th-place/
-- Market focus: Seattle
-- Strategic angle: Financing Risk; Institutional Flow
-- Market signal: Financing Cost Signal
-- Extracted numbers: $53 million
-- Strategic implication: Monitor financing conditions because the article includes apartment, debt, financing and $53 million, which may affect construction loans, refinancing risk, and exit cap rates.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 21: King County Buys Converted Kirkland Motel for $27.8M
+## Prompt 16: King County Buys Converted Kirkland Motel for $27.8M
 
 - Quality score: 98
 - Quality label: Excellent
@@ -598,7 +458,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 22: EMP Capital Buys Queens Development Site for $27M
+## Prompt 17: EMP Capital Buys Queens Development Site for $27M
 
 - Quality score: 98
 - Quality label: Excellent
@@ -626,35 +486,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 23: Permits Filed For 2632 28th Street in Curtis Park, Sacramento
-
-- Quality score: 98
-- Quality label: Excellent
-- Missing context: None
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: Permits Filed For 2632 28th Street in Curtis Park, Sacramento
-- Source: SF YIMBY
-- URL: https://sfyimby.com/2026/12/permits-filed-for-2632-28th-street-in-curtis-park-sacramento.html
-- Market focus: California
-- Strategic angle: Developer Strategy
-- Market signal: Supply / Starts Signal
-- Extracted numbers: 28 apartments
-- Strategic implication: Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in California.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 24: M&T Realty Capital Provides $31.9M Bridge Loan for New Haven Apartment Building
+## Prompt 18: M&T Realty Capital Provides $31.9M Bridge Loan for New Haven Apartment Building
 
 - Quality score: 98
 - Quality label: Excellent
@@ -682,7 +514,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 25: JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey
+## Prompt 19: JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey
 
 - Quality score: 90
 - Quality label: Excellent
@@ -710,7 +542,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 26: BHW Capital Completes 288-Unit Multifamily Project in Humble, Texas
+## Prompt 20: BHW Capital Completes 288-Unit Multifamily Project in Humble, Texas
 
 - Quality score: 98
 - Quality label: Excellent
@@ -738,7 +570,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 27: Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt Lake City’s Power District
+## Prompt 21: Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt Lake City’s Power District
 
 - Quality score: 98
 - Quality label: Excellent
@@ -766,7 +598,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 28: Brookfield's $1B REIT Writes Down Property Values As Rate Hikes Bite
+## Prompt 22: Brookfield's $1B REIT Writes Down Property Values As Rate Hikes Bite
 
 - Quality score: 98
 - Quality label: Excellent
@@ -794,7 +626,35 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 29: Circa 922 Becomes Draper and Kramers Third Acquisition in 2026 and Second Chicago-Area Portfolio Addition This Year
+## Prompt 23: Building Permit Filed For 1223 33rd Avenue, Oakland
+
+- Quality score: 82
+- Quality label: Good
+- Missing context: missing market focus; missing market signal
+
+```text
+You are a strategic research analyst for Woomi / Woomi Global.
+Analyze the following US multifamily housing article for developer strategy.
+
+Article context:
+- Title: Building Permit Filed For 1223 33rd Avenue, Oakland
+- Source: SF YIMBY
+- URL: https://sfyimby.com/2026/12/building-permit-filed-for-1223-33rd-avenue-oakland.html
+- Market focus: Other / Unknown
+- Strategic angle: Developer Strategy
+- Market signal: No Clear Numeric Signal
+- Extracted numbers: $31 million; 81 apartments
+- Strategic implication: Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry.
+- Woomi relevance: High relevance to US residential developer strategy
+
+Please answer in concise bullet points:
+1. Why does this article matter for a US multifamily developer?
+2. What is the implication for Woomi / Woomi Global?
+3. What risk or opportunity does this indicate?
+4. What follow-up question should the strategy team ask?
+```
+
+## Prompt 24: SFYIMBY Year In Review: January 2026
 
 - Quality score: 82
 - Quality label: Good
@@ -805,14 +665,14 @@ You are a strategic research analyst for Woomi / Woomi Global.
 Analyze the following US multifamily housing article for developer strategy.
 
 Article context:
-- Title: Circa 922 Becomes Draper and Kramers Third Acquisition in 2026 and Second Chicago-Area Portfolio Addition This Year
-- Source: Yield PRO
-- URL: https://yieldpro.com/2026/12/circa-922/
-- Market focus: National
-- Strategic angle: Institutional Flow
+- Title: SFYIMBY Year In Review: January 2026
+- Source: SF YIMBY
+- URL: https://sfyimby.com/2026/12/sfyimby-year-in-review-january-2026.html
+- Market focus: San Francisco / California
+- Strategic angle: Developer Strategy
 - Market signal: No Clear Numeric Signal
 - Extracted numbers: None detected
-- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
+- Strategic implication: Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry.
 - Woomi relevance: Medium relevance to market monitoring
 
 Please answer in concise bullet points:
@@ -822,7 +682,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 30: Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin
+## Prompt 25: Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin
 
 - Quality score: 82
 - Quality label: Good
@@ -850,53 +710,25 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 31: OC Streetcar completion nears, Destination Crenshaw lawsuit, and more
+## Prompt 26: Interra Realty Brokers Highest-Priced Multifamily Transaction of 2026 in Chicago’s Lakeview Neighborhood
 
-- Quality score: 98
+- Quality score: 90
 - Quality label: Excellent
-- Missing context: None
+- Missing context: missing market focus
 
 ```text
 You are a strategic research analyst for Woomi / Woomi Global.
 Analyze the following US multifamily housing article for developer strategy.
 
 Article context:
-- Title: OC Streetcar completion nears, Destination Crenshaw lawsuit, and more
-- Source: Urbanize LA
-- URL: https://la.urbanize.city/post/oc-streetcar-completion-nears-destination-crenshaw-lawsuit-and-more
-- Market focus: Miami / Florida
-- Strategic angle: Supply Pressure; Institutional Flow
-- Market signal: Vacancy Signal
-- Extracted numbers: 14%; 21%; 18.3%; $649; $6.2 million; $26 million; $6.8 billion; $4 billion; 138 apartments
-- Strategic implication: Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Miami / Florida.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 32: JLL Capital Markets Arranges $49.1M Refinancing for The Vantage Apartments in Jacksonville
-
-- Quality score: 98
-- Quality label: Excellent
-- Missing context: None
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: JLL Capital Markets Arranges $49.1M Refinancing for The Vantage Apartments in Jacksonville
+- Title: Interra Realty Brokers Highest-Priced Multifamily Transaction of 2026 in Chicago’s Lakeview Neighborhood
 - Source: Yield PRO
-- URL: https://yieldpro.com/2026/12/the-vantage-apartments/
-- Market focus: Florida
-- Strategic angle: Financing Risk; Institutional Flow; Developer Strategy
+- URL: https://yieldpro.com/2026/12/four50-residences/
+- Market focus: Other / Unknown
+- Strategic angle: Institutional Flow
 - Market signal: Deal Size Signal
-- Extracted numbers: $49.1m; $49.1 million
-- Strategic implication: Monitor financing conditions because the article includes apartment, apartments, capital markets and $49.1m, $49.1 million, which may affect construction loans, refinancing risk, and exit cap rates.
+- Extracted numbers: $42 million; $525,000
+- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
 - Woomi relevance: High relevance to US residential developer strategy
 
 Please answer in concise bullet points:
@@ -906,7 +738,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 33: Nora District Owners in West Palm Land $190M to Build Rental
+## Prompt 27: Nora District Owners in West Palm Land $190M to Build Rental
 
 - Quality score: 98
 - Quality label: Excellent
@@ -934,7 +766,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 34: HTG, HfH Supportive Housing Break Ground on $31M Affordable Housing Community in Daytona Beach
+## Prompt 28: HTG, HfH Supportive Housing Break Ground on $31M Affordable Housing Community in Daytona Beach
 
 - Quality score: 98
 - Quality label: Excellent
@@ -962,7 +794,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 35: Orix Buys Buckhead Apartment Tower: The Atlanta Deal Sheet
+## Prompt 29: Core Spaces Plans 2,000 Student Beds Near the University of Florida
 
 - Quality score: 98
 - Quality label: Excellent
@@ -973,42 +805,14 @@ You are a strategic research analyst for Woomi / Woomi Global.
 Analyze the following US multifamily housing article for developer strategy.
 
 Article context:
-- Title: Orix Buys Buckhead Apartment Tower: The Atlanta Deal Sheet
-- Source: Bisnow
-- URL: https://www.bisnow.com/news/atlanta/multifamily/orix-buys-buckhead-apartment-tower-the-atlanta-deal-sheet
-- Market focus: Atlanta / Georgia
-- Strategic angle: Institutional Flow
-- Market signal: Deal Size Signal
-- Extracted numbers: $180m
-- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 36: Essex Realty Group Announces $2.875M Sale of 13-Unit Multifamily Property in North Park
-
-- Quality score: 90
-- Quality label: Excellent
-- Missing context: missing market focus
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: Essex Realty Group Announces $2.875M Sale of 13-Unit Multifamily Property in North Park
+- Title: Core Spaces Plans 2,000 Student Beds Near the University of Florida
 - Source: Yield PRO
-- URL: https://yieldpro.com/2026/12/3216-olive/
-- Market focus: Other / Unknown
-- Strategic angle: Institutional Flow
-- Market signal: Deal Size Signal
-- Extracted numbers: $2.875m; $2,875,000
-- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
+- URL: https://yieldpro.com/2026/12/hub-gainesville/
+- Market focus: Florida
+- Strategic angle: Supply Pressure
+- Market signal: Supply / Starts Signal
+- Extracted numbers: 310 units; 2030 deliveries
+- Strategic implication: Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Florida.
 - Woomi relevance: High relevance to US residential developer strategy
 
 Please answer in concise bullet points:
@@ -1018,7 +822,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 37: 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove
+## Prompt 30: 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove
 
 - Quality score: 98
 - Quality label: Excellent
@@ -1046,7 +850,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 38: Nora District Developer Starts Work on West Palm Beach Apartments
+## Prompt 31: Nora District Developer Starts Work on West Palm Beach Apartments
 
 - Quality score: 98
 - Quality label: Excellent
@@ -1074,7 +878,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 39: Mamdani Closes on Financing for 244 Affordable Senior Homes in Brooklyn
+## Prompt 32: Mamdani Closes on Financing for 244 Affordable Senior Homes in Brooklyn
 
 - Quality score: 90
 - Quality label: Excellent
@@ -1102,7 +906,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 40: Marcus & Millichap Brokers $4.85M Sale of Multifamily Property in New York City Suburb
+## Prompt 33: OC Streetcar completion nears, Destination Crenshaw lawsuit, and more
 
 - Quality score: 98
 - Quality label: Excellent
@@ -1113,14 +917,14 @@ You are a strategic research analyst for Woomi / Woomi Global.
 Analyze the following US multifamily housing article for developer strategy.
 
 Article context:
-- Title: Marcus & Millichap Brokers $4.85M Sale of Multifamily Property in New York City Suburb
-- Source: Yield PRO
-- URL: https://yieldpro.com/2026/12/walnut-garden-apartments/
-- Market focus: New York City / New York
-- Strategic angle: Financing Risk; Institutional Flow
-- Market signal: Deal Size Signal
-- Extracted numbers: $4.85m; $4.85 million
-- Strategic implication: Monitor financing conditions because the article includes financing, multifamily, sale and $4.85m, $4.85 million, which may affect construction loans, refinancing risk, and exit cap rates.
+- Title: OC Streetcar completion nears, Destination Crenshaw lawsuit, and more
+- Source: Urbanize LA
+- URL: https://la.urbanize.city/post/oc-streetcar-completion-nears-destination-crenshaw-lawsuit-and-more
+- Market focus: Miami / Florida
+- Strategic angle: Supply Pressure; Institutional Flow
+- Market signal: Vacancy Signal
+- Extracted numbers: 14%; 21%; 18.3%; $649; $6.2 million; $26 million; $6.8 billion; $4 billion; 138 apartments
+- Strategic implication: Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Miami / Florida.
 - Woomi relevance: High relevance to US residential developer strategy
 
 Please answer in concise bullet points:
@@ -1130,7 +934,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 41: Atto Properties Advances $118M Mixed-Use Development in L.A.’s Koreatown
+## Prompt 34: Atto Properties Advances $118M Mixed-Use Development in L.A.’s Koreatown
 
 - Quality score: 90
 - Quality label: Excellent
@@ -1158,7 +962,35 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 42: Mixed-use building underway at 7111 W. Manchester Ave. in Westchester
+## Prompt 35: Essex Realty Group Announces $2.875M Sale of 13-Unit Multifamily Property in North Park
+
+- Quality score: 90
+- Quality label: Excellent
+- Missing context: missing market focus
+
+```text
+You are a strategic research analyst for Woomi / Woomi Global.
+Analyze the following US multifamily housing article for developer strategy.
+
+Article context:
+- Title: Essex Realty Group Announces $2.875M Sale of 13-Unit Multifamily Property in North Park
+- Source: Yield PRO
+- URL: https://yieldpro.com/2026/12/3216-olive/
+- Market focus: Other / Unknown
+- Strategic angle: Institutional Flow
+- Market signal: Deal Size Signal
+- Extracted numbers: $2.875m; $2,875,000
+- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
+- Woomi relevance: High relevance to US residential developer strategy
+
+Please answer in concise bullet points:
+1. Why does this article matter for a US multifamily developer?
+2. What is the implication for Woomi / Woomi Global?
+3. What risk or opportunity does this indicate?
+4. What follow-up question should the strategy team ask?
+```
+
+## Prompt 36: Mixed-use building underway at 7111 W. Manchester Ave. in Westchester
 
 - Quality score: 90
 - Quality label: Excellent
@@ -1186,7 +1018,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 43: Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale
+## Prompt 37: Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale
 
 - Quality score: 98
 - Quality label: Excellent
@@ -1214,7 +1046,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 44: Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise Valley Mall
+## Prompt 38: Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise Valley Mall
 
 - Quality score: 90
 - Quality label: Excellent
@@ -1242,7 +1074,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 45: 3 multifamily projects start in Seattle, Chicago, Tennessee
+## Prompt 39: 3 multifamily projects start in Seattle, Chicago, Tennessee
 
 - Quality score: 82
 - Quality label: Good
@@ -1270,7 +1102,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 46: Multifamily transactions nose-dived 47% YOY in November
+## Prompt 40: Multifamily transactions nose-dived 47% YOY in November
 
 - Quality score: 90
 - Quality label: Excellent
@@ -1298,35 +1130,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 47: L.A. Should Build Ambitious Housing for Vets on its VA Campus
-
-- Quality score: 98
-- Quality label: Excellent
-- Missing context: None
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: L.A. Should Build Ambitious Housing for Vets on its VA Campus
-- Source: Urbanize LA
-- URL: https://la.urbanize.city/post/la-should-build-ambitious-housing-vets-its-va-campus
-- Market focus: Los Angeles / California
-- Strategic angle: Financing Risk; Developer Strategy
-- Market signal: Rent Growth Signal
-- Extracted numbers: 26%
-- Strategic implication: Monitor financing conditions because the article includes apartment, apartments, construction and 26%, which may affect construction loans, refinancing risk, and exit cap rates.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 48: The 9 Largest Greater Philadelphia Multifamily Sales Of 2026
+## Prompt 41: The 9 Largest Greater Philadelphia Multifamily Sales Of 2026
 
 - Quality score: 90
 - Quality label: Excellent
@@ -1354,7 +1158,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 49: State awards more than $300M for L.A. area affordable housing projects
+## Prompt 42: State awards more than $300M for L.A. area affordable housing projects
 
 - Quality score: 98
 - Quality label: Excellent
@@ -1382,63 +1186,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 50: TruAmerica Multifamily and Blake Griggs Partner on 291-Unit Development Near Bay Area’s Life-Science Hub40
-
-- Quality score: 82
-- Quality label: Good
-- Missing context: missing extracted numbers; missing market signal
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: TruAmerica Multifamily and Blake Griggs Partner on 291-Unit Development Near Bay Area’s Life-Science Hub40
-- Source: Yield PRO
-- URL: https://yieldpro.com/2026/12/40-airport-boulevard/
-- Market focus: San Francisco / California
-- Strategic angle: Institutional Flow; Developer Strategy
-- Market signal: No Clear Numeric Signal
-- Extracted numbers: None detected
-- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
-- Woomi relevance: Medium relevance to market monitoring
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 51: Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development
-
-- Quality score: 82
-- Quality label: Good
-- Missing context: missing extracted numbers; missing market signal
-
-```text
-You are a strategic research analyst for Woomi / Woomi Global.
-Analyze the following US multifamily housing article for developer strategy.
-
-Article context:
-- Title: Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development
-- Source: REBusiness Online
-- URL: https://rebusinessonline.com/middleburg-acquires-10-2-acres-in-metro-tampa-plans-266-unit-multifamily-development/
-- Market focus: Tampa / Florida
-- Strategic angle: Institutional Flow; Developer Strategy
-- Market signal: No Clear Numeric Signal
-- Extracted numbers: None detected
-- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
-- Woomi relevance: High relevance to US residential developer strategy
-
-Please answer in concise bullet points:
-1. Why does this article matter for a US multifamily developer?
-2. What is the implication for Woomi / Woomi Global?
-3. What risk or opportunity does this indicate?
-4. What follow-up question should the strategy team ask?
-```
-
-## Prompt 52: Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments
+## Prompt 43: Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments
 
 - Quality score: 98
 - Quality label: Excellent
@@ -1466,7 +1214,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 53: New Empire Group Acquires Three Manhattan Development Sites for $122M
+## Prompt 44: Seattle Social Housing Developer Closes $68M West Seattle Apartment Buy
 
 - Quality score: 98
 - Quality label: Excellent
@@ -1477,14 +1225,14 @@ You are a strategic research analyst for Woomi / Woomi Global.
 Analyze the following US multifamily housing article for developer strategy.
 
 Article context:
-- Title: New Empire Group Acquires Three Manhattan Development Sites for $122M
-- Source: REBusiness Online
-- URL: https://rebusinessonline.com/new-empire-group-acquires-three-manhattan-development-sites-for-122m/
-- Market focus: New York City / New York
+- Title: Seattle Social Housing Developer Closes $68M West Seattle Apartment Buy
+- Source: Connect CRE Apartments
+- URL: https://www.connectcre.com/stories/seattle-social-housing-developer-closes-68m-west-seattle-apartment-buy/
+- Market focus: Seattle
 - Strategic angle: Institutional Flow; Developer Strategy
-- Market signal: Supply / Starts Signal
-- Extracted numbers: $122m; $122 million; $33.5 million; $38 million; $51 million; 100 units
-- Strategic implication: Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in New York City / New York.
+- Market signal: Deal Size Signal
+- Extracted numbers: $68m; $68 million; $349,000
+- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
 - Woomi relevance: High relevance to US residential developer strategy
 
 Please answer in concise bullet points:
@@ -1494,7 +1242,91 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 54: ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M
+## Prompt 45: Doral JV Eyeing Nearly 900 Apartment Units
+
+- Quality score: 98
+- Quality label: Excellent
+- Missing context: None
+
+```text
+You are a strategic research analyst for Woomi / Woomi Global.
+Analyze the following US multifamily housing article for developer strategy.
+
+Article context:
+- Title: Doral JV Eyeing Nearly 900 Apartment Units
+- Source: Connect CRE South Florida
+- URL: https://www.connectcre.com/stories/doral-jv-eyeing-nearly-900-apartment-units/
+- Market focus: Miami / Florida
+- Strategic angle: Institutional Flow
+- Market signal: Supply / Starts Signal
+- Extracted numbers: $20.03 million
+- Strategic implication: Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Miami / Florida.
+- Woomi relevance: High relevance to US residential developer strategy
+
+Please answer in concise bullet points:
+1. Why does this article matter for a US multifamily developer?
+2. What is the implication for Woomi / Woomi Global?
+3. What risk or opportunity does this indicate?
+4. What follow-up question should the strategy team ask?
+```
+
+## Prompt 46: ORIX Inks $83M Loan to Buy Buckhead Apartment Property
+
+- Quality score: 98
+- Quality label: Excellent
+- Missing context: None
+
+```text
+You are a strategic research analyst for Woomi / Woomi Global.
+Analyze the following US multifamily housing article for developer strategy.
+
+Article context:
+- Title: ORIX Inks $83M Loan to Buy Buckhead Apartment Property
+- Source: Connect CRE Atlanta
+- URL: https://www.connectcre.com/stories/orix-inks-83m-loan-to-buy-buckhead-apartment-property/
+- Market focus: Atlanta / Georgia
+- Strategic angle: Financing Risk; Institutional Flow
+- Market signal: Deal Size Signal
+- Extracted numbers: 96%; $83m; $180 million; $83 million
+- Strategic implication: Monitor financing conditions because the article includes acquisition, apartment, apartments and 96%, $83m, $180 million, which may affect construction loans, refinancing risk, and exit cap rates.
+- Woomi relevance: High relevance to US residential developer strategy
+
+Please answer in concise bullet points:
+1. Why does this article matter for a US multifamily developer?
+2. What is the implication for Woomi / Woomi Global?
+3. What risk or opportunity does this indicate?
+4. What follow-up question should the strategy team ask?
+```
+
+## Prompt 47: Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M
+
+- Quality score: 98
+- Quality label: Excellent
+- Missing context: None
+
+```text
+You are a strategic research analyst for Woomi / Woomi Global.
+Analyze the following US multifamily housing article for developer strategy.
+
+Article context:
+- Title: Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M
+- Source: Connect CRE Phoenix
+- URL: https://www.connectcre.com/stories/oak-residential-partners-affiliate-buys-phoenix-apartment-community-for-26-9m/
+- Market focus: Phoenix / Arizona
+- Strategic angle: Financing Risk; Institutional Flow
+- Market signal: Deal Size Signal
+- Extracted numbers: $26.9m; $26.85 million; $118,805; $16.6 million
+- Strategic implication: Monitor financing conditions because the article includes acquisition, apartment, apartments and $26.9m, $26.85 million, $118,805, which may affect construction loans, refinancing risk, and exit cap rates.
+- Woomi relevance: High relevance to US residential developer strategy
+
+Please answer in concise bullet points:
+1. Why does this article matter for a US multifamily developer?
+2. What is the implication for Woomi / Woomi Global?
+3. What risk or opportunity does this indicate?
+4. What follow-up question should the strategy team ask?
+```
+
+## Prompt 48: ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M
 
 - Quality score: 98
 - Quality label: Excellent
@@ -1522,7 +1354,91 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 55: Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments
+## Prompt 49: Briar Capital Management Acquires $232M Multifamily Portfolio
+
+- Quality score: 98
+- Quality label: Excellent
+- Missing context: None
+
+```text
+You are a strategic research analyst for Woomi / Woomi Global.
+Analyze the following US multifamily housing article for developer strategy.
+
+Article context:
+- Title: Briar Capital Management Acquires $232M Multifamily Portfolio
+- Source: Connect CRE Apartments
+- URL: https://www.connectcre.com/stories/briar-capital-management-acquires-232m-multifamily-portfolio/
+- Market focus: Washington DC
+- Strategic angle: Institutional Flow
+- Market signal: Deal Size Signal
+- Extracted numbers: $232m; $232 million
+- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
+- Woomi relevance: High relevance to US residential developer strategy
+
+Please answer in concise bullet points:
+1. Why does this article matter for a US multifamily developer?
+2. What is the implication for Woomi / Woomi Global?
+3. What risk or opportunity does this indicate?
+4. What follow-up question should the strategy team ask?
+```
+
+## Prompt 50: Wealthspire Adds $6B GenTrust in Multi-Family Office Push
+
+- Quality score: 98
+- Quality label: Excellent
+- Missing context: None
+
+```text
+You are a strategic research analyst for Woomi / Woomi Global.
+Analyze the following US multifamily housing article for developer strategy.
+
+Article context:
+- Title: Wealthspire Adds $6B GenTrust in Multi-Family Office Push
+- Source: WealthManagement Real Estate
+- URL: https://www.wealthmanagement.com/ria-news/wealthspire-adds-gentrust-in-multi-family-office-push
+- Market focus: New York
+- Strategic angle: Institutional Flow
+- Market signal: Deal Size Signal
+- Extracted numbers: $6b
+- Strategic implication: Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals.
+- Woomi relevance: High relevance to US residential developer strategy
+
+Please answer in concise bullet points:
+1. Why does this article matter for a US multifamily developer?
+2. What is the implication for Woomi / Woomi Global?
+3. What risk or opportunity does this indicate?
+4. What follow-up question should the strategy team ask?
+```
+
+## Prompt 51: The Multifamily Group Brokers Sale of 112-Unit Multifamily Community Heritage Ridge Apartments Located in Oklahoma City Oklahoma
+
+- Quality score: 98
+- Quality label: Excellent
+- Missing context: None
+
+```text
+You are a strategic research analyst for Woomi / Woomi Global.
+Analyze the following US multifamily housing article for developer strategy.
+
+Article context:
+- Title: The Multifamily Group Brokers Sale of 112-Unit Multifamily Community Heritage Ridge Apartments Located in Oklahoma City Oklahoma
+- Source: Yield PRO
+- URL: https://yieldpro.com/2026/12/heritage-ridge/
+- Market focus: Dallas / Texas
+- Strategic angle: Rent Growth / Demand; Institutional Flow
+- Market signal: Vacancy Signal
+- Extracted numbers: 95%
+- Strategic implication: Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Dallas / Texas.
+- Woomi relevance: High relevance to US residential developer strategy
+
+Please answer in concise bullet points:
+1. Why does this article matter for a US multifamily developer?
+2. What is the implication for Woomi / Woomi Global?
+3. What risk or opportunity does this indicate?
+4. What follow-up question should the strategy team ask?
+```
+
+## Prompt 52: Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments
 
 - Quality score: 90
 - Quality label: Excellent
@@ -1550,7 +1466,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 56: 232 apartments on the rise at 2859 W. Francis Ave. in Westlake
+## Prompt 53: 232 apartments on the rise at 2859 W. Francis Ave. in Westlake
 
 - Quality score: 98
 - Quality label: Excellent
@@ -1578,7 +1494,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 57: Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community
+## Prompt 54: Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community
 
 - Quality score: 98
 - Quality label: Excellent
@@ -1606,7 +1522,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 58: Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino
+## Prompt 55: Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino
 
 - Quality score: 90
 - Quality label: Excellent
@@ -1634,25 +1550,25 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 59: 54-unit affordable housing complex underway at 29125 Agoura Rd.
+## Prompt 56: L.A. Should Build Ambitious Housing for Vets on its VA Campus
 
-- Quality score: 90
+- Quality score: 98
 - Quality label: Excellent
-- Missing context: missing market signal
+- Missing context: None
 
 ```text
 You are a strategic research analyst for Woomi / Woomi Global.
 Analyze the following US multifamily housing article for developer strategy.
 
 Article context:
-- Title: 54-unit affordable housing complex underway at 29125 Agoura Rd.
+- Title: L.A. Should Build Ambitious Housing for Vets on its VA Campus
 - Source: Urbanize LA
-- URL: https://la.urbanize.city/post/54-unit-affordable-housing-complex-underway-29125-agoura-rd
-- Market focus: Santa Monica / California
-- Strategic angle: Developer Strategy
-- Market signal: No Clear Numeric Signal
-- Extracted numbers: 54 apartments
-- Strategic implication: Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry.
+- URL: https://la.urbanize.city/post/la-should-build-ambitious-housing-vets-its-va-campus
+- Market focus: Los Angeles / California
+- Strategic angle: Financing Risk; Developer Strategy
+- Market signal: Rent Growth Signal
+- Extracted numbers: 26%
+- Strategic implication: Monitor financing conditions because the article includes apartment, apartments, construction and 26%, which may affect construction loans, refinancing risk, and exit cap rates.
 - Woomi relevance: High relevance to US residential developer strategy
 
 Please answer in concise bullet points:
@@ -1662,7 +1578,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 60: High Street Greenlit for 350 Atlanta Apartment Units
+## Prompt 57: High Street Greenlit for 350 Atlanta Apartment Units
 
 - Quality score: 98
 - Quality label: Excellent
@@ -1690,7 +1606,7 @@ Please answer in concise bullet points:
 4. What follow-up question should the strategy team ask?
 ```
 
-## Prompt 61: L.A. County Land Bank to acquire property at 900 Fair Oaks Ave. in South Pasadena
+## Prompt 58: L.A. County Land Bank to acquire property at 900 Fair Oaks Ave. in South Pasadena
 
 - Quality score: 98
 - Quality label: Excellent

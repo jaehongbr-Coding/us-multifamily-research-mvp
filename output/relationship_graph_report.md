@@ -1,10 +1,10 @@
 # Developer Network & Relationship Graph Report
 
-Generated: 2026-12-20 01:43:15
+Generated: 2026-12-21 01:52:22
 
-- Total relationship edges: 140
-- Most connected developer / GP: JLL (7 edge(s))
-- Most connected lender / debt provider: jll (3 edge(s))
+- Total relationship edges: 129
+- Most connected developer / GP: Walker & Dunlop (7 edge(s))
+- Most connected lender / debt provider: walker & dunlop (2 edge(s))
 - Most connected market: Miami / Florida (6 edge(s))
 - Strongest relationship edge: CBRE -> cbre
 - Highest Woomi relevance edge: Greystar -> JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units
@@ -13,7 +13,6 @@ Generated: 2026-12-20 01:43:15
 
 - CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 92. Track GP relationship history.
 - Freddie Mac -> freddie mac: Financing Relationship, Phoenix / Arizona, score 92. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Florida, score 92. Track GP relationship history.
 - Walker & Dunlop -> walker & dunlop: Financing Relationship, Colorado, score 91. Track GP relationship history.
 - Berkadia -> berkadia: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
 - Greystar -> JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: JV / Partnership, Miami / Florida, score 89. Review potential JV relevance.
@@ -21,12 +20,12 @@ Generated: 2026-12-20 01:43:15
 - Greystar -> South Florida: JV / Partnership, Miami / Florida, score 89. Review potential JV relevance.
 - Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 
 ## Developer / GP Relationship Map
 
 - CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 92. Track GP relationship history.
 - Freddie Mac -> freddie mac: Financing Relationship, Phoenix / Arizona, score 92. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Florida, score 92. Track GP relationship history.
 - Walker & Dunlop -> walker & dunlop: Financing Relationship, Colorado, score 91. Track GP relationship history.
 - Berkadia -> berkadia: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
 - Greystar -> JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: JV / Partnership, Miami / Florida, score 89. Review potential JV relevance.
@@ -34,19 +33,20 @@ Generated: 2026-12-20 01:43:15
 - Greystar -> South Florida: JV / Partnership, Miami / Florida, score 89. Review potential JV relevance.
 - Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
+- Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 
 ## Lender / Debt Provider Relationship Map
 
 - CBRE -> cbre: Financing Relationship, Atlanta / Georgia, score 92. Track GP relationship history.
 - Freddie Mac -> freddie mac: Financing Relationship, Phoenix / Arizona, score 92. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Florida, score 92. Track GP relationship history.
 - Walker & Dunlop -> walker & dunlop: Financing Relationship, Colorado, score 91. Track GP relationship history.
 - Berkadia -> berkadia: Financing Relationship, Miami / Florida, score 90. Track GP relationship history.
 - Walker & Dunlop -> walker & dunlop: Financing Relationship, Austin / Texas, score 85. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 83. Track GP relationship history.
-- JLL -> jll: Financing Relationship, Other / Unknown, score 75. Track GP relationship history.
+- JLL -> jll: Financing Relationship, Other / Unknown, score 82. Track GP relationship history.
+- JLL -> jll: Financing Relationship, Other / Unknown, score 74. Track GP relationship history.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community -> cushman: Financing Relationship, Atlanta / Georgia, score 70. Monitor lender activity.
 - Construction Financing - West Palm Beach / Florida - Nora District Owners in West Palm Land $190M to Build Rental -> bank of america: Financing Relationship, West Palm Beach / Florida, score 67. Monitor lender activity.
+- Disposition / Exit - Other / Unknown - The 9 Largest Greater Philadelphia Multifamily Sales Of 2026 -> northmarq: Financing Relationship, Other / Unknown, score 58. Monitor lender activity.
 
 ## Capital Partner / Institutional Flow Map
 
@@ -60,25 +60,23 @@ Generated: 2026-12-20 01:43:15
 - Greystar -> South Florida: JV / Partnership, Miami / Florida, score 89. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
-- JLL -> Florida: Financing Relationship, Florida, score 84. Track GP relationship history.
 - Walker & Dunlop -> Colorado: Financing Relationship, Colorado, score 83. Track GP relationship history.
 - Berkadia -> Miami / Florida: Financing Relationship, Miami / Florida, score 82. Track GP relationship history.
 - Berkadia -> South Florida: Financing Relationship, Miami / Florida, score 82. Track GP relationship history.
 - CBRE -> Atlanta: Acquisition / Buyer, Atlanta / Georgia, score 82. Track GP relationship history.
 - CBRE -> Atlanta / Georgia: Acquisition / Buyer, Atlanta / Georgia, score 82. Track GP relationship history.
+- Freddie Mac -> Phoenix: Acquisition / Buyer, Phoenix / Arizona, score 82. Track GP relationship history.
 
 ## California / LA Relationship Signals
 
 - PEF Advisors -> Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Acquisition / Buyer, California, score 68. Track GP relationship history.
 - PEF Advisors -> California: Acquisition / Buyer, California, score 68. Track GP relationship history.
-- Entitlement / Permitting - California - Permits Filed For 2632 28th Street in Curtis Park, Sacramento -> California: Entitlement / Permitting, California, score 66. Track LA / California activity.
-- Entitlement / Permitting - California - Permits Filed For 2632 28th Street in Curtis Park, Sacramento -> Sacramento: Entitlement / Permitting, California, score 66. Track LA / California activity.
 - Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects -> Los Angeles: Entitlement / Permitting, Los Angeles / California, score 59. Monitor only.
 - Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove -> Los Angeles: Entitlement / Permitting, Los Angeles / California, score 54. Monitor only.
 - Acquisition - Los Angeles / California - L.A. County Land Bank to acquire property at 900 Fair Oaks Ave. in South Pasadena -> Los Angeles: Acquisition / Buyer, Los Angeles / California, score 53. Monitor only.
-- JV / Partnership - San Francisco / California - TruAmerica Multifamily and Blake Griggs Partner on 291-Unit Development Near Bay Area’s Li... -> California: JV / Partnership, San Francisco / California, score 50. Review potential JV relevance.
 - Disposition / Exit - California - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin -> California: Disposition / Seller, California, score 49. Track LA / California activity.
 - Acquisition - Los Angeles / California - Diamond Bar LA Fitness Property Sells for $16.47M in Sale-Leaseback Deal -> Los Angeles: Acquisition / Buyer, Los Angeles / California, score 44. Monitor only.
+- General Project Signal - Los Angeles / California - Atto Properties Advances $118M Mixed-Use Development in L.A.’s Koreatown -> Los Angeles: Market Expansion, Los Angeles / California, score 44. Monitor only.
 
 ## Potential Woomi Partnership Signals
 
@@ -90,8 +88,7 @@ Generated: 2026-12-20 01:43:15
 - Toll Brothers Apartment Living -> Phoenix / Arizona: JV / Partnership, Phoenix / Arizona, score 86. Review potential JV relevance.
 - JV / Partnership - Tampa / Florida - Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development -> Tampa / Florida: JV / Partnership, Tampa / Florida, score 54. Review potential JV relevance.
 - JV / Partnership - Tampa / Florida - Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development -> Virginia: JV / Partnership, Tampa / Florida, score 54. Review potential JV relevance.
-- JV / Partnership - San Francisco / California - TruAmerica Multifamily and Blake Griggs Partner on 291-Unit Development Near Bay Area’s Li... -> California: JV / Partnership, San Francisco / California, score 50. Review potential JV relevance.
-- JV / Partnership - San Francisco / California - TruAmerica Multifamily and Blake Griggs Partner on 291-Unit Development Near Bay Area’s Li... -> San Francisco / California: JV / Partnership, San Francisco / California, score 50. Review potential JV relevance.
+- JV / Partnership - Florida - Gilbane Reaches Financial Close on $105M Florida Polytechnic University Student Housing an... -> Florida: JV / Partnership, Florida, score 48. Review potential JV relevance.
 
 ## Canonical Relationship Map
 
@@ -99,12 +96,12 @@ Generated: 2026-12-20 01:43:15
 | --- | --- | --- | ---: |
 | CBRE | CBRE | Financing Relationship | 75 |
 | Freddie Mac | Freddie Mac | Financing Relationship | 75 |
-| JLL | JLL | Financing Relationship | 75 |
 | Walker & Dunlop | walker & dunlop | Financing Relationship | 40 |
 | Berkadia | Berkadia | Financing Relationship | 75 |
 | Greystar | Sun Belt | JV / Partnership | 60 |
 | Greystar | Sun Belt | JV / Partnership | 60 |
 | Greystar | South Florida | JV / Partnership | 40 |
+| Toll Brothers Apartment Living | Sun Belt | JV / Partnership | 40 |
 | Toll Brothers Apartment Living | Sun Belt | JV / Partnership | 40 |
 | Toll Brothers Apartment Living | Sun Belt | JV / Partnership | 40 |
 
@@ -117,8 +114,8 @@ Relationship repeat strength uses unique canonical deal/event counts instead of 
 
 Ranked GP watchlist signals are available in `gp_watchlist_report.md`.
 - Greystar: 75 (Tier 2 High Potential GP), Potential GP partnership candidate.
-- CBRE: 68 (Tier 3 Monitoring GP), Capital market and pricing discovery reference.
-- CIBC Bank: 65 (Tier 3 Monitoring GP), Potential GP partnership candidate.
+- CBRE: 70 (Tier 2 High Potential GP), Capital market and pricing discovery reference.
+- CIBC Bank: 67 (Tier 3 Monitoring GP), Potential GP partnership candidate.
 - EBSCO Real Estate: 64 (Tier 3 Monitoring GP), Potential GP partnership candidate.
 - Freddie Mac: 64 (Tier 3 Monitoring GP), Potential GP partnership candidate.
 
@@ -142,21 +139,21 @@ Longitudinal memory is available in `historical_memory_report.md`.
 
 - Track GP relationship history: CBRE -> cbre (Financing Relationship).
 - Track GP relationship history: Freddie Mac -> freddie mac (Financing Relationship).
-- Track GP relationship history: JLL -> jll (Financing Relationship).
 - Track GP relationship history: Walker & Dunlop -> walker & dunlop (Financing Relationship).
 - Track GP relationship history: Berkadia -> berkadia (Financing Relationship).
 - Review potential JV relevance: Greystar -> JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units (JV / Partnership).
 - Review potential JV relevance: Greystar -> Miami / Florida (JV / Partnership).
 - Review potential JV relevance: Greystar -> South Florida (JV / Partnership).
+- Review potential JV relevance: Toll Brothers Apartment Living -> JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M (JV / Partnership).
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 760
-- Canonical projects: 212
-- Duplicate project clusters: 140
-- Persistent assets tracked: 212
-- LA persistent asset watch items: 117
+- Raw project references: 731
+- Canonical projects: 205
+- Duplicate project clusters: 133
+- Persistent assets tracked: 205
+- LA persistent asset watch items: 113
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

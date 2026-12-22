@@ -1,36 +1,32 @@
 # Distress Watchlist Report
 
-Generated: 2026-12-21 01:52:37
+Generated: 2026-12-22 03:43:19
 
-- Total distress signals: 10
+- Total distress signals: 8
 
 ## Top Distress Watch Items
 
-- refinancing stress in Miami / Florida: Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments, score 67. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- refinancing stress in Colorado: Refinancing - Colorado - Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Co..., score 65. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - construction loan gap in Atlanta / Georgia: Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community, score 63. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- bridge loan stress in Connecticut: Refinancing - Connecticut - M&T Realty Capital Provides $31.9M Bridge Loan for New Haven Apartment Building, score 61. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- refinancing stress in Other / Unknown: Refinancing - Other / Unknown - Synergy Receives $92.1M Loan for Refinancing of Downtown Boston Office Building, score 58. Monitor for repeated distress signals.
-- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments, score 57. Monitor for repeated distress signals.
-- construction loan gap in West Palm Beach / Florida: Construction Financing - West Palm Beach / Florida - Nora District Owners in West Palm Land $190M to Build Rental, score 57. Monitor for repeated distress signals.
-- construction loan gap in National: Construction Financing - National - Shapack, CRG Receive $100M Loan for Refinancing of Chicago Apartment Tower, score 56. Monitor for repeated distress signals.
-- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Mamdani Closes on Financing for 244 Affordable Senior Homes in Brooklyn, score 54. Monitor for repeated distress signals.
-- construction loan gap in National: Construction Financing - National - Shapack and CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District, score 50. Monitor for repeated distress signals.
+- construction loan gap in Tampa / Florida: Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily..., score 63. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Connecticut: Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C..., score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- distressed sale in Los Angeles / California: JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in New York: Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily, score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments, score 56. Monitor for repeated distress signals.
+- refinancing stress in National: Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District, score 55. Monitor for repeated distress signals.
+- construction loan gap in Other / Unknown: Construction Financing - Other / Unknown - BH Group, Pebb Enterprises Nab $23M to Add Retail to Office Depot HQ in Boca, score 47. Monitor for repeated distress signals.
 
 ## Refinancing Stress Watch
 
-- refinancing stress in Miami / Florida: Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments, score 67. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- refinancing stress in Colorado: Refinancing - Colorado - Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Co..., score 65. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- refinancing stress in Other / Unknown: Refinancing - Other / Unknown - Synergy Receives $92.1M Loan for Refinancing of Downtown Boston Office Building, score 58. Monitor for repeated distress signals.
+- refinancing stress in National: Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District, score 55. Monitor for repeated distress signals.
 
 ## Construction Financing Gap Watch
 
 - construction loan gap in Atlanta / Georgia: Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community, score 63. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments, score 57. Monitor for repeated distress signals.
-- construction loan gap in West Palm Beach / Florida: Construction Financing - West Palm Beach / Florida - Nora District Owners in West Palm Land $190M to Build Rental, score 57. Monitor for repeated distress signals.
-- construction loan gap in National: Construction Financing - National - Shapack, CRG Receive $100M Loan for Refinancing of Chicago Apartment Tower, score 56. Monitor for repeated distress signals.
-- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Mamdani Closes on Financing for 244 Affordable Senior Homes in Brooklyn, score 54. Monitor for repeated distress signals.
-- construction loan gap in National: Construction Financing - National - Shapack and CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District, score 50. Monitor for repeated distress signals.
+- construction loan gap in Tampa / Florida: Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily..., score 63. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Connecticut: Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C..., score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in New York: Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily, score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
+- construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments, score 56. Monitor for repeated distress signals.
+- construction loan gap in Other / Unknown: Construction Financing - Other / Unknown - BH Group, Pebb Enterprises Nab $23M to Add Retail to Office Depot HQ in Boca, score 47. Monitor for repeated distress signals.
 
 ## Stalled Project Watch
 
@@ -38,7 +34,7 @@ Generated: 2026-12-21 01:52:37
 
 ## Distressed Seller / Sponsor Watch
 
-- None detected.
+- distressed sale in Los Angeles / California: JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 
 ## Timing / Market Entry Window Summary
 
@@ -52,14 +48,14 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Market Concentration of Distress Signals
 
-- Miami / Florida: 2 distress signal(s)
-- National: 2 distress signal(s)
-- Colorado: 1 distress signal(s)
 - Atlanta / Georgia: 1 distress signal(s)
+- Tampa / Florida: 1 distress signal(s)
 - Connecticut: 1 distress signal(s)
+- Los Angeles / California: 1 distress signal(s)
+- New York: 1 distress signal(s)
+- Miami / Florida: 1 distress signal(s)
+- National: 1 distress signal(s)
 - Other / Unknown: 1 distress signal(s)
-- West Palm Beach / Florida: 1 distress signal(s)
-- New York City / New York: 1 distress signal(s)
 
 ## Implications for Woomi / Woomi Global
 
@@ -67,19 +63,19 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Recommended Next Actions
 
-- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: refinancing stress in Miami / Florida.
-- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: refinancing stress in Colorado.
 - Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in Atlanta / Georgia.
-- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: bridge loan stress in Connecticut.
-- Monitor for repeated distress signals: refinancing stress in Other / Unknown.
+- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in Tampa / Florida.
+- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in Connecticut.
+- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: distressed sale in Los Angeles / California.
+- Track debt maturity, lender exposure, sponsor stress, and recapitalization options: construction loan gap in New York.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 92
+- Lifecycle records: 81
 - LA lifecycle watch items: 48
-- Stage mix: Site Acquisition / Site Control: 15, Unknown Stage: 54, Refinancing / Recapitalization: 7, Building Permit / Construction Permit: 3, Entitlement Under Review: 2
+- Stage mix: Site Acquisition / Site Control: 10, Delivery / Opening: 4, Unknown Stage: 52, Building Permit / Construction Permit: 3, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -87,11 +83,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 92
-- Newly detected projects: 9
+- Lifecycle transitions analyzed: 81
+- Newly detected projects: 39
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 42
+- LA lifecycle transition watch items: 45
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -99,11 +95,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 731
-- Canonical projects: 205
-- Duplicate project clusters: 133
-- Persistent assets tracked: 205
-- LA persistent asset watch items: 113
+- Raw project references: 678
+- Canonical projects: 174
+- Duplicate project clusters: 123
+- Persistent assets tracked: 174
+- LA persistent asset watch items: 109
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -111,10 +107,10 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 205
+- Signals evaluated: 174
 - Institutional-grade signals: 16
-- High-confidence signals: 55
-- Weak/noisy signals: 124
-- High-confidence watchlist items: 55
+- High-confidence signals: 46
+- Weak/noisy signals: 105
+- High-confidence watchlist items: 46
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

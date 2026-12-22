@@ -1,89 +1,89 @@
 # Strategic Signal Quality Report
 
-Generated: 2026-12-21 01:52:40
+Generated: 2026-12-22 03:43:21
 
-- Total signals evaluated: 205
+- Total signals evaluated: 174
 - Institutional-grade signals: 16
-- High-confidence signals: 55
-- Weak/noisy signals: 124
+- High-confidence signals: 46
+- Weak/noisy signals: 105
 
 ## Strongest Recurring Signals
 
-- Refinancing - Colorado - Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Co...: Institutional Grade, score 96, 8 source file(s), 10 observation(s), latest stage Refinancing / Recapitalization, identity confidence 100.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Institutional Grade, score 93, 5 source file(s), 5 observation(s), latest stage Site Acquisition / Site Control, identity confidence 100.
+- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Institutional Grade, score 93, 5 source file(s), 5 observation(s), latest stage Delivery / Opening, identity confidence 100.
 - Disposition / Exit - Dallas / Texas - Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale: Institutional Grade, score 92, 5 source file(s), 5 observation(s), latest stage Site Acquisition / Site Control, identity confidence 100.
-- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Institutional Grade, score 92, 4 source file(s), 4 observation(s), latest stage Refinancing / Recapitalization, identity confidence 100.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Institutional Grade, score 91, 5 source file(s), 5 observation(s), latest stage Unknown Stage, identity confidence 100.
-- General Project Signal - Other / Unknown - JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey: Institutional Grade, score 91, 8 source file(s), 15 observation(s), latest stage Delivery / Opening, identity confidence 100.
+- Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C...: Institutional Grade, score 89, 8 source file(s), 10 observation(s), latest stage Unknown Stage, identity confidence 100.
+- Acquisition - New York - KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition: Institutional Grade, score 89, 7 source file(s), 9 observation(s), latest stage Unknown Stage, identity confidence 100.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Institutional Grade, score 88, 7 source file(s), 7 observation(s), latest stage Unknown Stage, identity confidence 100.
 - General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: Institutional Grade, score 88, 5 source file(s), 5 observation(s), latest stage Unknown Stage, identity confidence 100.
-- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Institutional Grade, score 88, 9 source file(s), 10 observation(s), latest stage Unknown Stage, identity confidence 100.
-- Disposition / Exit - California - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin: Institutional Grade, score 88, 6 source file(s), 6 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
-- Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Institutional Grade, score 88, 4 source file(s), 9 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
+- Office-to-Residential Conversion - Sun Belt - Kane Realty Plans 250-Unit Office-to-Multifamily Conversion Project in Cary, North Carolin...: Institutional Grade, score 87, 5 source file(s), 5 observation(s), latest stage Early Site Signal, identity confidence 80.
+- Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily: Institutional Grade, score 87, 7 source file(s), 13 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
 
 ## Strongest LA / California Signals
 
+- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Institutional Grade, score 93, 5 source file(s), 5 observation(s), latest stage Site Acquisition / Site Control, identity confidence 100.
+- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Institutional Grade, score 93, 5 source file(s), 5 observation(s), latest stage Delivery / Opening, identity confidence 100.
 - Disposition / Exit - Dallas / Texas - Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale: Institutional Grade, score 92, 5 source file(s), 5 observation(s), latest stage Site Acquisition / Site Control, identity confidence 100.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Institutional Grade, score 91, 5 source file(s), 5 observation(s), latest stage Unknown Stage, identity confidence 100.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Institutional Grade, score 88, 7 source file(s), 7 observation(s), latest stage Unknown Stage, identity confidence 100.
 - General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: Institutional Grade, score 88, 5 source file(s), 5 observation(s), latest stage Unknown Stage, identity confidence 100.
-- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Institutional Grade, score 88, 9 source file(s), 10 observation(s), latest stage Unknown Stage, identity confidence 100.
-- Disposition / Exit - California - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin: Institutional Grade, score 88, 6 source file(s), 6 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
-- Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Institutional Grade, score 88, 4 source file(s), 9 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
-- Acquisition - Austin / Texas - Haven Housing Acquires 346-Unit Apartment Community in Metro Austin: Institutional Grade, score 87, 5 source file(s), 5 observation(s), latest stage Unknown Stage, identity confidence 100.
+- Office-to-Residential Conversion - Sun Belt - Kane Realty Plans 250-Unit Office-to-Multifamily Conversion Project in Cary, North Carolin...: Institutional Grade, score 87, 5 source file(s), 5 observation(s), latest stage Early Site Signal, identity confidence 80.
+- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Institutional Grade, score 86, 9 source file(s), 10 observation(s), latest stage Unknown Stage, identity confidence 100.
+- Disposition / Exit - California - Investor Pays $14.44M For Affordable Housing Apartment Community in Central California: Institutional Grade, score 85, 6 source file(s), 8 observation(s), latest stage Unknown Stage, identity confidence 80.
 - Apartment Prices Fall as Income Rises, Creating Opening: Institutional Grade, score 85, 7 source file(s), 7 observation(s), latest stage Delivery / Opening, identity confidence 100.
-- Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Institutional Grade, score 85, 5 source file(s), 5 observation(s), latest stage Unknown Stage, identity confidence 100.
 
 ## Most Persistent Projects
 
-- Refinancing - Colorado - Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Co...: Institutional Grade, score 96, 8 source file(s), 10 observation(s), latest stage Refinancing / Recapitalization, identity confidence 100.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Institutional Grade, score 93, 5 source file(s), 5 observation(s), latest stage Site Acquisition / Site Control, identity confidence 100.
+- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Institutional Grade, score 93, 5 source file(s), 5 observation(s), latest stage Delivery / Opening, identity confidence 100.
 - Disposition / Exit - Dallas / Texas - Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale: Institutional Grade, score 92, 5 source file(s), 5 observation(s), latest stage Site Acquisition / Site Control, identity confidence 100.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Institutional Grade, score 91, 5 source file(s), 5 observation(s), latest stage Unknown Stage, identity confidence 100.
-- General Project Signal - Other / Unknown - JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey: Institutional Grade, score 91, 8 source file(s), 15 observation(s), latest stage Delivery / Opening, identity confidence 100.
+- Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C...: Institutional Grade, score 89, 8 source file(s), 10 observation(s), latest stage Unknown Stage, identity confidence 100.
+- Acquisition - New York - KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition: Institutional Grade, score 89, 7 source file(s), 9 observation(s), latest stage Unknown Stage, identity confidence 100.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Institutional Grade, score 88, 7 source file(s), 7 observation(s), latest stage Unknown Stage, identity confidence 100.
 - General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: Institutional Grade, score 88, 5 source file(s), 5 observation(s), latest stage Unknown Stage, identity confidence 100.
-- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Institutional Grade, score 88, 9 source file(s), 10 observation(s), latest stage Unknown Stage, identity confidence 100.
-- Disposition / Exit - California - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin: Institutional Grade, score 88, 6 source file(s), 6 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
-- Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Institutional Grade, score 88, 4 source file(s), 9 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
-- Acquisition - Seattle - Seattle Social Housing Developer Closes $68M West Seattle Apartment Buy: Institutional Grade, score 88, 6 source file(s), 6 observation(s), latest stage Delivery / Opening, identity confidence 80.
+- Office-to-Residential Conversion - Sun Belt - Kane Realty Plans 250-Unit Office-to-Multifamily Conversion Project in Cary, North Carolin...: Institutional Grade, score 87, 5 source file(s), 5 observation(s), latest stage Early Site Signal, identity confidence 80.
+- Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily: Institutional Grade, score 87, 7 source file(s), 13 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
 
 ## Strongest Refinancing / Stress Signals
 
-- Refinancing - Colorado - Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Co...: Institutional Grade, score 96, 8 source file(s), 10 observation(s), latest stage Refinancing / Recapitalization, identity confidence 100.
-- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Institutional Grade, score 92, 4 source file(s), 4 observation(s), latest stage Refinancing / Recapitalization, identity confidence 100.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Institutional Grade, score 91, 5 source file(s), 5 observation(s), latest stage Unknown Stage, identity confidence 100.
-- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: High Confidence, score 79, 3 source file(s), 3 observation(s), latest stage Entitlement Under Review, identity confidence 80.
-- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: High Confidence, score 77, 3 source file(s), 3 observation(s), latest stage Refinancing / Recapitalization, identity confidence 80.
-- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: High Confidence, score 76, 4 source file(s), 7 observation(s), latest stage Unknown Stage, identity confidence 100.
+- Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily: Institutional Grade, score 87, 7 source file(s), 13 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: High Confidence, score 81, 3 source file(s), 4 observation(s), latest stage Entitlement Under Review, identity confidence 80.
+- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: High Confidence, score 80, 3 source file(s), 15 observation(s), latest stage Vertical Construction, identity confidence 80.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: High Confidence, score 80, 3 source file(s), 6 observation(s), latest stage Refinancing / Recapitalization, identity confidence 80.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: High Confidence, score 74, 3 source file(s), 6 observation(s), latest stage Unknown Stage, identity confidence 100.
-- Refinancing - Connecticut - M&T Realty Capital Provides $31.9M Bridge Loan for New Haven Apartment Building: High Confidence, score 72, 3 source file(s), 3 observation(s), latest stage Refinancing / Recapitalization, identity confidence 80.
-- Refinancing - Connecticut - M&T Realty Capital Provides $31.9M Bridge Loan for New Haven Apartment Building: Moderate Confidence, score 60, 4 source file(s), 4 observation(s), latest stage Unknown Stage, identity confidence 80.
-- Synergy Receives $92.1M Loan for Refinancing of Downtown Boston Office Building: Moderate Confidence, score 56, 2 source file(s), 2 observation(s), latest stage Refinancing / Recapitalization, identity confidence 100.
+- Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: Moderate Confidence, score 69, 3 source file(s), 3 observation(s), latest stage Refinancing / Recapitalization, identity confidence 80.
+- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Moderate Confidence, score 69, 2 source file(s), 10 observation(s), latest stage Unknown Stage, identity confidence 80.
+- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Moderate Confidence, score 62, 3 source file(s), 13 observation(s), latest stage Unknown Stage, identity confidence 80.
+- Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: Moderate Confidence, score 60, 4 source file(s), 4 observation(s), latest stage Unknown Stage, identity confidence 80.
 
 ## Strongest Entitlement Progression Signals
 
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Institutional Grade, score 88, 7 source file(s), 7 observation(s), latest stage Unknown Stage, identity confidence 100.
-- Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Institutional Grade, score 88, 4 source file(s), 9 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
-- Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: High Confidence, score 80, 3 source file(s), 13 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
-- Entitlement / Permitting - Miami / Florida - Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments: High Confidence, score 77, 3 source file(s), 9 observation(s), latest stage Unknown Stage, identity confidence 80.
-- Entitlement / Permitting - New York City / New York - United American Land Plans 812 Apartments in Downtown Brooklyn: High Confidence, score 75, 3 source file(s), 3 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
-- Entitlement / Permitting - San Francisco / California - SFYIMBY Year In Review: January 2026: High Confidence, score 74, 4 source file(s), 6 observation(s), latest stage Building Permit / Construction Permit, identity confidence 80.
+- Entitlement / Permitting - Miami / Florida - Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments: High Confidence, score 77, 3 source file(s), 12 observation(s), latest stage Unknown Stage, identity confidence 80.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: High Confidence, score 72, 3 source file(s), 5 observation(s), latest stage Unknown Stage, identity confidence 100.
-- Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Moderate Confidence, score 68, 4 source file(s), 14 observation(s), latest stage Unknown Stage, identity confidence 80.
-- Entitlement / Permitting - San Francisco / California - SFYIMBY Year In Review: January 2026: Moderate Confidence, score 65, 3 source file(s), 3 observation(s), latest stage Unknown Stage, identity confidence 80.
-- Entitlement / Permitting - Other / Unknown - Apartment tower with Mercedes-Benz dealership pitched for 16741 Ventura Blvd. in Encino: Moderate Confidence, score 59, 2 source file(s), 30 observation(s), latest stage Building Permit / Construction Permit, identity confidence 80.
+- Entitlement / Permitting - Beverly Hills / California - Bjarke Ingels-designed hotel and housing complex coming to Beverly Hills: Moderate Confidence, score 67, 3 source file(s), 3 observation(s), latest stage Unknown Stage, identity confidence 80.
+- Entitlement / Permitting - Miami / Florida - Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments: Moderate Confidence, score 61, 2 source file(s), 5 observation(s), latest stage Unknown Stage, identity confidence 80.
+- Entitlement / Permitting - Miami / Florida - Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments: Moderate Confidence, score 60, 3 source file(s), 10 observation(s), latest stage Unknown Stage, identity confidence 80.
+- Entitlement / Permitting - Beverly Hills / California - Bjarke Ingels-designed hotel and housing complex coming to Beverly Hills: Moderate Confidence, score 58, 2 source file(s), 6 observation(s), latest stage Unknown Stage, identity confidence 80.
+- Entitlement / Permitting - Beverly Hills / California - Bjarke Ingels-designed hotel and housing complex coming to Beverly Hills: Moderate Confidence, score 55, 2 source file(s), 2 observation(s), latest stage Unknown Stage, identity confidence 80.
+- Entitlement / Permitting - San Francisco / California - SFYIMBY Year In Review: January 2026: Weak Signal, score 54, 2 source file(s), 4 observation(s), latest stage Unknown Stage, identity confidence 80.
+- Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Weak Signal, score 50, 1 source file(s), 1 observation(s), latest stage Unknown Stage, identity confidence 80.
 
 ## Strongest Construction-Start Signals
 
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: High Confidence, score 79, 7 source file(s), 56 observation(s), latest stage Building Permit / Construction Permit, identity confidence 80.
-- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: High Confidence, score 79, 3 source file(s), 3 observation(s), latest stage Entitlement Under Review, identity confidence 80.
-- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: High Confidence, score 77, 3 source file(s), 3 observation(s), latest stage Refinancing / Recapitalization, identity confidence 80.
-- Construction Financing - West Palm Beach / Florida - Nora District Owners in West Palm Land $190M to Build Rental: High Confidence, score 77, 3 source file(s), 3 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
-- Construction Financing - National - Shapack and CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: High Confidence, score 75, 3 source file(s), 6 observation(s), latest stage Delivery / Opening, identity confidence 80.
-- Construction Financing - New York City / New York - Mamdani Closes on Financing for 244 Affordable Senior Homes in Brooklyn: High Confidence, score 75, 3 source file(s), 3 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: Moderate Confidence, score 68, 3 source file(s), 3 observation(s), latest stage Unknown Stage, identity confidence 80.
-- Construction Financing - New York City / New York - Mamdani Closes on Financing for 244 Affordable Senior Homes in Brooklyn: Moderate Confidence, score 66, 3 source file(s), 3 observation(s), latest stage Unknown Stage, identity confidence 80.
-- Construction Financing - National - Shapack and CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: Moderate Confidence, score 64, 4 source file(s), 8 observation(s), latest stage Unknown Stage, identity confidence 80.
-- Construction Financing - New York City / New York - Mamdani Closes on Financing for 244 Affordable Senior Homes in Brooklyn: Moderate Confidence, score 60, 3 source file(s), 9 observation(s), latest stage Unknown Stage, identity confidence 80.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Institutional Grade, score 93, 5 source file(s), 5 observation(s), latest stage Site Acquisition / Site Control, identity confidence 100.
+- Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C...: Institutional Grade, score 89, 8 source file(s), 10 observation(s), latest stage Unknown Stage, identity confidence 100.
+- Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily: Institutional Grade, score 87, 7 source file(s), 13 observation(s), latest stage Site Acquisition / Site Control, identity confidence 80.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: High Confidence, score 81, 3 source file(s), 4 observation(s), latest stage Entitlement Under Review, identity confidence 80.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: High Confidence, score 80, 3 source file(s), 6 observation(s), latest stage Refinancing / Recapitalization, identity confidence 80.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: High Confidence, score 78, 4 source file(s), 8 observation(s), latest stage Unknown Stage, identity confidence 100.
+- Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Moderate Confidence, score 56, 2 source file(s), 2 observation(s), latest stage Vertical Construction, identity confidence 80.
+- Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Moderate Confidence, score 56, 3 source file(s), 4 observation(s), latest stage Unknown Stage, identity confidence 80.
+- Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Weak Signal, score 54, 1 source file(s), 3 observation(s), latest stage Unknown Stage, identity confidence 100.
+- Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Weak Signal, score 51, 1 source file(s), 2 observation(s), latest stage Unknown Stage, identity confidence 100.
 
 ## Implications for Woomi / Woomi Global
 
@@ -92,11 +92,11 @@ Generated: 2026-12-21 01:52:40
 
 ## Recommended Signal Quality Follow-up Actions
 
-- Immediate strategic review: Refinancing - Colorado - Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Co... (Institutional Grade).
+- Immediate strategic review: Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily... (Institutional Grade).
+- Immediate strategic review: Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M (Institutional Grade).
 - Immediate strategic review: Disposition / Exit - Dallas / Texas - Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale (Institutional Grade).
-- Immediate strategic review: Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments (Institutional Grade).
 - Immediate strategic review: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property (Institutional Grade).
-- Immediate strategic review: General Project Signal - Other / Unknown - JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey (Institutional Grade).
+- Immediate strategic review: Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C... (Institutional Grade).
+- Immediate strategic review: Acquisition - New York - KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition (Institutional Grade).
 - Immediate strategic review: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units (Institutional Grade).
 - Immediate strategic review: General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise... (Institutional Grade).
-- Immediate strategic review: Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park (Institutional Grade).

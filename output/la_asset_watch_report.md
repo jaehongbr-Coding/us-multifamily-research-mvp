@@ -1,34 +1,34 @@
 # LA / Southern California Asset Watch Report
 
-Generated: 2026-12-21 01:52:38
+Generated: 2026-12-22 03:43:20
 
-- Total LA / Southern California asset watch items: 49
+- Total LA / Southern California asset watch items: 50
 
 ## Top LA Site-Level Opportunities
 
-- Construction Financing - West Palm Beach / Florida - Nora District Owners in West Palm Land $190M to Build Rental: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
 - Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
-- Entitlement / Permitting - Los Angeles / California - 232 apartments on the rise at 2859 W. Francis Ave. in Westlake: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
+- Entitlement / Permitting - Los Angeles / California - Affordable housing slated for 431 S. Crocker St. in DTLA: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 100.
 - Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 100.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
+- Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 100.
 - Entitlement / Permitting - Other / Unknown - Building Permit Filed For 1223 33rd Avenue, Oakland: Los Angeles, Construction-Ready Pipeline, la_asset_opportunity_score 100.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
-- United American Land Plans 812 Apartments in Downtown Brooklyn: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
-- Entitlement / Permitting - New York City / New York - United American Land Plans 812 Apartments in Downtown Brooklyn: Los Angeles, Entitlement Play, la_asset_opportunity_score 99.
-- High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, Entitlement Play, la_asset_opportunity_score 96.
+- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Los Angeles, Lease-Up / Delivery, la_asset_opportunity_score 100.
+- Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 100.
 
 ## Top LA Site-Level Risks
 
+- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Los Angeles, Distressed / Stalled Asset, la_asset_risk_score 58.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Los Angeles, Refinancing / Recapitalization, la_asset_risk_score 56.
 - Disposition / Exit - Miami / Florida - OC Streetcar completion nears, Destination Crenshaw lawsuit, and more: Los Angeles, General Asset Signal, la_asset_risk_score 54.
-- Construction Financing - West Palm Beach / Florida - Nora District Owners in West Palm Land $190M to Build Rental: Los Angeles, Acquisition / Site Control, la_asset_risk_score 44.
-- Disposition / Exit - California - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin: Los Angeles, General Asset Signal, la_asset_risk_score 38.
+- Office-to-Residential Conversion - Sun Belt - Kane Realty Plans 250-Unit Office-to-Multifamily Conversion Project in Cary, North Carolin...: Los Angeles, Office-to-Residential Conversion, la_asset_risk_score 44.
+- Office-to-Residential Conversion - Other / Unknown - Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood: Los Angeles, Office-to-Residential Conversion, la_asset_risk_score 41.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Los Angeles, Acquisition / Site Control, la_asset_risk_score 40.
+- Acquisition - California - Colliers Arranges $21.8M Sale of Apartment Complex in Pasadena, California: Los Angeles, General Asset Signal, la_asset_risk_score 40.
+- Colliers Arranges $21.8M Sale of Apartment Complex in Pasadena, California: Los Angeles, General Asset Signal, la_asset_risk_score 40.
+- Disposition / Exit - California - Investor Pays $14.44M For Affordable Housing Apartment Community in Central California: Los Angeles, Affordable / Density Bonus Strategy, la_asset_risk_score 39.
 - Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Los Angeles, Entitlement Play, la_asset_risk_score 34.
-- Entitlement / Permitting - Los Angeles / California - 232 apartments on the rise at 2859 W. Francis Ave. in Westlake: Los Angeles, Entitlement Play, la_asset_risk_score 34.
-- Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects: Los Angeles, Affordable / Density Bonus Strategy, la_asset_risk_score 34.
-- High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, Entitlement Play, la_asset_risk_score 34.
-- General Project Signal - Los Angeles / California - Atto Properties Advances $118M Mixed-Use Development in L.A.’s Koreatown: Los Angeles, General Asset Signal, la_asset_risk_score 33.
-- JV / Partnership - Tampa / Florida - Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development: Los Angeles, General Asset Signal, la_asset_risk_score 33.
 
 ## Koreatown / Wilshire Site Watch
 
@@ -36,7 +36,8 @@ Generated: 2026-12-21 01:52:38
 
 ## DTLA / Office Conversion Site Watch
 
-- None detected.
+- Office-to-Residential Conversion - Sun Belt - Kane Realty Plans 250-Unit Office-to-Multifamily Conversion Project in Cary, North Carolin...: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 88.
+- Office-to-Residential Conversion - Other / Unknown - Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood: Los Angeles, Office-to-Residential Conversion, la_asset_opportunity_score 69.
 
 ## Hollywood / TOD Site Watch
 
@@ -56,35 +57,35 @@ Generated: 2026-12-21 01:52:38
 
 ## Local Sponsor / Developer Watch
 
+- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 100.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Los Angeles, General Asset Signal, la_asset_opportunity_score 100.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
-- United American Land Plans 812 Apartments in Downtown Brooklyn: Los Angeles, Entitlement Play, la_asset_opportunity_score 100.
+- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Los Angeles, Lease-Up / Delivery, la_asset_opportunity_score 100.
+- Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 100.
 - High Street Greenlit for 350 Atlanta Apartment Units: Los Angeles, Entitlement Play, la_asset_opportunity_score 96.
 - General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: Los Angeles, General Asset Signal, la_asset_opportunity_score 94.
-- EMP Capital Buys Queens Development Site for $27M: Los Angeles, Entitlement Play, la_asset_opportunity_score 94.
 - Doral JV Eyeing Nearly 900 Apartment Units: Los Angeles, Acquisition / Site Control, la_asset_opportunity_score 91.
 - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Los Angeles, Entitlement Play, la_asset_opportunity_score 90.
-- 232 apartments on the rise at 2859 W. Francis Ave. in Westlake: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 90.
-- SFYIMBY Year In Review: January 2026: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 89.
+- Affordable housing slated for 431 S. Crocker St. in DTLA: Los Angeles, Affordable / Density Bonus Strategy, la_asset_opportunity_score 90.
 
 ## Recommended LA Asset Follow-up Actions
 
-- Monitor asset for repeated local confirmation: Construction Financing - West Palm Beach / Florida - Nora District Owners in West Palm Land $190M to Build Rental.
+- Monitor asset for repeated local confirmation: Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily....
 - Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove.
-- Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Los Angeles / California - 232 apartments on the rise at 2859 W. Francis Ave. in Westlake.
+- Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Los Angeles / California - Affordable housing slated for 431 S. Crocker St. in DTLA.
 - Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects.
 - Monitor asset for repeated local confirmation: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property.
+- Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey.
 - Monitor asset for repeated local confirmation: Entitlement / Permitting - Other / Unknown - Building Permit Filed For 1223 33rd Avenue, Oakland.
 - Track entitlement docket, density bonus use, and affordability requirement: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units.
-- Track entitlement docket, density bonus use, and affordability requirement: United American Land Plans 812 Apartments in Downtown Brooklyn.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 92
+- Lifecycle records: 81
 - LA lifecycle watch items: 48
-- Stage mix: Site Acquisition / Site Control: 15, Unknown Stage: 54, Refinancing / Recapitalization: 7, Building Permit / Construction Permit: 3, Entitlement Under Review: 2
+- Stage mix: Site Acquisition / Site Control: 10, Delivery / Opening: 4, Unknown Stage: 52, Building Permit / Construction Permit: 3, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -92,11 +93,11 @@ Generated: 2026-12-21 01:52:38
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 92
-- Newly detected projects: 9
+- Lifecycle transitions analyzed: 81
+- Newly detected projects: 39
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 42
+- LA lifecycle transition watch items: 45
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -104,10 +105,10 @@ Generated: 2026-12-21 01:52:38
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 731
-- Canonical projects: 205
-- Duplicate project clusters: 133
-- Persistent assets tracked: 205
-- LA persistent asset watch items: 113
+- Raw project references: 678
+- Canonical projects: 174
+- Duplicate project clusters: 123
+- Persistent assets tracked: 174
+- LA persistent asset watch items: 109
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

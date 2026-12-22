@@ -1,32 +1,32 @@
 # LLM Prompt Quality Report
 
-Generated: 2026-12-21 01:52:21
+Generated: 2026-12-22 03:43:04
 
-- Total prompts reviewed: 58
-- Average prompt quality score: 93.3
-- Excellent prompts: 50
+- Total prompts reviewed: 49
+- Average prompt quality score: 93.6
+- Excellent prompts: 41
 - Good prompts: 8
 - Needs Improvement prompts: 0
 - Poor prompts: 0
 
 ## Top 5 Strongest Prompts
 
-- 98 (Excellent): Fairstead Closes on $70M Acquisition and Rehabilitation in Houston
-- 98 (Excellent): Gilbane Reaches Financial Close on $105M Florida Polytechnic University Student Housing and Dining Project
-- 98 (Excellent): New Empire Group Acquires Three Manhattan Development Sites for $122M
-- 98 (Excellent): Fairstead Acquires Houston Affordable Apartments, Upgrades on Way
-- 98 (Excellent): Diamond Bar LA Fitness Property Sells for $16.47M in Sale-Leaseback Deal
+- 98 (Excellent): Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal
+- 98 (Excellent): Kane Realty Plans 250-Unit Office-to-Multifamily Conversion Project in Cary, North Carolina
+- 98 (Excellent): Affordable housing under construction at 11943 Culver Blvd. in Del Rey
+- 98 (Excellent): TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford Connecticut
+- 98 (Excellent): Briar Capital Acquires Multifamily Portfolio in Virginia, Kentucky for $232M
 
 ## Top 5 Weakest Prompts
 
-- 74 (Good): Draper and Kramer Acquires Apartments in Chicago’s West Loop - Missing: missing extracted numbers; missing market focus; missing market signal
-- 82 (Good): Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development - Missing: missing extracted numbers; missing market signal
-- 82 (Good): Haven Housing Acquires 346-Unit Apartment Community in Metro Austin - Missing: missing extracted numbers; missing market signal
+- 74 (Good): Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood - Missing: missing extracted numbers; missing market focus; missing market signal
+- 82 (Good): Berkadia Negotiates Multifamily Apartments Community in Savannah - Missing: missing extracted numbers; missing market signal
 - 82 (Good): 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment - Missing: missing extracted numbers; missing market signal
+- 82 (Good): Colliers Brokers 467-Unit DFW Multifamily Portfolio Sale to First-Time Canadian Investor - Missing: missing extracted numbers; missing market signal
 - 82 (Good): Building Permit Filed For 1223 33rd Avenue, Oakland - Missing: missing market focus; missing market signal
 
 ## Common Missing Context Issues
 
-- missing market signal: 16
-- missing market focus: 11
+- missing market signal: 12
+- missing market focus: 8
 - missing extracted numbers: 7

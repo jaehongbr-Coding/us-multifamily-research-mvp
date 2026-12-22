@@ -1,9 +1,9 @@
 # Lifecycle Transition Report
 
-Generated: 2026-12-21 01:52:39
+Generated: 2026-12-22 03:43:21
 
-- Total lifecycle transitions analyzed: 92
-- Newly detected projects: 9
+- Total lifecycle transitions analyzed: 81
+- Newly detected projects: 39
 - Forward progression projects: 0
 - Possible stalled projects: 0
 - Reappearing projects: 0
@@ -11,40 +11,41 @@ Generated: 2026-12-21 01:52:39
 ## Strongest Progression Signals
 
 - Disposition / Exit - Miami / Florida - OC Streetcar completion nears, Destination Crenshaw lawsuit, and more: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 76.
-- JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 70.
-- General Project Signal - Other / Unknown - JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 69.
-- Construction Financing - National - Shapack, CRG Receive $100M Loan for Refinancing of Chicago Apartment Tower: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 68.
-- Acquisition - Seattle - Seattle Social Housing Developer Closes $68M West Seattle Apartment Buy: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 67.
-- General Project Signal - Houston / Texas - BHW Capital Completes 288-Unit Multifamily Project in Humble, Texas: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 67.
+- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 75.
+- Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 74.
 - 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 66.
+- Affordable housing under construction at 11943 Culver Blvd. in Del Rey: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
 - Apartment Prices Fall as Income Rises, Creating Opening: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 66.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 63.
 - Entitlement / Permitting - Other / Unknown - Building Permit Filed For 1223 33rd Avenue, Oakland: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 63.
+- Building Permit Filed For 1223 33rd Avenue, Oakland: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 63.
+- SFYIMBY Year In Review: January 2026: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 56.
 
 ## Highest Stall Risk Signals
 
-- Construction Financing - West Palm Beach / Florida - Nora District Owners in West Palm Land $190M to Build Rental: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 41.
+- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: No Previous Record -> Distressed / Stalled, Newly Detected Project, stall_risk_score 43.
 - Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 38.
-- Entitlement / Permitting - New York City / New York - United American Land Plans 812 Apartments in Downtown Brooklyn: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 38.
 - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Under Review -> Entitlement Under Review, Same Stage Persistence, stall_risk_score 38.
-- Disposition / Exit - California - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 38.
-- JV / Partnership - Tampa / Florida - Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 38.
-- Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 38.
-- Details Revealed For Modified 807 Franklin Street, San Francisco: Entitlement Under Review -> Entitlement Under Review, Same Stage Persistence, stall_risk_score 38.
 - Disposition / Exit - Miami / Florida - OC Streetcar completion nears, Destination Crenshaw lawsuit, and more: Delivery / Opening -> Delivery / Opening, Mature / Operating, stall_risk_score 37.
 - Acquisition - Colorado - King County Buys Converted Kirkland Motel for $27.8M: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 37.
+- Disposition / Exit - Dallas / Texas - Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
+- 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 36.
+- Doral JV Eyeing Nearly 900 Apartment Units: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
+- Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 35.
+- Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects: Unknown Stage -> Unknown Stage, Unknown Transition, stall_risk_score 32.
 
 ## Newly Detected Projects
 
-- SFYIMBY Year In Review: January 2026: No Previous Record -> Building Permit / Construction Permit, Newly Detected Project, progression_score 51.
-- Shapack and CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 50.
-- Entitlement / Permitting - San Francisco / California - SFYIMBY Year In Review: January 2026: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 41.
-- General Project Signal - Florida - Core Spaces Plans 2,000 Student Beds Near the University of Florida: No Previous Record -> Early Site Signal, Newly Detected Project, progression_score 41.
-- Interra Realty Brokers Highest-Priced Multifamily Transaction of 2026 in Chicago’s Lakeview Neighborhood: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 40.
-- Disposition / Exit - Other / Unknown - Interra Realty Brokers Highest-Priced Multifamily Transaction of 2026 in Chicago’s Lakevie...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 38.
-- Acquisition - Houston / Texas - Fairstead Closes on $70M Acquisition and Rehabilitation in Houston: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 32.
-- Construction Financing - National - Shapack and CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 31.
-- JV / Partnership - Florida - Gilbane Reaches Financial Close on $105M Florida Polytechnic University Student Housing an...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 31.
+- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 75.
+- Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 74.
+- Affordable housing under construction at 11943 Culver Blvd. in Del Rey: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
+- Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 48.
+- Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 48.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: No Previous Record -> Site Acquisition / Site Control, Newly Detected Project, progression_score 45.
+- Affordable housing slated for 431 S. Crocker St. in DTLA: No Previous Record -> Site Acquisition / Site Control, Newly Detected Project, progression_score 44.
+- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: No Previous Record -> Distressed / Stalled, Newly Detected Project, progression_score 43.
+- Colliers Arranges $21.8M Sale of Apartment Complex in Pasadena, California: No Previous Record -> Site Acquisition / Site Control, Newly Detected Project, progression_score 43.
+- JV / Partnership - New York - Domain, LXMD Close on Financing for Next Phase of Greenpoint Landing: No Previous Record -> Site Acquisition / Site Control, Newly Detected Project, progression_score 43.
 
 ## Forward Progression Projects
 
@@ -61,18 +62,16 @@ Generated: 2026-12-21 01:52:39
 ## Refinancing / Recap Timing Transitions
 
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
-- Refinancing - Connecticut - M&T Realty Capital Provides $31.9M Bridge Loan for New Haven Apartment Building: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
-- Refinancing - Colorado - Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Co...: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 29.
-- Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 29.
-- Refinancing - Other / Unknown - Synergy Receives $92.1M Loan for Refinancing of Downtown Boston Office Building: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 28.
-- Synergy Receives $92.1M Loan for Refinancing of Downtown Boston Office Building: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 27.
-- Shapack and CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 27.
+- Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
+- Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
 
 ## Construction Start Transitions
 
+- Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 74.
+- Affordable housing under construction at 11943 Culver Blvd. in Del Rey: No Previous Record -> Vertical Construction, Newly Detected Project, progression_score 66.
 - Entitlement / Permitting - Other / Unknown - Building Permit Filed For 1223 33rd Avenue, Oakland: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 63.
 - Building Permit Filed For 1223 33rd Avenue, Oakland: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 63.
-- SFYIMBY Year In Review: January 2026: No Previous Record -> Building Permit / Construction Permit, Newly Detected Project, progression_score 51.
+- SFYIMBY Year In Review: January 2026: Building Permit / Construction Permit -> Building Permit / Construction Permit, Same Stage Persistence, progression_score 56.
 
 ## Implications for Woomi / Woomi Global
 
@@ -83,23 +82,23 @@ Generated: 2026-12-21 01:52:39
 ## Recommended Transition Follow-up Actions
 
 - Use as delivery, lease-up, and underwriting benchmark: Disposition / Exit - Miami / Florida - OC Streetcar completion nears, Destination Crenshaw lawsuit, and more.
-- Use as delivery, lease-up, and underwriting benchmark: JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey.
-- Use as delivery, lease-up, and underwriting benchmark: General Project Signal - Other / Unknown - JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey.
-- Use as delivery, lease-up, and underwriting benchmark: Construction Financing - National - Shapack, CRG Receive $100M Loan for Refinancing of Chicago Apartment Tower.
-- Use as delivery, lease-up, and underwriting benchmark: Acquisition - Seattle - Seattle Social Housing Developer Closes $68M West Seattle Apartment Buy.
-- Use as delivery, lease-up, and underwriting benchmark: General Project Signal - Houston / Texas - BHW Capital Completes 288-Unit Multifamily Project in Humble, Texas.
+- Use as delivery, lease-up, and underwriting benchmark: Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M.
+- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey.
 - Use as delivery, lease-up, and underwriting benchmark: 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment.
+- Monitor for another run to confirm lifecycle direction: Affordable housing under construction at 11943 Culver Blvd. in Del Rey.
 - Use as delivery, lease-up, and underwriting benchmark: Apartment Prices Fall as Income Rises, Creating Opening.
+- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community.
+- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - Other / Unknown - Building Permit Filed For 1223 33rd Avenue, Oakland.
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 731
-- Canonical projects: 205
-- Duplicate project clusters: 133
-- Persistent assets tracked: 205
-- LA persistent asset watch items: 113
+- Raw project references: 678
+- Canonical projects: 174
+- Duplicate project clusters: 123
+- Persistent assets tracked: 174
+- LA persistent asset watch items: 109
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -107,10 +106,10 @@ Generated: 2026-12-21 01:52:39
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 205
+- Signals evaluated: 174
 - Institutional-grade signals: 16
-- High-confidence signals: 55
-- Weak/noisy signals: 124
-- High-confidence watchlist items: 55
+- High-confidence signals: 46
+- Weak/noisy signals: 105
+- High-confidence watchlist items: 46
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

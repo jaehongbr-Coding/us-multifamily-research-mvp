@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-21 01:52:39
+Generated: 2026-12-22 03:43:21
 
-- Total raw project references: 731
-- Total canonical projects: 205
-- Duplicate project clusters: 133
-- High-confidence project identities: 731
+- Total raw project references: 678
+- Total canonical projects: 174
+- Duplicate project clusters: 123
+- High-confidence project identities: 678
 - Low-confidence identities needing review: 0
-- LA / California project references: 394
+- LA / California project references: 392
 
 ## Top Repeated Projects
 
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
-- General Project Signal - Salt Lake City / Utah - Larry H. Miller Real Estate Begins Construction on 276-Unit Apartment Community at Salt La...: 56 occurrence(s), confidence 80.
+- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
+- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
+- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
+- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
+- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
+- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
+- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
+- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
+- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
+- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

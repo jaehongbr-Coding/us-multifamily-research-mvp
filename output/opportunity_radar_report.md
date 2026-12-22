@@ -1,80 +1,78 @@
 # Opportunity Radar Report
 
-Generated: 2026-12-21 01:52:37
+Generated: 2026-12-22 03:43:18
 
-- Total opportunities detected: 61
+- Total opportunities detected: 55
 
 ## Top 10 Opportunities
 
-- Refinancing Gap in Colorado: Refinancing - Colorado - Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Co..., score 88. Add to executive opportunity review.
-- Refinancing Gap in Miami / Florida: Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments, score 87. Add to executive opportunity review.
+- Acquisition Opportunity in California: Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M, score 92. Add to executive opportunity review.
+- Construction Financing Gap in Tampa / Florida: Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily..., score 87. Add to executive opportunity review.
+- Acquisition Opportunity in Phoenix / Arizona: Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M, score 86. Add to executive opportunity review.
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property, score 85. Add to executive opportunity review.
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio, score 84. Add to executive opportunity review.
-- Acquisition Opportunity in Phoenix / Arizona: Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M, score 84. Add to executive opportunity review.
+- Construction Financing Gap in Connecticut: Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C..., score 84. Add to executive opportunity review.
+- GP Capability Partnership Opportunity in Georgia: Disposition / Exit - Georgia - Berkadia Negotiates Multifamily Apartments Community in Savannah, score 83. Add to executive opportunity review.
 - JV / Partnership Gap in Miami / Florida: JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units, score 83. Add to executive opportunity review.
+- Acquisition Opportunity in New York: Acquisition - New York - KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition, score 82. Add to executive opportunity review.
 - JV / Partnership Gap in Phoenix / Arizona: JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M, score 82. Add to executive opportunity review.
-- Acquisition Opportunity in Austin / Texas: Acquisition - Austin / Texas - Haven Housing Acquires 346-Unit Apartment Community in Metro Austin, score 81. Add to executive opportunity review.
-- Refinancing Gap in Other / Unknown: Refinancing - Other / Unknown - Synergy Receives $92.1M Loan for Refinancing of Downtown Boston Office Building, score 79. Track debt stack, maturity, lender, and recapitalization details.
-- GP Capability Partnership Opportunity in Other / Unknown: General Project Signal - Other / Unknown - JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey, score 78. Map GP, capital partner, and relationship history.
 
 ## LA / California Opportunities
 
+- Acquisition Opportunity in California: Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M, score 92. Add to executive opportunity review.
 - Acquisition Opportunity in California: Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park, score 77. Research owner, basis, pricing, and transaction history.
-- LA / California Entitlement Opportunity in California: Disposition / Exit - California - Burnham-Ward, Intracorp Break Ground on 16-Acre Mixed-Use Project in Tustin, score 61. Review entitlement, zoning, permitting, and local sponsor context.
+- Acquisition Opportunity in California: Acquisition - California - Colliers Arranges $21.8M Sale of Apartment Complex in Pasadena, California, score 69. Research owner, basis, pricing, and transaction history.
+- LA / California Entitlement Opportunity in California: Disposition / Exit - California - Investor Pays $14.44M For Affordable Housing Apartment Community in Central California, score 65. Review entitlement, zoning, permitting, and local sponsor context.
 
 ## Acquisition / Recapitalization Opportunities
 
+- Acquisition Opportunity in California: Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M, score 92. Add to executive opportunity review.
+- Acquisition Opportunity in Phoenix / Arizona: Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M, score 86. Add to executive opportunity review.
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property, score 85. Add to executive opportunity review.
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio, score 84. Add to executive opportunity review.
-- Acquisition Opportunity in Phoenix / Arizona: Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M, score 84. Add to executive opportunity review.
-- Acquisition Opportunity in Austin / Texas: Acquisition - Austin / Texas - Haven Housing Acquires 346-Unit Apartment Community in Metro Austin, score 81. Add to executive opportunity review.
+- Acquisition Opportunity in New York: Acquisition - New York - KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition, score 82. Add to executive opportunity review.
 - Acquisition Opportunity in California: Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park, score 77. Research owner, basis, pricing, and transaction history.
-- Acquisition Opportunity in Other / Unknown: Acquisition - Other / Unknown - Marcus & Millichap Arranges $27M Sale of Wisconsin Multifamily Property, score 77. Research owner, basis, pricing, and transaction history.
-- Acquisition Opportunity in Los Angeles / California: Acquisition - Los Angeles / California - L.A. County Land Bank to acquire property at 900 Fair Oaks Ave. in South Pasadena, score 62. Research owner, basis, pricing, and transaction history.
-- Acquisition Opportunity in New York City / New York: Acquisition - New York City / New York - New Empire Group Acquires Three Manhattan Development Sites for $122M, score 62. Research owner, basis, pricing, and transaction history.
-- Acquisition Opportunity in New York City / New York: Acquisition - New York City / New York - EMP Capital Buys Queens Development Site for $27M, score 61. Research owner, basis, pricing, and transaction history.
-- Acquisition Opportunity in Colorado: Acquisition - Colorado - King County Buys Converted Kirkland Motel for $27.8M, score 59. Research owner, basis, pricing, and transaction history.
+- Acquisition Opportunity in California: Acquisition - California - Colliers Arranges $21.8M Sale of Apartment Complex in Pasadena, California, score 69. Research owner, basis, pricing, and transaction history.
+- Acquisition Opportunity in New York City / New York: Acquisition - New York City / New York - Briar Capital Acquires Multifamily Portfolio in Virginia, Kentucky for $232M, score 59. Research owner, basis, pricing, and transaction history.
+- Acquisition Opportunity in Phoenix / Arizona: Acquisition - Phoenix / Arizona - ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M, score 59. Research owner, basis, pricing, and transaction history.
+- Acquisition Opportunity in Seattle: Acquisition - Seattle - AVAD Living Buys 448-Unit Apartment Community in Bellevue, Washington, score 59. Research owner, basis, pricing, and transaction history.
 
 ## Distressed / Rescue Capital Opportunities
 
-- Refinancing Gap in Colorado: Refinancing - Colorado - Walker & Dunlop Arranges $71.1M Loan for Refinancing of Multifamily Property in Arvada, Co..., score 88. Add to executive opportunity review.
-- Refinancing Gap in Miami / Florida: Refinancing - Miami / Florida - Berkadia Arranges $15.5M Refinancing for Pompano Beach Apartments, score 87. Add to executive opportunity review.
-- Refinancing Gap in Other / Unknown: Refinancing - Other / Unknown - Synergy Receives $92.1M Loan for Refinancing of Downtown Boston Office Building, score 79. Track debt stack, maturity, lender, and recapitalization details.
-- Refinancing Gap in Connecticut: Refinancing - Connecticut - M&T Realty Capital Provides $31.9M Bridge Loan for New Haven Apartment Building, score 62. Track debt stack, maturity, lender, and recapitalization details.
-- Refinancing Gap in National: Construction Financing - National - Shapack, CRG Receive $100M Loan for Refinancing of Chicago Apartment Tower, score 61. Track debt stack, maturity, lender, and recapitalization details.
+- Distressed Seller / Sponsor Stress in Los Angeles / California: JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal, score 61. Research owner, basis, pricing, and transaction history.
+- Refinancing Gap in National: Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District, score 60. Track debt stack, maturity, lender, and recapitalization details.
 
 ## BTR / SFR Opportunities
 
-- None detected.
+- BTR / SFR Platform Opportunity in Other / Unknown: BTR / Build-to-Rent - Other / Unknown - Homebuilders should watch these six policy pressure points in 2027, score 65. Monitor for repeated signals.
 
 ## Office-to-Residential Opportunities
 
-- None detected.
+- Office-to-Residential Conversion Opportunity in Sun Belt: Office-to-Residential Conversion - Sun Belt - Kane Realty Plans 250-Unit Office-to-Multifamily Conversion Project in Cary, North Carolin..., score 58. Monitor for repeated signals.
+- Office-to-Residential Conversion Opportunity in Other / Unknown: Office-to-Residential Conversion - Other / Unknown - Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood, score 52. Monitor for repeated signals.
 
 ## Affordable / Workforce Opportunities
 
+- LA / California Entitlement Opportunity in California: Disposition / Exit - California - Investor Pays $14.44M For Affordable Housing Apartment Community in Central California, score 65. Review entitlement, zoning, permitting, and local sponsor context.
 - LA / California Entitlement Opportunity in Los Angeles / California: Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects, score 64. Review entitlement, zoning, permitting, and local sponsor context.
-- Acquisition Opportunity in Los Angeles / California: Acquisition - Los Angeles / California - L.A. County Land Bank to acquire property at 900 Fair Oaks Ave. in South Pasadena, score 62. Research owner, basis, pricing, and transaction history.
 - LA / California Entitlement Opportunity in Los Angeles / California: Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove, score 61. Review entitlement, zoning, permitting, and local sponsor context.
-- LA / California Entitlement Opportunity in Los Angeles / California: Entitlement / Permitting - Los Angeles / California - 232 apartments on the rise at 2859 W. Francis Ave. in Westlake, score 61. Review entitlement, zoning, permitting, and local sponsor context.
-- LA / California Entitlement Opportunity in Other / Unknown: Entitlement / Permitting - Other / Unknown - Jarbou Ronnisch Breaks Ground on $8.6M Multifamily Development in Detroit, score 60. Review entitlement, zoning, permitting, and local sponsor context.
+- LA / California Entitlement Opportunity in Los Angeles / California: Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey, score 61. Review entitlement, zoning, permitting, and local sponsor context.
+- JV / Partnership Gap in New York: JV / Partnership - New York - Domain, LXMD Close on Financing for Next Phase of Greenpoint Landing, score 60. Map GP, capital partner, and relationship history.
 - LA / California Entitlement Opportunity in Other / Unknown: Entitlement / Permitting - Other / Unknown - Building Permit Filed For 1223 33rd Avenue, Oakland, score 60. Review entitlement, zoning, permitting, and local sponsor context.
-- Construction Financing Gap in New York City / New York: Construction Financing - New York City / New York - Mamdani Closes on Financing for 244 Affordable Senior Homes in Brooklyn, score 59. Track debt stack, maturity, lender, and recapitalization details.
+- Acquisition Opportunity in Seattle: Acquisition - Seattle - AVAD Living Buys 448-Unit Apartment Community in Bellevue, Washington, score 59. Research owner, basis, pricing, and transaction history.
+- LA / California Entitlement Opportunity in Los Angeles / California: Entitlement / Permitting - Los Angeles / California - Affordable housing slated for 431 S. Crocker St. in DTLA, score 59. Review entitlement, zoning, permitting, and local sponsor context.
 - Acquisition Opportunity in Houston / Texas: Acquisition - Houston / Texas - Fairstead Acquires Houston Affordable Apartments, Upgrades on Way, score 58. Research owner, basis, pricing, and transaction history.
-- Acquisition Opportunity in Houston / Texas: Acquisition - Houston / Texas - Fairstead Closes on $70M Acquisition and Rehabilitation in Houston, score 58. Research owner, basis, pricing, and transaction history.
-- LA / California Entitlement Opportunity in Other / Unknown: Entitlement / Permitting - Other / Unknown - Mixed-use building underway at 7111 W. Manchester Ave. in Westchester, score 58. Review entitlement, zoning, permitting, and local sponsor context.
+- LA / California Entitlement Opportunity in Other / Unknown: Entitlement / Permitting - Other / Unknown - Mixed-use building underway at 7111 W. Manchester Ave. in Westchester, score 57. Review entitlement, zoning, permitting, and local sponsor context.
 
 ## Potential GP Partnership Opportunities
 
+- GP Capability Partnership Opportunity in Georgia: Disposition / Exit - Georgia - Berkadia Negotiates Multifamily Apartments Community in Savannah, score 83. Add to executive opportunity review.
 - JV / Partnership Gap in Miami / Florida: JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units, score 83. Add to executive opportunity review.
 - JV / Partnership Gap in Phoenix / Arizona: JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M, score 82. Add to executive opportunity review.
-- GP Capability Partnership Opportunity in Other / Unknown: General Project Signal - Other / Unknown - JLL Arranges $75M in Financing for Apartment Community in Harrison, New Jersey, score 78. Map GP, capital partner, and relationship history.
-- GP Capability Partnership Opportunity in Dallas / Texas: Disposition / Exit - Dallas / Texas - Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale, score 75. Map GP, capital partner, and relationship history.
-- GP Capability Partnership Opportunity in Other / Unknown: Disposition / Exit - Other / Unknown - Essex Realty Group Announces $2.875M Sale of 13-Unit Multifamily Property in North Park, score 75. Map GP, capital partner, and relationship history.
 - GP Capability Partnership Opportunity in Phoenix / Arizona: General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise..., score 74. Map GP, capital partner, and relationship history.
-- GP Capability Partnership Opportunity in New York City / New York: General Project Signal - New York City / New York - Brookfield's $1B REIT Writes Down Property Values As Rate Hikes Bite, score 71. Map GP, capital partner, and relationship history.
-- JV / Partnership Gap in Florida: JV / Partnership - Florida - Gilbane Reaches Financial Close on $105M Florida Polytechnic University Student Housing an..., score 56. Map GP, capital partner, and relationship history.
-- JV / Partnership Gap in Tampa / Florida: JV / Partnership - Tampa / Florida - Middleburg Acquires 10.2 Acres in Metro Tampa, Plans 266-Unit Multifamily Development, score 56. Map GP, capital partner, and relationship history.
+- GP Capability Partnership Opportunity in Dallas / Texas: Disposition / Exit - Dallas / Texas - Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale, score 73. Map GP, capital partner, and relationship history.
+- GP Capability Partnership Opportunity in Other / Unknown: Disposition / Exit - Other / Unknown - Marcus & Millichap Closes Two Commercial Real Asset Sales in Suburban Chicago, score 71. Map GP, capital partner, and relationship history.
+- JV / Partnership Gap in New York: JV / Partnership - New York - Domain, LXMD Close on Financing for Next Phase of Greenpoint Landing, score 60. Map GP, capital partner, and relationship history.
 
 ## Timing / Market Entry Window Summary
 
@@ -98,19 +96,19 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Recommended Executive Follow-up
 
-- Add to executive opportunity review: Refinancing Gap in Colorado.
-- Add to executive opportunity review: Refinancing Gap in Miami / Florida.
-- Add to executive opportunity review: Acquisition Opportunity in Atlanta / Georgia.
-- Add to executive opportunity review: Acquisition Opportunity in Atlanta / Georgia.
+- Add to executive opportunity review: Acquisition Opportunity in California.
+- Add to executive opportunity review: Construction Financing Gap in Tampa / Florida.
 - Add to executive opportunity review: Acquisition Opportunity in Phoenix / Arizona.
+- Add to executive opportunity review: Acquisition Opportunity in Atlanta / Georgia.
+- Add to executive opportunity review: Acquisition Opportunity in Atlanta / Georgia.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 92
+- Lifecycle records: 81
 - LA lifecycle watch items: 48
-- Stage mix: Site Acquisition / Site Control: 15, Unknown Stage: 54, Refinancing / Recapitalization: 7, Building Permit / Construction Permit: 3, Entitlement Under Review: 2
+- Stage mix: Site Acquisition / Site Control: 10, Delivery / Opening: 4, Unknown Stage: 52, Building Permit / Construction Permit: 3, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -118,11 +116,11 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 92
-- Newly detected projects: 9
+- Lifecycle transitions analyzed: 81
+- Newly detected projects: 39
 - Forward progression projects: 0
 - Possible stalled projects: 0
-- LA lifecycle transition watch items: 42
+- LA lifecycle transition watch items: 45
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -130,11 +128,11 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 731
-- Canonical projects: 205
-- Duplicate project clusters: 133
-- Persistent assets tracked: 205
-- LA persistent asset watch items: 113
+- Raw project references: 678
+- Canonical projects: 174
+- Duplicate project clusters: 123
+- Persistent assets tracked: 174
+- LA persistent asset watch items: 109
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -142,10 +140,10 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 205
+- Signals evaluated: 174
 - Institutional-grade signals: 16
-- High-confidence signals: 55
-- Weak/noisy signals: 124
-- High-confidence watchlist items: 55
+- High-confidence signals: 46
+- Weak/noisy signals: 105
+- High-confidence watchlist items: 46
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

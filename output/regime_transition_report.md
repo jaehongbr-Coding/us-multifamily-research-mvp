@@ -1,13 +1,13 @@
 # Regime Transition Report
 
-Generated: 2026-12-22 03:43:22
+Generated: 2026-12-23 03:08:43
 
 ## Summary
 
 - Current primary regime: Selective Capital Re-entry
 - Previous primary regime: Selective Capital Re-entry
 - Regime changed: No
-- Consecutive runs in current regime: 8
+- Consecutive runs in current regime: 9
 - Confidence direction: stable
 - Market signals direction: stable
 - Transition label: Persistent Regime
@@ -16,11 +16,11 @@ Generated: 2026-12-22 03:43:22
 
 | Run Timestamp | Primary Regime | Secondary Regime | Confidence | Market Signals | Top Strategic Angle | Top Market Focus | Top Market Signal |
 | --- | --- | --- | --- | ---: | --- | --- | --- |
-| 2026-12-18 01:58:00 | Selective Capital Re-entry | Developer Strategy Shift | High | 34 | Developer Strategy | Other / Unknown | Deal Size Signal |
 | 2026-12-19 01:55:46 | Selective Capital Re-entry | Developer Strategy Shift | High | 42 | Developer Strategy | Other / Unknown | Deal Size Signal |
 | 2026-12-20 01:43:07 | Selective Capital Re-entry | Developer Strategy Shift | High | 43 | Developer Strategy | Other / Unknown | Deal Size Signal |
 | 2026-12-21 01:52:11 | Selective Capital Re-entry | Developer Strategy Shift | High | 42 | Developer Strategy | Other / Unknown | Deal Size Signal |
 | 2026-12-22 03:42:52 | Selective Capital Re-entry | Developer Strategy Shift | High | 37 | Developer Strategy | Other / Unknown | Deal Size Signal |
+| 2026-12-23 03:08:00 | Selective Capital Re-entry | Developer Strategy Shift | High | 38 | Developer Strategy | Other / Unknown | Deal Size Signal |
 
 ## Historical Persistence Summary
 

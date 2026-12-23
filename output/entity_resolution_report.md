@@ -1,68 +1,68 @@
 # Entity Resolution Report
 
-Generated: 2026-12-22 03:43:05
+Generated: 2026-12-23 03:08:07
 
-- Total raw entities reviewed: 270
-- Total canonical entities created: 77
+- Total raw entities reviewed: 279
+- Total canonical entities created: 76
 - Possible duplicate entity groups: 9
-- Weak matches needing review: 208
+- Weak matches needing review: 215
 - Unknown entities needing review: 4
 
 ## Top Canonical Firms
 
-- Unknown: 156 occurrence(s)
-- Berkadia: 21 occurrence(s)
-- Freddie Mac: 11 occurrence(s)
-- Greystar: 10 occurrence(s)
-- CBRE: 9 occurrence(s)
+- Unknown: 167 occurrence(s)
+- Berkadia: 17 occurrence(s)
+- CBRE: 15 occurrence(s)
+- Freddie Mac: 15 occurrence(s)
+- Greystar: 14 occurrence(s)
+- Mill Creek Residential: 10 occurrence(s)
 - JLL: 8 occurrence(s)
-- Marcus & Millichap: 8 occurrence(s)
 - Dwight Mortgage Trust: 6 occurrence(s)
 - High Street Residential: 6 occurrence(s)
-- Mill Creek Residential: 6 occurrence(s)
+- Marcus & Millichap: 6 occurrence(s)
 
 ## Top Canonical Markets
 
-- Sun Belt: 67 occurrence(s)
-- Los Angeles: 53 occurrence(s)
-- Other / Unknown: 41 occurrence(s)
-- California: 33 occurrence(s)
-- New York: 16 occurrence(s)
-- Unknown: 16 occurrence(s)
-- National: 11 occurrence(s)
+- Sun Belt: 87 occurrence(s)
+- Los Angeles: 58 occurrence(s)
+- Other / Unknown: 44 occurrence(s)
+- New York: 36 occurrence(s)
+- California: 27 occurrence(s)
+- Unknown: 18 occurrence(s)
+- National: 15 occurrence(s)
 - South Florida: 10 occurrence(s)
 - Seattle: 8 occurrence(s)
 - San Francisco: 6 occurrence(s)
 
 ## Possible Duplicate Entities
 
-- Berkadia: Berkadia, Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily..., Disposition / Exit - Georgia - Berkadia Negotiates Multifamily Apartments Community in Savannah, berkadia
-- CBRE: CBRE, cbre
-- California: Acquisition - California - Colliers Arranges $21.8M Sale of Apartment Complex in Pasadena, California, Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M, Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park, Beverly Hills / California, California, Development Start - San Francisco / California - SFYIMBY Year in Review: February 2026, Disposition / Exit - California - Investor Pays $14.44M For Affordable Housing Apartment Community in Central California, Entitlement / Permitting - San Francisco / California - SFYIMBY Year In Review: January 2026, Orange County, San Diego, San Francisco / California, Southern California
+- Berkadia: Berkadia, Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments, Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development, berkadia
+- CBRE: Acquisition - New York - CBRE Arranges Sale of 40,500 SF Retail Portfolio Leased to CVS in Upstate New York, CBRE, cbre
+- California: Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park, Beverly Hills / California, California, Development Start - San Francisco / California - SFYIMBY Year in Review: February 2026, Disposition / Exit - California - TMG Brokers $8.425M Sale of 68-Unit Resort-Style Multifamily Townhome Style Community in F..., Entitlement / Permitting - San Francisco / California - SFYIMBY Year In Review: January 2026, Orange County, San Francisco / California, Santa Monica / California
 - Freddie Mac: Freddie Mac, freddie mac
 - Greystar: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio, Greystar
 - JLL: JLL, jll
-- Los Angeles: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property, Acquisition - Colorado - King County Buys Converted Kirkland Motel for $27.8M, Acquisition - Dallas / Texas - Colliers Brokers 467-Unit DFW Multifamily Portfolio Sale to First-Time Canadian Investor, Acquisition - Los Angeles / California - Diamond Bar LA Fitness Property Sells for $16.47M in Sale-Leaseback Deal, Acquisition - New York City / New York - Briar Capital Acquires Multifamily Portfolio in Virginia, Kentucky for $232M, Atlanta / Georgia, Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community, Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C..., Dallas / Texas, Disposition / Exit - Atlanta / Georgia - Cortland Sells Kendall Apartments For $134M: The South Florida Deal Sheet, Disposition / Exit - Dallas / Texas - Marcus & Millichap Brokers Sale, Arranges Financing for Lake Highlands Apartment Sale, Disposition / Exit - Miami / Florida - OC Streetcar completion nears, Destination Crenshaw lawsuit, and more, Disposition / Exit - Other / Unknown - Essex Three-Twelve Brokers Sale of Four-Unit Multifamily Property in Lakeview, Disposition / Exit - Other / Unknown - Marcus & Millichap Closes Two Commercial Real Asset Sales in Suburban Chicago, Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units, Entitlement / Permitting - Beverly Hills / California - Bjarke Ingels-designed hotel and housing complex coming to Beverly Hills, Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove, Entitlement / Permitting - Los Angeles / California - Affordable housing slated for 431 S. Crocker St. in DTLA, Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey, Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects, Entitlement / Permitting - Miami / Florida - Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments, Entitlement / Permitting - Other / Unknown - Building Permit Filed For 1223 33rd Avenue, Oakland, General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise..., General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet, JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal, JV / Partnership - New York - Domain, LXMD Close on Financing for Next Phase of Greenpoint Landing, Los Angeles, Los Angeles / California, Office-to-Residential Conversion - Other / Unknown - Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood, Office-to-Residential Conversion - Sun Belt - Kane Realty Plans 250-Unit Office-to-Multifamily Conversion Project in Cary, North Carolin...
-- New York: Acquisition - New York - KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition, Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily, New York, New York City / New York
-- Sun Belt: Acquisition - Miami / Florida - Pembroke Pines Apartments Trade for $107M, Acquisition - Phoenix / Arizona - ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M, Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M, Atlanta, Austin, Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments, Dallas, General Project Signal - Miami / Florida - Northwind Closes $77.5M Financing for Biscayne Bay Condos/Hotel, JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units, JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M, Miami / Florida, Phoenix, Phoenix / Arizona, Raleigh, Sun Belt, Tampa, Tampa / Florida
+- Los Angeles: Acquisition - Atlanta / Georgia - Audubon Acquires 322-Unit Atlanta Multifamily Asset for Multi-Million-Dollar Value-Add Rep..., Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property, Acquisition - Dallas / Texas - Mill Creek Residential Sells 360-Unit Luxury Multifamily Property in Suburb of Dallas, Acquisition - New York - 303-Unit Luxury Apartment Community Sells and is Renamed in White Plains New York, Atlanta / Georgia, BTR / Build-to-Rent - Atlanta / Georgia - RADCO Enters Raleigh Market with 368-Unit Buy, Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community, Dallas / Texas, Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Sale of Multifamily Property in Hollywood Florida, Disposition / Exit - Miami / Florida - OC Streetcar completion nears, Destination Crenshaw lawsuit, and more, Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units, Entitlement / Permitting - Beverly Hills / California - Bjarke Ingels-designed hotel and housing complex coming to Beverly Hills, Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove, Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills, Entitlement / Permitting - Los Angeles / California - Affordable housing slated for 431 S. Crocker St. in DTLA, Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey, Entitlement / Permitting - Los Angeles / California - Google plans 268,000sf development at 5905 Campus Center Dr. in Playa Vista, Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park, Entitlement / Permitting - Miami / Florida - Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments, Entitlement / Permitting - Other / Unknown - Building Permit Filed For 1223 33rd Avenue, Oakland, Entitlement / Permitting - San Francisco / California - Formal Application For 770 Golden Gate Avenue, San Francisco, Entitlement / Permitting - Santa Monica / California - Eight-story, 137-unit apartment building planned at 1637 Stanford St. in Santa Monica, General Project Signal - National - KeyBank Provides $28.5M in Financing for Affordable Seniors Housing Community in Cleveland, General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise..., JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal, Los Angeles, Los Angeles / California
+- New York: Acquisition - New York - KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition, Acquisition - New York City / New York - National Equity Fund Provides $115.7M Loan for Queens Affordable Portfolio, Brooklyn, Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily, Construction Financing - New York City / New York - RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up, JV / Partnership - New York City / New York - Gilbane with Tredway Joint Venture Close Financing for 347 New Affordable Apartments in th..., New York, New York City, New York City / New York, Queens
+- Sun Belt: Acquisition - Miami / Florida - Pembroke Pines Apartments Trade for $107M, Acquisition - Phoenix / Arizona - ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M, Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M, Atlanta, Austin, BTR / Build-to-Rent - Sun Belt - RADCO Acquires 368-Unit Multifamily Community in Raleigh Asset Rebranded as RADIUS Crabtre..., Construction Financing - Miami / Florida - Corebridge Financial Loans $96M For Construction of Aventura Rental, Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments, Dallas, General Project Signal - Miami / Florida - Northwind Closes $77.5M Financing for Biscayne Bay Condos/Hotel, General Project Signal - Phoenix / Arizona - Phoenix's Apartment Market Eyes Recovery As Demand Outpaces New Supply, JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units, JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M, JV / Partnership - Phoenix / Arizona - Joint Venture Completes 215-Unit Multifamily Project in Scottsdale, Arizona, Miami, Miami / Florida, Phoenix, Phoenix / Arizona, Raleigh, Sun Belt, Tampa, Tampa / Florida
 
 ## Weak Matches Needing Manual Review
 
 - AVAD Living -> AVAD Living (40, gp_intelligence.csv)
 - AVAD Living -> AVAD Living (40, institutional_relationships.csv)
-- Acquisition - Houston / Texas - Fairstead Acquires Houston Affordable Apartments, Upgrades on Way -> Acquisition - Houston / Texas - Fairstead Acquires Houston Affordable Apartments, Upgrades on Way (40, relationship_graph.csv)
-- Acquisition - Other / Unknown - Coldwell Banker Negotiates $19.9M Sale of Multifamily Redevelopment Site in Jersey City -> Acquisition - Other / Unknown - Coldwell Banker Negotiates $19.9M Sale of Multifamily Redevelopment Site in Jersey City (40, relationship_graph.csv)
-- Acquisition - Seattle - AVAD Living Buys 448-Unit Apartment Community in Bellevue, Washington -> Acquisition - Seattle - AVAD Living Buys 448-Unit Apartment Community in Bellevue, Washington (40, relationship_graph.csv)
-- Acquisition - Washington DC - Briar Capital Management Acquires $232M Multifamily Portfolio -> Acquisition - Washington DC - Briar Capital Management Acquires $232M Multifamily Portfolio (40, relationship_graph.csv)
+- Acquisition - Other / Unknown - BAM Capital Finalizes Sale, Disposition of 240-Unit Multifamily in Champaign -> Acquisition - Other / Unknown - BAM Capital Finalizes Sale, Disposition of 240-Unit Multifamily in Champaign (40, relationship_graph.csv)
+- Acquisition - Other / Unknown - Interra Realty Brokers $42M Sale of Luxury Apartment Building in Chicago -> Acquisition - Other / Unknown - Interra Realty Brokers $42M Sale of Luxury Apartment Building in Chicago (40, relationship_graph.csv)
+- Acquisition - Seattle - AVAD Living Acquires 448-Unit Bellevue Apartment Community -> Acquisition - Seattle - AVAD Living Acquires 448-Unit Bellevue Apartment Community (40, relationship_graph.csv)
+- Acquisition - Seattle - Kidder Mathews Arranges $17.94M Sale of Boulder Park a 107-Unit Apartment Complex in Pierc... -> Acquisition - Seattle - Kidder Mathews Arranges $17.94M Sale of Boulder Park a 107-Unit Apartment Complex in Pierc... (40, relationship_graph.csv)
 - Arizona -> Arizona (40, regional_intelligence.csv)
-- Avenue Realty Capital -> Avenue Realty Capital (40, gp_intelligence.csv)
-- Avenue Realty Capital -> Avenue Realty Capital (40, institutional_relationships.csv)
+- Aventura Rental Residential -> Aventura Rental Residential (40, gp_intelligence.csv)
+- Aventura Rental Residential -> Aventura Rental Residential (40, institutional_relationships.csv)
 - BAM Capital -> BAM Capital (40, gp_intelligence.csv)
 - BAM Capital -> BAM Capital (40, institutional_relationships.csv)
 - BH Group -> BH Group (40, gp_intelligence.csv)
 - BH Group -> BH Group (40, institutional_relationships.csv)
-- BTR / Build-to-Rent - Other / Unknown - Homebuilders should watch these six policy pressure points in 2027 -> BTR / Build-to-Rent - Other / Unknown - Homebuilders should watch these six policy pressure points in 2027 (40, relationship_graph.csv)
 - Bell Partners -> Bell Partners (40, gp_intelligence.csv)
+- Bell Partners -> Bell Partners (40, institutional_relationships.csv)
 
 ## Relationship Graph Improvement Notes
 

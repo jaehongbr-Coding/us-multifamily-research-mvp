@@ -1,32 +1,32 @@
 # LLM Prompt Quality Report
 
-Generated: 2026-12-22 03:43:04
+Generated: 2026-12-23 03:08:05
 
-- Total prompts reviewed: 49
-- Average prompt quality score: 93.6
+- Total prompts reviewed: 55
+- Average prompt quality score: 92.3
 - Excellent prompts: 41
-- Good prompts: 8
+- Good prompts: 14
 - Needs Improvement prompts: 0
 - Poor prompts: 0
 
 ## Top 5 Strongest Prompts
 
-- 98 (Excellent): Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal
-- 98 (Excellent): Kane Realty Plans 250-Unit Office-to-Multifamily Conversion Project in Cary, North Carolina
-- 98 (Excellent): Affordable housing under construction at 11943 Culver Blvd. in Del Rey
-- 98 (Excellent): TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford Connecticut
-- 98 (Excellent): Briar Capital Acquires Multifamily Portfolio in Virginia, Kentucky for $232M
+- 98 (Excellent): RADCO Enters Raleigh Market with 368-Unit Buy
+- 98 (Excellent): 303-Unit Luxury Apartment Community Sells and is Renamed in White Plains New York
+- 98 (Excellent): National Equity Fund Provides $115.7M Loan for Queens Affordable Portfolio
+- 98 (Excellent): Joint Venture Completes 215-Unit Multifamily Project in Scottsdale, Arizona
+- 98 (Excellent): AVAD Living Acquires 448-Unit Bellevue Apartment Community
 
 ## Top 5 Weakest Prompts
 
-- 74 (Good): Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood - Missing: missing extracted numbers; missing market focus; missing market signal
-- 82 (Good): Berkadia Negotiates Multifamily Apartments Community in Savannah - Missing: missing extracted numbers; missing market signal
-- 82 (Good): 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment - Missing: missing extracted numbers; missing market signal
-- 82 (Good): Colliers Brokers 467-Unit DFW Multifamily Portfolio Sale to First-Time Canadian Investor - Missing: missing extracted numbers; missing market signal
-- 82 (Good): Building Permit Filed For 1223 33rd Avenue, Oakland - Missing: missing market focus; missing market signal
+- 74 (Good): BAM Capital Finalizes Sale, Disposition of 240-Unit Multifamily in Champaign - Missing: missing extracted numbers; missing market focus; missing market signal
+- 74 (Good): Essex Realty Group Announces Sale of Office to Apartment Conversion Multifamily Property in Crystal Lake Illinois - Missing: missing extracted numbers; missing market focus; missing market signal
+- 74 (Good): Essex Realty Group Announces Sale of 22-Unit Multifamily Property in Auburn Gresham - Missing: missing extracted numbers; missing market focus; missing market signal
+- 82 (Good): Audubon Acquires 322-Unit Atlanta Multifamily Asset for Multi-Million-Dollar Value-Add Repositioning - Missing: missing extracted numbers; missing market signal
+- 82 (Good): RADCO Acquires 368-Unit Multifamily Community in Raleigh Asset Rebranded as RADIUS Crabtree - Missing: missing extracted numbers; missing market signal
 
 ## Common Missing Context Issues
 
-- missing market signal: 12
-- missing market focus: 8
-- missing extracted numbers: 7
+- missing market signal: 17
+- missing extracted numbers: 12
+- missing market focus: 10

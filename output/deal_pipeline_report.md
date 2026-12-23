@@ -1,103 +1,101 @@
 # Deal & Project Pipeline Report
 
-Generated: 2026-12-22 03:43:05
+Generated: 2026-12-23 03:08:07
 
-- Total deal/project signals found: 61
-- High deal intelligence count: 7
+- Total deal/project signals found: 68
+- High deal intelligence count: 6
 
 ## Top 10 Deal / Project Signals
 
-- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Acquisition, California, score 92. Pricing benchmark.
+- Acquisition - New York - 303-Unit Luxury Apartment Community Sells and is Renamed in White Plains New York: Acquisition, New York, score 85. Underwriting benchmark.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
-- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Construction Financing, Tampa / Florida, score 85. Pricing benchmark.
-- Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C...: Construction Financing, Connecticut, score 85. Pricing benchmark.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments: Construction Financing, Tampa / Florida, score 85. Capital market signal.
+- Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Construction Financing, Tampa / Florida, score 85. Capital market signal.
 - Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Acquisition, Phoenix / Arizona, score 84. Pricing benchmark.
-- Acquisition - California - Colliers Arranges $21.8M Sale of Apartment Complex in Pasadena, California: Acquisition, California, score 83. Pricing benchmark.
 - Acquisition - New York - KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition: Acquisition, New York, score 80. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
-- JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: JV / Partnership, Miami / Florida, score 77. GP partnership reference.
+- Acquisition - New York City / New York - National Equity Fund Provides $115.7M Loan for Queens Affordable Portfolio: Acquisition, New York City / New York, score 77. Pricing benchmark.
+- Construction Financing - New York City / New York - RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up: Construction Financing, New York City / New York, score 77. Capital market signal.
+- Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Entitlement / Permitting, Los Angeles / California, score 77. Entitlement / zoning watch.
 
 ## California / LA Deal Watch
 
-- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Acquisition, California, score 92. Pricing benchmark.
-- Acquisition - California - Colliers Arranges $21.8M Sale of Apartment Complex in Pasadena, California: Acquisition, California, score 83. Pricing benchmark.
-- Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects: Entitlement / Permitting, Los Angeles / California, score 75. Entitlement / zoning watch.
-- Disposition / Exit - California - Investor Pays $14.44M For Affordable Housing Apartment Community in Central California: Disposition / Exit, California, score 67. Capital market signal.
 - Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
+- Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
 - Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
 - JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: JV / Partnership, Los Angeles / California, score 65. Pricing benchmark.
 - Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Acquisition, California, score 58. Entitlement / zoning watch.
+- Disposition / Exit - California - TMG Brokers $8.425M Sale of 68-Unit Resort-Style Multifamily Townhome Style Community in F...: Disposition / Exit, California, score 57. Entitlement / zoning watch.
 - Entitlement / Permitting - Los Angeles / California - Affordable housing slated for 431 S. Crocker St. in DTLA: Entitlement / Permitting, Los Angeles / California, score 55. Entitlement / zoning watch.
-- Acquisition - Los Angeles / California - Diamond Bar LA Fitness Property Sells for $16.47M in Sale-Leaseback Deal: Acquisition, Los Angeles / California, score 51. Pricing benchmark.
 
 ## GP / Developer Activity
 
-- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Acquisition, California, score 92. Pricing benchmark.
+- Acquisition - New York - 303-Unit Luxury Apartment Community Sells and is Renamed in White Plains New York: Acquisition, New York, score 85. Underwriting benchmark.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
-- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Construction Financing, Tampa / Florida, score 85. Pricing benchmark.
-- Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C...: Construction Financing, Connecticut, score 85. Pricing benchmark.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments: Construction Financing, Tampa / Florida, score 85. Capital market signal.
+- Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Construction Financing, Tampa / Florida, score 85. Capital market signal.
 - Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Acquisition, Phoenix / Arizona, score 84. Pricing benchmark.
 - Acquisition - New York - KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition: Acquisition, New York, score 80. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
-- JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: JV / Partnership, Miami / Florida, score 77. GP partnership reference.
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
+- Acquisition - New York City / New York - National Equity Fund Provides $115.7M Loan for Queens Affordable Portfolio: Acquisition, New York City / New York, score 77. Pricing benchmark.
+- Construction Financing - New York City / New York - RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up: Construction Financing, New York City / New York, score 77. Capital market signal.
+- Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Entitlement / Permitting, Los Angeles / California, score 77. Entitlement / zoning watch.
 
 ## Financing / Refinancing Signals
 
-- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Acquisition, California, score 92. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
-- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Construction Financing, Tampa / Florida, score 85. Pricing benchmark.
-- Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C...: Construction Financing, Connecticut, score 85. Pricing benchmark.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments: Construction Financing, Tampa / Florida, score 85. Capital market signal.
+- Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Construction Financing, Tampa / Florida, score 85. Capital market signal.
 - Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Acquisition, Phoenix / Arizona, score 84. Pricing benchmark.
 - Acquisition - New York - KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition: Acquisition, New York, score 80. Pricing benchmark.
+- Acquisition - New York City / New York - National Equity Fund Provides $115.7M Loan for Queens Affordable Portfolio: Acquisition, New York City / New York, score 77. Pricing benchmark.
+- Construction Financing - New York City / New York - RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up: Construction Financing, New York City / New York, score 77. Capital market signal.
 - JV / Partnership - Phoenix / Arizona - 400-Unit Mesa, AZ Apartment Community Trades for $120M: JV / Partnership, Phoenix / Arizona, score 77. Capital market signal.
+- Construction Financing - Miami / Florida - Corebridge Financial Loans $96M For Construction of Aventura Rental: Construction Financing, Miami / Florida, score 75. Capital market signal.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Construction Financing, Atlanta / Georgia, score 73. Capital market signal.
-- Disposition / Exit - California - Investor Pays $14.44M For Affordable Housing Apartment Community in Central California: Disposition / Exit, California, score 67. Capital market signal.
-- Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily: Construction Financing, New York, score 65. Capital market signal.
 
 ## Project Pipeline / Supply Signals
 
-- Acquisition - California - Colliers Arranges $21.8M Sale of Apartment Complex in Pasadena, California: Acquisition, California, score 83. Pricing benchmark.
+- Acquisition - New York - 303-Unit Luxury Apartment Community Sells and is Renamed in White Plains New York: Acquisition, New York, score 85. Underwriting benchmark.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects: Entitlement / Permitting, Los Angeles / California, score 75. Entitlement / zoning watch.
+- Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Entitlement / Permitting, Los Angeles / California, score 77. Entitlement / zoning watch.
+- Construction Financing - Miami / Florida - Corebridge Financial Loans $96M For Construction of Aventura Rental: Construction Financing, Miami / Florida, score 75. Capital market signal.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
 - Disposition / Exit - Miami / Florida - OC Streetcar completion nears, Destination Crenshaw lawsuit, and more: Disposition / Exit, Miami / Florida, score 71. Underwriting benchmark.
+- Acquisition - Other / Unknown - Interra Realty Brokers $42M Sale of Luxury Apartment Building in Chicago: Acquisition, Other / Unknown, score 65. Pricing benchmark.
 - Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
+- Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
 - Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
-- Acquisition - New York City / New York - Briar Capital Acquires Multifamily Portfolio in Virginia, Kentucky for $232M: Acquisition, New York City / New York, score 64. Pricing benchmark.
-- Entitlement / Permitting - Other / Unknown - Building Permit Filed For 1223 33rd Avenue, Oakland: Entitlement / Permitting, Other / Unknown, score 64. Entitlement / zoning watch.
-- Entitlement / Permitting - Miami / Florida - Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments: Entitlement / Permitting, Miami / Florida, score 63. Entitlement / zoning watch.
 
 ## BTR / Modular / Innovation Signals
 
+- BTR / Build-to-Rent - Atlanta / Georgia - RADCO Enters Raleigh Market with 368-Unit Buy: BTR / Build-to-Rent, Atlanta / Georgia, score 57. Pricing benchmark.
+- BTR / Build-to-Rent - Sun Belt - RADCO Acquires 368-Unit Multifamily Community in Raleigh Asset Rebranded as RADIUS Crabtre...: BTR / Build-to-Rent, Sun Belt, score 44. Pipeline / supply signal.
 - Operational / Property Management Tech - Other / Unknown - AI, Automation & the Future of Multifamily Finance: Operational / Property Management Tech, Other / Unknown, score 39. Monitor only.
-- BTR / Build-to-Rent - Other / Unknown - Homebuilders should watch these six policy pressure points in 2027: BTR / Build-to-Rent, Other / Unknown, score 36. Pipeline / supply signal.
 
 ## Pricing / Cap Rate / Valuation Signals
 
-- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Acquisition, California, score 92. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
-- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Construction Financing, Tampa / Florida, score 85. Pricing benchmark.
-- Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C...: Construction Financing, Connecticut, score 85. Pricing benchmark.
 - Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Acquisition, Phoenix / Arizona, score 84. Pricing benchmark.
-- Acquisition - California - Colliers Arranges $21.8M Sale of Apartment Complex in Pasadena, California: Acquisition, California, score 83. Pricing benchmark.
 - Acquisition - New York - KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition: Acquisition, New York, score 80. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
+- Acquisition - New York City / New York - National Equity Fund Provides $115.7M Loan for Queens Affordable Portfolio: Acquisition, New York City / New York, score 77. Pricing benchmark.
+- Acquisition - Dallas / Texas - Mill Creek Residential Sells 360-Unit Luxury Multifamily Property in Suburb of Dallas: Acquisition, Dallas / Texas, score 69. Pricing benchmark.
+- Acquisition - Other / Unknown - Interra Realty Brokers $42M Sale of Luxury Apartment Building in Chicago: Acquisition, Other / Unknown, score 65. Pricing benchmark.
 - JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: JV / Partnership, Los Angeles / California, score 65. Pricing benchmark.
-- Acquisition - New York City / New York - Briar Capital Acquires Multifamily Portfolio in Virginia, Kentucky for $232M: Acquisition, New York City / New York, score 64. Pricing benchmark.
+- Acquisition - Seattle - AVAD Living Acquires 448-Unit Bellevue Apartment Community: Acquisition, Seattle, score 64. Pricing benchmark.
+- Acquisition - Phoenix / Arizona - ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M: Acquisition, Phoenix / Arizona, score 61. Pricing benchmark.
 
 ## Deal / Project Signals By Residential Sector
 
-- Apartment: 32 deal/project signal(s)
-- Affordable Housing: 11 deal/project signal(s)
+- Apartment: 40 deal/project signal(s)
+- Affordable Housing: 10 deal/project signal(s)
 - Multifamily: 6 deal/project signal(s)
-- Senior Housing: 4 deal/project signal(s)
-- Mixed-Use Residential: 3 deal/project signal(s)
-- General Residential: 3 deal/project signal(s)
-- Workforce Housing: 1 deal/project signal(s)
-- BTR / Single-Family Rental: 1 deal/project signal(s)
+- General Residential: 4 deal/project signal(s)
+- Senior Housing: 3 deal/project signal(s)
+- Mixed-Use Residential: 2 deal/project signal(s)
+- BTR / Single-Family Rental: 2 deal/project signal(s)
+- Office-to-Residential Conversion: 1 deal/project signal(s)
 
 ## Canonical Deal Summary
 
@@ -108,11 +106,11 @@ Use those reports to separate repeated coverage from genuinely separate events.
 ## Relationship Graph Intelligence
 
 Developer, lender, capital partner, market, and deal edges are available in `relationship_graph_report.md`.
-- Berkadia -> freddie mac: Financing Relationship, score 100.
-- Berkadia -> Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Acquisition / Buyer, score 93.
-- Berkadia -> California: Acquisition / Buyer, score 93.
-- Berkadia -> San Diego: Acquisition / Buyer, score 93.
 - Berkadia -> ares: Financing Relationship, score 93.
+- Berkadia -> berkadia: Financing Relationship, score 93.
+- Berkadia -> berkadia: Financing Relationship, score 93.
+- Freddie Mac -> freddie mac: Financing Relationship, score 93.
+- CBRE -> cbre: Financing Relationship, score 92.
 
 ## Implications for Woomi / Woomi Global
 
@@ -123,11 +121,11 @@ Developer, lender, capital partner, market, and deal edges are available in `rel
 
 ## Recommended Follow-up Actions
 
-- Pricing benchmark: read `Irvine Company Sells San Diego Luxury Multifamily Community for $107M` from Yield PRO. Canonical market: California.
+- Underwriting benchmark: read `303-Unit Luxury Apartment Community Sells and is Renamed in White Plains New York` from Yield PRO. Canonical market: New York.
 - Pricing benchmark: read `ORIX Inks $83M Loan to Buy Buckhead Apartment Property` from Connect CRE Atlanta. Canonical market: Los Angeles.
-- Pricing benchmark: read `Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily Development in Tampa` from Yield PRO. Canonical market: Sun Belt.
-- Pricing benchmark: read `TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford Connecticut` from Yield PRO. Canonical market: Connecticut.
+- Capital market signal: read `Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments` from Connect CRE Apartments. Canonical market: Sun Belt.
+- Capital market signal: read `Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development` from REBusiness Online. Canonical market: Sun Belt.
 - Pricing benchmark: read `Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M` from Connect CRE Phoenix. Canonical market: Sun Belt.
-- Pricing benchmark: read `Colliers Arranges $21.8M Sale of Apartment Complex in Pasadena, California` from REBusiness Online. Canonical market: California.
 - Pricing benchmark: read `KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition` from Commercial Observer. Canonical market: New York.
 - Pricing benchmark: read `Greystar Adds 317 Units to Atlanta-Area Portfolio` from Connect CRE Atlanta. Canonical market: Los Angeles.
+- Pricing benchmark: read `National Equity Fund Provides $115.7M Loan for Queens Affordable Portfolio` from Connect CRE. Canonical market: New York.

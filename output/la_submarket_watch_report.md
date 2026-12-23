@@ -1,20 +1,20 @@
 # LA / Southern California Submarket Watch Report
 
-Generated: 2026-12-22 03:43:19
+Generated: 2026-12-23 03:08:36
 
-- Total LA / Southern California submarkets detected: 12
+- Total LA / Southern California submarkets detected: 13
 
 ## Top LA / Southern California Submarkets
 
-- Los Angeles: opportunity 100, risk 52, Monitor only.
-- Irvine: opportunity 72, risk 30, Orange County suburban apartment watch.
-- DTLA: opportunity 68, risk 52, DTLA adaptive reuse watch.
+- Santa Monica: opportunity 96, risk 49, Monitor only.
+- Los Angeles: opportunity 89, risk 52, Monitor only.
+- Echo Park: opportunity 76, risk 40, Monitor only.
 - Beverly Grove: opportunity 68, risk 30, Monitor only.
-- Pasadena: opportunity 64, risk 30, Pasadena entitlement precedent watch.
-- Santa Monica: opportunity 61, risk 49, Monitor only.
-- California: opportunity 47, risk 42, LA affordable / density bonus watch.
+- DTLA: opportunity 67, risk 52, DTLA adaptive reuse watch.
+- Hollywood: opportunity 62, risk 30, Hollywood / transit-oriented housing watch.
+- Ontario: opportunity 53, risk 30, Inland Empire BTR / rental housing watch.
 - Orange County: opportunity 20, risk 30, Orange County suburban apartment watch.
-- Hollywood: opportunity 12, risk 30, Hollywood / transit-oriented housing watch.
+- California: opportunity 16, risk 20, Monitor only.
 - Inglewood: opportunity 12, risk 30, Monitor only.
 
 ## Koreatown / Wilshire Watch
@@ -23,16 +23,16 @@ Generated: 2026-12-22 03:43:19
 
 ## DTLA / Adaptive Reuse Watch
 
-- DTLA: opportunity 68, risk 52, DTLA adaptive reuse watch.
+- DTLA: opportunity 67, risk 52, DTLA adaptive reuse watch.
 
 ## Hollywood / Transit-Oriented Watch
 
-- Hollywood: opportunity 12, risk 30, Hollywood / transit-oriented housing watch.
+- Hollywood: opportunity 62, risk 30, Hollywood / transit-oriented housing watch.
 - West Hollywood: opportunity 12, risk 30, Hollywood / transit-oriented housing watch.
 
 ## Pasadena / Entitlement Precedent Watch
 
-- Pasadena: opportunity 64, risk 30, Pasadena entitlement precedent watch.
+- None detected.
 
 ## Long Beach / Mixed-Use Watch
 
@@ -40,16 +40,16 @@ Generated: 2026-12-22 03:43:19
 
 ## Orange County / Suburban Apartment Watch
 
-- Irvine: opportunity 72, risk 30, Orange County suburban apartment watch.
 - Orange County: opportunity 20, risk 30, Orange County suburban apartment watch.
+- Irvine: opportunity 12, risk 30, Orange County suburban apartment watch.
 
 ## Inland Empire / BTR Watch
 
-- None detected.
+- Ontario: opportunity 53, risk 30, Inland Empire BTR / rental housing watch.
 
 ## LA Density Bonus / TOC Watch
 
-- California: opportunity 47, risk 42, LA affordable / density bonus watch.
+- None detected.
 
 ## LA CEQA / Entitlement Risk Watch
 
@@ -57,13 +57,13 @@ Generated: 2026-12-22 03:43:19
 
 ## Recommended Local Follow-up Actions
 
+- Track local planning docket and entitlement precedent: Santa Monica / Monitor only.
 - Track local planning docket and entitlement precedent: Los Angeles / Monitor only.
-- Review potential acquisition pipeline: Irvine / Orange County suburban apartment watch.
-- Track local planning docket and entitlement precedent: DTLA / DTLA adaptive reuse watch.
+- Track local planning docket and entitlement precedent: Echo Park / Monitor only.
 - Track local planning docket and entitlement precedent: Beverly Grove / Monitor only.
-- Review potential acquisition pipeline: Pasadena / Pasadena entitlement precedent watch.
-- Review potential acquisition pipeline: Santa Monica / Monitor only.
-- Track local planning docket and entitlement precedent: California / LA affordable / density bonus watch.
+- Track local planning docket and entitlement precedent: DTLA / DTLA adaptive reuse watch.
+- Review potential acquisition pipeline: Hollywood / Hollywood / transit-oriented housing watch.
+- Review potential acquisition pipeline: Ontario / Inland Empire BTR / rental housing watch.
 - Monitor only: Orange County / Orange County suburban apartment watch.
 
 ## Asset / Parcel Intelligence Reference
@@ -74,8 +74,8 @@ Asset / parcel-level site clues are available in `asset_parcel_intelligence_repo
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 81
-- LA lifecycle watch items: 48
-- Stage mix: Site Acquisition / Site Control: 10, Delivery / Opening: 4, Unknown Stage: 52, Building Permit / Construction Permit: 3, Vertical Construction: 2
+- Lifecycle records: 93
+- LA lifecycle watch items: 50
+- Stage mix: Site Acquisition / Site Control: 13, Delivery / Opening: 6, Unknown Stage: 59, Building Permit / Construction Permit: 3, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

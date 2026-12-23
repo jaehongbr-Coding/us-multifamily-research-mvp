@@ -1,79 +1,79 @@
 # Historical Memory Report
 
-Generated: 2026-12-22 03:43:06
+Generated: 2026-12-23 03:08:07
 
-- Memory rows tracked: 15490
+- Memory rows tracked: 15584
 - Fastest-rising GP: PEF Advisors
 - Strongest recurring lender: JLL
 
 ## Fastest-Rising GP
 
-- PEF Advisors (GP / Developer): Persistent, 15 observation(s), importance 73.
+- PEF Advisors (GP / Developer): Persistent, 16 observation(s), importance 73.
 
 ## Strongest Recurring Lender
 
-- JLL (Lender / Debt Provider): Dormant, 65 observation(s), importance 76.
 - JLL (Lender / Debt Provider): Dormant, 27 observation(s), importance 76.
+- JLL (Lender / Debt Provider): Dormant, 65 observation(s), importance 76.
 - Fannie Mae (Lender / Debt Provider): Fading, 9 observation(s), importance 75.
-- cushman (Lender / Debt Provider): Persistent, 11 observation(s), importance 74.
-- Berkadia (Lender / Debt Provider): Fading, 22 observation(s), importance 72.
+- cushman (Lender / Debt Provider): Persistent, 12 observation(s), importance 74.
+- Berkadia (Lender / Debt Provider): Fading, 22 observation(s), importance 71.
 - pgim (Lender / Debt Provider): Dormant, 7 observation(s), importance 71.
 - Freddie Mac (Lender / Debt Provider): Dormant, 6 observation(s), importance 70.
 - northmarq (Lender / Debt Provider): Dormant, 6 observation(s), importance 70.
 - northmarq (Lender / Debt Provider): Dormant, 6 observation(s), importance 70.
-- CBRE (Lender / Debt Provider): Dormant, 10 observation(s), importance 68.
+- CBRE (Lender / Debt Provider): Dormant, 41 observation(s), importance 68.
 
 ## Recurring California / LA Relationships
 
-- PEF Advisors (Institutional Capital Partner): Persistent, 15 observation(s), importance 81.
-- Fannie Mae -> Fannie Mae (Relationship Edge): Fading, 26 observation(s), importance 78.
-- L.A. County Land Bank to (Institutional Capital Partner): Fading, 8 observation(s), importance 77.
-- Berkadia -> California (Relationship Edge): Reappearing, 18 observation(s), importance 76.
+- PEF Advisors (Institutional Capital Partner): Persistent, 16 observation(s), importance 81.
+- Fannie Mae -> Fannie Mae (Relationship Edge): Fading, 26 observation(s), importance 77.
 - Fannie Mae (Institutional Capital Partner): Fading, 28 observation(s), importance 76.
-- JLL (Lender / Debt Provider): Dormant, 65 observation(s), importance 76.
 - JLL (Lender / Debt Provider): Dormant, 27 observation(s), importance 76.
+- JLL (Lender / Debt Provider): Dormant, 65 observation(s), importance 76.
 - Newport Beach Seniors Communities JLL Capital (Institutional Capital Partner): Dormant, 24 observation(s), importance 76.
 - Santa Ana Multifamily JLL Capital (Institutional Capital Partner): Dormant, 22 observation(s), importance 76.
-- California -> California (Relationship Edge): Accelerating, 81 observation(s), importance 75.
+- Holland Partner Group -> Los Angeles (Relationship Edge): Reappearing, 10 observation(s), importance 75.
+- PEF Advisors -> California (Relationship Edge): Persistent, 32 observation(s), importance 75.
+- L.A. County Land Bank to (Institutional Capital Partner): Fading, 8 observation(s), importance 75.
 
 ## Persistent BTR / Student / Senior Housing Players
 
-- PEF Advisors (Institutional Capital Partner): Persistent, 15 observation(s), importance 81.
+- PEF Advisors (Institutional Capital Partner): Persistent, 16 observation(s), importance 81.
 - JLL (Lender / Debt Provider): Dormant, 27 observation(s), importance 76.
 - Newport Beach Seniors Communities JLL Capital (Institutional Capital Partner): Dormant, 24 observation(s), importance 76.
-- PEF Advisors (GP / Developer): Persistent, 15 observation(s), importance 73.
-- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park (Deal / Project): Persistent, 15 observation(s), importance 72.
-- PEF Advisors (GP / Developer): Persistent, 15 observation(s), importance 72.
+- PEF Advisors (GP / Developer): Persistent, 16 observation(s), importance 73.
+- Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park (Deal / Project): Persistent, 16 observation(s), importance 72.
+- PEF Advisors (GP / Developer): Persistent, 16 observation(s), importance 72.
 - Blackstone (Institutional Capital Partner): Dormant, 28 observation(s), importance 68.
 - Blackstone (Institutional Capital Partner): Dormant, 23 observation(s), importance 68.
-- JLL (GP / Developer): Dormant, 29 observation(s), importance 68.
+- JLL (Lender / Debt Provider): Dormant, 63 observation(s), importance 68.
 - JLL (GP / Developer): Dormant, 27 observation(s), importance 68.
 
 ## Recurring Institutional Capital Pairings
 
-- PEF Advisors (Institutional Capital Partner): Persistent, 15 observation(s), importance 81.
-- Fannie Mae -> Fannie Mae (Relationship Edge): Fading, 26 observation(s), importance 78.
-- L.A. County Land Bank to (Institutional Capital Partner): Fading, 8 observation(s), importance 77.
-- Berkadia -> California (Relationship Edge): Reappearing, 18 observation(s), importance 76.
+- PEF Advisors (Institutional Capital Partner): Persistent, 16 observation(s), importance 81.
+- Fannie Mae -> Fannie Mae (Relationship Edge): Fading, 26 observation(s), importance 77.
 - Fannie Mae (Institutional Capital Partner): Fading, 28 observation(s), importance 76.
 - Newport Beach Seniors Communities JLL Capital (Institutional Capital Partner): Dormant, 24 observation(s), importance 76.
 - Santa Ana Multifamily JLL Capital (Institutional Capital Partner): Dormant, 22 observation(s), importance 76.
-- EBSCO Real Estate (Institutional Capital Partner): Persistent, 11 observation(s), importance 75.
-- California -> California (Relationship Edge): Accelerating, 81 observation(s), importance 75.
-- PEF Advisors -> California (Relationship Edge): Persistent, 30 observation(s), importance 75.
+- EBSCO Real Estate (Institutional Capital Partner): Persistent, 12 observation(s), importance 75.
+- Holland Partner Group -> Los Angeles (Relationship Edge): Reappearing, 10 observation(s), importance 75.
+- PEF Advisors -> California (Relationship Edge): Persistent, 32 observation(s), importance 75.
+- L.A. County Land Bank to (Institutional Capital Partner): Fading, 8 observation(s), importance 75.
+- Holland Partner Group (Institutional Capital Partner): Reappearing, 5 observation(s), importance 75.
 
 ## Strongest Multi-Run Relationships
 
-- Fannie Mae -> Fannie Mae (Relationship Edge): Fading, 26 observation(s), importance 78.
-- Berkadia -> California (Relationship Edge): Reappearing, 18 observation(s), importance 76.
-- California -> California (Relationship Edge): Accelerating, 81 observation(s), importance 75.
-- PEF Advisors -> California (Relationship Edge): Persistent, 30 observation(s), importance 75.
-- Los Angeles -> Los Angeles (Relationship Edge): Accelerating, 802 observation(s), importance 74.
-- Los Angeles -> Los Angeles (Relationship Edge): Accelerating, 135 observation(s), importance 74.
-- California -> California (Relationship Edge): Persistent, 83 observation(s), importance 74.
-- Los Angeles -> Los Angeles (Relationship Edge): Fading, 468 observation(s), importance 74.
-- California -> California (Relationship Edge): Persistent, 72 observation(s), importance 73.
-- California -> San Francisco (Relationship Edge): Persistent, 64 observation(s), importance 73.
+- Fannie Mae -> Fannie Mae (Relationship Edge): Fading, 26 observation(s), importance 77.
+- Holland Partner Group -> Los Angeles (Relationship Edge): Reappearing, 10 observation(s), importance 75.
+- PEF Advisors -> California (Relationship Edge): Persistent, 32 observation(s), importance 75.
+- Berkadia -> California (Relationship Edge): Fading, 18 observation(s), importance 74.
+- California -> California (Relationship Edge): Fading, 81 observation(s), importance 74.
+- Los Angeles -> Los Angeles (Relationship Edge): Persistent, 137 observation(s), importance 74.
+- Marcus & Millichap -> Los Angeles (Relationship Edge): Reappearing, 230 observation(s), importance 74.
+- Los Angeles -> California (Relationship Edge): Fading, 14 observation(s), importance 74.
+- Los Angeles -> California (Relationship Edge): Reappearing, 13 observation(s), importance 74.
+- Los Angeles -> Los Angeles (Relationship Edge): Fading, 200 observation(s), importance 74.
 
 ## Accelerating Markets
 
@@ -81,16 +81,16 @@ Generated: 2026-12-22 03:43:06
 
 ## Fading Markets
 
-- Southeast (Market / Region): Fading, 45 observation(s), importance 56.
-- Los Angeles (Market / Region): Fading, 8 observation(s), importance 54.
-- New York (Market / Region): Fading, 86 observation(s), importance 53.
-- Texas (Market / Region): Fading, 69 observation(s), importance 53.
-- Arizona (Market / Region): Fading, 79 observation(s), importance 50.
-- Phoenix (Market / Region): Fading, 62 observation(s), importance 50.
-- Sun Belt (Market / Region): Fading, 35 observation(s), importance 50.
-- Austin (Market / Region): Fading, 29 observation(s), importance 49.
-- Florida (Market / Region): Fading, 112 observation(s), importance 49.
-- National / Other (Market / Region): Fading, 85 observation(s), importance 49.
+- Southeast (Market / Region): Fading, 45 observation(s), importance 55.
+- Los Angeles (Market / Region): Fading, 8 observation(s), importance 53.
+- Dallas (Market / Region): Fading, 56 observation(s), importance 49.
+- National / Other (Market / Region): Fading, 127 observation(s), importance 49.
+- New York (Market / Region): Fading, 80 observation(s), importance 49.
+- Seattle (Market / Region): Fading, 26 observation(s), importance 49.
+- Texas (Market / Region): Fading, 74 observation(s), importance 49.
+- Arizona (Market / Region): Fading, 79 observation(s), importance 49.
+- Phoenix (Market / Region): Fading, 62 observation(s), importance 49.
+- Sun Belt (Market / Region): Fading, 35 observation(s), importance 49.
 
 ## Recurring Refinancing Stress Signals
 
@@ -98,11 +98,11 @@ Generated: 2026-12-22 03:43:06
 - JLL (Lender / Debt Provider): Dormant, 27 observation(s), importance 76.
 - Newport Beach Seniors Communities JLL Capital (Institutional Capital Partner): Dormant, 24 observation(s), importance 76.
 - Santa Ana Multifamily JLL Capital (Institutional Capital Partner): Dormant, 22 observation(s), importance 76.
-- EBSCO Real Estate (Institutional Capital Partner): Persistent, 11 observation(s), importance 75.
+- EBSCO Real Estate (Institutional Capital Partner): Persistent, 12 observation(s), importance 75.
 - Fannie Mae (Lender / Debt Provider): Fading, 9 observation(s), importance 75.
 - Slatt Capital (Institutional Capital Partner): Dormant, 8 observation(s), importance 73.
-- Berkadia (Institutional Capital Partner): Fading, 29 observation(s), importance 72.
-- Berkadia (Lender / Debt Provider): Fading, 22 observation(s), importance 72.
+- Berkadia (Institutional Capital Partner): Fading, 29 observation(s), importance 71.
+- Berkadia (Lender / Debt Provider): Fading, 22 observation(s), importance 71.
 - Kennedy Wilson (Institutional Capital Partner): Dormant, 7 observation(s), importance 71.
 
 ## Canonical Deal Summary

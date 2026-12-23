@@ -1,70 +1,73 @@
 # GP Routing Quality Report
 
-Generated: 2026-12-22 03:42:52
+Generated: 2026-12-23 03:08:00
 
 ## Summary
 - Total GP / Capital candidates: 44
-- Selected GP / Capital articles: 26
-- Debt Financing count: 5
+- Selected GP / Capital articles: 24
+- Debt Financing count: 6
 - Refinancing count: 1
-- Construction Financing count: 6
-- Acquisition Financing count: 0
+- Construction Financing count: 8
+- Acquisition Financing count: 1
 - Equity Transaction count: 0
-- Operator Activity count: 2
-- Other / Unknown market count: 33
+- Operator Activity count: 1
+- Other / Unknown market count: 35
 
 ## Routing Regression Summary
-- Market Intelligence routed articles: 15
-- Development Activity routed articles: 59
-- GP / Capital Activity routed articles: 3
-- Market-protected research / macro / supply articles: 5
+- Market Intelligence routed articles: 14
+- Development Activity routed articles: 69
+- GP / Capital Activity routed articles: 2
+- Market-protected research / macro / supply articles: 6
 - Approval / Entitlement development rows: 0
 - Site / Parcel development rows: 0
 - Routing rule: market and macro context is protected unless a headline-level deal, project, sponsor, or lender event is confirmed.
 - Routing rule: approval / entitlement wording takes priority over Site / Parcel when both appear.
 
 ## Activity Type Distribution
-- disposition_exit: 16
-- acquisition: 10
-- construction_financing: 6
-- debt_financing: 5
-- joint_venture: 4
-- asset_management_operator_activity: 2
+- disposition_exit: 13
+- construction_financing: 8
+- joint_venture: 7
+- acquisition: 6
+- debt_financing: 6
+- capital_raise: 1
 - refinancing: 1
+- acquisition_financing: 1
+- asset_management_operator_activity: 1
 
 ## Excluded from GP / Capital with Reason
-- No obvious GP / Capital keyword article was excluded.
+- RADCO Acquires 368-Unit Multifamily Community in Raleigh Asset Rebranded as RADIUS Crabtree | Yield PRO | asset strategy / development routing
+- Audubon Acquires 322-Unit Atlanta Multifamily Asset for Multi-Million-Dollar Value-Add Repositioning | Yield PRO | asset strategy / development routing
 
 ## Top Unresolved Market Extraction Examples
-- Mixed-use building underway at 7111 W. Manchester Ave. in Westchester | Urbanize LA | no city, state, or market keyword detected
+- Interra Realty Brokers $42M Sale of Luxury Apartment Building in Chicago | REBusiness Online | no city, state, or market keyword detected
+- KeyBank Provides $28.5M in Financing for Affordable Seniors Housing Community in Cleveland | REBusiness Online | used broad market bucket: National
+- Northmarq Arranges $46M Financing for Tulsa Housing Development | Connect CRE Apartments | no city, state, or market keyword detected
 - Building Permit Filed For 1223 33rd Avenue, Oakland | SF YIMBY | no city, state, or market keyword detected
+- Associated Bank Leads $51M Refi for Chicago-Area Multifamily Complex | Commercial Observer | no city, state, or market keyword detected
+- BAM Capital Finalizes Sale, Disposition of 240-Unit Multifamily in Champaign | Connect CRE Apartments | no city, state, or market keyword detected
+- 240-Unit Apartment Project Set To Break Ground: The Chicago Deal Sheet | Bisnow | no city, state, or market keyword detected
 - Softer Markets, Slower Starts: Rates, Supply and the Road Ahead | NMHC News | used broad market bucket: National
-- Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District | Connect CRE Apartments | used broad market bucket: National
+- Essex Realty Group Announces Sale of Office to Apartment Conversion Multifamily Property in Crystal Lake Illinois | Yield PRO | no city, state, or market keyword detected
 - Multifamily transactions nose-dived 47% YOY in November | Multifamily Dive | no city, state, or market keyword detected
-- Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood | Connect CRE | no city, state, or market keyword detected
+- Essex Realty Group Announces Sale of 22-Unit Multifamily Property in Auburn Gresham | Yield PRO | no city, state, or market keyword detected
 - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 - Declining Conditions for Multifamily Missing Middle | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 - Multifamily Missing Middle Falls Back | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 - Multifamily Absorption Rate Jumps to Three-Year High | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
-- Multifamily Absorption Rate Remains Below 50% | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
-- Coldwell Banker Negotiates $19.9M Sale of Multifamily Redevelopment Site in Jersey City | REBusiness Online | no city, state, or market keyword detected
-- Shorter Apartment Construction Time in 2025 | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
-- AI, Automation & the Future of Multifamily Finance | Multifamily Executive | no city, state, or market keyword detected
-- Multifamily Built-for-Rent Share Rises | NAHB Eye on Housing - Multifamily | no city, state, or market keyword detected
 
 ## Sample Selected GP / Capital Articles
-- Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily Development in Tampa | construction_financing | Tampa / Florida | Yield PRO
-- TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford Connecticut | construction_financing | Connecticut | Yield PRO
-- Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily | construction_financing | New York | Connect CRE
-- Domain, LXMD Close on Financing for Next Phase of Greenpoint Landing | joint_venture | New York | Connect CRE
-- Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal | joint_venture | Los Angeles / California | Connect CRE
-- Kane Realty Plans 250-Unit Office-to-Multifamily Conversion Project in Cary, North Carolina | acquisition | Sun Belt | REBusiness Online
-- Northwind Closes $77.5M Financing for Biscayne Bay Condos/Hotel | debt_financing | Miami / Florida | Connect CRE Apartments
+- Gilbane with Tredway Joint Venture Close Financing for 347 New Affordable Apartments in the Bronx | joint_venture | New York City / New York | Yield PRO
+- Corebridge Financial Loans $96M For Construction of Aventura Rental | construction_financing | Miami / Florida | Commercial Observer
+- RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up | construction_financing | New York City / New York | Commercial Observer
+- National Equity Fund Provides $115.7M Loan for Queens Affordable Portfolio | acquisition | New York City / New York | Connect CRE
+- Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development | construction_financing | Tampa / Florida | REBusiness Online
+- Joint Venture Completes 215-Unit Multifamily Project in Scottsdale, Arizona | joint_venture | Phoenix / Arizona | REBusiness Online
+- KeyBank Provides $28.5M in Financing for Affordable Seniors Housing Community in Cleveland | debt_financing | National | REBusiness Online
+- Northmarq Arranges $46M Financing for Tulsa Housing Development | capital_raise | Other / Unknown | Connect CRE Apartments
+- Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments | construction_financing | Tampa / Florida | Connect CRE Apartments
+- Northwind Closes $77.5M Financing for Biscayne Bay Condos/Hotel | debt_financing | Miami / Florida | Connect CRE South Florida
 - Nora District Developer Starts Work on West Palm Beach Apartments | construction_financing | Miami / Florida | Connect CRE South Florida
 - Doral JV Eyeing Nearly 900 Apartment Units | joint_venture | Miami / Florida | Connect CRE South Florida
 - ORIX Inks $83M Loan to Buy Buckhead Apartment Property | acquisition | Atlanta / Georgia | Connect CRE Atlanta
+- Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal | joint_venture | Los Angeles / California | Connect CRE California
 - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M | disposition_exit | Phoenix / Arizona | Connect CRE Phoenix
-- Irvine Company Sells San Diego Luxury Multifamily Community for $107M | disposition_exit | California | Yield PRO
-- Investor Pays $14.44M For Affordable Housing Apartment Community in Central California | disposition_exit | California | Yield PRO
-- AVAD Living Buys 448-Unit Apartment Community in Bellevue, Washington | asset_management_operator_activity | Seattle | REBusiness Online
-- Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District | refinancing | National | Connect CRE Apartments

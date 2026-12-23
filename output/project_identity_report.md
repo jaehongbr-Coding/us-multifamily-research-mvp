@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-22 03:43:21
+Generated: 2026-12-23 03:08:41
 
-- Total raw project references: 678
-- Total canonical projects: 174
-- Duplicate project clusters: 123
-- High-confidence project identities: 678
+- Total raw project references: 768
+- Total canonical projects: 191
+- Duplicate project clusters: 129
+- High-confidence project identities: 768
 - Low-confidence identities needing review: 0
-- LA / California project references: 392
+- LA / California project references: 434
 
 ## Top Repeated Projects
 
-- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
-- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
-- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
-- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
-- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
-- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
-- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
-- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
-- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
-- General Project Signal - San Francisco / California - TruAmerica Plans Multifamily Building In South San Francisco: The Bay Area Deal Sheet: 55 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

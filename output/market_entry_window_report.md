@@ -1,32 +1,32 @@
 # Market Entry Window Report
 
-Generated: 2026-12-22 03:43:19
+Generated: 2026-12-23 03:08:36
 
 ## Top Market Entry Windows
 
-- New York: score 71, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
-- California: score 66, Selective Entry Window, posture: Track entitlement / permitting pipeline.
-- National / Other: score 64, Early Signal / Prepare, posture: Monitor refinancing and distress pipeline.
-- Seattle: score 54, Early Signal / Prepare, posture: Prepare GP conversations.
-- Sun Belt: score 52, Early Signal / Prepare, posture: Prepare GP conversations.
+- New York: score 77, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
+- National / Other: score 66, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
+- California: score 59, Early Signal / Prepare, posture: Track entitlement / permitting pipeline.
+- Seattle: score 55, Early Signal / Prepare, posture: Prepare GP conversations.
+- Sun Belt: score 50, Early Signal / Prepare, posture: Prepare GP conversations.
 - Los Angeles: score 34, Monitor Only, posture: Prepare GP conversations.
-- Florida: score 33, Monitor Only, posture: Prepare GP conversations.
-- Texas: score 32, Monitor Only, posture: Monitor only.
+- Florida: score 32, Monitor Only, posture: Prepare GP conversations.
+- Texas: score 29, Not Attractive Now, posture: Monitor only.
 
 ## LA / California Entry Window
 
-- California: score 66, Selective Entry Window, posture: Track entitlement / permitting pipeline.
+- California: score 59, Early Signal / Prepare, posture: Track entitlement / permitting pipeline.
 - Los Angeles: score 34, Monitor Only, posture: Prepare GP conversations.
 
 ## Sun Belt Entry Window
 
-- Sun Belt: score 52, Early Signal / Prepare, posture: Prepare GP conversations.
-- Florida: score 33, Monitor Only, posture: Prepare GP conversations.
-- Texas: score 32, Monitor Only, posture: Monitor only.
+- Sun Belt: score 50, Early Signal / Prepare, posture: Prepare GP conversations.
+- Florida: score 32, Monitor Only, posture: Prepare GP conversations.
+- Texas: score 29, Not Attractive Now, posture: Monitor only.
 
 ## New York / Refinancing Stress Window
 
-- New York: score 71, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
+- New York: score 77, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
 
 ## Entitlement / LA Watch Summary
 
@@ -41,19 +41,19 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 ## Recommended Entry Posture By Market
 
 - New York: Monitor refinancing and distress pipeline (Selective Entry Window).
-- California: Track entitlement / permitting pipeline (Selective Entry Window).
-- National / Other: Monitor refinancing and distress pipeline (Early Signal / Prepare).
+- National / Other: Monitor refinancing and distress pipeline (Selective Entry Window).
+- California: Track entitlement / permitting pipeline (Early Signal / Prepare).
 - Seattle: Prepare GP conversations (Early Signal / Prepare).
 - Sun Belt: Prepare GP conversations (Early Signal / Prepare).
 - Los Angeles: Prepare GP conversations (Monitor Only).
 - Florida: Prepare GP conversations (Monitor Only).
-- Texas: Monitor only (Monitor Only).
+- Texas: Monitor only (Not Attractive Now).
 
 ## Key Risks and Opportunities
 
-- New York: risks: financing stress and refinancing pressure; opportunities: active opportunity radar signals; possible distress or recapitalization watch; capital-flow or institutional activity signal.
-- California: risks: entitlement, zoning, permitting, and policy uncertainty; opportunities: active opportunity radar signals; capital-flow or institutional activity signal; core Woomi California / LA strategic relevance.
+- New York: risks: financing stress and refinancing pressure; supply, delivery, lease-up, or concession pressure; opportunities: active opportunity radar signals; possible distress or recapitalization watch; capital-flow or institutional activity signal.
 - National / Other: risks: financing stress and refinancing pressure; supply, delivery, lease-up, or concession pressure; opportunities: active opportunity radar signals; possible distress or recapitalization watch.
+- California: risks: entitlement, zoning, permitting, and policy uncertainty; opportunities: active opportunity radar signals; capital-flow or institutional activity signal; core Woomi California / LA strategic relevance.
 - Seattle: risks: limited timing evidence; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
 - Sun Belt: risks: limited timing evidence; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
 
@@ -65,9 +65,9 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 81
-- LA lifecycle watch items: 48
-- Stage mix: Site Acquisition / Site Control: 10, Delivery / Opening: 4, Unknown Stage: 52, Building Permit / Construction Permit: 3, Vertical Construction: 2
+- Lifecycle records: 93
+- LA lifecycle watch items: 50
+- Stage mix: Site Acquisition / Site Control: 13, Delivery / Opening: 6, Unknown Stage: 59, Building Permit / Construction Permit: 3, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -75,10 +75,10 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 81
-- Newly detected projects: 39
+- Lifecycle transitions analyzed: 93
+- Newly detected projects: 49
 - Forward progression projects: 0
-- Possible stalled projects: 0
-- LA lifecycle transition watch items: 45
+- Possible stalled projects: 1
+- LA lifecycle transition watch items: 48
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 

@@ -1,60 +1,60 @@
 # Real Asset & Parcel Intelligence Report
 
-Generated: 2026-12-22 03:43:20
+Generated: 2026-12-23 03:08:38
 
-- Total asset / parcel signals: 83
+- Total asset / parcel signals: 95
 
 ## Top Site-Level Opportunities
 
-- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Acquisition / Site Control, Tampa, asset_opportunity_score 100.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments: Acquisition / Site Control, Tampa, asset_opportunity_score 100.
+- Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Acquisition / Site Control, Tampa, asset_opportunity_score 100.
 - Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Affordable / Density Bonus Strategy, 11943 Culver Blvd, asset_opportunity_score 100.
-- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Lease-Up / Delivery, San Diego, asset_opportunity_score 100.
+- Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Entitlement Play, 1911 Sunset Blvd, asset_opportunity_score 100.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: General Asset Signal, Atlanta, asset_opportunity_score 99.
+- Acquisition - New York - 303-Unit Luxury Apartment Community Sells and is Renamed in White Plains New York: Lease-Up / Delivery, New York, asset_opportunity_score 99.
+- General Project Signal - National - KeyBank Provides $28.5M in Financing for Affordable Seniors Housing Community in Cleveland: Affordable / Density Bonus Strategy, National, asset_opportunity_score 99.
+- Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Acquisition / Site Control, 1605 Waters Court, asset_opportunity_score 96.
 - Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Entitlement Play, 845 N. Alfred St, asset_opportunity_score 94.
-- Entitlement / Permitting - Other / Unknown - Building Permit Filed For 1223 33rd Avenue, Oakland: Construction-Ready Pipeline, Unknown, asset_opportunity_score 93.
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Play, Atlanta, asset_opportunity_score 92.
-- General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: General Asset Signal, Phoenix, asset_opportunity_score 89.
-- Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: General Asset Signal, Phoenix, asset_opportunity_score 88.
-- Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C...: General Asset Signal, Connecticut, asset_opportunity_score 87.
+- Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills: Entitlement Play, 4529 Don Ricardo Dr, asset_opportunity_score 94.
 
 ## Top Site-Level Risks
 
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization, Atlanta, asset_risk_score 56.
-- Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily: Refinancing / Recapitalization, New York, asset_risk_score 55.
+- Construction Financing - Miami / Florida - Corebridge Financial Loans $96M For Construction of Aventura Rental: General Asset Signal, Miami, asset_risk_score 55.
 - Disposition / Exit - Miami / Florida - OC Streetcar completion nears, Destination Crenshaw lawsuit, and more: General Asset Signal, Orange County, asset_risk_score 54.
 - Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments: General Asset Signal, South Florida, asset_risk_score 54.
-- Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: Refinancing / Recapitalization, National, asset_risk_score 51.
-- Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C...: General Asset Signal, Connecticut, asset_risk_score 48.
+- Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily: Refinancing / Recapitalization, New York, asset_risk_score 54.
+- Refinancing - Other / Unknown - Associated Bank Leads $51M Refi for Chicago-Area Multifamily Complex: Refinancing / Recapitalization, Unknown, asset_risk_score 53.
 - JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Distressed / Stalled Asset, Los Angeles, asset_risk_score 48.
-- Disposition / Exit - Georgia - Berkadia Negotiates Multifamily Apartments Community in Savannah: General Asset Signal, Georgia, asset_risk_score 48.
-- Office-to-Residential Conversion - Sun Belt - Kane Realty Plans 250-Unit Office-to-Multifamily Conversion Project in Cary, North Carolin...: Office-to-Residential Conversion, Raleigh, asset_risk_score 44.
 - Construction Financing - Other / Unknown - BH Group, Pebb Enterprises Nab $23M to Add Retail to Office Depot HQ in Boca: General Asset Signal, Unknown, asset_risk_score 42.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments: Acquisition / Site Control, Tampa, asset_risk_score 40.
+- Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Acquisition / Site Control, Tampa, asset_risk_score 40.
 
 ## Assets With Address / Location Clues
 
-- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Acquisition / Site Control, Tampa, asset_opportunity_score 100.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments: Acquisition / Site Control, Tampa, asset_opportunity_score 100.
+- Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Acquisition / Site Control, Tampa, asset_opportunity_score 100.
 - Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Affordable / Density Bonus Strategy, 11943 Culver Blvd, asset_opportunity_score 100.
-- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Lease-Up / Delivery, San Diego, asset_opportunity_score 100.
+- Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Entitlement Play, 1911 Sunset Blvd, asset_opportunity_score 100.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: General Asset Signal, Atlanta, asset_opportunity_score 99.
+- Acquisition - New York - 303-Unit Luxury Apartment Community Sells and is Renamed in White Plains New York: Lease-Up / Delivery, New York, asset_opportunity_score 99.
+- General Project Signal - National - KeyBank Provides $28.5M in Financing for Affordable Seniors Housing Community in Cleveland: Affordable / Density Bonus Strategy, National, asset_opportunity_score 99.
+- Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Acquisition / Site Control, 1605 Waters Court, asset_opportunity_score 96.
 - Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Entitlement Play, 845 N. Alfred St, asset_opportunity_score 94.
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Play, Atlanta, asset_opportunity_score 92.
-- General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: General Asset Signal, Phoenix, asset_opportunity_score 89.
-- Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: General Asset Signal, Phoenix, asset_opportunity_score 88.
-- Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C...: General Asset Signal, Connecticut, asset_opportunity_score 87.
-- JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: General Asset Signal, South Florida, asset_opportunity_score 87.
+- Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills: Entitlement Play, 4529 Don Ricardo Dr, asset_opportunity_score 94.
 
 ## Assets With Identified Developers / Sponsors
 
-- Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily...: Acquisition / Site Control, Tampa, asset_opportunity_score 100.
-- Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M: Lease-Up / Delivery, San Diego, asset_opportunity_score 100.
+- Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments: Acquisition / Site Control, Tampa, asset_opportunity_score 100.
+- Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Acquisition / Site Control, Tampa, asset_opportunity_score 100.
+- Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Entitlement Play, 1911 Sunset Blvd, asset_opportunity_score 100.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: General Asset Signal, Atlanta, asset_opportunity_score 99.
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Play, Atlanta, asset_opportunity_score 92.
-- General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: General Asset Signal, Phoenix, asset_opportunity_score 89.
-- Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: General Asset Signal, Phoenix, asset_opportunity_score 88.
-- Construction Financing - Connecticut - TPG Real Estate Credit Financing Advances Residential and Retail Development in Stamford C...: General Asset Signal, Connecticut, asset_opportunity_score 87.
-- JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: General Asset Signal, South Florida, asset_opportunity_score 87.
-- Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Affordable / Density Bonus Strategy, 11943 Culver Blvd, asset_opportunity_score 85.
-- Acquisition - New York - KeyBank Lends $44M for Saratoga Springs Townhomes Acquisition: General Asset Signal, New York, asset_opportunity_score 82.
+- Acquisition - New York - 303-Unit Luxury Apartment Community Sells and is Renamed in White Plains New York: Lease-Up / Delivery, New York, asset_opportunity_score 99.
+- General Project Signal - National - KeyBank Provides $28.5M in Financing for Affordable Seniors Housing Community in Cleveland: Affordable / Density Bonus Strategy, National, asset_opportunity_score 99.
+- Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Acquisition / Site Control, 1605 Waters Court, asset_opportunity_score 96.
+- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Play, Atlanta, asset_opportunity_score 93.
+- General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: General Asset Signal, Phoenix, asset_opportunity_score 90.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Sale of Multifamily Property in Hollywood Florida: General Asset Signal, Florida, asset_opportunity_score 89.
 
 ## Assets With Entitlement or Permit Signals
 
@@ -66,26 +66,26 @@ Generated: 2026-12-22 03:43:20
 ## Assets With Financing / Refinancing Signals
 
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization, Atlanta, asset_risk_score 56.
-- Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily: Refinancing / Recapitalization, New York, asset_risk_score 55.
-- Refinancing - National - Shapack, CRG Secure $100M Refinance for Stead 220 in Chicago’s Fulton Market District: Refinancing / Recapitalization, National, asset_risk_score 51.
+- Construction Financing - New York - Bravo Property Trust Provides Construction Loan for Ground-Up East Harlem Multifamily: Refinancing / Recapitalization, New York, asset_risk_score 54.
+- Refinancing - Other / Unknown - Associated Bank Leads $51M Refi for Chicago-Area Multifamily Complex: Refinancing / Recapitalization, Unknown, asset_risk_score 53.
 
 ## Office-to-Residential Asset Signals
 
-- Office-to-Residential Conversion - Sun Belt - Kane Realty Plans 250-Unit Office-to-Multifamily Conversion Project in Cary, North Carolin...: Office-to-Residential Conversion, Raleigh, asset_opportunity_score 83.
-- Office-to-Residential Conversion - Other / Unknown - Harborline Apartments Now Pre-Leasing in Chicago’s East Lakeview Neighborhood: Office-to-Residential Conversion, Unknown, asset_opportunity_score 64.
+- Office-to-Residential Conversion - Other / Unknown - Essex Realty Group Announces Sale of Office to Apartment Conversion Multifamily Property i...: Office-to-Residential Conversion, Unknown, asset_opportunity_score 83.
+- Essex Realty Group Announces Sale of Office to Apartment Conversion Multifamily Property in Crystal Lake Illinois: Office-to-Residential Conversion, 460 Coventry Lane, asset_opportunity_score 79.
 
 ## Affordable / Density Bonus Asset Signals
 
 - Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Affordable / Density Bonus Strategy, 11943 Culver Blvd, asset_opportunity_score 100.
-- Entitlement / Permitting - Los Angeles / California - Affordable housing slated for 431 S. Crocker St. in DTLA: Affordable / Density Bonus Strategy, 431 S. Crocker St, asset_opportunity_score 86.
-- Entitlement / Permitting - Los Angeles / California - State awards more than $300M for L.A. area affordable housing projects: Affordable / Density Bonus Strategy, Los Angeles, asset_opportunity_score 85.
+- General Project Signal - National - KeyBank Provides $28.5M in Financing for Affordable Seniors Housing Community in Cleveland: Affordable / Density Bonus Strategy, National, asset_opportunity_score 99.
+- Entitlement / Permitting - Los Angeles / California - Affordable housing slated for 431 S. Crocker St. in DTLA: Affordable / Density Bonus Strategy, 431 S. Crocker St, asset_opportunity_score 85.
+- Acquisition - New York City / New York - National Equity Fund Provides $115.7M Loan for Queens Affordable Portfolio: Affordable / Density Bonus Strategy, Queens, asset_opportunity_score 85.
 - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Affordable / Density Bonus Strategy, 11943 Culver Blvd, asset_opportunity_score 85.
-- Disposition / Exit - California - Investor Pays $14.44M For Affordable Housing Apartment Community in Central California: Affordable / Density Bonus Strategy, California, asset_opportunity_score 83.
+- Women-Owned Developer Files Plans to Build 218 Apartments in East Harlem: Affordable / Density Bonus Strategy, 2162 Third Avenue, asset_opportunity_score 85.
+- Eight-story, 137-unit apartment building planned at 1637 Stanford St. in Santa Monica: Affordable / Density Bonus Strategy, 1637 Stanford St, asset_opportunity_score 75.
 - Affordable housing slated for 431 S. Crocker St. in DTLA: Affordable / Density Bonus Strategy, 431 S. Crocker St, asset_opportunity_score 75.
 - SFYIMBY Year In Review: January 2026: Affordable / Density Bonus Strategy, 555 Beale Street, asset_opportunity_score 74.
-- Investor Pays $14.44M For Affordable Housing Apartment Community in Central California: Affordable / Density Bonus Strategy, 6507 Danny Drive, asset_opportunity_score 73.
-- Acquisition - Houston / Texas - Fairstead Acquires Houston Affordable Apartments, Upgrades on Way: Affordable / Density Bonus Strategy, Houston, asset_opportunity_score 68.
-- Investor Pays $14.44M For Affordable Housing Apartment Community in Central California: Affordable / Density Bonus Strategy, California, asset_opportunity_score 42.
+- JV / Partnership - New York City / New York - Gilbane with Tredway Joint Venture Close Financing for 347 New Affordable Apartments in th...: Affordable / Density Bonus Strategy, New York City, asset_opportunity_score 63.
 
 ## Implications for Woomi / Woomi Global
 
@@ -94,22 +94,22 @@ Generated: 2026-12-22 03:43:20
 
 ## Recommended Asset-Level Follow-up Actions
 
-- Review acquisition, financing, ownership, and comparable transaction details: Construction Financing - Tampa / Florida - Berkadia Arranges $84.8M Land Sale and Construction Financing for New 325-Unit Multifamily....
+- Review acquisition, financing, ownership, and comparable transaction details: Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments.
+- Review acquisition, financing, ownership, and comparable transaction details: Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development.
 - Track entitlement, permit, density bonus, and construction-readiness milestones: Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey.
-- Review site details, sponsor, entitlement path, and local precedent: Acquisition - California - Irvine Company Sells San Diego Luxury Multifamily Community for $107M.
+- Track entitlement, permit, density bonus, and construction-readiness milestones: Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park.
 - Monitor asset-level signal for repeated confirmation: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property.
-- Track entitlement, permit, density bonus, and construction-readiness milestones: Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove.
-- Track entitlement, permit, density bonus, and construction-readiness milestones: Entitlement / Permitting - Other / Unknown - Building Permit Filed For 1223 33rd Avenue, Oakland.
-- Track entitlement, permit, density bonus, and construction-readiness milestones: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units.
-- Monitor asset-level signal for repeated confirmation: General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise....
+- Monitor asset-level signal for repeated confirmation: Acquisition - New York - 303-Unit Luxury Apartment Community Sells and is Renamed in White Plains New York.
+- Track entitlement, permit, density bonus, and construction-readiness milestones: General Project Signal - National - KeyBank Provides $28.5M in Financing for Affordable Seniors Housing Community in Cleveland.
+- Review acquisition, financing, ownership, and comparable transaction details: Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 81
-- LA lifecycle watch items: 48
-- Stage mix: Site Acquisition / Site Control: 10, Delivery / Opening: 4, Unknown Stage: 52, Building Permit / Construction Permit: 3, Vertical Construction: 2
+- Lifecycle records: 93
+- LA lifecycle watch items: 50
+- Stage mix: Site Acquisition / Site Control: 13, Delivery / Opening: 6, Unknown Stage: 59, Building Permit / Construction Permit: 3, Vertical Construction: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -117,11 +117,11 @@ Generated: 2026-12-22 03:43:20
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 81
-- Newly detected projects: 39
+- Lifecycle transitions analyzed: 93
+- Newly detected projects: 49
 - Forward progression projects: 0
-- Possible stalled projects: 0
-- LA lifecycle transition watch items: 45
+- Possible stalled projects: 1
+- LA lifecycle transition watch items: 48
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -129,10 +129,10 @@ Generated: 2026-12-22 03:43:20
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 678
-- Canonical projects: 174
-- Duplicate project clusters: 123
-- Persistent assets tracked: 174
-- LA persistent asset watch items: 109
+- Raw project references: 768
+- Canonical projects: 191
+- Duplicate project clusters: 129
+- Persistent assets tracked: 191
+- LA persistent asset watch items: 118
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

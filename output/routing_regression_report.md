@@ -2,16 +2,16 @@
 
 ## Project-First Routing Summary
 
-- Market Intelligence count: 14
-- Development Activity count: 69
+- Market Intelligence count: 16
+- Development Activity count: 67
 - GP / Capital Activity count: 2
-- Project anchor article count: 61
+- Project anchor article count: 62
 
 ## Regression Samples
 
 - MISSING | expected Development Activity | PCCP, Alliance Residential Snap Up Garden-Style Riverside Complex
 - MISSING | expected Development Activity | Alta Developers Lands $91.8M Construction Loan for Miami Apartments
-- MISSING | expected Development Activity | Partnership Breaks Ground on $147M Affordable Housing Redevelopment
+- PASS | expected Development Activity | actual Development Activity | BFC Partners Joint Venture Breaks Ground on $269M Affordable Housing Revamp | anchor=True | reason=development_project_anchor: project financing/capital event tied to project (execution milestone: breaks ground; project/asset term: community; project financing tied to anchor: construction loan)
 - MISSING | expected Development Activity | Basis Investment Group Secures $43M Financing for Newly Built Philadelphia MF
 - MISSING | expected Development Activity | JLL Arranges $252M Financing for Huntington Beach Seniors Project
 - MISSING | expected Development Activity | Portman Targeting Duluth for Mixed-Use Project
@@ -26,6 +26,6 @@
 
 ## Result
 
-- Checked samples present in current run: 1
-- Passed expected section: 1
-- Missing sample titles: 13
+- Checked samples present in current run: 2
+- Passed expected section: 2
+- Missing sample titles: 12

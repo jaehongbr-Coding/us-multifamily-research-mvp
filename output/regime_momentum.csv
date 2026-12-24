@@ -1,8 +1,8 @@
 ﻿run_date,run_id,run_timestamp,regime,previous_score,latest_score,score_change,momentum_label
-2026-12-23,20261223-030800-90e66726,2026-12-23 03:08:00,Selective Capital Re-entry,89,89,0,Stable
-2026-12-23,20261223-030800-90e66726,2026-12-23 03:08:00,Financing Stress,93,87,-6,Weakening
-2026-12-23,20261223-030800-90e66726,2026-12-23 03:08:00,Supply Pressure,61,87,26,Accelerating
-2026-12-23,20261223-030800-90e66726,2026-12-23 03:08:00,Policy / Entitlement Watch,65,61,-4,Stable
-2026-12-23,20261223-030800-90e66726,2026-12-23 03:08:00,Developer Strategy Shift,59,59,0,Stable
-2026-12-23,20261223-030800-90e66726,2026-12-23 03:08:00,Construction Cost Pressure,3,22,19,Accelerating
-2026-12-23,20261223-030800-90e66726,2026-12-23 03:08:00,Stable Monitoring Environment,0,0,0,Stable
+2026-12-24,20261224-030159-676e82ff,2026-12-24 03:01:59,Selective Capital Re-entry,89,89,0,Stable
+2026-12-24,20261224-030159-676e82ff,2026-12-24 03:01:59,Financing Stress,87,87,0,Stable
+2026-12-24,20261224-030159-676e82ff,2026-12-24 03:01:59,Supply Pressure,87,82,-5,Weakening
+2026-12-24,20261224-030159-676e82ff,2026-12-24 03:01:59,Policy / Entitlement Watch,61,63,2,Stable
+2026-12-24,20261224-030159-676e82ff,2026-12-24 03:01:59,Developer Strategy Shift,59,59,0,Stable
+2026-12-24,20261224-030159-676e82ff,2026-12-24 03:01:59,Construction Cost Pressure,22,19,-3,Stable
+2026-12-24,20261224-030159-676e82ff,2026-12-24 03:01:59,Stable Monitoring Environment,0,0,0,Stable

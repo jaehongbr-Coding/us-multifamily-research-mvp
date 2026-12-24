@@ -1,63 +1,63 @@
 # Executive Dashboard Brief
 
-Generated: 2026-12-23 03:08:00
+Generated: 2026-12-24 03:01:59
 
 ## Executive Snapshot
 
 - Total articles reviewed: 90
-- High-confidence signals: 53
+- High-confidence signals: 50
 - Institutional-grade signals: 19
 - Opportunities: 64
-- Distress signals: 10
-- Recommended executive focus: Review Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development and related high-confidence project signals.
+- Distress signals: 11
+- Recommended executive focus: Review Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property and related high-confidence project signals.
 
 ## Top 5 Things to Review Today
 
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital (Capital Flow, Critical): Track capital flow pattern and related relationships.
 - Alliance Residential (Capital Flow, Critical): Track capital flow pattern and related relationships.
 - Alliance Residential (Capital Flow, Critical): Track capital flow pattern and related relationships.
-- Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments (LA Asset Watch, Critical): Monitor asset for repeated local confirmation.
-- Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development (LA Asset Watch, Critical): Monitor asset for repeated local confirmation.
+- Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills (LA Asset Watch, Critical): Track entitlement docket, density bonus use, and affordability requirement.
+- Entitlement / Permitting - Los Angeles / California - 66 apartments in the works at 324 Douglas St. in Echo Park (LA Asset Watch, Critical): Track entitlement docket, density bonus use, and affordability requirement.
 
 ## Immediate Watch Items
 
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital: Fading Action: Track capital flow pattern and related relationships.
 - Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
 - Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
-- Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments: Track site control precedent Action: Monitor asset for repeated local confirmation.
-- Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Track site control precedent Action: Monitor asset for repeated local confirmation.
+- Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
+- Entitlement / Permitting - Los Angeles / California - 66 apartments in the works at 324 Douglas St. in Echo Park: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
 
 ## LA / California Watch
 
-- Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments: Track site control precedent Action: Monitor asset for repeated local confirmation.
-- Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Track site control precedent Action: Monitor asset for repeated local confirmation.
-- Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
 - Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
+- Entitlement / Permitting - Los Angeles / California - 66 apartments in the works at 324 Douglas St. in Echo Park: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
 - Entitlement / Permitting - Los Angeles / California - Affordable housing slated for 431 S. Crocker St. in DTLA: Benchmark density bonus use Action: Track entitlement docket, density bonus use, and affordability requirement.
+- Entitlement / Permitting - San Francisco / California - Formal Application For 770 Golden Gate Avenue, San Francisco: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
+- Entitlement / Permitting - Santa Monica / California - Eight-story, 137-unit apartment building planned at 1637 Stanford St. in Santa Monica: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
 
 ## GP / Capital Partner Watch
 
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital: Fading Action: Track capital flow pattern and related relationships.
 - Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
 - Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
-- Greystar: California / LA strategic positioning Action: Track JV and capital partner activity.
 - RPM Living Investments: California / LA strategic positioning Action: Track JV and capital partner activity.
+- Greystar: California / LA strategic positioning Action: Track JV and capital partner activity.
 
 ## Opportunity / Distress Watch
 
+- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in California. Action: Add to executive opportunity review.
 - Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
-- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in New York. Action: Add to executive opportunity review.
+- GP Capability Partnership Opportunity: GP Capability Partnership Opportunity may create a pricing, capital, partnership, or pipeline opening in Miami / Florida. Action: Add to executive opportunity review.
+- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
 - Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Phoenix / Arizona. Action: Add to executive opportunity review.
-- Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in Tampa / Florida. Action: Add to executive opportunity review.
-- Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in Tampa / Florida. Action: Add to executive opportunity review.
 
 ## Development Lifecycle Watch
 
-- Construction Financing - Tampa / Florida - Berkadia Arranges $85M Land Sale, Financing for Tampa Apartments: Track site control precedent Action: Monitor asset for repeated local confirmation.
-- Construction Financing - Tampa / Florida - Berkadia Arranges Land Sale, Construction Financing for Tampa Multifamily Development: Track site control precedent Action: Monitor asset for repeated local confirmation.
-- Entitlement / Permitting - Los Angeles / California - 12-story housing complex proposed at 845 N. Alfred St. in Beverly Grove: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
 - Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
+- Entitlement / Permitting - Los Angeles / California - 66 apartments in the works at 324 Douglas St. in Echo Park: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
 - Entitlement / Permitting - Los Angeles / California - Affordable housing slated for 431 S. Crocker St. in DTLA: Benchmark density bonus use Action: Track entitlement docket, density bonus use, and affordability requirement.
+- Entitlement / Permitting - San Francisco / California - Formal Application For 770 Golden Gate Avenue, San Francisco: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
+- Entitlement / Permitting - Santa Monica / California - Eight-story, 137-unit apartment building planned at 1637 Stanford St. in Santa Monica: Monitor entitlement path Action: Track entitlement docket, density bonus use, and affordability requirement.
 
 ## Capital Flow Watch
 
@@ -74,8 +74,8 @@ Generated: 2026-12-23 03:08:00
 - Track capital flow pattern and related relationships (capital_flow_report.md).
 - Track capital flow pattern and related relationships (capital_flow_report.md).
 - Track capital flow pattern and related relationships (capital_flow_report.md).
-- Monitor asset for repeated local confirmation (la_asset_watch_report.md).
-- Monitor asset for repeated local confirmation (la_asset_watch_report.md).
+- Track entitlement docket, density bonus use, and affordability requirement (la_asset_watch_report.md).
+- Track entitlement docket, density bonus use, and affordability requirement (la_asset_watch_report.md).
 
 
 ## Korean Report Reference

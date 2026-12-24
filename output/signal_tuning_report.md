@@ -1,23 +1,24 @@
 # Signal Tuning Report
 
-Generated: 2026-12-23 03:08:00
+Generated: 2026-12-24 03:01:59
 
 ## Top Strategic Relevance Articles
 
-- 100 / richness 70: RADCO Enters Raleigh Market with 368-Unit Buy (Connect CRE, Atlanta / Georgia) - sponsor expansion; JV or partnership activity; institutional acquisition behavior
-- 92 / richness 100: Audubon Acquires 322-Unit Atlanta Multifamily Asset for Multi-Million-Dollar Value-Add Repositioning (Yield PRO, Atlanta / Georgia) - sponsor expansion; institutional acquisition behavior
+- 100 / richness 70: RADCO Enters Raleigh Market with 368-Unit Buy (Connect CRE Apartments, Atlanta / Georgia) - sponsor expansion; JV or partnership activity; institutional acquisition behavior
 - 86 / richness 85: Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal (Connect CRE California, Los Angeles / California) - JV or partnership activity; institutional acquisition behavior
-- 86 / richness 85: RADCO Acquires 368-Unit Multifamily Community in Raleigh Asset Rebranded as RADIUS Crabtree (Yield PRO, Sun Belt) - JV or partnership activity; institutional acquisition behavior
-- 83 / richness 70: Urban Partners Sells Copenhagen Multifamily Trio to Ontario Teachers JV (Connect CRE Apartments, National) - JV or partnership activity; institutional acquisition behavior
+- 86 / richness 85: Mixed-Income Multifamily Community Trades in Columbus Suburbs (Yield PRO, Other / Unknown) - JV or partnership activity; institutional acquisition behavior
+- 83 / richness 70: DSC Partners, Marchetti Purchase 549,157 SF Office Portfolio in Metro Richmond (REBusiness Online, Virginia) - JV or partnership activity; institutional acquisition behavior
 - 83 / richness 60: Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments (Connect CRE South Florida, Miami / Florida) - sponsor expansion; entitlement persistence
 - 81 / richness 60: Affordable housing under construction at 11943 Culver Blvd. in Del Rey (Urbanize LA, Los Angeles / California) - sponsor expansion; development continuation; entitlement persistence; limited article: title/lead-based review needed; classification confidence penalty
-- 74 / richness 100: 303-Unit Luxury Apartment Community Sells and is Renamed in White Plains New York (Yield PRO, New York) - institutional acquisition behavior
+- 79 / richness 90: RXR Backs Cypress Hills Multifamily with $99M Bridge Loan (Connect CRE, New York City / New York) - lease-up or absorption behavior; large-scale refinance tied to strategy
+- 74 / richness 100: Prime Residential Acquires Vintage Bay Area Multifamily Asset (Yield PRO, California) - institutional acquisition behavior
+- 73 / richness 90: BFC Partners Joint Venture Breaks Ground on $269M Affordable Housing Revamp (Yield PRO, New York) - JV or partnership activity
 - 72 / richness 85: Doral JV Eyeing Nearly 900 Apartment Units (Connect CRE South Florida, Miami / Florida) - JV or partnership activity
-- 70 / richness 85: National Equity Fund Provides $115.7M Loan for Queens Affordable Portfolio (Connect CRE, New York City / New York) - institutional acquisition behavior
 
 ## Low Quality Evidence Candidates
 
 - 0: Affordable housing slated for 431 S. Crocker St. in DTLA (Urbanize LA) - confidence unknown; integrity valid
+- 0: High Street Greenlit for 350 Atlanta Apartment Units (Connect CRE Atlanta) - confidence low; integrity valid
 - 0: Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
 - 0: Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily) - confidence unknown; integrity valid
 - 0: Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily) - confidence unknown; integrity valid
@@ -31,12 +32,13 @@ Generated: 2026-12-23 03:08:00
 - 0: Multifamily Developer Confidence Weakens in Second Quarter (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
 - 0: HBGI Q1 2026: Single-Family Construction Slips Across All Geographies (NAHB Eye on Housing - Multifamily) - confidence unknown; integrity valid
 - 0: NMHC and NAA Urge Congress to Finish TRIA Reauthorization This Year (NMHC News) - confidence unknown; integrity valid
-- 0: Why CPI Rent and Apartment Rent Growth Measures Tell Different Stories (NMHC News) - confidence low; integrity valid
 
 ## Potential Parsing Integrity Issues
 
+- suspicious_duplicate: Fresh renderings for One San Pedro and Alveare affordable housing (Urbanize LA) - source-feed signal bleed suspected
 - low_value_promotional: AI, Automation & the Future of Multifamily Finance (Multifamily Executive) - promotional/event keyword: whitepaper
 - low_value_promotional: Building Workforce Readiness for Multifamily Properties (Multifamily Executive) - promotional/event keyword: whitepaper
+- suspicious_duplicate: SFYIMBY Year in Review: April 2026 (SF YIMBY) - source-feed signal bleed suspected
 
 ## Financing Bias Observations
 

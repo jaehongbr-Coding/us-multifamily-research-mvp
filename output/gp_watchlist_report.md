@@ -1,23 +1,23 @@
 # Emerging GP Ranking & Watchlist Report
 
-Generated: 2026-12-23 03:08:07
+Generated: 2026-12-24 03:02:07
 
-- GP/developer candidates reviewed: 29
+- GP/developer candidates reviewed: 30
 - Tier 1 Strategic GPs: 0
 - Tier 2 High Potential GPs: 5
 
 ## Top Emerging GPs
 
-- Greystar: 77 (Tier 2 High Potential GP), Phoenix / Arizona, California / LA strategic positioning.
 - RPM Living Investments: 76 (Tier 2 High Potential GP), Los Angeles / California, California / LA strategic positioning.
-- High Street Residential: 74 (Tier 2 High Potential GP), Phoenix / Arizona, California / LA strategic positioning.
+- Greystar: 75 (Tier 2 High Potential GP), Miami / Florida, California / LA strategic positioning.
 - Holland Partner Group: 74 (Tier 2 High Potential GP), Los Angeles / California, California / LA strategic positioning.
-- Freddie Mac: 73 (Tier 2 High Potential GP), National, California / LA strategic positioning.
-- CBRE: 69 (Tier 3 Monitoring GP), Atlanta / Georgia, California / LA strategic positioning.
-- JLL: 69 (Tier 3 Monitoring GP), New York, California / LA strategic positioning.
+- Bascom Group: 74 (Tier 2 High Potential GP), California, Institutional-backed regional expansion.
+- JLL: 70 (Tier 2 High Potential GP), Miami / Florida, California / LA strategic positioning.
+- IPA: 69 (Tier 3 Monitoring GP), Dallas / Texas, California / LA strategic positioning.
+- Downtown Office-to-Housing Conversion Residential: 68 (Tier 3 Monitoring GP), California, California / LA strategic positioning.
+- CBRE: 68 (Tier 3 Monitoring GP), Other / Unknown, California / LA strategic positioning.
+- Freddie Mac: 67 (Tier 3 Monitoring GP), Phoenix / Arizona, Selective residential growth.
 - EBSCO Real Estate: 64 (Tier 3 Monitoring GP), Atlanta / Georgia, Distressed opportunity positioning.
-- Toll Brothers Apartment Living: 63 (Tier 3 Monitoring GP), Phoenix / Arizona, Selective residential growth.
-- KeyBank: 63 (Tier 3 Monitoring GP), National, Selective residential growth.
 
 ## Tier 1 Strategic GP
 
@@ -25,24 +25,24 @@ Generated: 2026-12-23 03:08:07
 
 ## Tier 2 High Potential GP
 
-- Greystar: score 77, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - RPM Living Investments: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- High Street Residential: score 74, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
+- Greystar: score 75, Tier 2 High Potential GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
 - Holland Partner Group: score 74, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Freddie Mac: score 73, Tier 2 High Potential GP, National, Potential GP partnership candidate. Track JV and capital partner activity.
+- Bascom Group: score 74, Tier 2 High Potential GP, California, Capital market and pricing discovery reference. Review LA / California development activity.
+- JLL: score 70, Tier 2 High Potential GP, Miami / Florida, Capital market and pricing discovery reference. Review LA / California development activity.
 
 ## California / LA GP Activity
 
-- Greystar: score 77, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - RPM Living Investments: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- High Street Residential: score 74, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
+- Greystar: score 75, Tier 2 High Potential GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
 - Holland Partner Group: score 74, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Freddie Mac: score 73, Tier 2 High Potential GP, National, Potential GP partnership candidate. Track JV and capital partner activity.
-- CBRE: score 69, Tier 3 Monitoring GP, Atlanta / Georgia, Capital market and pricing discovery reference. Review LA / California development activity.
-- JLL: score 69, Tier 3 Monitoring GP, New York, Capital market and pricing discovery reference. Review LA / California development activity.
+- Bascom Group: score 74, Tier 2 High Potential GP, California, Capital market and pricing discovery reference. Review LA / California development activity.
+- JLL: score 70, Tier 2 High Potential GP, Miami / Florida, Capital market and pricing discovery reference. Review LA / California development activity.
+- IPA: score 69, Tier 3 Monitoring GP, Dallas / Texas, Capital market and pricing discovery reference. Review LA / California development activity.
+- Downtown Office-to-Housing Conversion Residential: score 68, Tier 3 Monitoring GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
+- CBRE: score 68, Tier 3 Monitoring GP, Other / Unknown, Capital market and pricing discovery reference. Review LA / California development activity.
 - Mill Creek Residential: score 60, Tier 3 Monitoring GP, Phoenix / Arizona, Capital market and pricing discovery reference. Review LA / California development activity.
 - PEF Advisors: score 57, Tier 3 Monitoring GP, California, Capital market and pricing discovery reference. Review LA / California development activity.
-- Marcus & Millichap: score 52, Emerging Watchlist, Los Angeles / California, Capital market and pricing discovery reference. Review LA / California development activity.
 
 ## BTR / SFR GP Activity
 
@@ -51,9 +51,10 @@ Generated: 2026-12-23 03:08:07
 ## Affordable Housing GP Activity
 
 - Holland Partner Group: score 74, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Freddie Mac: score 73, Tier 2 High Potential GP, National, Potential GP partnership candidate. Track JV and capital partner activity.
-- KeyBank: score 63, Tier 3 Monitoring GP, National, Potential GP partnership candidate. Track JV and capital partner activity.
+- Austin Mixed-Income Apartment Project Dwight Capital: score 62, Tier 3 Monitoring GP, Austin / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
+- BFC Partners: score 58, Tier 3 Monitoring GP, New York, Potential GP partnership candidate. Track JV and capital partner activity.
 - National Equity Fund: score 47, Emerging Watchlist, New York City / New York, Capital market and pricing discovery reference. Review institutional pricing and capital flow signals.
+- Brooklyn Affordable Housing Project Residential: score 46, Emerging Watchlist, New York City / New York, Capital market and pricing discovery reference. Review institutional pricing and capital flow signals.
 
 ## Student Housing GP Activity
 
@@ -65,29 +66,29 @@ Generated: 2026-12-23 03:08:07
 
 ## Institutional Capital Magnet
 
-- Greystar: score 77, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - RPM Living Investments: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- High Street Residential: score 74, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
+- Greystar: score 75, Tier 2 High Potential GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
 - Holland Partner Group: score 74, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Freddie Mac: score 73, Tier 2 High Potential GP, National, Potential GP partnership candidate. Track JV and capital partner activity.
-- CBRE: score 69, Tier 3 Monitoring GP, Atlanta / Georgia, Capital market and pricing discovery reference. Review LA / California development activity.
-- JLL: score 69, Tier 3 Monitoring GP, New York, Capital market and pricing discovery reference. Review LA / California development activity.
+- Bascom Group: score 74, Tier 2 High Potential GP, California, Capital market and pricing discovery reference. Review LA / California development activity.
+- JLL: score 70, Tier 2 High Potential GP, Miami / Florida, Capital market and pricing discovery reference. Review LA / California development activity.
+- IPA: score 69, Tier 3 Monitoring GP, Dallas / Texas, Capital market and pricing discovery reference. Review LA / California development activity.
+- Downtown Office-to-Housing Conversion Residential: score 68, Tier 3 Monitoring GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
+- CBRE: score 68, Tier 3 Monitoring GP, Other / Unknown, Capital market and pricing discovery reference. Review LA / California development activity.
+- Freddie Mac: score 67, Tier 3 Monitoring GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - EBSCO Real Estate: score 64, Tier 3 Monitoring GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- Toll Brothers Apartment Living: score 63, Tier 3 Monitoring GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
-- KeyBank: score 63, Tier 3 Monitoring GP, National, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## Potential Woomi Partnership Candidates
 
-- Greystar: score 77, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - RPM Living Investments: score 76, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- High Street Residential: score 74, Tier 2 High Potential GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
+- Greystar: score 75, Tier 2 High Potential GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
 - Holland Partner Group: score 74, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- Freddie Mac: score 73, Tier 2 High Potential GP, National, Potential GP partnership candidate. Track JV and capital partner activity.
-- CBRE: score 69, Tier 3 Monitoring GP, Atlanta / Georgia, Capital market and pricing discovery reference. Review LA / California development activity.
-- JLL: score 69, Tier 3 Monitoring GP, New York, Capital market and pricing discovery reference. Review LA / California development activity.
+- Bascom Group: score 74, Tier 2 High Potential GP, California, Capital market and pricing discovery reference. Review LA / California development activity.
+- JLL: score 70, Tier 2 High Potential GP, Miami / Florida, Capital market and pricing discovery reference. Review LA / California development activity.
+- IPA: score 69, Tier 3 Monitoring GP, Dallas / Texas, Capital market and pricing discovery reference. Review LA / California development activity.
+- Downtown Office-to-Housing Conversion Residential: score 68, Tier 3 Monitoring GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
+- CBRE: score 68, Tier 3 Monitoring GP, Other / Unknown, Capital market and pricing discovery reference. Review LA / California development activity.
+- Freddie Mac: score 67, Tier 3 Monitoring GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
 - EBSCO Real Estate: score 64, Tier 3 Monitoring GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- Toll Brothers Apartment Living: score 63, Tier 3 Monitoring GP, Phoenix / Arizona, Potential GP partnership candidate. Track JV and capital partner activity.
-- KeyBank: score 63, Tier 3 Monitoring GP, National, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## GP Source Expansion Summary
 
@@ -116,31 +117,31 @@ Market entry window scoring is available in `market_entry_window_report.md`.
 
 ## Recommended Management Meeting Targets
 
-- Greystar: Track JV and capital partner activity (High confidence).
 - RPM Living Investments: Track JV and capital partner activity (Medium confidence).
-- High Street Residential: Track JV and capital partner activity (High confidence).
+- Greystar: Track JV and capital partner activity (Medium confidence).
 - Holland Partner Group: Track JV and capital partner activity (Medium confidence).
-- Freddie Mac: Track JV and capital partner activity (Medium confidence).
+- Bascom Group: Review LA / California development activity (Medium confidence).
+- JLL: Review LA / California development activity (Medium confidence).
 
 ## Recommended Strategic Follow-up Actions
 
-- Greystar: Track JV and capital partner activity.
 - RPM Living Investments: Track JV and capital partner activity.
-- High Street Residential: Track JV and capital partner activity.
+- Greystar: Track JV and capital partner activity.
 - Holland Partner Group: Track JV and capital partner activity.
-- Freddie Mac: Track JV and capital partner activity.
-- CBRE: Review LA / California development activity.
+- Bascom Group: Review LA / California development activity.
 - JLL: Review LA / California development activity.
-- EBSCO Real Estate: Track JV and capital partner activity.
+- IPA: Review LA / California development activity.
+- Downtown Office-to-Housing Conversion Residential: Track JV and capital partner activity.
+- CBRE: Review LA / California development activity.
 
 
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 191
+- Signals evaluated: 198
 - Institutional-grade signals: 19
-- High-confidence signals: 53
-- Weak/noisy signals: 109
-- High-confidence watchlist items: 53
+- High-confidence signals: 50
+- Weak/noisy signals: 113
+- High-confidence watchlist items: 50
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

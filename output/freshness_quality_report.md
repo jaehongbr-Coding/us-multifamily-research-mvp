@@ -1,6 +1,6 @@
 # Freshness Quality Report
 
-Generated: 2026-12-23 03:08:01
+Generated: 2026-12-24 03:02:01
 
 ## Freshness Summary
 
@@ -13,27 +13,27 @@ Generated: 2026-12-23 03:08:01
 
 ## Old Articles Excluded From Representative Evidence
 
-- 400-Unit Mesa, AZ Apartment Community Trades for $120M (Connect CRE Phoenix, 2026-12-03): published date parsed; article age 20 day(s)
-- Softer Markets, Slower Starts: Rates, Supply and the Road Ahead (NMHC News, 2026-10-28): published date parsed; article age 56 day(s)
-- ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE Phoenix, 2026-12-07): published date parsed; article age 16 day(s)
-- Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily, 2026-07-27): published date parsed; article age 149 day(s)
-- Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 29 day(s)
-- Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily, 2026-08-26): published date parsed; article age 119 day(s)
-- Multifamily Absorption Rate Jumps to Three-Year High (NAHB Eye on Housing - Multifamily, 2026-11-30): published date parsed; article age 23 day(s)
-- Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily, 2026-08-28): published date parsed; article age 117 day(s)
-- Shorter Apartment Construction Time in 2025 (NAHB Eye on Housing - Multifamily, 2026-09-07): published date parsed; article age 107 day(s)
-- Greystar Adds 317 Units to Atlanta-Area Portfolio (Connect CRE Atlanta, 2026-12-03): published date parsed; article age 20 day(s)
-- AI, Automation & the Future of Multifamily Finance (Multifamily Executive, 2026-11-19): published date parsed; article age 34 day(s)
-- Multifamily Built-for-Rent Share Rises (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 29 day(s)
-- Second Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily, 2026-08-25): published date parsed; article age 120 day(s)
-- Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily, 2026-05-29): published date parsed; article age 208 day(s)
-- Building Workforce Readiness for Multifamily Properties (Multifamily Executive, 2026-12-03): published date parsed; article age 20 day(s)
+- Softer Markets, Slower Starts: Rates, Supply and the Road Ahead (NMHC News, 2026-10-28): published date parsed; article age 57 day(s)
+- ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE Phoenix, 2026-12-07): published date parsed; article age 17 day(s)
+- High Street Greenlit for 350 Atlanta Apartment Units (Connect CRE Atlanta, 2026-12-09): published date parsed; article age 15 day(s)
+- Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily, 2026-07-27): published date parsed; article age 150 day(s)
+- Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 30 day(s)
+- Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily, 2026-08-26): published date parsed; article age 120 day(s)
+- Multifamily Absorption Rate Jumps to Three-Year High (NAHB Eye on Housing - Multifamily, 2026-11-30): published date parsed; article age 24 day(s)
+- Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily, 2026-08-28): published date parsed; article age 118 day(s)
+- Shorter Apartment Construction Time in 2025 (NAHB Eye on Housing - Multifamily, 2026-09-07): published date parsed; article age 108 day(s)
+- Greystar Adds 317 Units to Atlanta-Area Portfolio (Connect CRE Atlanta, 2026-12-03): published date parsed; article age 21 day(s)
+- AI, Automation & the Future of Multifamily Finance (Multifamily Executive, 2026-11-19): published date parsed; article age 35 day(s)
+- Multifamily Built-for-Rent Share Rises (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 30 day(s)
+- Second Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily, 2026-08-25): published date parsed; article age 121 day(s)
+- Rent Prices Continue to Rise, While Absorption Remains Low (NAHB Eye on Housing - Multifamily, 2026-05-29): published date parsed; article age 209 day(s)
+- Building Workforce Readiness for Multifamily Properties (Multifamily Executive, 2026-12-03): published date parsed; article age 21 day(s)
 
 ## Old Articles Excluded From Development Activity Top Exposure
 
-- 400-Unit Mesa, AZ Apartment Community Trades for $120M (Connect CRE Phoenix): marked historical/background.
 - Softer Markets, Slower Starts: Rates, Supply and the Road Ahead (NMHC News): marked historical/background.
 - ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE Phoenix): marked historical/background.
+- High Street Greenlit for 350 Atlanta Apartment Units (Connect CRE Atlanta): marked historical/background.
 - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily): marked historical/background.
 - Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily): marked historical/background.
 - Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily): marked historical/background.
@@ -44,7 +44,6 @@ Generated: 2026-12-23 03:08:01
 
 ## Old Articles Excluded From GP / Capital Activity
 
-- 400-Unit Mesa, AZ Apartment Community Trades for $120M (Connect CRE Phoenix): repeat exposure penalty; historical article over 30 days old
 - Softer Markets, Slower Starts: Rates, Supply and the Road Ahead (NMHC News): repeat exposure penalty; historical article over 30 days old; development article without confirmed capital event
 - ColRich Acquires 576-Unit Mesa Apartment Community for $92.9M (Connect CRE Phoenix): repeat exposure penalty; historical article over 30 days old; development article without confirmed capital event
 - Greystar Adds 317 Units to Atlanta-Area Portfolio (Connect CRE Atlanta): repeat exposure penalty; historical article over 30 days old
@@ -61,9 +60,9 @@ Generated: 2026-12-23 03:08:01
 
 - NAHB Eye on Housing - Multifamily: 14 stale/old/unknown-date article(s)
 - NMHC News: 5 stale/old/unknown-date article(s)
-- Connect CRE Phoenix: 2 stale/old/unknown-date article(s)
+- Connect CRE Atlanta: 2 stale/old/unknown-date article(s)
 - Multifamily Executive: 2 stale/old/unknown-date article(s)
-- Connect CRE Atlanta: 1 stale/old/unknown-date article(s)
+- Connect CRE Phoenix: 1 stale/old/unknown-date article(s)
 - Connect CRE Orange County: 1 stale/old/unknown-date article(s)
 
 ## Recommended Source / Date Parsing Fixes

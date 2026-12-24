@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-23 03:08:41
+Generated: 2026-12-24 03:02:38
 
-- Total raw project references: 768
-- Total canonical projects: 191
-- Duplicate project clusters: 129
-- High-confidence project identities: 768
+- Total raw project references: 765
+- Total canonical projects: 198
+- Duplicate project clusters: 134
+- High-confidence project identities: 765
 - Low-confidence identities needing review: 0
-- LA / California project references: 434
+- LA / California project references: 433
 
 ## Top Repeated Projects
 
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 52 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 48 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 48 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 48 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 48 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 48 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 48 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 48 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 48 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 48 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 48 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

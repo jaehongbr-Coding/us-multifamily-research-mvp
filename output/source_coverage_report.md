@@ -1,6 +1,6 @@
 # Site / Parcel Source Coverage Report
 
-Generated: 2026-12-24 03:02:05
+Generated: 2026-12-25 02:55:28
 
 - Total added sources attempted: 25
 - Successful sources: 7

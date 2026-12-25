@@ -1,16 +1,16 @@
 # LA Development Lifecycle Watch Report
 
-Generated: 2026-12-24 03:02:38
+Generated: 2026-12-25 02:55:47
 
-- Total LA lifecycle watch items: 50
+- Total LA lifecycle watch items: 41
 
 ## LA Lifecycle Stage Distribution
 
-- Unknown Stage: 31
-- Site Acquisition / Site Control: 10
+- Unknown Stage: 21
+- Site Acquisition / Site Control: 8
 - Early Site Signal: 4
-- Vertical Construction: 2
-- Refinancing / Recapitalization: 1
+- Refinancing / Recapitalization: 4
+- Building Permit / Construction Permit: 2
 - Distressed / Stalled: 1
 - Entitlement Under Review: 1
 
@@ -48,29 +48,29 @@ Generated: 2026-12-24 03:02:38
 
 ## Construction-Ready LA Project Watch
 
-- Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Vertical Construction, Monitor only, opportunity 91.
-- Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Vertical Construction, Monitor only, opportunity 88.
+- Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: Building Permit / Construction Permit, Monitor permit issuance, opportunity 97.
+- Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: Building Permit / Construction Permit, Monitor permit issuance, opportunity 95.
 
 ## Recommended LA Lifecycle Follow-up Actions
 
 - Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property.
 - Monitor lifecycle status for repeated confirmation: Entitlement / Permitting - San Francisco / California - 30-Story Apartments Proposed For 95 Hawthorne Street, SoMa, San Francisco.
-- Monitor lifecycle status for repeated confirmation: Mill Creek Residential Sells 360-Unit Luxury Multifamily Property in Suburb of Dallas.
-- Monitor lifecycle status for repeated confirmation: Acquisition - California - Prime Residential Acquires Vintage Bay Area Multifamily Asset.
 - Monitor lifecycle status for repeated confirmation: Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park.
-- Monitor lifecycle status for repeated confirmation: Acquisition - Dallas / Texas - Mill Creek Residential Sells 360-Unit Luxury Multifamily Property in Suburb of Dallas.
-- Monitor lifecycle status for repeated confirmation: General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise....
+- Monitor permit status, financing, and construction-start readiness: Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland.
+- Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa.
+- Monitor permit status, financing, and construction-start readiness: Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland.
+- Monitor lifecycle status for repeated confirmation: Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
 - Monitor lifecycle status for repeated confirmation: Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 94
-- Newly detected projects: 36
+- Lifecycle transitions analyzed: 85
+- Newly detected projects: 25
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 48
+- LA lifecycle transition watch items: 40
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -78,10 +78,10 @@ Generated: 2026-12-24 03:02:38
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 765
-- Canonical projects: 198
-- Duplicate project clusters: 134
-- Persistent assets tracked: 198
-- LA persistent asset watch items: 123
+- Raw project references: 675
+- Canonical projects: 186
+- Duplicate project clusters: 122
+- Persistent assets tracked: 186
+- LA persistent asset watch items: 112
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

@@ -1,20 +1,19 @@
 # LA / Southern California Submarket Watch Report
 
-Generated: 2026-12-24 03:02:33
+Generated: 2026-12-25 02:55:45
 
-- Total LA / Southern California submarkets detected: 9
+- Total LA / Southern California submarkets detected: 8
 
 ## Top LA / Southern California Submarkets
 
 - Echo Park: opportunity 100, risk 40, Monitor only.
 - Santa Monica: opportunity 96, risk 49, Monitor only.
-- Los Angeles: opportunity 80, risk 52, Monitor only.
-- DTLA: opportunity 67, risk 52, DTLA adaptive reuse watch.
-- Inglewood: opportunity 12, risk 30, Monitor only.
+- Los Angeles: opportunity 68, risk 44, Monitor only.
+- California: opportunity 39, risk 42, Monitor only.
 - Irvine: opportunity 12, risk 30, Orange County suburban apartment watch.
 - Orange County: opportunity 12, risk 30, Orange County suburban apartment watch.
+- Santa Ana: opportunity 12, risk 30, Orange County suburban apartment watch.
 - Wilshire: opportunity 12, risk 30, Koreatown multifamily watch.
-- California: opportunity 8, risk 20, Monitor only.
 
 ## Koreatown / Wilshire Watch
 
@@ -22,7 +21,7 @@ Generated: 2026-12-24 03:02:33
 
 ## DTLA / Adaptive Reuse Watch
 
-- DTLA: opportunity 67, risk 52, DTLA adaptive reuse watch.
+- None detected.
 
 ## Hollywood / Transit-Oriented Watch
 
@@ -40,6 +39,7 @@ Generated: 2026-12-24 03:02:33
 
 - Irvine: opportunity 12, risk 30, Orange County suburban apartment watch.
 - Orange County: opportunity 12, risk 30, Orange County suburban apartment watch.
+- Santa Ana: opportunity 12, risk 30, Orange County suburban apartment watch.
 
 ## Inland Empire / BTR Watch
 
@@ -58,10 +58,10 @@ Generated: 2026-12-24 03:02:33
 - Track local planning docket and entitlement precedent: Echo Park / Monitor only.
 - Track local planning docket and entitlement precedent: Santa Monica / Monitor only.
 - Track local planning docket and entitlement precedent: Los Angeles / Monitor only.
-- Track local planning docket and entitlement precedent: DTLA / DTLA adaptive reuse watch.
-- Monitor only: Inglewood / Monitor only.
+- Track local planning docket and entitlement precedent: California / Monitor only.
 - Monitor only: Irvine / Orange County suburban apartment watch.
 - Monitor only: Orange County / Orange County suburban apartment watch.
+- Monitor only: Santa Ana / Orange County suburban apartment watch.
 - Monitor only: Wilshire / Koreatown multifamily watch.
 
 ## Asset / Parcel Intelligence Reference
@@ -72,8 +72,8 @@ Asset / parcel-level site clues are available in `asset_parcel_intelligence_repo
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 94
-- LA lifecycle watch items: 50
-- Stage mix: Unknown Stage: 61, Early Site Signal: 4, Site Acquisition / Site Control: 16, Delivery / Opening: 5, Refinancing / Recapitalization: 4
+- Lifecycle records: 85
+- LA lifecycle watch items: 41
+- Stage mix: Unknown Stage: 53, Early Site Signal: 4, Site Acquisition / Site Control: 14, Refinancing / Recapitalization: 9, Building Permit / Construction Permit: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

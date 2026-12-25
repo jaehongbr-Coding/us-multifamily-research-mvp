@@ -1,6 +1,6 @@
 # Source Activation Report
 
-Generated: 2026-12-24 03:02:01
+Generated: 2026-12-25 02:55:23
 
 - Total sources evaluated: 163
 - Working sources: 22
@@ -14,40 +14,39 @@ Generated: 2026-12-24 03:02:01
 
 ## Strongest Signal-Generating Sources
 
-- Commercial Observer (Tier 1): Working, RSS, score 94, 6 saved article(s).
-- Yield PRO (Tier 1): Working, RSS, score 94, 10 saved article(s).
-- Connect CRE (Tier 1): Working, RSS, score 90, 3 saved article(s).
-- Connect CRE Apartments (Tier 2): Working, RSS, score 83, 10 saved article(s).
-- Connect CRE Phoenix (Tier 2): Working, RSS, score 83, 4 saved article(s).
+- Yield PRO (Tier 1): Working, RSS, score 90, 10 saved article(s).
+- Commercial Observer (Tier 1): Working, RSS, score 84, 4 saved article(s).
+- Connect CRE Apartments (Tier 2): Working, RSS, score 83, 8 saved article(s).
 - Connect CRE South Florida (Tier 2): Working, RSS, score 83, 7 saved article(s).
 - REBusiness Online (Tier 2): Working, RSS, score 83, 7 saved article(s).
 - Connect CRE Atlanta (Tier 2): Working, RSS, score 82, 4 saved article(s).
+- Urbanize LA (Tier 2): Working, RSS, score 82, 10 saved article(s).
 - NMHC News (Tier 1): Working, RSS, score 80, 6 saved article(s).
-- Urbanize LA (Tier 2): Working, RSS, score 79, 9 saved article(s).
-- SF YIMBY (Tier 2): Working, RSS, score 73, 5 saved article(s).
+- Connect CRE Phoenix (Tier 2): Working, RSS, score 74, 3 saved article(s).
+- SF YIMBY (Tier 2): Working, RSS, score 73, 4 saved article(s).
 - Multifamily Dive (Tier 1): Working, RSS, score 69, 3 saved article(s).
 - NAHB Eye on Housing - Multifamily (Tier 3): Working, RSS, score 67, 14 saved article(s).
 - Bisnow (Tier 1): Working, RSS, score 65, 2 saved article(s).
+- Connect CRE (Tier 1): Working, RSS, score 64, 1 saved article(s).
 - Connect CRE California (Tier 2): Working, RSS, score 63, 1 saved article(s).
 
 ## Highest Institutional-Value Sources
 
-- Commercial Observer (Tier 1): Working, RSS, score 94, 6 saved article(s).
-- Yield PRO (Tier 1): Working, RSS, score 94, 10 saved article(s).
-- Connect CRE (Tier 1): Working, RSS, score 90, 3 saved article(s).
+- Yield PRO (Tier 1): Working, RSS, score 90, 10 saved article(s).
+- Commercial Observer (Tier 1): Working, RSS, score 84, 4 saved article(s).
 - NMHC News (Tier 1): Working, RSS, score 80, 6 saved article(s).
 - Multifamily Dive (Tier 1): Working, RSS, score 69, 3 saved article(s).
 - Bisnow (Tier 1): Working, RSS, score 65, 2 saved article(s).
+- Connect CRE (Tier 1): Working, RSS, score 64, 1 saved article(s).
 - Multifamily Executive (Tier 1): Working, RSS, score 50, 3 saved article(s).
 - Construction Dive (Tier 1): Working, RSS, score 45, 0 saved article(s).
 - HousingWire (Tier 1): Working, RSS, score 45, 0 saved article(s).
 
 ## California / LA Focused Sources
 
-- Commercial Observer (Tier 1): Working, RSS, score 94, 6 saved article(s).
-- Yield PRO (Tier 1): Working, RSS, score 94, 10 saved article(s).
+- Commercial Observer (Tier 1): Working, RSS, score 84, 4 saved article(s).
 - Connect CRE Atlanta (Tier 2): Working, RSS, score 82, 4 saved article(s).
-- Urbanize LA (Tier 2): Working, RSS, score 79, 9 saved article(s).
+- Urbanize LA (Tier 2): Working, RSS, score 82, 10 saved article(s).
 - Connect CRE California (Tier 2): Working, RSS, score 63, 1 saved article(s).
 - Connect CRE Orange County (Tier 2): Working, RSS, score 52, 1 saved article(s).
 - Blackstone Real Estate Source Expansion (Tier 1): Failed, RSS, score 24, 0 saved article(s).
@@ -59,6 +58,7 @@ Generated: 2026-12-24 03:02:01
 - Dallas Business Journal (Tier 2): Disabled, Manual, score 13, 0 saved article(s).
 - LA Business Journal (Tier 2): Disabled, Manual, score 13, 0 saved article(s).
 - LA City Planning Public Notices (Tier 2): Disabled, Manual, score 13, 0 saved article(s).
+- Los Angeles Business Journal (Tier 2): Disabled, Manual, score 13, 0 saved article(s).
 
 ## Failed Critical Sources
 
@@ -80,20 +80,20 @@ Generated: 2026-12-24 03:02:01
 
 ## RSS-Ready Sources
 
-- Commercial Observer (Tier 1): Working, RSS, score 94, 6 saved article(s).
-- Yield PRO (Tier 1): Working, RSS, score 94, 10 saved article(s).
-- Connect CRE (Tier 1): Working, RSS, score 90, 3 saved article(s).
-- Connect CRE Apartments (Tier 2): Working, RSS, score 83, 10 saved article(s).
-- Connect CRE Phoenix (Tier 2): Working, RSS, score 83, 4 saved article(s).
+- Yield PRO (Tier 1): Working, RSS, score 90, 10 saved article(s).
+- Commercial Observer (Tier 1): Working, RSS, score 84, 4 saved article(s).
+- Connect CRE Apartments (Tier 2): Working, RSS, score 83, 8 saved article(s).
 - Connect CRE South Florida (Tier 2): Working, RSS, score 83, 7 saved article(s).
 - REBusiness Online (Tier 2): Working, RSS, score 83, 7 saved article(s).
 - Connect CRE Atlanta (Tier 2): Working, RSS, score 82, 4 saved article(s).
+- Urbanize LA (Tier 2): Working, RSS, score 82, 10 saved article(s).
 - NMHC News (Tier 1): Working, RSS, score 80, 6 saved article(s).
-- Urbanize LA (Tier 2): Working, RSS, score 79, 9 saved article(s).
-- SF YIMBY (Tier 2): Working, RSS, score 73, 5 saved article(s).
+- Connect CRE Phoenix (Tier 2): Working, RSS, score 74, 3 saved article(s).
+- SF YIMBY (Tier 2): Working, RSS, score 73, 4 saved article(s).
 - Multifamily Dive (Tier 1): Working, RSS, score 69, 3 saved article(s).
 - NAHB Eye on Housing - Multifamily (Tier 3): Working, RSS, score 67, 14 saved article(s).
 - Bisnow (Tier 1): Working, RSS, score 65, 2 saved article(s).
+- Connect CRE (Tier 1): Working, RSS, score 64, 1 saved article(s).
 - Connect CRE California (Tier 2): Working, RSS, score 63, 1 saved article(s).
 
 ## HTML-Only / Newsroom Sources
@@ -104,26 +104,26 @@ Generated: 2026-12-24 03:02:01
 
 | Rank | Source | Tier | Status | Score | Saved | Signal Density |
 | ---: | --- | --- | --- | ---: | ---: | ---: |
-| 1 | Commercial Observer | Tier 1 | Working | 94 | 6 | 100 |
-| 2 | Yield PRO | Tier 1 | Working | 94 | 10 | 100 |
-| 3 | Connect CRE | Tier 1 | Working | 90 | 3 | 100 |
-| 4 | Connect CRE Apartments | Tier 2 | Working | 83 | 10 | 100 |
-| 5 | Connect CRE Phoenix | Tier 2 | Working | 83 | 4 | 100 |
-| 6 | Connect CRE South Florida | Tier 2 | Working | 83 | 7 | 100 |
-| 7 | REBusiness Online | Tier 2 | Working | 83 | 7 | 100 |
-| 8 | Connect CRE Atlanta | Tier 2 | Working | 82 | 4 | 100 |
-| 9 | NMHC News | Tier 1 | Working | 80 | 6 | 100 |
-| 10 | Urbanize LA | Tier 2 | Working | 79 | 9 | 100 |
-| 11 | SF YIMBY | Tier 2 | Working | 73 | 5 | 100 |
-| 12 | Multifamily Dive | Tier 1 | Working | 69 | 3 | 60 |
-| 13 | NAHB Eye on Housing - Multifamily | Tier 3 | Working | 67 | 14 | 100 |
-| 14 | Bisnow | Tier 1 | Working | 65 | 2 | 30 |
+| 1 | Yield PRO | Tier 1 | Working | 90 | 10 | 100 |
+| 2 | Commercial Observer | Tier 1 | Working | 84 | 4 | 65 |
+| 3 | Connect CRE Apartments | Tier 2 | Working | 83 | 8 | 100 |
+| 4 | Connect CRE South Florida | Tier 2 | Working | 83 | 7 | 100 |
+| 5 | REBusiness Online | Tier 2 | Working | 83 | 7 | 100 |
+| 6 | Connect CRE Atlanta | Tier 2 | Working | 82 | 4 | 100 |
+| 7 | Urbanize LA | Tier 2 | Working | 82 | 10 | 100 |
+| 8 | NMHC News | Tier 1 | Working | 80 | 6 | 100 |
+| 9 | Connect CRE Phoenix | Tier 2 | Working | 74 | 3 | 80 |
+| 10 | SF YIMBY | Tier 2 | Working | 73 | 4 | 100 |
+| 11 | Multifamily Dive | Tier 1 | Working | 69 | 3 | 60 |
+| 12 | NAHB Eye on Housing - Multifamily | Tier 3 | Working | 67 | 14 | 100 |
+| 13 | Bisnow | Tier 1 | Working | 65 | 2 | 30 |
+| 14 | Connect CRE | Tier 1 | Working | 64 | 1 | 40 |
 | 15 | Connect CRE California | Tier 2 | Working | 63 | 1 | 50 |
 | 16 | Connect CRE Orange County | Tier 2 | Working | 52 | 1 | 30 |
-| 17 | Multifamily Executive | Tier 1 | Working | 50 | 3 | 20 |
-| 18 | Construction Dive | Tier 1 | Working | 45 | 0 | 0 |
-| 19 | HousingWire | Tier 1 | Working | 45 | 0 | 0 |
-| 20 | Connect CRE Texas | Tier 2 | Working | 38 | 1 | 0 |
+| 17 | Connect CRE Texas | Tier 2 | Working | 52 | 1 | 30 |
+| 18 | Multifamily Executive | Tier 1 | Working | 50 | 3 | 20 |
+| 19 | Construction Dive | Tier 1 | Working | 45 | 0 | 0 |
+| 20 | HousingWire | Tier 1 | Working | 45 | 0 | 0 |
 
 ## Recommended Activation Actions
 

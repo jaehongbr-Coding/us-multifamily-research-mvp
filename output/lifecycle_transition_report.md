@@ -1,51 +1,51 @@
 # Lifecycle Transition Report
 
-Generated: 2026-12-24 03:02:38
+Generated: 2026-12-25 02:55:47
 
-- Total lifecycle transitions analyzed: 94
-- Newly detected projects: 36
+- Total lifecycle transitions analyzed: 85
+- Newly detected projects: 25
 - Forward progression projects: 0
 - Possible stalled projects: 1
 - Reappearing projects: 0
 
 ## Strongest Progression Signals
 
-- Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Vertical Construction -> Vertical Construction, Same Stage Persistence, progression_score 79.
-- RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 72.
-- Construction Financing - New York City / New York - RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 71.
-- Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Vertical Construction -> Vertical Construction, Same Stage Persistence, progression_score 71.
 - 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 66.
-- Mixed-Income Multifamily Community Trades in Columbus Suburbs: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 65.
-- JV / Partnership - Other / Unknown - Mixed-Income Multifamily Community Trades in Columbus Suburbs: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 64.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 63.
-- Refinancing - Other / Unknown - Associated Bank Leads $51M Refi for Chicago-Area Multifamily Complex: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 52.
-- Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 51.
+- Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: No Previous Record -> Building Permit / Construction Permit, Newly Detected Project, progression_score 60.
+- Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: No Previous Record -> Building Permit / Construction Permit, Newly Detected Project, progression_score 59.
+- Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 58.
+- Construction Financing - National - CIBC Bank USA and Old National Bank Replace Pacific Life Construction Loan on 308-Unit 85%...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 58.
+- CIBC Bank USA and Old National Bank Replace Pacific Life Construction Loan on 308-Unit 85% Leased Apartment Building: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 58.
+- Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 56.
+- Construction Financing - New York City / New York - Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 53.
+- Refinancing - Florida - JLL Capital Markets Arranges Refinancing for Luxury Multifamily Apartments in Jacksonville...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 52.
 
 ## Highest Stall Risk Signals
 
 - JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Distressed / Stalled -> Distressed / Stalled, Possible Stall, stall_risk_score 83.
+- Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 50.
 - Entitlement / Permitting - Santa Monica / California - Eight-story, 137-unit apartment building planned at 1637 Stanford St. in Santa Monica: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 38.
-- General Project Signal - New York City / New York - Women-Owned Developer Files Plans to Build 218 Apartments in East Harlem: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 38.
 - Entitlement / Permitting - Los Angeles / California - Google plans 268,000sf development at 5905 Campus Center Dr. in Playa Vista: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 38.
 - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Under Review -> Entitlement Under Review, Same Stage Persistence, stall_risk_score 37.
 - 240-Unit Apartment Project Set To Break Ground: The Chicago Deal Sheet: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 37.
-- Mill Creek Residential Sells 360-Unit Luxury Multifamily Property in Suburb of Dallas: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
+- Entitlement / Permitting - San Francisco / California - 30-Story Apartments Proposed For 95 Hawthorne Street, SoMa, San Francisco: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 36.
 - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
-- Affordable housing slated for 431 S. Crocker St. in DTLA: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
-- Women-Owned Developer Files Plans to Build 218 Apartments in East Harlem: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
+- Eight-story, 137-unit apartment building planned at 1637 Stanford St. in Santa Monica: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 36.
+- Google plans 268,000sf development at 5905 Campus Center Dr. in Playa Vista: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
 
 ## Newly Detected Projects
 
-- Mixed-Income Multifamily Community Trades in Columbus Suburbs: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 65.
-- JV / Partnership - Other / Unknown - Mixed-Income Multifamily Community Trades in Columbus Suburbs: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 64.
-- Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 51.
-- Construction Financing - New York City / New York - Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 48.
-- Acquisition - California - Prime Residential Acquires Vintage Bay Area Multifamily Asset: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 45.
-- Entitlement / Permitting - San Francisco / California - 30-Story Apartments Proposed For 95 Hawthorne Street, SoMa, San Francisco: No Previous Record -> Early Site Signal, Newly Detected Project, progression_score 45.
-- Disposition / Exit - Dallas / Texas - Institutional Property Advisors Closes Sale and Arranges Financing for Dallas High-Rise Mu...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
-- Acquisition - Phoenix / Arizona - Horizon Realty Advisors Secures Orlando Multifamily Community: No Previous Record -> Site Acquisition / Site Control, Newly Detected Project, progression_score 43.
-- Office-to-Residential Conversion - California - San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 42.
-- Entitlement / Permitting - Los Angeles / California - 66 apartments in the works at 324 Douglas St. in Echo Park: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 42.
+- Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: No Previous Record -> Building Permit / Construction Permit, Newly Detected Project, progression_score 60.
+- Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: No Previous Record -> Building Permit / Construction Permit, Newly Detected Project, progression_score 59.
+- Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 58.
+- Construction Financing - National - CIBC Bank USA and Old National Bank Replace Pacific Life Construction Loan on 308-Unit 85%...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 58.
+- CIBC Bank USA and Old National Bank Replace Pacific Life Construction Loan on 308-Unit 85% Leased Apartment Building: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 58.
+- Refinancing - Florida - JLL Capital Markets Arranges Refinancing for Luxury Multifamily Apartments in Jacksonville...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 52.
+- Kingsbarn Realty Capital Secures $57M Construction Loan for Nevada Multifamily Project: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 51.
+- Construction Financing - Nevada - Kingsbarn Realty Capital Secures $57M Construction Loan for Nevada Multifamily Project: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 48.
+- Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
+- Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: No Previous Record -> Site Acquisition / Site Control, Newly Detected Project, progression_score 44.
 
 ## Forward Progression Projects
 
@@ -62,14 +62,19 @@ Generated: 2026-12-24 03:02:38
 ## Refinancing / Recap Timing Transitions
 
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
-- Refinancing - Other / Unknown - Associated Bank Leads $51M Refi for Chicago-Area Multifamily Complex: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
-- Construction Financing - New York City / New York - Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
-- Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
+- Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
+- Construction Financing - National - CIBC Bank USA and Old National Bank Replace Pacific Life Construction Loan on 308-Unit 85%...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
+- Construction Financing - New York City / New York - Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
+- Construction Financing - Nevada - Kingsbarn Realty Capital Secures $57M Construction Loan for Nevada Multifamily Project: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
+- Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 29.
+- Refinancing - Florida - JLL Capital Markets Arranges Refinancing for Luxury Multifamily Apartments in Jacksonville...: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
+- CIBC Bank USA and Old National Bank Replace Pacific Life Construction Loan on 308-Unit 85% Leased Apartment Building: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 27.
+- Kingsbarn Realty Capital Secures $57M Construction Loan for Nevada Multifamily Project: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 27.
 
 ## Construction Start Transitions
 
-- Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Vertical Construction -> Vertical Construction, Same Stage Persistence, progression_score 79.
-- Affordable housing under construction at 11943 Culver Blvd. in Del Rey: Vertical Construction -> Vertical Construction, Same Stage Persistence, progression_score 71.
+- Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: No Previous Record -> Building Permit / Construction Permit, Newly Detected Project, progression_score 60.
+- Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: No Previous Record -> Building Permit / Construction Permit, Newly Detected Project, progression_score 59.
 
 ## Implications for Woomi / Woomi Global
 
@@ -79,24 +84,24 @@ Generated: 2026-12-24 03:02:38
 
 ## Recommended Transition Follow-up Actions
 
-- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - Los Angeles / California - Affordable housing under construction at 11943 Culver Blvd. in Del Rey.
-- Use as delivery, lease-up, and underwriting benchmark: RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up.
-- Use as delivery, lease-up, and underwriting benchmark: Construction Financing - New York City / New York - RXR Credit Solutions Provides $99M Bridge Debt for Bower Brooklyn Lease-Up.
-- Monitor for another run to confirm lifecycle direction: Affordable housing under construction at 11943 Culver Blvd. in Del Rey.
 - Use as delivery, lease-up, and underwriting benchmark: 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment.
-- Use as delivery, lease-up, and underwriting benchmark: Mixed-Income Multifamily Community Trades in Columbus Suburbs.
-- Use as delivery, lease-up, and underwriting benchmark: JV / Partnership - Other / Unknown - Mixed-Income Multifamily Community Trades in Columbus Suburbs.
 - Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community.
+- Monitor for another run to confirm lifecycle direction: Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland.
+- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland.
+- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments.
+- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - National - CIBC Bank USA and Old National Bank Replace Pacific Life Construction Loan on 308-Unit 85%....
+- Track maturity, lender, recapitalization need, and potential JV angle: CIBC Bank USA and Old National Bank Replace Pacific Life Construction Loan on 308-Unit 85% Leased Apartment Building.
+- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan.
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 765
-- Canonical projects: 198
-- Duplicate project clusters: 134
-- Persistent assets tracked: 198
-- LA persistent asset watch items: 123
+- Raw project references: 675
+- Canonical projects: 186
+- Duplicate project clusters: 122
+- Persistent assets tracked: 186
+- LA persistent asset watch items: 112
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -104,10 +109,10 @@ Generated: 2026-12-24 03:02:38
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 198
-- Institutional-grade signals: 19
-- High-confidence signals: 50
-- Weak/noisy signals: 113
-- High-confidence watchlist items: 50
+- Signals evaluated: 186
+- Institutional-grade signals: 14
+- High-confidence signals: 43
+- Weak/noisy signals: 108
+- High-confidence watchlist items: 43
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

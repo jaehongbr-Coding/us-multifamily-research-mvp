@@ -1,23 +1,22 @@
 # Signal Tuning Report
 
-Generated: 2026-12-24 03:01:59
+Generated: 2026-12-25 02:55:21
 
 ## Top Strategic Relevance Articles
 
-- 100 / richness 70: RADCO Enters Raleigh Market with 368-Unit Buy (Connect CRE Apartments, Atlanta / Georgia) - sponsor expansion; JV or partnership activity; institutional acquisition behavior
 - 86 / richness 85: Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal (Connect CRE California, Los Angeles / California) - JV or partnership activity; institutional acquisition behavior
-- 86 / richness 85: Mixed-Income Multifamily Community Trades in Columbus Suburbs (Yield PRO, Other / Unknown) - JV or partnership activity; institutional acquisition behavior
+- 86 / richness 85: Joint Venture Acquires 300-Unit Luxury Multifamily Community in Austin Texas (Yield PRO, Austin / Texas) - JV or partnership activity; institutional acquisition behavior
 - 83 / richness 70: DSC Partners, Marchetti Purchase 549,157 SF Office Portfolio in Metro Richmond (REBusiness Online, Virginia) - JV or partnership activity; institutional acquisition behavior
-- 83 / richness 60: Kolter Using Live Local Act for 302 Boca Raton Workforce Apartments (Connect CRE South Florida, Miami / Florida) - sponsor expansion; entitlement persistence
-- 81 / richness 60: Affordable housing under construction at 11943 Culver Blvd. in Del Rey (Urbanize LA, Los Angeles / California) - sponsor expansion; development continuation; entitlement persistence; limited article: title/lead-based review needed; classification confidence penalty
-- 79 / richness 90: RXR Backs Cypress Hills Multifamily with $99M Bridge Loan (Connect CRE, New York City / New York) - lease-up or absorption behavior; large-scale refinance tied to strategy
-- 74 / richness 100: Prime Residential Acquires Vintage Bay Area Multifamily Asset (Yield PRO, California) - institutional acquisition behavior
-- 73 / richness 90: BFC Partners Joint Venture Breaks Ground on $269M Affordable Housing Revamp (Yield PRO, New York) - JV or partnership activity
+- 79 / richness 90: RXR Backs Cypress Hills Multifamily with $99M Bridge Loan (Connect CRE Apartments, New York City / New York) - lease-up or absorption behavior; large-scale refinance tied to strategy
+- 73 / richness 90: Crenshaw Realty Joint Venture Breaks Ground on Richmond Virginia Multifamily Project (Yield PRO, Virginia) - JV or partnership activity
 - 72 / richness 85: Doral JV Eyeing Nearly 900 Apartment Units (Connect CRE South Florida, Miami / Florida) - JV or partnership activity
+- 70 / richness 85: Kingsbarn Realty Capital Secures $57M Construction Loan for Nevada Multifamily Project (Yield PRO, Nevada) - institutional acquisition behavior
+- 70 / richness 85: Work Underway on 208-Unit Aventura Rental Community (Connect CRE South Florida, Miami / Florida) - institutional acquisition behavior
+- 70 / richness 85: ORIX Inks $83M Loan to Buy Buckhead Apartment Property (Connect CRE Atlanta, Atlanta / Georgia) - institutional acquisition behavior
+- 70 / richness 85: Stoneway Capital Acquires Apartment Community in Seattle for $25.2M (REBusiness Online, Seattle) - institutional acquisition behavior
 
 ## Low Quality Evidence Candidates
 
-- 0: Affordable housing slated for 431 S. Crocker St. in DTLA (Urbanize LA) - confidence unknown; integrity valid
 - 0: High Street Greenlit for 350 Atlanta Apartment Units (Connect CRE Atlanta) - confidence low; integrity valid
 - 0: Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
 - 0: Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily) - confidence unknown; integrity valid
@@ -25,6 +24,7 @@ Generated: 2026-12-24 03:01:59
 - 0: AI, Automation & the Future of Multifamily Finance (Multifamily Executive) - confidence low; integrity low_value_promotional
 - 0: Multifamily Built-for-Rent Share Rises (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
 - 0: Second Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
+- 0: California Population Decline Adds Pressure to Multifamily Market (Commercial Observer) - confidence unknown; integrity valid
 - 0: Building Workforce Readiness for Multifamily Properties (Multifamily Executive) - confidence low; integrity low_value_promotional
 - 0: NMHC, RETTC and NAA Applaud Congress for Passing the Bipartisan American Affordability and Jobs Act (NMHC News) - confidence unknown; integrity valid
 - 0: Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to Obtain (NMHC News) - confidence unknown; integrity valid
@@ -42,8 +42,8 @@ Generated: 2026-12-24 03:01:59
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 28
-- Development / sponsor behavior articles: 51
+- Financing-oriented articles: 23
+- Development / sponsor behavior articles: 45
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

@@ -1,8 +1,8 @@
 # Deal Fingerprint Report
 
-Generated: 2026-12-25 02:55:29
+Generated: 2026-12-26 02:47:41
 
-- Total canonical deals detected: 61
+- Total canonical deals detected: 60
 - Duplicate clusters detected: 0
 - California / LA recurring project count: 3
 
@@ -16,16 +16,13 @@ Generated: 2026-12-25 02:55:29
 
 ## Strongest Recurring Refinancing Events
 
-- Refinancing - JLL - JLL - Florida: Florida, 1 article(s), 1 source(s), confidence 90.
 - Construction Financing - RXR - New York: New York City / New York, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - Unknown - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 75.
 - Construction Financing - Unknown - cushman - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 75.
-- Construction Financing - Unknown - Nevada: Nevada, 1 article(s), 1 source(s), confidence 65.
 - Construction Financing - Unknown - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 65.
 - Construction Financing - Unknown - Sun Belt: Austin / Texas, 1 article(s), 1 source(s), confidence 65.
 - Construction Financing - Unknown - Sun Belt: Miami / Florida, 1 article(s), 1 source(s), confidence 65.
 - Construction Financing - Unknown - New York: New York City / New York, 1 article(s), 1 source(s), confidence 65.
-- Construction Financing - Unknown - National: National, 1 article(s), 1 source(s), confidence 65.
 
 ## Recurring California / LA Projects
 
@@ -38,7 +35,7 @@ Generated: 2026-12-25 02:55:29
 - Acquisition - CBRE - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Freddie Mac - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
-- Refinancing - JLL - JLL - Florida: Florida, 1 article(s), 1 source(s), confidence 90.
+- General Project Signal - JLL - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Berkadia - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 - Acquisition - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - RXR - New York: New York City / New York, 1 article(s), 1 source(s), confidence 80.
@@ -51,7 +48,7 @@ Generated: 2026-12-25 02:55:29
 - Acquisition - CBRE - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Freddie Mac - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
-- Refinancing - JLL - JLL - Florida: Florida, 1 article(s), 1 source(s), confidence 90.
+- General Project Signal - JLL - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Berkadia - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 - Acquisition - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - RXR - New York: New York City / New York, 1 article(s), 1 source(s), confidence 80.
@@ -64,7 +61,7 @@ Generated: 2026-12-25 02:55:29
 - Acquisition - CBRE - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Freddie Mac - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Greystar - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 90.
-- Refinancing - JLL - JLL - Florida: Florida, 1 article(s), 1 source(s), confidence 90.
+- General Project Signal - JLL - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 90.
 - Acquisition - Berkadia - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 - Acquisition - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - RXR - New York: New York City / New York, 1 article(s), 1 source(s), confidence 80.

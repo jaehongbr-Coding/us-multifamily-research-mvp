@@ -1,15 +1,15 @@
 # Executive Dashboard Brief
 
-Generated: 2026-12-25 02:55:21
+Generated: 2026-12-26 02:47:35
 
 ## Executive Snapshot
 
-- Total articles reviewed: 86
-- High-confidence signals: 43
-- Institutional-grade signals: 14
-- Opportunities: 57
-- Distress signals: 11
-- Recommended executive focus: Review Refinancing - Florida - JLL Capital Markets Arranges Refinancing for Luxury Multifamily Apartments in Jacksonville... and related high-confidence project signals.
+- Total articles reviewed: 84
+- High-confidence signals: 42
+- Institutional-grade signals: 18
+- Opportunities: 56
+- Distress signals: 8
+- Recommended executive focus: Review Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property and related high-confidence project signals.
 
 ## Top 5 Things to Review Today
 
@@ -40,16 +40,16 @@ Generated: 2026-12-25 02:55:21
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital: Fading Action: Track capital flow pattern and related relationships.
 - Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
 - Alliance Residential: Fading Action: Track capital flow pattern and related relationships.
-- Greystar: California / LA strategic positioning Action: Track JV and capital partner activity.
+- Freddie Mac: California / LA strategic positioning Action: Track JV and capital partner activity.
 - RPM Living Investments: California / LA strategic positioning Action: Track JV and capital partner activity.
 
 ## Opportunity / Distress Watch
 
-- Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in Florida. Action: Add to executive opportunity review.
-- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
 - Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
 - Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Phoenix / Arizona. Action: Add to executive opportunity review.
+- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
 - Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Other / Unknown. Action: Add to executive opportunity review.
+- Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in New York City / New York. Action: Add to executive opportunity review.
 
 ## Development Lifecycle Watch
 
@@ -67,7 +67,7 @@ Generated: 2026-12-25 02:55:21
 
 ## Source Health Notes
 
-- Critical source validation warnings: 14 source(s) failed validation. Action: Review failed critical feeds and manual-review queue.
+- Critical source validation warnings: 15 source(s) failed validation. Action: Review failed critical feeds and manual-review queue.
 
 ## Recommended Management Actions
 

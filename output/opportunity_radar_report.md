@@ -1,21 +1,21 @@
 # Opportunity Radar Report
 
-Generated: 2026-12-25 02:55:45
+Generated: 2026-12-26 02:47:53
 
-- Total opportunities detected: 57
+- Total opportunities detected: 56
 
 ## Top 10 Opportunities
 
-- Refinancing Gap in Florida: Refinancing - Florida - JLL Capital Markets Arranges Refinancing for Luxury Multifamily Apartments in Jacksonville..., score 89. Add to executive opportunity review.
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property, score 86. Add to executive opportunity review.
+- Acquisition Opportunity in Phoenix / Arizona: Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M, score 85. Add to executive opportunity review.
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio, score 84. Add to executive opportunity review.
-- Acquisition Opportunity in Phoenix / Arizona: Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M, score 84. Add to executive opportunity review.
 - Acquisition Opportunity in Other / Unknown: Acquisition - Other / Unknown - Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop, score 83. Add to executive opportunity review.
 - Construction Financing Gap in New York City / New York: Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan, score 83. Add to executive opportunity review.
-- JV / Partnership Gap in Austin / Texas: JV / Partnership - Austin / Texas - Joint Venture Acquires 300-Unit Luxury Multifamily Community in Austin Texas, score 83. Add to executive opportunity review.
 - JV / Partnership Gap in Miami / Florida: JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units, score 83. Add to executive opportunity review.
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa, score 82. Add to executive opportunity review.
 - LA / California Entitlement Opportunity in Los Angeles / California: Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park, score 82. Add to executive opportunity review.
+- LA / California Entitlement Opportunity in Atlanta / Georgia: Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units, score 78. Review entitlement, zoning, permitting, and local sponsor context.
+- Acquisition Opportunity in California: Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park, score 77. Research owner, basis, pricing, and transaction history.
 
 ## LA / California Opportunities
 
@@ -26,19 +26,18 @@ Generated: 2026-12-25 02:55:45
 ## Acquisition / Recapitalization Opportunities
 
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property, score 86. Add to executive opportunity review.
+- Acquisition Opportunity in Phoenix / Arizona: Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M, score 85. Add to executive opportunity review.
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio, score 84. Add to executive opportunity review.
-- Acquisition Opportunity in Phoenix / Arizona: Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M, score 84. Add to executive opportunity review.
 - Acquisition Opportunity in Other / Unknown: Acquisition - Other / Unknown - Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop, score 83. Add to executive opportunity review.
 - Acquisition Opportunity in Atlanta / Georgia: Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa, score 82. Add to executive opportunity review.
 - Acquisition Opportunity in California: Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park, score 77. Research owner, basis, pricing, and transaction history.
 - Acquisition Opportunity in Seattle: Acquisition - Seattle - Stoneway Capital Acquires Apartment Community in Seattle for $25.2M, score 62. Research owner, basis, pricing, and transaction history.
-- Acquisition Opportunity in Los Angeles / California: Acquisition - Los Angeles / California - Weidner Pays $96.3M for Seattle Apartment Tower, 26% Below Prior Sale, score 61. Research owner, basis, pricing, and transaction history.
 - Acquisition Opportunity in Seattle: Acquisition - Seattle - Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington, score 61. Research owner, basis, pricing, and transaction history.
 - Acquisition Opportunity in New York City / New York: Acquisition - New York City / New York - HudsonPoint Group Buys Lower East Side Apartments for $29M, score 60. Research owner, basis, pricing, and transaction history.
+- Acquisition Opportunity in Other / Unknown: Acquisition - Other / Unknown - Colliers Arranges $31M Sale of Luxury Apartment Complex in Tonka Bay, Minnesota, score 60. Research owner, basis, pricing, and transaction history.
 
 ## Distressed / Rescue Capital Opportunities
 
-- Refinancing Gap in Florida: Refinancing - Florida - JLL Capital Markets Arranges Refinancing for Luxury Multifamily Apartments in Jacksonville..., score 89. Add to executive opportunity review.
 - Distressed Seller / Sponsor Stress in Los Angeles / California: JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal, score 61. Research owner, basis, pricing, and transaction history.
 
 ## BTR / SFR Opportunities
@@ -60,18 +59,18 @@ Generated: 2026-12-25 02:55:45
 - Construction Financing Gap in Austin / Texas: Construction Financing - Austin / Texas - River City Snags HUD Loan for Austin Mixed-Income Apartment Project, score 60. Track debt stack, maturity, lender, and recapitalization details.
 - Affordable / Workforce Housing Opportunity in Other / Unknown: General Project Signal - Other / Unknown - Rendering vs. Reality: 43 apartments at 3527 S. Hughes Ave. in Palms, score 57. Monitor for repeated signals.
 - LA / California Entitlement Opportunity in Other / Unknown: Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland, score 57. Review entitlement, zoning, permitting, and local sponsor context.
+- Affordable / Workforce Housing Opportunity in Florida: Disposition / Exit - Florida - HTG Breaks Ground on Affordable Housing Community in Florida, score 56. Monitor for repeated signals.
 - Affordable / Workforce Housing Opportunity in Los Angeles / California: Disposition / Exit - Los Angeles / California - Affordable housing pitched for site at 2836 W. Pico Blvd. in Harvard Heights, score 56. Monitor for repeated signals.
-- Affordable / Workforce Housing Opportunity in Other / Unknown: General Project Signal - Other / Unknown - Avanath Breaks Ground on Mixed-Income Development in Detroit’s North End, score 56. Monitor for repeated signals.
 
 ## Potential GP Partnership Opportunities
 
-- JV / Partnership Gap in Austin / Texas: JV / Partnership - Austin / Texas - Joint Venture Acquires 300-Unit Luxury Multifamily Community in Austin Texas, score 83. Add to executive opportunity review.
 - JV / Partnership Gap in Miami / Florida: JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units, score 83. Add to executive opportunity review.
-- GP Capability Partnership Opportunity in Other / Unknown: Disposition / Exit - Other / Unknown - Berkadia Arranges Townhome-Style Multifamily Property Sale in Myrtle Beach South Carolina, score 76. Map GP, capital partner, and relationship history.
+- GP Capability Partnership Opportunity in Los Angeles / California: General Project Signal - Los Angeles / California - $6.8M Financing Arranged for LA-Area Affordable PSH Communities, score 77. Map GP, capital partner, and relationship history.
 - GP Capability Partnership Opportunity in Phoenix / Arizona: General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise..., score 74. Map GP, capital partner, and relationship history.
-- GP Capability Partnership Opportunity in Other / Unknown: Disposition / Exit - Other / Unknown - Marcus & Millichap New Jersey Office Brokers Sale of Multifamily Property in East Orange N..., score 69. Map GP, capital partner, and relationship history.
+- GP Capability Partnership Opportunity in Connecticut: Disposition / Exit - Connecticut - Institutional Property Advisors Closes Multifamily Portfolio Sale in Milford Connecticut, score 72. Map GP, capital partner, and relationship history.
+- GP Capability Partnership Opportunity in Dallas / Texas: Disposition / Exit - Dallas / Texas - IPA Brokers Sale and Arranges Financing for Multifamily Property in the Cultural District..., score 72. Map GP, capital partner, and relationship history.
 - JV / Partnership Gap in Los Angeles / California: JV / Partnership - Los Angeles / California - Fresh renderings for One San Pedro and Alveare affordable housing, score 63. Map GP, capital partner, and relationship history.
-- JV / Partnership Gap in Virginia: JV / Partnership - Virginia - Crenshaw Realty Joint Venture Breaks Ground on Richmond Virginia Multifamily Project, score 56. Map GP, capital partner, and relationship history.
+- JV / Partnership Gap in San Francisco / California: JV / Partnership - San Francisco / California - TruAmerica Multifamily Joint Venture Acquires Development Site in San Fransico, score 56. Map GP, capital partner, and relationship history.
 - JV / Partnership Gap in Virginia: JV / Partnership - Virginia - DSC Partners, Marchetti Purchase 549,157 SF Office Portfolio in Metro Richmond, score 54. Map GP, capital partner, and relationship history.
 
 ## Timing / Market Entry Window Summary
@@ -96,19 +95,19 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Recommended Executive Follow-up
 
-- Add to executive opportunity review: Refinancing Gap in Florida.
-- Add to executive opportunity review: Acquisition Opportunity in Atlanta / Georgia.
 - Add to executive opportunity review: Acquisition Opportunity in Atlanta / Georgia.
 - Add to executive opportunity review: Acquisition Opportunity in Phoenix / Arizona.
+- Add to executive opportunity review: Acquisition Opportunity in Atlanta / Georgia.
 - Add to executive opportunity review: Acquisition Opportunity in Other / Unknown.
+- Add to executive opportunity review: Construction Financing Gap in New York City / New York.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
 - Lifecycle records: 85
-- LA lifecycle watch items: 41
-- Stage mix: Unknown Stage: 53, Early Site Signal: 4, Site Acquisition / Site Control: 14, Refinancing / Recapitalization: 9, Building Permit / Construction Permit: 2
+- LA lifecycle watch items: 47
+- Stage mix: Unknown Stage: 54, Site Acquisition / Site Control: 14, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 4, Early Site Signal: 3
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -117,10 +116,10 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 ## Lifecycle Transition Summary
 
 - Lifecycle transitions analyzed: 85
-- Newly detected projects: 25
+- Newly detected projects: 15
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 40
+- LA lifecycle transition watch items: 46
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -128,11 +127,11 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 675
-- Canonical projects: 186
-- Duplicate project clusters: 122
-- Persistent assets tracked: 186
-- LA persistent asset watch items: 112
+- Raw project references: 682
+- Canonical projects: 188
+- Duplicate project clusters: 120
+- Persistent assets tracked: 188
+- LA persistent asset watch items: 126
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -140,10 +139,10 @@ Repeat coverage increases confirmation only when it maps to the same canonical e
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 186
-- Institutional-grade signals: 14
-- High-confidence signals: 43
-- Weak/noisy signals: 108
-- High-confidence watchlist items: 43
+- Signals evaluated: 188
+- Institutional-grade signals: 18
+- High-confidence signals: 42
+- Weak/noisy signals: 115
+- High-confidence watchlist items: 42
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

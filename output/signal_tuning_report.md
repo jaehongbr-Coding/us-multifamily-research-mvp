@@ -1,19 +1,19 @@
 # Signal Tuning Report
 
-Generated: 2026-12-25 02:55:21
+Generated: 2026-12-26 02:47:35
 
 ## Top Strategic Relevance Articles
 
+- 100 / richness 100: TruAmerica Multifamily Joint Venture Acquires Development Site in San Fransico (Yield PRO, San Francisco / California) - JV or partnership activity; entitlement persistence; institutional acquisition behavior
+- 100 / richness 100: Acquisition of Class A Multifamily Community in Seattle Washington Secured for Joint Venture (Yield PRO, Seattle) - platform or fund activity; JV or partnership activity; institutional acquisition behavior
 - 86 / richness 85: Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal (Connect CRE California, Los Angeles / California) - JV or partnership activity; institutional acquisition behavior
-- 86 / richness 85: Joint Venture Acquires 300-Unit Luxury Multifamily Community in Austin Texas (Yield PRO, Austin / Texas) - JV or partnership activity; institutional acquisition behavior
 - 83 / richness 70: DSC Partners, Marchetti Purchase 549,157 SF Office Portfolio in Metro Richmond (REBusiness Online, Virginia) - JV or partnership activity; institutional acquisition behavior
 - 79 / richness 90: RXR Backs Cypress Hills Multifamily with $99M Bridge Loan (Connect CRE Apartments, New York City / New York) - lease-up or absorption behavior; large-scale refinance tied to strategy
-- 73 / richness 90: Crenshaw Realty Joint Venture Breaks Ground on Richmond Virginia Multifamily Project (Yield PRO, Virginia) - JV or partnership activity
 - 72 / richness 85: Doral JV Eyeing Nearly 900 Apartment Units (Connect CRE South Florida, Miami / Florida) - JV or partnership activity
-- 70 / richness 85: Kingsbarn Realty Capital Secures $57M Construction Loan for Nevada Multifamily Project (Yield PRO, Nevada) - institutional acquisition behavior
 - 70 / richness 85: Work Underway on 208-Unit Aventura Rental Community (Connect CRE South Florida, Miami / Florida) - institutional acquisition behavior
 - 70 / richness 85: ORIX Inks $83M Loan to Buy Buckhead Apartment Property (Connect CRE Atlanta, Atlanta / Georgia) - institutional acquisition behavior
 - 70 / richness 85: Stoneway Capital Acquires Apartment Community in Seattle for $25.2M (REBusiness Online, Seattle) - institutional acquisition behavior
+- 70 / richness 85: Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M (Connect CRE Phoenix, Phoenix / Arizona) - institutional acquisition behavior
 
 ## Low Quality Evidence Candidates
 
@@ -42,7 +42,7 @@ Generated: 2026-12-25 02:55:21
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 23
+- Financing-oriented articles: 21
 - Development / sponsor behavior articles: 45
 - Financing coverage does not dominate the current representative evidence pool.
 

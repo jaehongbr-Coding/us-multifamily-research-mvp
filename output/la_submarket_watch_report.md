@@ -1,15 +1,15 @@
 # LA / Southern California Submarket Watch Report
 
-Generated: 2026-12-25 02:55:45
+Generated: 2026-12-26 02:47:53
 
 - Total LA / Southern California submarkets detected: 8
 
 ## Top LA / Southern California Submarkets
 
+- Los Angeles: opportunity 100, risk 44, Monitor only.
 - Echo Park: opportunity 100, risk 40, Monitor only.
 - Santa Monica: opportunity 96, risk 49, Monitor only.
-- Los Angeles: opportunity 68, risk 44, Monitor only.
-- California: opportunity 39, risk 42, Monitor only.
+- California: opportunity 47, risk 42, Monitor only.
 - Irvine: opportunity 12, risk 30, Orange County suburban apartment watch.
 - Orange County: opportunity 12, risk 30, Orange County suburban apartment watch.
 - Santa Ana: opportunity 12, risk 30, Orange County suburban apartment watch.
@@ -55,9 +55,9 @@ Generated: 2026-12-25 02:55:45
 
 ## Recommended Local Follow-up Actions
 
+- Track local planning docket and entitlement precedent: Los Angeles / Monitor only.
 - Track local planning docket and entitlement precedent: Echo Park / Monitor only.
 - Track local planning docket and entitlement precedent: Santa Monica / Monitor only.
-- Track local planning docket and entitlement precedent: Los Angeles / Monitor only.
 - Track local planning docket and entitlement precedent: California / Monitor only.
 - Monitor only: Irvine / Orange County suburban apartment watch.
 - Monitor only: Orange County / Orange County suburban apartment watch.
@@ -73,7 +73,7 @@ Asset / parcel-level site clues are available in `asset_parcel_intelligence_repo
 ## Development Lifecycle Intelligence Summary
 
 - Lifecycle records: 85
-- LA lifecycle watch items: 41
-- Stage mix: Unknown Stage: 53, Early Site Signal: 4, Site Acquisition / Site Control: 14, Refinancing / Recapitalization: 9, Building Permit / Construction Permit: 2
+- LA lifecycle watch items: 47
+- Stage mix: Unknown Stage: 54, Site Acquisition / Site Control: 14, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 4, Early Site Signal: 3
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

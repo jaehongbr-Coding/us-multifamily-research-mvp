@@ -1,14 +1,14 @@
 # Run Summary
 
-Generated: 2026-12-25 02:55:21
+Generated: 2026-12-26 02:47:35
 
 ## Quick Counts
 
-- Total articles saved: 86
-- High-confidence signals: 43
-- Opportunities: 57
-- Distress signals: 11
-- LA asset watch items: 45
+- Total articles saved: 84
+- High-confidence signals: 42
+- Opportunities: 56
+- Distress signals: 8
+- LA asset watch items: 50
 - Dashboard cards: 38
 - Pipeline health status: OK
 

@@ -1,17 +1,17 @@
 # 한국어 경영진 대시보드 브리핑
 
-- 생성 시각: 2026-12-25 02:55:21
+- 생성 시각: 2026-12-26 02:47:35
 - 참고 원문 파일: `executive_dashboard_brief.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 오늘의 핵심 브리핑
 
 경영진 대시보드 기준 핵심 신호 38건을 요약했습니다. 본 리포트는 유료 API 없이 규칙 기반으로 작성되며, 우미 / 우미글로벌의 미국 주거 개발 전략 관점에서 우선순위와 후속 조치를 빠르게 확인하기 위한 자료입니다.
-- 저장 기사 수: 86
-- 높은 신뢰도 신호: 43
+- 저장 기사 수: 84
+- 높은 신뢰도 신호: 42
 - 대시보드 카드: 38
 - 최우선 카드: Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital
-- 추천 경영진 포커스: Review Refinancing - Florida - JLL Capital Markets Arranges Refinancing for Luxury Multifamily Apartments in Jacksonville... and related high-confidence project signals.
+- 추천 경영진 포커스: Review Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property and related high-confidence project signals.
 
 ## 우선 확인 Top 5
 
@@ -34,16 +34,16 @@
 - Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital: Acquires 280-Unit Buckhead Apartment Community ParkProperty Capital, 아파트, 점수 100 (Track capital flow pattern and related relationships)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Track capital flow pattern and related relationships)
 - Alliance Residential: Alliance Residential, 아파트, 점수 100 (Track capital flow pattern and related relationships)
-- Greystar: Phoenix / Arizona, 아파트, 점수 77 (Track JV and capital partner activity)
+- Freddie Mac: Phoenix / Arizona, 아파트, 점수 76 (Track JV and capital partner activity)
 - RPM Living Investments: Los Angeles / California, 아파트, 점수 76 (Track JV and capital partner activity)
 
 ## Opportunity / Distress Watch
 
-- Refinancing Gap: Florida, 아파트, 점수 89 (Add to executive opportunity review)
 - Acquisition Opportunity: Atlanta / Georgia, 아파트, 점수 86 (Add to executive opportunity review)
+- Acquisition Opportunity: Phoenix / Arizona, 아파트, 점수 85 (Add to executive opportunity review)
 - Acquisition Opportunity: Atlanta / Georgia, 아파트, 점수 84 (Add to executive opportunity review)
-- Acquisition Opportunity: Phoenix / Arizona, 아파트, 점수 84 (Add to executive opportunity review)
 - Acquisition Opportunity: 기타 / 미확인, 아파트, 점수 83 (Add to executive opportunity review)
+- Construction Financing Gap: New York City / New York, 아파트, 점수 83 (Add to executive opportunity review)
 
 ## 추천 경영진 액션
 

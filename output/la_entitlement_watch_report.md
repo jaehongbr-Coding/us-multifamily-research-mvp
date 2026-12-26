@@ -1,8 +1,8 @@
 # LA / California Entitlement Watch Report
 
-Generated: 2026-12-25 02:55:45
+Generated: 2026-12-26 02:47:53
 
-- Total LA / California entitlement watch items: 14
+- Total LA / California entitlement watch items: 15
 
 ## Top LA / California Entitlement Opportunities
 
@@ -10,9 +10,9 @@ Generated: 2026-12-25 02:55:45
 - San Diego: Office-to-Residential Conversion, Unknown Stage, score 57. Track office-to-residential feasibility.
 - Los Angeles: Zoning / Rezoning, Approved / Entitled, score 55. Benchmark permitting timeline.
 - Los Angeles: Building Permit / Construction Permit, Permitted, score 55. Watch affordable housing requirement.
+- Los Angeles: Entitlement Approval, Approved / Entitled, score 55. Benchmark permitting timeline.
 - California: Entitlement Approval, Unknown Stage, score 45. Watch affordable housing requirement.
 - Los Angeles / California: Entitlement Approval, Unknown Stage, score 35. Monitor local sponsor activity.
-- San Francisco: Entitlement Approval, Early Planning, score 35. Monitor local sponsor activity.
 - San Francisco: Office-to-Residential Conversion, Unknown Stage, score 32. Track office-to-residential feasibility.
 - Los Angeles: CEQA / Environmental Review, Under Review, score 30. Monitor local sponsor activity.
 - Los Angeles: Entitlement Approval, Unknown Stage, score 30. Track entitlement precedent.
@@ -27,14 +27,14 @@ Generated: 2026-12-25 02:55:45
 - Los Angeles / California: Entitlement Approval, Unknown Stage, score 28. Monitor local sponsor activity.
 - Los Angeles: Entitlement Approval, Unknown Stage, score 28. Track entitlement precedent.
 - Los Angeles: Entitlement Approval, Unknown Stage, score 28. Track entitlement precedent.
+- San Francisco: Entitlement Approval, Unknown Stage, score 28. Track entitlement precedent.
 - Santa Monica: Entitlement Approval, Unknown Stage, score 28. Track entitlement precedent.
-- San Francisco: Office-to-Residential Conversion, Unknown Stage, score 28. Track office-to-residential feasibility.
 
 ## Submarket Watch Table
 
 | Submarket | Items | Top relevance |
 | --- | ---: | ---: |
-| Los Angeles | 5 | 53 |
+| Los Angeles | 6 | 53 |
 | Los Angeles / California | 2 | 44 |
 | San Francisco | 2 | 42 |
 | San Diego | 1 | 67 |
@@ -51,10 +51,10 @@ Generated: 2026-12-25 02:55:45
 - Los Angeles: CEQA / Environmental Review, Under Review, score 52. Monitor local sponsor activity.
 - Los Angeles: Building Permit / Construction Permit, Permitted, score 52. Watch affordable housing requirement.
 - Atlanta: Entitlement Approval, Approved / Entitled, score 51. Benchmark permitting timeline.
+- Los Angeles: Entitlement Approval, Approved / Entitled, score 49. Benchmark permitting timeline.
 - Los Angeles / California: Entitlement Approval, Unknown Stage, score 44. Monitor local sponsor activity.
 - Los Angeles: Entitlement Approval, Unknown Stage, score 42. Track entitlement precedent.
 - Los Angeles: Entitlement Approval, Unknown Stage, score 42. Track entitlement precedent.
-- San Francisco: Entitlement Approval, Early Planning, score 42. Monitor local sponsor activity.
 
 ## Office-to-Residential Watch
 
@@ -74,8 +74,8 @@ Generated: 2026-12-25 02:55:45
 - Review CEQA status, appeal risk, and approval timeline: Los Angeles / CEQA / Environmental Review.
 - Monitor construction-ready pipeline and sponsor execution: Los Angeles / Building Permit / Construction Permit.
 - Monitor construction-ready pipeline and sponsor execution: Atlanta / Entitlement Approval.
+- Monitor construction-ready pipeline and sponsor execution: Los Angeles / Entitlement Approval.
 - Track local planning docket, sponsor, submarket, and entitlement precedent: Los Angeles / California / Entitlement Approval.
-- Track local planning docket, sponsor, submarket, and entitlement precedent: Los Angeles / Entitlement Approval.
 
 ## Submarket / Parcel Intelligence Reference
 
@@ -86,7 +86,7 @@ Submarket-level site strategy detail is available in `submarket_intelligence_rep
 ## Development Lifecycle Intelligence Summary
 
 - Lifecycle records: 85
-- LA lifecycle watch items: 41
-- Stage mix: Unknown Stage: 53, Early Site Signal: 4, Site Acquisition / Site Control: 14, Refinancing / Recapitalization: 9, Building Permit / Construction Permit: 2
+- LA lifecycle watch items: 47
+- Stage mix: Unknown Stage: 54, Site Acquisition / Site Control: 14, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 4, Early Site Signal: 3
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

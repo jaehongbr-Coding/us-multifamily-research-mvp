@@ -1,20 +1,17 @@
 # GP / Capital Entity Quality Report
 
-Generated: 2026-12-25 02:55:29
+Generated: 2026-12-26 02:47:41
 
 ## Summary
 
-- Total GP/Capital articles: 43
-- Participant not identified: 14
-- Dictionary match: 12
-- Title fallback / headline extraction: 5
-- Low confidence or unresolved: 14
+- Total GP/Capital articles: 42
+- Participant not identified: 15
+- Dictionary match: 11
+- Title fallback / headline extraction: 4
+- Low confidence or unresolved: 15
 
 ## Representative Resolved Samples
 
-- AVAD Living: Kidder Mathews Arranges Sale of Central Park East Apartments in Bellevue Washington (capital_event_sentence, medium)
-- LoanCore Capital: JLL Capital Markets Arranges Refinancing for Luxury Multifamily Apartments in Jacksonville Florida (dictionary_match, high)
-- Kingsbarn Realty Capital: Kingsbarn Realty Capital Secures $57M Construction Loan for Nevada Multifamily Project (title_lead_pattern, medium)
 - Downtown Office-to-Housing Conversion Residential: San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion (capital_event_sentence, medium)
 - CBRE: Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop (dictionary_match, high)
 - RXR: RXR Backs Cypress Hills Multifamily with $99M Bridge Loan (dictionary_match, high)
@@ -22,6 +19,9 @@ Generated: 2026-12-25 02:55:29
 - Hotel Northwind Group: Northwind Closes $77.5M Financing for Biscayne Bay Condos/Hotel (capital_event_sentence, medium)
 - Greystar: Doral JV Eyeing Nearly 900 Apartment Units (dictionary_match, high)
 - CBRE: ORIX Inks $83M Loan to Buy Buckhead Apartment Property (dictionary_match, high)
+- EBSCO Real Estate: Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community (capital_event_sentence, medium)
+- RPM Living Investments: Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal (capital_event_sentence, medium)
+- Stoneway Capital: Stoneway Capital Acquires Apartment Community in Seattle for $25.2M (title_lead_pattern, medium)
 
 ## Unresolved Examples
 
@@ -34,4 +34,4 @@ Generated: 2026-12-25 02:55:29
 - Softer Markets, Slower Starts: Rates, Supply and the Road Ahead | NMHC News | No institution name detected in dictionary, title, summary, or source text.
 - Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington | REBusiness Online | No institution name detected in dictionary, title, summary, or source text.
 - Multifamily transactions nose-dived 47% YOY in November | Multifamily Dive | No institution name detected in dictionary, title, summary, or source text.
-- 80-Unit Luxury Apartment Tower at 450 W Belmont Avenue Trades for $42M in Chicago | Yield PRO | No institution name detected in dictionary, title, summary, or source text.
+- TruAmerica Multifamily Joint Venture Acquires Development Site in San Fransico | Yield PRO | No institution name detected in dictionary, title, summary, or source text.

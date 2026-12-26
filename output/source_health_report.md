@@ -1,9 +1,9 @@
 # Source Health Report
 
-Generated: 2026-12-25 02:55:23
+Generated: 2026-12-26 02:47:36
 
 - Total sources attempted: 163
-- Working sources: 23
+- Working sources: 22
 - Failing sources: 15
 - Placeholder sources: 0
 - Disabled registered sources: 126
@@ -12,12 +12,13 @@ Generated: 2026-12-25 02:55:23
 
 - Multifamily Dive (Core Multifamily News): 3 saved article(s).
 - Multifamily Executive (Core Multifamily News): 3 saved article(s).
-- Yield PRO (Core Multifamily News): 10 saved article(s).
+- Yield PRO (Core Multifamily News): 8 saved article(s).
 - Commercial Observer (Core Multifamily News): 4 saved article(s).
+- Connect CRE (Core Multifamily News): 3 saved article(s).
 - NAHB Eye on Housing - Multifamily (Public Agency / Housing Data): 14 saved article(s).
 - NMHC News (Institutional Real Estate / Capital Markets): 6 saved article(s).
 - Urbanize LA (Regional / California / LA Sources): 10 saved article(s).
-- SF YIMBY (Regional / California / LA Sources): 4 saved article(s).
+- SF YIMBY (Regional / California / LA Sources): 3 saved article(s).
 - REBusiness Online (Site / Parcel Source Expansion): 7 saved article(s).
 - Connect CRE Apartments (Site / Parcel Source Expansion): 8 saved article(s).
 - Connect CRE South Florida (Site / Parcel Source Expansion): 7 saved article(s).
@@ -27,7 +28,6 @@ Generated: 2026-12-25 02:55:23
 ## Useful Sources
 
 - Bisnow (Core Multifamily News): 2 saved article(s).
-- Connect CRE (Core Multifamily News): 1 saved article(s).
 - Connect CRE Texas (Site / Parcel Source Expansion): 1 saved article(s).
 - Connect CRE Orange County (Site / Parcel Source Expansion): 1 saved article(s).
 - Connect CRE California (Regional / California / LA Sources): 1 saved article(s).
@@ -36,7 +36,7 @@ Generated: 2026-12-25 02:55:23
 
 - Multi-Housing News: RSS parsing issue: status=403; <unknown>:2:1326: not well-formed (invalid token)
 - GlobeSt: RSS parsing issue: status=301; <unknown>:2:1326: not well-formed (invalid token)
-- The Real Deal: No entries returned
+- The Real Deal: RSS parsing issue: status=301; text/html; charset=utf-8 is not an XML media type
 - Urban Land Institute: RSS parsing issue: status=403; <unknown>:2:1326: not well-formed (invalid token)
 - Walker & Dunlop Insights: RSS parsing issue: status=301; <unknown>:2:1629: not well-formed (invalid token)
 - Berkadia Research: RSS parsing issue: status=301; <unknown>:7:75: not well-formed (invalid token)
@@ -72,8 +72,8 @@ Developer / GP source coverage is available in `gp_source_coverage_report.md`.
 
 Validated source activation scoring is available in `source_activation_report.md`.
 - Working activated sources: 22
-- Failed critical sources: 10
-- Highest quality source this run: Yield PRO (90).
+- Failed critical sources: 11
+- Highest quality source this run: Connect CRE (90).
 
 ## Recommended Source Improvement Actions
 

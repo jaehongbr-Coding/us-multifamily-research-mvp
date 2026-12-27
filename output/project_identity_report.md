@@ -1,13 +1,13 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-26 02:47:55
+Generated: 2026-12-27 02:18:17
 
-- Total raw project references: 682
-- Total canonical projects: 188
-- Duplicate project clusters: 120
-- High-confidence project identities: 682
+- Total raw project references: 661
+- Total canonical projects: 175
+- Duplicate project clusters: 114
+- High-confidence project identities: 661
 - Low-confidence identities needing review: 0
-- LA / California project references: 449
+- LA / California project references: 404
 
 ## Top Repeated Projects
 

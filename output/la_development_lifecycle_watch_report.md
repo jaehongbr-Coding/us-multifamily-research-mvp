@@ -1,19 +1,18 @@
 # LA Development Lifecycle Watch Report
 
-Generated: 2026-12-26 02:47:55
+Generated: 2026-12-27 02:18:17
 
-- Total LA lifecycle watch items: 47
+- Total LA lifecycle watch items: 42
 
 ## LA Lifecycle Stage Distribution
 
-- Unknown Stage: 26
+- Unknown Stage: 25
 - Site Acquisition / Site Control: 8
 - Early Site Signal: 3
-- Entitlement Under Review: 3
 - Building Permit / Construction Permit: 2
 - Refinancing / Recapitalization: 2
-- Delivery / Opening: 2
 - Distressed / Stalled: 1
+- Entitlement Under Review: 1
 
 ## Koreatown / Wilshire Lifecycle Watch
 
@@ -58,20 +57,20 @@ Generated: 2026-12-26 02:47:55
 - Monitor lifecycle status for repeated confirmation: Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park.
 - Monitor permit status, financing, and construction-start readiness: Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland.
 - Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa.
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange....
 - Monitor permit status, financing, and construction-start readiness: Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland.
-- Monitor lifecycle status for repeated confirmation: Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
-- Monitor lifecycle status for repeated confirmation: Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park.
 - Monitor lifecycle status for repeated confirmation: General Project Signal - Los Angeles / California - $6.8M Financing Arranged for LA-Area Affordable PSH Communities.
+- Monitor lifecycle status for repeated confirmation: Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 85
-- Newly detected projects: 15
+- Lifecycle transitions analyzed: 84
+- Newly detected projects: 7
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 46
+- LA lifecycle transition watch items: 41
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -79,10 +78,10 @@ Generated: 2026-12-26 02:47:55
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 682
-- Canonical projects: 188
-- Duplicate project clusters: 120
-- Persistent assets tracked: 188
-- LA persistent asset watch items: 126
+- Raw project references: 661
+- Canonical projects: 175
+- Duplicate project clusters: 114
+- Persistent assets tracked: 175
+- LA persistent asset watch items: 109
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

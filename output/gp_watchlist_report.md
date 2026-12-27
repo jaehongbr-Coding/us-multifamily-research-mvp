@@ -1,10 +1,10 @@
 # Emerging GP Ranking & Watchlist Report
 
-Generated: 2026-12-26 02:47:41
+Generated: 2026-12-27 02:17:59
 
-- GP/developer candidates reviewed: 27
+- GP/developer candidates reviewed: 26
 - Tier 1 Strategic GPs: 0
-- Tier 2 High Potential GPs: 6
+- Tier 2 High Potential GPs: 5
 
 ## Top Emerging GPs
 
@@ -13,11 +13,11 @@ Generated: 2026-12-26 02:47:41
 - Greystar: 75 (Tier 2 High Potential GP), Miami / Florida, California / LA strategic positioning.
 - Holland Partner Group: 74 (Tier 2 High Potential GP), Los Angeles / California, California / LA strategic positioning.
 - Berkadia: 73 (Tier 2 High Potential GP), Atlanta / Georgia, California / LA strategic positioning.
-- Arselle Investments: 71 (Tier 2 High Potential GP), Seattle, Institutional-backed regional expansion.
 - Downtown Office-to-Housing Conversion Residential: 68 (Tier 3 Monitoring GP), California, California / LA strategic positioning.
 - CBRE: 68 (Tier 3 Monitoring GP), Other / Unknown, California / LA strategic positioning.
 - EBSCO Real Estate: 64 (Tier 3 Monitoring GP), Atlanta / Georgia, Distressed opportunity positioning.
 - Austin Mixed-Income Apartment Project Dwight Capital: 62 (Tier 3 Monitoring GP), Austin / Texas, Distressed opportunity positioning.
+- JLL: 62 (Tier 3 Monitoring GP), Los Angeles / California, California / LA strategic positioning.
 
 ## Tier 1 Strategic GP
 
@@ -30,7 +30,6 @@ Generated: 2026-12-26 02:47:41
 - Greystar: score 75, Tier 2 High Potential GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
 - Holland Partner Group: score 74, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
 - Berkadia: score 73, Tier 2 High Potential GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- Arselle Investments: score 71, Tier 2 High Potential GP, Seattle, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## California / LA GP Activity
 
@@ -42,7 +41,7 @@ Generated: 2026-12-26 02:47:41
 - Downtown Office-to-Housing Conversion Residential: score 68, Tier 3 Monitoring GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
 - CBRE: score 68, Tier 3 Monitoring GP, Other / Unknown, Capital market and pricing discovery reference. Review LA / California development activity.
 - JLL: score 62, Tier 3 Monitoring GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
-- IPA: score 58, Tier 3 Monitoring GP, Connecticut, Capital market and pricing discovery reference. Review LA / California development activity.
+- Marcus & Millichap: score 59, Tier 3 Monitoring GP, Other / Unknown, Capital market and pricing discovery reference. Review LA / California development activity.
 - PEF Advisors: score 57, Tier 3 Monitoring GP, California, Capital market and pricing discovery reference. Review LA / California development activity.
 
 ## BTR / SFR GP Activity
@@ -70,11 +69,11 @@ Generated: 2026-12-26 02:47:41
 - Greystar: score 75, Tier 2 High Potential GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
 - Holland Partner Group: score 74, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
 - Berkadia: score 73, Tier 2 High Potential GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- Arselle Investments: score 71, Tier 2 High Potential GP, Seattle, Potential GP partnership candidate. Track JV and capital partner activity.
 - Downtown Office-to-Housing Conversion Residential: score 68, Tier 3 Monitoring GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
 - CBRE: score 68, Tier 3 Monitoring GP, Other / Unknown, Capital market and pricing discovery reference. Review LA / California development activity.
 - EBSCO Real Estate: score 64, Tier 3 Monitoring GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
 - Austin Mixed-Income Apartment Project Dwight Capital: score 62, Tier 3 Monitoring GP, Austin / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
+- JLL: score 62, Tier 3 Monitoring GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## Potential Woomi Partnership Candidates
 
@@ -83,11 +82,11 @@ Generated: 2026-12-26 02:47:41
 - Greystar: score 75, Tier 2 High Potential GP, Miami / Florida, Potential GP partnership candidate. Track JV and capital partner activity.
 - Holland Partner Group: score 74, Tier 2 High Potential GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
 - Berkadia: score 73, Tier 2 High Potential GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
-- Arselle Investments: score 71, Tier 2 High Potential GP, Seattle, Potential GP partnership candidate. Track JV and capital partner activity.
 - Downtown Office-to-Housing Conversion Residential: score 68, Tier 3 Monitoring GP, California, Potential GP partnership candidate. Track JV and capital partner activity.
 - CBRE: score 68, Tier 3 Monitoring GP, Other / Unknown, Capital market and pricing discovery reference. Review LA / California development activity.
 - EBSCO Real Estate: score 64, Tier 3 Monitoring GP, Atlanta / Georgia, Potential GP partnership candidate. Track JV and capital partner activity.
 - Austin Mixed-Income Apartment Project Dwight Capital: score 62, Tier 3 Monitoring GP, Austin / Texas, Potential GP partnership candidate. Track JV and capital partner activity.
+- JLL: score 62, Tier 3 Monitoring GP, Los Angeles / California, Potential GP partnership candidate. Track JV and capital partner activity.
 
 ## GP Source Expansion Summary
 
@@ -129,18 +128,18 @@ Market entry window scoring is available in `market_entry_window_report.md`.
 - Greystar: Track JV and capital partner activity.
 - Holland Partner Group: Track JV and capital partner activity.
 - Berkadia: Track JV and capital partner activity.
-- Arselle Investments: Track JV and capital partner activity.
 - Downtown Office-to-Housing Conversion Residential: Track JV and capital partner activity.
 - CBRE: Review LA / California development activity.
+- EBSCO Real Estate: Track JV and capital partner activity.
 
 
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 188
-- Institutional-grade signals: 18
-- High-confidence signals: 42
-- Weak/noisy signals: 115
-- High-confidence watchlist items: 42
+- Signals evaluated: 175
+- Institutional-grade signals: 17
+- High-confidence signals: 41
+- Weak/noisy signals: 102
+- High-confidence watchlist items: 41
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

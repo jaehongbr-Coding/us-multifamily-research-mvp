@@ -1,35 +1,35 @@
 # Residential Sector Coverage Report
 
-Generated: 2026-12-26 02:47:41
+Generated: 2026-12-27 02:17:59
 
 - Active residential sectors: 8
 
 ## Sector Coverage Summary
 
-- Apartment: 46 article(s), 28 high-priority, 34 deal/project, Core Strategy Sector.
+- Apartment: 48 article(s), 30 high-priority, 36 deal/project, Core Strategy Sector.
 - Affordable Housing: 11 article(s), 9 high-priority, 11 deal/project, Strategic Expansion Sector.
-- Multifamily: 15 article(s), 6 high-priority, 6 deal/project, Core Strategy Sector.
+- Multifamily: 14 article(s), 3 high-priority, 5 deal/project, Core Strategy Sector.
 - Office-to-Residential Conversion: 1 article(s), 1 high-priority, 1 deal/project, Strategic Expansion Sector.
 - Student Housing: 2 article(s), 1 high-priority, 0 deal/project, Strategic Expansion Sector.
-- General Residential: 5 article(s), 1 high-priority, 5 deal/project, Monitoring Sector.
-- Mixed-Use Residential: 2 article(s), 1 high-priority, 2 deal/project, Monitoring Sector.
+- Mixed-Use Residential: 3 article(s), 1 high-priority, 3 deal/project, Monitoring Sector.
+- General Residential: 3 article(s), 1 high-priority, 3 deal/project, Monitoring Sector.
 - Senior Housing: 2 article(s), 1 high-priority, 1 deal/project, Monitoring Sector.
 
 ## Top Residential Sectors By Relevance
 
-- Apartment: Core Strategy Sector, average relevance 85.3, dominant market Other / Unknown.
+- Apartment: Core Strategy Sector, average relevance 85.4, dominant market Other / Unknown.
 - Affordable Housing: Strategic Expansion Sector, average relevance 89.5, dominant market Los Angeles / California.
-- Multifamily: Core Strategy Sector, average relevance 66.9, dominant market Other / Unknown.
+- Multifamily: Core Strategy Sector, average relevance 64.5, dominant market Other / Unknown.
 - Office-to-Residential Conversion: Strategic Expansion Sector, average relevance 72.0, dominant market Other / Unknown.
 - Student Housing: Strategic Expansion Sector, average relevance 72.0, dominant market Miami / Florida.
-- General Residential: Monitoring Sector, average relevance 60.8, dominant market Los Angeles / California.
-- Mixed-Use Residential: Monitoring Sector, average relevance 89.0, dominant market Other / Unknown.
+- Mixed-Use Residential: Monitoring Sector, average relevance 79.0, dominant market Other / Unknown.
+- General Residential: Monitoring Sector, average relevance 63.7, dominant market Los Angeles / California.
 - Senior Housing: Monitoring Sector, average relevance 70.0, dominant market Tennessee.
 
 ## Multifamily / Apartment
 
-- Apartment: 46 article(s), 34 deal/project signal(s), Core Strategy Sector. Keep in weekly developer strategy review.
-- Multifamily: 15 article(s), 6 deal/project signal(s), Core Strategy Sector. Keep in weekly developer strategy review.
+- Apartment: 48 article(s), 36 deal/project signal(s), Core Strategy Sector. Keep in weekly developer strategy review.
+- Multifamily: 14 article(s), 5 deal/project signal(s), Core Strategy Sector. Keep in weekly developer strategy review.
 
 ## BTR / SFR
 
@@ -63,8 +63,8 @@ Generated: 2026-12-26 02:47:41
 - Multifamily: Keep in weekly developer strategy review
 - Office-to-Residential Conversion: Track conversion feasibility, policy support, and construction cost assumptions
 - Student Housing: Monitor university-market demand and partnership signals
-- General Residential: Add to sector watchlist
 - Mixed-Use Residential: Add to sector watchlist
+- General Residential: Add to sector watchlist
 - Senior Housing: Monitor senior housing demand and operating model signals
 - BTR / Single-Family Rental: Monitor BTR / SFR operators, capital flows, and target markets
 - Manufactured Housing: Add to sector watchlist

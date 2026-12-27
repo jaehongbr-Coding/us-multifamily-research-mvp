@@ -1,8 +1,8 @@
 # LA Lifecycle Transition Watch Report
 
-Generated: 2026-12-26 02:47:55
+Generated: 2026-12-27 02:18:17
 
-- Total LA lifecycle transition watch items: 46
+- Total LA lifecycle transition watch items: 41
 
 ## LA Projects Moving Forward
 
@@ -24,28 +24,27 @@ Generated: 2026-12-26 02:47:55
 
 ## LA Delivery / Lease-Up Benchmarks
 
-- Acquisition of Class A Multifamily Community in Seattle Washington Secured for Joint Venture: No Previous Record -> Delivery / Opening, Delivery / lease-up benchmark.
-- JV / Partnership - Seattle - Acquisition of Class A Multifamily Community in Seattle Washington Secured for Joint Ventu...: No Previous Record -> Delivery / Opening, Delivery / lease-up benchmark.
+- None detected.
 
 ## Recommended LA Transition Follow-up Actions
 
-- Use as delivery, lease-up, and underwriting benchmark: Acquisition of Class A Multifamily Community in Seattle Washington Secured for Joint Venture.
-- Use as delivery, lease-up, and underwriting benchmark: JV / Partnership - Seattle - Acquisition of Class A Multifamily Community in Seattle Washington Secured for Joint Ventu....
 - Monitor for another run to confirm lifecycle direction: Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland.
 - Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland.
 - Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments.
 - Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community.
 - Monitor for another run to confirm lifecycle direction: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property.
 - Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park.
+- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
+- Monitor for another run to confirm lifecycle direction: 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills.
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 682
-- Canonical projects: 188
-- Duplicate project clusters: 120
-- Persistent assets tracked: 188
-- LA persistent asset watch items: 126
+- Raw project references: 661
+- Canonical projects: 175
+- Duplicate project clusters: 114
+- Persistent assets tracked: 175
+- LA persistent asset watch items: 109
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

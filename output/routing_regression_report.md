@@ -5,7 +5,7 @@
 - Market Intelligence count: 15
 - Development Activity count: 62
 - GP / Capital Activity count: 2
-- Project anchor article count: 57
+- Project anchor article count: 58
 
 ## Regression Samples
 

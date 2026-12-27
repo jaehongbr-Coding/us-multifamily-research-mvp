@@ -1,11 +1,11 @@
 # Developer Network & Relationship Graph Report
 
-Generated: 2026-12-26 02:47:41
+Generated: 2026-12-27 02:17:59
 
-- Total relationship edges: 114
+- Total relationship edges: 112
 - Most connected developer / GP: CBRE (6 edge(s))
 - Most connected lender / debt provider: cbre (2 edge(s))
-- Most connected market: Los Angeles / California (9 edge(s))
+- Most connected market: Los Angeles / California (10 edge(s))
 - Strongest relationship edge: CBRE -> cbre
 - Highest Woomi relevance edge: Greystar -> JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units
 
@@ -65,6 +65,7 @@ Generated: 2026-12-26 02:47:41
 
 ## California / LA Relationship Signals
 
+- Marcus & Millichap -> Los Angeles: Disposition / Seller, Los Angeles / California, score 69. Track GP relationship history.
 - PEF Advisors -> Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Acquisition / Buyer, California, score 68. Track GP relationship history.
 - PEF Advisors -> California: Acquisition / Buyer, California, score 68. Track GP relationship history.
 - JV / Partnership - Los Angeles / California - Fresh renderings for One San Pedro and Alveare affordable housing -> Los Angeles: JV / Partnership, Los Angeles / California, score 65. Review potential JV relevance.
@@ -74,7 +75,6 @@ Generated: 2026-12-26 02:47:41
 - Office-to-Residential Conversion - California - San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion -> California: Market Expansion, California, score 60. Track LA / California activity.
 - Office-to-Residential Conversion - California - San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion -> San Diego: Market Expansion, California, score 60. Track LA / California activity.
 - Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills -> Los Angeles: Entitlement / Permitting, Los Angeles / California, score 54. Monitor only.
-- Entitlement / Permitting - Los Angeles / California - 66 apartments in the works at 324 Douglas St. in Echo Park -> Los Angeles: Entitlement / Permitting, Los Angeles / California, score 54. Monitor only.
 
 ## Potential Woomi Partnership Signals
 
@@ -86,8 +86,7 @@ Generated: 2026-12-26 02:47:41
 - JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal -> Los Angeles: JV / Partnership, Los Angeles / California, score 60. Review potential JV relevance.
 - JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal -> Los Angeles / California: JV / Partnership, Los Angeles / California, score 60. Review potential JV relevance.
 - JV / Partnership - Virginia - DSC Partners, Marchetti Purchase 549,157 SF Office Portfolio in Metro Richmond -> cushman: JV / Partnership, Virginia, score 53. Review potential JV relevance.
-- JV / Partnership - Seattle - Acquisition of Class A Multifamily Community in Seattle Washington Secured for Joint Ventu... -> Seattle: JV / Partnership, Seattle, score 52. Review potential JV relevance.
-- JV / Partnership - San Francisco / California - TruAmerica Multifamily Joint Venture Acquires Development Site in San Fransico -> California: JV / Partnership, San Francisco / California, score 50. Review potential JV relevance.
+- JV / Partnership - Virginia - DSC Partners, Marchetti Purchase 549,157 SF Office Portfolio in Metro Richmond -> Virginia: JV / Partnership, Virginia, score 45. Review potential JV relevance.
 
 ## Canonical Relationship Map
 
@@ -149,10 +148,10 @@ Longitudinal memory is available in `historical_memory_report.md`.
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 682
-- Canonical projects: 188
-- Duplicate project clusters: 120
-- Persistent assets tracked: 188
-- LA persistent asset watch items: 126
+- Raw project references: 661
+- Canonical projects: 175
+- Duplicate project clusters: 114
+- Persistent assets tracked: 175
+- LA persistent asset watch items: 109
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

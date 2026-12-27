@@ -1,6 +1,6 @@
 # 한국어 주간 전략 메모
 
-- 생성 시각: 2026-12-26 02:47:35
+- 생성 시각: 2026-12-27 02:17:53
 - 참고 원문 파일: `weekly_strategy_memo.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -11,11 +11,11 @@
 
 ## 시장 국면
 
+- Financing Stress: 기타 / 미확인, 아파트, 점수 100 (Tier 1 Executive Attention)
 - Selective Capital Re-entry: 기타 / 미확인, 아파트, 점수 100 (Tier 1 Executive Attention)
-- Supply Pressure: 기타 / 미확인, 아파트, 점수 100 (Tier 1 Executive Attention)
+- Supply Pressure: 기타 / 미확인, 아파트, 점수 100 (Tier 2 Strategic Review)
 - Developer Strategy Shift: 기타 / 미확인, 아파트, 점수 98 (Tier 2 Strategic Review)
-- Financing Stress: 기타 / 미확인, 아파트, 점수 98 (Tier 2 Strategic Review)
-- Policy / Entitlement Watch: 기타 / 미확인, 아파트, 점수 97 (Tier 3 Monitoring)
+- Policy / Entitlement Watch: 기타 / 미확인, 아파트, 점수 96 (Tier 3 Monitoring)
 
 ## 자본시장 / GP 동향
 

@@ -1,18 +1,18 @@
 # Trend Alerts
 
-Generated: 2026-12-26 02:47:56
+Generated: 2026-12-27 02:18:18
 
-- Latest run timestamp: 2026-12-26 02:47:35
-- Previous run timestamp: 2026-12-25 02:55:21
+- Latest run timestamp: 2026-12-27 02:17:53
+- Previous run timestamp: 2026-12-26 02:47:35
 
 ## Trend Metrics
 
 | Metric | Latest | Previous | Change | Percentage Change | Alert |
 | --- | ---: | ---: | ---: | ---: | --- |
-| Total article volume | 84 | 86 | -2 | -2.3% | Stable |
-| High-priority article volume | 48 | 52 | -4 | -7.7% | Stable |
-| Market-signal article volume | 30 | 35 | -5 | -14.3% | Stable |
-| Strategy-briefing article volume | 49 | 55 | -6 | -10.9% | Stable |
+| Total article volume | 84 | 84 | 0 | 0.0% | Stable |
+| High-priority article volume | 47 | 48 | -1 | -2.1% | Stable |
+| Market-signal article volume | 32 | 30 | 2 | 6.7% | Stable |
+| Strategy-briefing article volume | 50 | 49 | 1 | 2.0% | Stable |
 
 ## Interpretation for Strategy Team
 

@@ -1,6 +1,6 @@
 # 한국어 LA 개발 단계 Watch
 
-- 생성 시각: 2026-12-26 02:47:35
+- 생성 시각: 2026-12-27 02:17:53
 - 참고 원문 파일: `la_development_lifecycle_watch_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -10,17 +10,15 @@
 - Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Los Angeles, 어포더블 하우징, 점수 98 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
 - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: Los Angeles, 어포더블 하우징, 점수 97 (Building Permit / Construction Permit; Monitor permit status, financing, and construction-start readiness)
 - Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Los Angeles, 아파트, 점수 95 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange...: Los Angeles, 아파트, 점수 95 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
 - Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: Los Angeles, 어포더블 하우징, 점수 95 (Building Permit / Construction Permit; Monitor permit status, financing, and construction-start readiness)
+- General Project Signal - Los Angeles / California - $6.8M Financing Arranged for LA-Area Affordable PSH Communities: Los Angeles, 일반 주거, 점수 92 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
 - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: Los Angeles, 어포더블 하우징, 점수 92 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
 - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Los Angeles, 어포더블 하우징, 점수 92 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
-- General Project Signal - Los Angeles / California - $6.8M Financing Arranged for LA-Area Affordable PSH Communities: Los Angeles, 일반 주거, 점수 91 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
 - General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: Los Angeles, 아파트, 점수 91 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
-- Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: California, 어포더블 하우징, 점수 88 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
 
 ## 진행 / 정체 / 재등장 신호
 
-- Acquisition of Class A Multifamily Community in Seattle Washington Secured for Joint Venture: Los Angeles, 멀티패밀리, 점수 73 (Newly Detected Project; Unknown)
-- JV / Partnership - Seattle - Acquisition of Class A Multifamily Community in Seattle Washington Secured for Joint Ventu...: Los Angeles, 멀티패밀리, 점수 72 (Newly Detected Project; Unknown)
 - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: Los Angeles, 어포더블 하우징, 점수 65 (Same Stage Persistence; Stable)
 - Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: Los Angeles, 어포더블 하우징, 점수 64 (Same Stage Persistence; Stable)
 - Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments: Los Angeles, 아파트, 점수 63 (Same Stage Persistence; Stable)
@@ -29,6 +27,8 @@
 - Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Los Angeles, 어포더블 하우징, 점수 50 (Unknown Transition; Unknown)
 - Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: California, 어포더블 하우징, 점수 49 (Same Stage Persistence; Stable)
 - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills: Los Angeles, 아파트, 점수 49 (Same Stage Persistence; Stable)
+- Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Los Angeles, 아파트, 점수 49 (Unknown Transition; Unknown)
+- General Project Signal - Los Angeles / California - $6.8M Financing Arranged for LA-Area Affordable PSH Communities: Los Angeles, 일반 주거, 점수 49 (Unknown Transition; Unknown)
 
 ## 인허가 / 착공 / 리스업 타이밍
 

@@ -1,6 +1,6 @@
 # Opportunity Deduplication Report
 
-Generated: 2026-12-26 02:47:53
+Generated: 2026-12-27 02:18:15
 
 - Total duplicate clusters: 8
 - Opportunities removed via deduplication: 0
@@ -24,12 +24,14 @@ Generated: 2026-12-26 02:47:53
 ## Repeated GP Partnership Stories
 
 - Doral JV Eyeing Nearly 900 Apartment Units: Miami / Florida, 1 related row(s), opportunity score 83, distress score 0.
-- $6.8M Financing Arranged for LA-Area Affordable PSH Communities: Los Angeles / California, 1 related row(s), opportunity score 77, distress score 0.
+- Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Angeles Suburb: Los Angeles / California, 1 related row(s), opportunity score 81, distress score 0.
+- $6.8M Financing Arranged for LA-Area Affordable PSH Communities: Los Angeles / California, 1 related row(s), opportunity score 78, distress score 0.
+- Marcus & Millichap Brokers $27M Wisconsin Multifamily Sale: Other / Unknown, 1 related row(s), opportunity score 74, distress score 0.
+- Marcus & Millichap Brokers Sale of Multifamily Property in North Carolina: Other / Unknown, 1 related row(s), opportunity score 74, distress score 0.
 - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise Valley Mall: Phoenix / Arizona, 1 related row(s), opportunity score 74, distress score 0.
-- Institutional Property Advisors Closes Multifamily Portfolio Sale in Milford Connecticut: Connecticut, 1 related row(s), opportunity score 72, distress score 0.
-- IPA Brokers Sale and Arranges Financing for Multifamily Property in the Cultural District of Fort Worth Texas: Dallas / Texas, 1 related row(s), opportunity score 72, distress score 0.
-- Fresh renderings for One San Pedro and Alveare affordable housing: Los Angeles / California, 1 related row(s), opportunity score 63, distress score 0.
-- TruAmerica Multifamily Joint Venture Acquires Development Site in San Fransico: San Francisco / California, 1 related row(s), opportunity score 56, distress score 0.
+- Marcus & Millichap Brokers Sale of Mixed-Use Multifamily Property in Jersey City: Other / Unknown, 1 related row(s), opportunity score 73, distress score 0.
+- Institutional Property Advisors Closes Multifamily Portfolio Sale in Milford Connecticut: Connecticut, 1 related row(s), opportunity score 71, distress score 0.
+- Fresh renderings for One San Pedro and Alveare affordable housing: Los Angeles / California, 1 related row(s), opportunity score 64, distress score 0.
 - DSC Partners, Marchetti Purchase 549,157 SF Office Portfolio in Metro Richmond: Virginia, 1 related row(s), opportunity score 54, distress score 0.
 
 ## California / LA Duplicate Project Tracking

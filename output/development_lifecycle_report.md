@@ -1,19 +1,19 @@
 # Development Lifecycle Report
 
-Generated: 2026-12-26 02:47:55
+Generated: 2026-12-27 02:18:17
 
-- Total lifecycle records: 85
+- Total lifecycle records: 84
 
 ## Lifecycle Stage Distribution
 
-- Unknown Stage: 54
+- Unknown Stage: 57
 - Site Acquisition / Site Control: 14
 - Refinancing / Recapitalization: 4
-- Delivery / Opening: 4
 - Early Site Signal: 3
-- Entitlement Under Review: 3
 - Building Permit / Construction Permit: 2
+- Delivery / Opening: 2
 - Distressed / Stalled: 1
+- Entitlement Under Review: 1
 
 ## Top Development Timing Opportunities
 
@@ -22,11 +22,11 @@ Generated: 2026-12-26 02:47:55
 - Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Unknown Stage, Los Angeles / California, lifecycle_opportunity_score 98.
 - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: Building Permit / Construction Permit, Unknown, lifecycle_opportunity_score 97.
 - Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Unknown Stage, Atlanta, lifecycle_opportunity_score 95.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange...: Unknown Stage, Los Angeles, lifecycle_opportunity_score 95.
 - Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland: Building Permit / Construction Permit, Unknown, lifecycle_opportunity_score 95.
 - Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan: Refinancing / Recapitalization, Brooklyn, lifecycle_opportunity_score 94.
+- General Project Signal - Los Angeles / California - $6.8M Financing Arranged for LA-Area Affordable PSH Communities: Unknown Stage, Los Angeles, lifecycle_opportunity_score 92.
 - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: Site Acquisition / Site Control, Los Angeles, lifecycle_opportunity_score 92.
-- Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Site Acquisition / Site Control, Echo Park, lifecycle_opportunity_score 92.
-- Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project: Site Acquisition / Site Control, Brooklyn, lifecycle_opportunity_score 91.
 
 ## Top Lifecycle Risks
 
@@ -43,8 +43,6 @@ Generated: 2026-12-26 02:47:55
 
 ## Projects Under Entitlement / Planning
 
-- JV / Partnership - San Francisco / California - TruAmerica Multifamily Joint Venture Acquires Development Site in San Fransico: Entitlement Under Review, California, lifecycle_opportunity_score 70.
-- TruAmerica Multifamily Joint Venture Acquires Development Site in San Fransico: Entitlement Under Review, Unknown, lifecycle_opportunity_score 70.
 - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Under Review, Atlanta, lifecycle_opportunity_score 63.
 
 ## Construction-Ready / Construction-Start Signals
@@ -54,8 +52,6 @@ Generated: 2026-12-26 02:47:55
 
 ## Delivery / Lease-Up Signals
 
-- Acquisition of Class A Multifamily Community in Seattle Washington Secured for Joint Venture: Delivery / Opening, Bellevue, lifecycle_opportunity_score 80.
-- JV / Partnership - Seattle - Acquisition of Class A Multifamily Community in Seattle Washington Secured for Joint Ventu...: Delivery / Opening, Seattle, lifecycle_opportunity_score 75.
 - First New Multifamily Apartment Community Constructed in Watchung New Jersey in Nearly a Decade Delivering 230-Units: Delivery / Opening, Unknown, lifecycle_opportunity_score 54.
 - 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment: Delivery / Opening, Phoenix, lifecycle_opportunity_score 36.
 
@@ -82,19 +78,19 @@ Generated: 2026-12-26 02:47:55
 - Monitor lifecycle signal for repeated confirmation: Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park.
 - Monitor permit issuance, financing, and construction-start timing: Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland.
 - Monitor lifecycle signal for repeated confirmation: Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa.
+- Monitor lifecycle signal for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange....
 - Monitor permit issuance, financing, and construction-start timing: Entitlement / Permitting - Other / Unknown - Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland.
 - Track lender, maturity, debt terms, and recapitalization need: Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan.
-- Monitor lifecycle signal for repeated confirmation: Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 85
-- Newly detected projects: 15
+- Lifecycle transitions analyzed: 84
+- Newly detected projects: 7
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 46
+- LA lifecycle transition watch items: 41
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -102,11 +98,11 @@ Generated: 2026-12-26 02:47:55
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 682
-- Canonical projects: 188
-- Duplicate project clusters: 120
-- Persistent assets tracked: 188
-- LA persistent asset watch items: 126
+- Raw project references: 661
+- Canonical projects: 175
+- Duplicate project clusters: 114
+- Persistent assets tracked: 175
+- LA persistent asset watch items: 109
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -114,10 +110,10 @@ Generated: 2026-12-26 02:47:55
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 188
-- Institutional-grade signals: 18
-- High-confidence signals: 42
-- Weak/noisy signals: 115
-- High-confidence watchlist items: 42
+- Signals evaluated: 175
+- Institutional-grade signals: 17
+- High-confidence signals: 41
+- Weak/noisy signals: 102
+- High-confidence watchlist items: 41
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

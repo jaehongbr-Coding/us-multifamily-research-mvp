@@ -1,6 +1,6 @@
 # 한국어 GP Watchlist
 
-- 생성 시각: 2026-12-26 02:47:35
+- 생성 시각: 2026-12-27 02:17:53
 - 참고 원문 파일: `gp_watchlist_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -11,19 +11,19 @@
 - Greystar: 기타 / 미확인, 일반 주거, 점수 75 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - Holland Partner Group: 기타 / 미확인, 일반 주거, 점수 74 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - Berkadia: 기타 / 미확인, 일반 주거, 점수 73 (Tier 2 High Potential GP; Potential GP partnership candidate)
-- Arselle Investments: 기타 / 미확인, 일반 주거, 점수 71 (Tier 2 High Potential GP; Potential GP partnership candidate)
 - Downtown Office-to-Housing Conversion Residential: 기타 / 미확인, 일반 주거, 점수 68 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - CBRE: 기타 / 미확인, 일반 주거, 점수 68 (Tier 3 Monitoring GP; Capital market and pricing discovery reference)
 - EBSCO Real Estate: 기타 / 미확인, 일반 주거, 점수 64 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 - Austin Mixed-Income Apartment Project Dwight Capital: 기타 / 미확인, 일반 주거, 점수 62 (Tier 3 Monitoring GP; Potential GP partnership candidate)
+- JLL: 기타 / 미확인, 일반 주거, 점수 62 (Tier 3 Monitoring GP; Potential GP partnership candidate)
 
 ## 기관자본 연결성
 
 - Freddie Mac: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; Potential JV / Partnership Signal)
 - Greystar: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; Potential JV / Partnership Signal)
+- Marcus & Millichap: 기타 / 미확인, 아파트, 점수 100 (Capital Inflow; GP Capability Benchmark Signal)
 - Downtown Office-to-Housing Conversion Residential: 기타 / 미확인, 아파트, 점수 99 (Operational / Platform Investment; Potential JV / Partnership Signal)
 - Holland Partner Group: 기타 / 미확인, 어포더블 하우징, 점수 99 (Development Capital Deployment; Potential JV / Partnership Signal)
-- RPM Living Investments: 기타 / 미확인, 아파트, 점수 99 (Capital Inflow; Potential JV / Partnership Signal)
 
 ## JV / Partnership 가능성
 

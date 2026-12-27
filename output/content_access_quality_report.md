@@ -4,22 +4,22 @@ Limited articles are retained only as conservative title/lead-based evidence. Li
 
 ## Summary
 - Total articles: 84
-- Total limited_or_paywall articles: 18
+- Total limited_or_paywall articles: 16
 - suspicious_mismatch articles: 0
 - limited_or_paywall and suspicious_mismatch overlap: 0
-- Limited articles selected into Development Activity: 17
+- Limited articles selected into Development Activity: 15
 - Limited articles selected into GP / Capital Activity: 0
 - Limited articles selected into Representative Evidence: 0
 
 ## Limited Articles by Source
-- Urbanize LA: 10
-- SF YIMBY: 3
+- Urbanize LA: 9
 - Bisnow: 2
 - Connect CRE: 2
+- SF YIMBY: 2
 - Commercial Observer: 1
 
 ## Limited Articles by Display Section
-- Development Activity: 17
+- Development Activity: 15
 - Article Feed: 1
 
 ## Sample Limited Articles

@@ -1,6 +1,6 @@
 # Deal & Project Pipeline Report
 
-Generated: 2026-12-26 02:47:41
+Generated: 2026-12-27 02:17:59
 
 - Total deal/project signals found: 60
 - High deal intelligence count: 2
@@ -21,6 +21,7 @@ Generated: 2026-12-26 02:47:41
 ## California / LA Deal Watch
 
 - JV / Partnership - Los Angeles / California - Fresh renderings for One San Pedro and Alveare affordable housing: JV / Partnership, Los Angeles / California, score 75. GP partnership reference.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange...: Disposition / Exit, Los Angeles / California, score 73. Capital market signal.
 - Office-to-Residential Conversion - California - San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion: Office-to-Residential Conversion, California, score 69. Capital market signal.
 - General Project Signal - Los Angeles / California - $6.8M Financing Arranged for LA-Area Affordable PSH Communities: General Project Signal, Los Angeles / California, score 67. Capital market signal.
 - Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
@@ -28,7 +29,6 @@ Generated: 2026-12-26 02:47:41
 - JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: JV / Partnership, Los Angeles / California, score 65. Pricing benchmark.
 - Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: Entitlement / Permitting, California, score 63. Entitlement / zoning watch.
 - Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Acquisition, California, score 58. Entitlement / zoning watch.
-- JV / Partnership - San Francisco / California - TruAmerica Multifamily Joint Venture Acquires Development Site in San Fransico: JV / Partnership, San Francisco / California, score 48. GP partnership reference.
 
 ## GP / Developer Activity
 
@@ -40,8 +40,8 @@ Generated: 2026-12-26 02:47:41
 - JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: JV / Partnership, Miami / Florida, score 77. GP partnership reference.
 - Acquisition - Other / Unknown - Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop: Acquisition, Other / Unknown, score 75. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Acquisition, Atlanta / Georgia, score 74. Monitor only.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange...: Disposition / Exit, Los Angeles / California, score 73. Capital market signal.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
-- General Project Signal - Los Angeles / California - $6.8M Financing Arranged for LA-Area Affordable PSH Communities: General Project Signal, Los Angeles / California, score 67. Capital market signal.
 
 ## Financing / Refinancing Signals
 
@@ -51,10 +51,10 @@ Generated: 2026-12-26 02:47:41
 - Construction Financing - Miami / Florida - Work Underway on 208-Unit Aventura Rental Community: Construction Financing, Miami / Florida, score 75. Capital market signal.
 - Acquisition - Seattle - Stoneway Capital Acquires Apartment Community in Seattle for $25.2M: Acquisition, Seattle, score 74. Pricing benchmark.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Construction Financing, Atlanta / Georgia, score 73. Capital market signal.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange...: Disposition / Exit, Los Angeles / California, score 73. Capital market signal.
 - Office-to-Residential Conversion - California - San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion: Office-to-Residential Conversion, California, score 69. Capital market signal.
 - General Project Signal - Los Angeles / California - $6.8M Financing Arranged for LA-Area Affordable PSH Communities: General Project Signal, Los Angeles / California, score 67. Capital market signal.
 - Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments: Construction Financing, Miami / Florida, score 65. Capital market signal.
-- Construction Financing - Austin / Texas - River City Snags HUD Loan for Austin Mixed-Income Apartment Project: Construction Financing, Austin / Texas, score 65. Capital market signal.
 
 ## Project Pipeline / Supply Signals
 
@@ -88,11 +88,11 @@ Generated: 2026-12-26 02:47:41
 
 ## Deal / Project Signals By Residential Sector
 
-- Apartment: 34 deal/project signal(s)
+- Apartment: 36 deal/project signal(s)
 - Affordable Housing: 11 deal/project signal(s)
-- Multifamily: 6 deal/project signal(s)
-- General Residential: 5 deal/project signal(s)
-- Mixed-Use Residential: 2 deal/project signal(s)
+- Multifamily: 5 deal/project signal(s)
+- Mixed-Use Residential: 3 deal/project signal(s)
+- General Residential: 3 deal/project signal(s)
 - Senior Housing: 1 deal/project signal(s)
 - Office-to-Residential Conversion: 1 deal/project signal(s)
 

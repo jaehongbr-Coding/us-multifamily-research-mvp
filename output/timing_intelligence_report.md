@@ -1,8 +1,8 @@
 # Timing Intelligence Report
 
-Generated: 2026-12-26 02:47:53
+Generated: 2026-12-27 02:18:15
 
-- Total timing signals detected: 41
+- Total timing signals detected: 38
 
 ## Top Timing Signals
 
@@ -12,10 +12,10 @@ Generated: 2026-12-26 02:47:53
 - Office-to-Residential Conversion Timing in California: No explicit timing reference, score 73, Biweekly monitoring. Monitor sector-specific platform timing and potential partnership relevance.
 - Acquisition Window in Atlanta / Georgia: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Other / Unknown: No explicit timing reference, score 67, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
-- Office-to-Residential Conversion Timing in San Francisco / California: 2026, score 67, Weekly monitoring. Monitor sector-specific platform timing and potential partnership relevance.
 - Acquisition Window in Atlanta / Georgia: No explicit timing reference, score 66, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Phoenix / Arizona: No explicit timing reference, score 66, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 - Acquisition Window in Phoenix / Arizona: 2027, score 66, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
+- Acquisition Window in Seattle: No explicit timing reference, score 66, Biweekly monitoring. Monitor pricing evidence and possible acquisition outreach timing.
 
 ## Refinancing / Maturity Timing Watch
 
@@ -36,7 +36,7 @@ Generated: 2026-12-26 02:47:53
 - Entitlement / Permitting in Santa Monica / California: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Atlanta / Georgia: No explicit timing reference, score 60, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Other / Unknown: No explicit timing reference, score 60, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
-- Entitlement / Permitting in San Francisco / California: No explicit timing reference, score 56, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
+- Entitlement / Permitting in Los Angeles / California: No explicit timing reference, score 48, Monitor Only monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 
 ## Acquisition / Capital Re-entry Timing Watch
 
@@ -65,8 +65,8 @@ Generated: 2026-12-26 02:47:53
 
 - Monthly: 22 timing signal(s)
 - Biweekly: 12 timing signal(s)
-- Monitor Only: 4 timing signal(s)
-- Weekly: 3 timing signal(s)
+- Weekly: 2 timing signal(s)
+- Monitor Only: 2 timing signal(s)
 
 ## Implications for Woomi / Woomi Global
 
@@ -78,9 +78,9 @@ Generated: 2026-12-26 02:47:53
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 85
-- LA lifecycle watch items: 47
-- Stage mix: Unknown Stage: 54, Site Acquisition / Site Control: 14, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 4, Early Site Signal: 3
+- Lifecycle records: 84
+- LA lifecycle watch items: 42
+- Stage mix: Unknown Stage: 57, Site Acquisition / Site Control: 14, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 4, Early Site Signal: 3
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -88,10 +88,10 @@ Generated: 2026-12-26 02:47:53
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 85
-- Newly detected projects: 15
+- Lifecycle transitions analyzed: 84
+- Newly detected projects: 7
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 46
+- LA lifecycle transition watch items: 41
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 

@@ -1,6 +1,6 @@
 # Deal Fingerprint Report
 
-Generated: 2026-12-26 02:47:41
+Generated: 2026-12-27 02:17:59
 
 - Total canonical deals detected: 60
 - Duplicate clusters detected: 0
@@ -39,9 +39,9 @@ Generated: 2026-12-26 02:47:41
 - Acquisition - Berkadia - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 - Acquisition - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - RXR - New York: New York City / New York, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
 - Entitlement / Permitting - High Street Residential - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 - Entitlement / Permitting - Holland Partner Group - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
-- General Project Signal - Mill Creek Residential - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 80.
 
 ## Most Frequently Referenced Developments
 
@@ -52,9 +52,9 @@ Generated: 2026-12-26 02:47:41
 - Acquisition - Berkadia - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 - Acquisition - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - RXR - New York: New York City / New York, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
 - Entitlement / Permitting - High Street Residential - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 - Entitlement / Permitting - Holland Partner Group - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
-- General Project Signal - Mill Creek Residential - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 80.
 
 ## Highest-Confidence Canonical Events
 
@@ -65,6 +65,6 @@ Generated: 2026-12-26 02:47:41
 - Acquisition - Berkadia - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 - Acquisition - CBRE - Other / Unknown: Other / Unknown, 1 article(s), 1 source(s), confidence 80.
 - Construction Financing - RXR - New York: New York City / New York, 1 article(s), 1 source(s), confidence 80.
+- Disposition / Exit - Marcus & Millichap - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
 - Entitlement / Permitting - High Street Residential - Los Angeles: Atlanta / Georgia, 1 article(s), 1 source(s), confidence 80.
 - Entitlement / Permitting - Holland Partner Group - Los Angeles: Los Angeles / California, 1 article(s), 1 source(s), confidence 80.
-- General Project Signal - Mill Creek Residential - Sun Belt: Phoenix / Arizona, 1 article(s), 1 source(s), confidence 80.

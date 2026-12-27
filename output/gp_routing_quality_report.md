@@ -1,17 +1,17 @@
 # GP Routing Quality Report
 
-Generated: 2026-12-26 02:47:35
+Generated: 2026-12-27 02:17:53
 
 ## Summary
 - Total GP / Capital candidates: 42
-- Selected GP / Capital articles: 20
-- Debt Financing count: 10
+- Selected GP / Capital articles: 15
+- Debt Financing count: 9
 - Refinancing count: 0
 - Construction Financing count: 7
 - Acquisition Financing count: 1
 - Equity Transaction count: 0
 - Operator Activity count: 2
-- Other / Unknown market count: 33
+- Other / Unknown market count: 36
 
 ## Routing Regression Summary
 - Market Intelligence routed articles: 15
@@ -24,15 +24,16 @@ Generated: 2026-12-26 02:47:35
 - Routing rule: approval / entitlement wording takes priority over Site / Parcel when both appear.
 
 ## Activity Type Distribution
-- debt_financing: 10
-- disposition_exit: 10
+- disposition_exit: 13
+- debt_financing: 9
 - construction_financing: 7
-- joint_venture: 6
 - acquisition: 6
+- joint_venture: 4
 - asset_management_operator_activity: 2
 - acquisition_financing: 1
 
 ## Excluded from GP / Capital with Reason
+- Atlanta-Based Investment Firm Targets Well-Located Asset for Strategic Improvements and Long-Term Value Creation in Midtown | Yield PRO | asset strategy / development routing
 - Draper and Kramer Acquires 149-Unit Class A Apartment Community in Chicago’s West Loop | Yield PRO | asset strategy / development routing
 
 ## Top Unresolved Market Extraction Examples
@@ -54,17 +55,17 @@ Generated: 2026-12-26 02:47:35
 
 ## Sample Selected GP / Capital Articles
 - San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion | joint_venture | California | Commercial Observer
-- RXR Backs Cypress Hills Multifamily with $99M Bridge Loan | construction_financing | New York City / New York | Connect CRE Apartments
 - River City Snags HUD Loan for Austin Mixed-Income Apartment Project | construction_financing | Austin / Texas | Connect CRE Texas
 - Work Underway on 208-Unit Aventura Rental Community | construction_financing | Miami / Florida | Connect CRE South Florida
 - Northwind Closes $77.5M Financing for Biscayne Bay Condos/Hotel | debt_financing | Miami / Florida | Connect CRE South Florida
 - Doral JV Eyeing Nearly 900 Apartment Units | joint_venture | Miami / Florida | Connect CRE South Florida
 - ORIX Inks $83M Loan to Buy Buckhead Apartment Property | acquisition | Atlanta / Georgia | Connect CRE Atlanta
-- Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal | joint_venture | Los Angeles / California | Connect CRE California
 - Stoneway Capital Acquires Apartment Community in Seattle for $25.2M | acquisition | Seattle | REBusiness Online
 - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M | disposition_exit | Phoenix / Arizona | Connect CRE Phoenix
 - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa | acquisition | Atlanta / Georgia | Connect CRE Apartments
 - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments | construction_financing | Miami / Florida | Connect CRE Apartments
 - Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project | construction_financing | New York City / New York | Commercial Observer
-- TruAmerica Multifamily Joint Venture Acquires Development Site in San Fransico | joint_venture | San Francisco / California | Yield PRO
 - $6.8M Financing Arranged for LA-Area Affordable PSH Communities | debt_financing | Los Angeles / California | Yield PRO
+- Florida People & Companies, January 4, 2027 | acquisition_financing | Phoenix / Arizona | Connect CRE
+- First New Multifamily Apartment Community Constructed in Watchung New Jersey in Nearly a Decade Delivering 230-Units | asset_management_operator_activity | Other / Unknown | Yield PRO
+- DSC Partners, Marchetti Purchase 549,157 SF Office Portfolio in Metro Richmond | joint_venture | Virginia | REBusiness Online

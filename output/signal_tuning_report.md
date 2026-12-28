@@ -1,6 +1,6 @@
 # Signal Tuning Report
 
-Generated: 2026-12-27 02:17:53
+Generated: 2026-12-28 02:42:16
 
 ## Top Strategic Relevance Articles
 
@@ -42,7 +42,7 @@ Generated: 2026-12-27 02:17:53
 ## Financing Bias Observations
 
 - Financing-oriented articles: 24
-- Development / sponsor behavior articles: 42
+- Development / sponsor behavior articles: 38
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

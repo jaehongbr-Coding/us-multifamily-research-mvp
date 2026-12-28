@@ -1,8 +1,8 @@
 # Distress Watchlist Report
 
-Generated: 2026-12-27 02:18:15
+Generated: 2026-12-28 02:42:39
 
-- Total distress signals: 8
+- Total distress signals: 7
 
 ## Top Distress Watch Items
 
@@ -11,7 +11,6 @@ Generated: 2026-12-27 02:18:15
 - distressed sale in Los Angeles / California: JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal, score 62. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Work Underway on 208-Unit Aventura Rental Community, score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments, score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project, score 59. Monitor for repeated distress signals.
 - construction loan gap in Austin / Texas: Construction Financing - Austin / Texas - River City Snags HUD Loan for Austin Mixed-Income Apartment Project, score 56. Monitor for repeated distress signals.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments, score 56. Monitor for repeated distress signals.
 
@@ -25,7 +24,6 @@ Generated: 2026-12-27 02:18:15
 - construction loan gap in Atlanta / Georgia: Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community, score 63. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Work Underway on 208-Unit Aventura Rental Community, score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments, score 60. Track debt maturity, lender exposure, sponsor stress, and recapitalization options.
-- construction loan gap in New York City / New York: Construction Financing - New York City / New York - Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project, score 59. Monitor for repeated distress signals.
 - construction loan gap in Austin / Texas: Construction Financing - Austin / Texas - River City Snags HUD Loan for Austin Mixed-Income Apartment Project, score 56. Monitor for repeated distress signals.
 - construction loan gap in Miami / Florida: Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments, score 56. Monitor for repeated distress signals.
 
@@ -50,7 +48,7 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 ## Market Concentration of Distress Signals
 
 - Miami / Florida: 3 distress signal(s)
-- New York City / New York: 2 distress signal(s)
+- New York City / New York: 1 distress signal(s)
 - Atlanta / Georgia: 1 distress signal(s)
 - Los Angeles / California: 1 distress signal(s)
 - Austin / Texas: 1 distress signal(s)
@@ -71,9 +69,9 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 84
+- Lifecycle records: 81
 - LA lifecycle watch items: 42
-- Stage mix: Unknown Stage: 57, Site Acquisition / Site Control: 14, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 4, Early Site Signal: 3
+- Stage mix: Unknown Stage: 58, Site Acquisition / Site Control: 12, Refinancing / Recapitalization: 3, Early Site Signal: 5, Distressed / Stalled: 1
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -81,7 +79,7 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 84
+- Lifecycle transitions analyzed: 81
 - Newly detected projects: 7
 - Forward progression projects: 0
 - Possible stalled projects: 1
@@ -93,11 +91,11 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 661
-- Canonical projects: 175
-- Duplicate project clusters: 114
-- Persistent assets tracked: 175
-- LA persistent asset watch items: 109
+- Raw project references: 637
+- Canonical projects: 165
+- Duplicate project clusters: 106
+- Persistent assets tracked: 165
+- LA persistent asset watch items: 105
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -105,10 +103,10 @@ This helps avoid counting repeated refinancing or stalled-project coverage as se
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 175
-- Institutional-grade signals: 17
-- High-confidence signals: 41
-- Weak/noisy signals: 102
-- High-confidence watchlist items: 41
+- Signals evaluated: 165
+- Institutional-grade signals: 16
+- High-confidence signals: 38
+- Weak/noisy signals: 100
+- High-confidence watchlist items: 38
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

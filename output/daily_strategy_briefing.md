@@ -1,29 +1,29 @@
 # US Multifamily Daily Strategy Briefing
 
-Generated: 2026-12-27 02:17:55
+Generated: 2026-12-28 02:42:17
 
 ## Hero Market View
 
-오늘 시장은 Los Angeles / California 관찰을 중심으로 개발 / 인허가 activity이 다소 약화되는 모습입니다. 동시에 financing / refinancing 부담도 보조 신호로 확인됩니다. 오늘 새 evidence에서는 JV / partnership 신호 · 인허가 / entitlement 흐름 · office-to-residential 전환이 함께 관찰됩니다. 투자 결론보다는 source 다양성, 실제 거래/개발 evidence, 반복 노출 여부를 함께 확인해야 합니다.
+오늘 시장은 Los Angeles / California 관찰을 중심으로 개발 / 인허가 activity이 반복 관찰되는 모습입니다. 동시에 financing / refinancing 부담도 보조 신호로 확인됩니다. 오늘 새 evidence에서는 JV / partnership 신호 · 인허가 / entitlement 흐름 · office-to-residential 전환이 함께 관찰됩니다. 투자 결론보다는 source 다양성, 실제 거래/개발 evidence, 반복 노출 여부를 함께 확인해야 합니다.
 
 ## Why It Matters
 
-- 개발 / 인허가 activity 관련 기사가 11건 포착됐고, source 다양성은 5개로 측정됩니다.
+- 개발 / 인허가 activity 관련 기사가 9건 포착됐고, source 다양성은 5개로 측정됩니다.
 - Daily Mentioned Market은 Los Angeles / California이지만, 단순 기사 수보다 source 다양성, 반복 여부, duplicate risk를 함께 봐야 합니다.
 - 다만 보수적으로 해석해도 해당 signal은 오늘 briefing에서 우선 확인할 만합니다.
 
 ## Key Market Signals
 
-- 개발 / 인허가 activity: 11 article(s), 5 source(s), 5 market(s), weakening, confidence: moderate confidence.
-- financing / refinancing 부담: 38 article(s), 15 source(s), 12 market(s), stable, confidence: moderate confidence.
-- 기관 자본 흐름: 33 article(s), 15 source(s), 11 market(s), stable, confidence: moderate confidence.
+- 개발 / 인허가 activity: 9 article(s), 5 source(s), 5 market(s), stable, confidence: moderate confidence.
+- financing / refinancing 부담: 36 article(s), 15 source(s), 12 market(s), stable, confidence: moderate confidence.
+- 기관 자본 흐름: 31 article(s), 15 source(s), 11 market(s), stable, confidence: moderate confidence.
 
 ## Market Interpretation
 
-- Capital flow: 33건의 자본 흐름 signal이 포착됐고 15개 source가 확인됩니다.
+- Capital flow: 31건의 자본 흐름 signal이 포착됐고 15개 source가 확인됩니다.
 - Development: 개발 / 인허가 signal이 Los Angeles / California 중심으로 반복 관찰됩니다.
 - Financing: refinancing 및 debt 관련 signal이 stable 상태로 관찰됩니다.
-- Supply / demand: 26건 포착됐지만 watch only로 관리합니다.
+- Supply / demand: 25건 포착됐지만 watch only로 관리합니다.
 
 ## Woomi Checkpoints
 
@@ -36,14 +36,14 @@ Generated: 2026-12-27 02:17:55
 - Daily Mentioned Market: Los Angeles / California
 - Weekly Momentum Market: Los Angeles / California
 - Weekly Momentum Driver: financing / refinancing 부담, 기관 자본 흐름, 공급 / 임대시장 압력
-- Total saved articles: 84
+- Total saved articles: 82
 - Market-signal article count: 32
-- Strategy-briefing article count: 50
+- Strategy-briefing article count: 49
 
 ## Representative Evidence
 
-- Atlanta-Based Investment Firm Targets Well-Located Asset for Strategic Improvements and Long-Term Value Creation in Midtown (Yield PRO, Atlanta / Georgia): sponsor expansion; institutional acquisition behavior
-- HudsonPoint Group Buys Lower East Side Apartments for $29M (Commercial Observer, New York City / New York): institutional acquisition behavior
-- Stoneway Capital Acquires Apartment Community in Seattle for $25.2M (REBusiness Online, Seattle): institutional acquisition behavior
-- Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington (REBusiness Online, Seattle): institutional acquisition behavior
-- GreenMars Will Expand Adaptive Reuse of Former Nasson College Campus (Connect CRE Apartments, Other / Unknown): sponsor expansion; entitlement persistence; classification confidence penalty
+- RXR Backs Cypress Hills Multifamily with $99M Bridge Loan (Connect CRE Apartments, New York City / New York): lease-up or absorption behavior; large-scale refinance tied to strategy
+- Florida People & Companies, January 4, 2027 (Connect CRE, Phoenix / Arizona): institutional acquisition behavior
+- 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa (Connect CRE Apartments, Atlanta / Georgia): institutional acquisition behavior
+- Colliers Arranges $31M Sale of Luxury Apartment Complex in Tonka Bay, Minnesota (REBusiness Online, Other / Unknown): institutional acquisition behavior
+- Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop (REBusiness Online, Other / Unknown): institutional acquisition behavior

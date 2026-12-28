@@ -3,7 +3,7 @@
 Limited articles are retained only as conservative title/lead-based evidence. Limited access is tracked separately from article identity mismatches.
 
 ## Summary
-- Total articles: 84
+- Total articles: 82
 - Total limited_or_paywall articles: 16
 - suspicious_mismatch articles: 0
 - limited_or_paywall and suspicious_mismatch overlap: 0
@@ -29,12 +29,12 @@ Limited articles are retained only as conservative title/lead-based evidence. Li
 - 66 apartments in the works at 324 Douglas St. in Echo Park | Urbanize LA | Development Activity | unknown confidence
 - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park | Urbanize LA | Development Activity | low confidence
 - Eight-story, 137-unit apartment building planned at 1637 Stanford St. in Santa Monica | Urbanize LA | Development Activity | unknown confidence
-- 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills | Urbanize LA | Development Activity | unknown confidence
 - Weidner Pays $96.3M for Seattle Apartment Tower, 26% Below Prior Sale | Connect CRE | Development Activity | unknown confidence
 - 240-Unit Apartment Project Set To Break Ground: The Chicago Deal Sheet | Bisnow | Development Activity | unknown confidence
 - Rendering vs. Reality: 43 apartments at 3527 S. Hughes Ave. in Palms | Urbanize LA | Development Activity | unknown confidence
-- Building Permits Issued For 500 Lake Park Avenue in Grand Lake, Oakland | SF YIMBY | Development Activity | low confidence
 - Greystar and Whitman Peterson Break Ground on 227-Unit North Las Vegas Development | Connect CRE | Development Activity | unknown confidence
+- SFYIMBY Year in Review: June 2026 | SF YIMBY | Development Activity | unknown confidence
+- SFYIMBY Year in Review: August 2026 | SF YIMBY | Development Activity | unknown confidence
 
 ## Notes
 - `limited_or_paywall` is an access status, not an article identity failure.

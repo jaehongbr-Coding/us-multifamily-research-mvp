@@ -1,6 +1,6 @@
 # Executive Priority Brief
 
-Generated: 2026-12-27 02:17:59
+Generated: 2026-12-28 02:42:23
 
 ## Top 3 Executive Priorities
 
@@ -16,7 +16,7 @@ Generated: 2026-12-27 02:17:59
 | 2 | Selective Capital Re-entry | 100 | Tier 1 Executive Attention | Investment Team; Strategy Team; Executive Committee; US Local Team | This Week |
 | 3 | Supply Pressure | 100 | Tier 2 Strategic Review | Investment Team; Development Team; US Local Team | This Week |
 | 4 | Developer Strategy Shift | 98 | Tier 2 Strategic Review | Strategy Team; Development Team; US Local Team | This Week |
-| 5 | Policy / Entitlement Watch | 96 | Tier 3 Monitoring | Development Team; US Local Team; Strategy Team | This Week |
+| 5 | Policy / Entitlement Watch | 89 | Tier 3 Monitoring | Development Team; US Local Team; Strategy Team | This Week |
 | 6 | Construction Cost Pressure | 43 | Tier 3 Monitoring | Development Team; Investment Team; US Local Team | Monthly Monitoring |
 
 ## Tier 1 Executive Attention
@@ -31,7 +31,7 @@ Generated: 2026-12-27 02:17:59
 
 ## Monitoring Items
 
-- Rank 5: Policy / Entitlement Watch (96). Policy and entitlement signals should be monitored because they may affect approvals, zoning strategy, and local development feasibility. Owner: Development Team; US Local Team; Strategy Team. Timing: This Week.
+- Rank 5: Policy / Entitlement Watch (89). Policy and entitlement signals should be monitored because they may affect approvals, zoning strategy, and local development feasibility. Owner: Development Team; US Local Team; Strategy Team. Timing: This Week.
 - Rank 6: Construction Cost Pressure (43). Construction cost signals should be reviewed because they may affect feasibility, contingencies, and value engineering. Owner: Development Team; Investment Team; US Local Team. Timing: Monthly Monitoring.
 
 ## Scenario Context
@@ -49,19 +49,19 @@ Sun Belt, Texas, Southeast, or related growth-market signals appear in the curre
 
 Developer and GP platform intelligence is available in `gp_intelligence_report.md`.
 - Greystar: Immediate Watch, acquisition; JV / partnership; operational technology / AI adoption, monitor JV activity.
-- Marcus & Millichap: Immediate Watch, acquisition; disposition / exit; operational technology / AI adoption, track construction innovation strategy.
 - CBRE: Immediate Watch, acquisition; disposition / exit; refinancing; operational technology / AI adoption, track refinancing pipeline.
-- Freddie Mac: Immediate Watch, acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption, monitor JV activity.
 - Stoneway Capital: Immediate Watch, acquisition; disposition / exit; refinancing; operational technology / AI adoption, track refinancing pipeline.
+- Bell Partners: Immediate Watch, development start; JV / partnership; operational technology / AI adoption, monitor JV activity.
+- Marcus & Millichap: Immediate Watch, disposition / exit; operational technology / AI adoption, track construction innovation strategy.
 
 ## Institutional Relationship Context
 
 Institutional relationship and capital-flow intelligence is available in `institutional_relationship_report.md`.
 Use that report to compare GP partnership, pricing discovery, and capital partner tracking signals.
 
-- Freddie Mac: Potential JV / Partnership Signal, Capital Inflow, score 100.
 - Greystar: Potential JV / Partnership Signal, Capital Inflow, score 100.
-- Marcus & Millichap: GP Capability Benchmark Signal, Capital Inflow, score 100.
+- Downtown Office-to-Housing Conversion Residential: Potential JV / Partnership Signal, Operational / Platform Investment, score 99.
+- Holland Partner Group: Potential JV / Partnership Signal, Development Capital Deployment, score 99.
 
 ## Deal / Project Pipeline Context
 
@@ -87,9 +87,9 @@ Sector-level residential coverage is available in `residential_sector_report.md`
 ## Emerging GP Watchlist Summary
 
 Emerging GP ranking and partnership watchlist signals are available in `gp_watchlist_report.md`.
-- Freddie Mac: Tier 2 High Potential GP, score 76, Potential GP partnership candidate.
 - RPM Living Investments: Tier 2 High Potential GP, score 76, Potential GP partnership candidate.
 - Greystar: Tier 2 High Potential GP, score 75, Potential GP partnership candidate.
+- Holland Partner Group: Tier 2 High Potential GP, score 74, Potential GP partnership candidate.
 
 ## Historical Persistence Summary
 
@@ -121,9 +121,9 @@ LA submarket watch is available in `la_submarket_watch_report.md`.
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 84
+- Lifecycle records: 81
 - LA lifecycle watch items: 42
-- Stage mix: Unknown Stage: 57, Site Acquisition / Site Control: 14, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 4, Early Site Signal: 3
+- Stage mix: Unknown Stage: 58, Site Acquisition / Site Control: 12, Refinancing / Recapitalization: 3, Early Site Signal: 5, Distressed / Stalled: 1
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -131,7 +131,7 @@ LA submarket watch is available in `la_submarket_watch_report.md`.
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 84
+- Lifecycle transitions analyzed: 81
 - Newly detected projects: 7
 - Forward progression projects: 0
 - Possible stalled projects: 1
@@ -143,11 +143,11 @@ LA submarket watch is available in `la_submarket_watch_report.md`.
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 661
-- Canonical projects: 175
-- Duplicate project clusters: 114
-- Persistent assets tracked: 175
-- LA persistent asset watch items: 109
+- Raw project references: 637
+- Canonical projects: 165
+- Duplicate project clusters: 106
+- Persistent assets tracked: 165
+- LA persistent asset watch items: 105
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -155,11 +155,11 @@ LA submarket watch is available in `la_submarket_watch_report.md`.
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 175
-- Institutional-grade signals: 17
-- High-confidence signals: 41
-- Weak/noisy signals: 102
-- High-confidence watchlist items: 41
+- Signals evaluated: 165
+- Institutional-grade signals: 16
+- High-confidence signals: 38
+- Weak/noisy signals: 100
+- High-confidence watchlist items: 38
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 
 
@@ -168,7 +168,7 @@ LA submarket watch is available in `la_submarket_watch_report.md`.
 ## Dashboard Summary
 
 - Dashboard cards: 38
-- Dashboard watchlist items: 96
+- Dashboard watchlist items: 95
 - Recommended focus: Review Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property and related high-confidence project signals.
 - Start with `executive_dashboard_brief.md`, then review `dashboard_cards.csv` and `dashboard_watchlists.csv` for future dashboard inputs.
 

@@ -1,6 +1,6 @@
 # Market Entry Window Report
 
-Generated: 2026-12-27 02:18:15
+Generated: 2026-12-28 02:42:39
 
 ## Top Market Entry Windows
 
@@ -65,9 +65,9 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 84
+- Lifecycle records: 81
 - LA lifecycle watch items: 42
-- Stage mix: Unknown Stage: 57, Site Acquisition / Site Control: 14, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 4, Early Site Signal: 3
+- Stage mix: Unknown Stage: 58, Site Acquisition / Site Control: 12, Refinancing / Recapitalization: 3, Early Site Signal: 5, Distressed / Stalled: 1
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -75,7 +75,7 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 84
+- Lifecycle transitions analyzed: 81
 - Newly detected projects: 7
 - Forward progression projects: 0
 - Possible stalled projects: 1

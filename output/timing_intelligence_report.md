@@ -1,8 +1,8 @@
 # Timing Intelligence Report
 
-Generated: 2026-12-27 02:18:15
+Generated: 2026-12-28 02:42:39
 
-- Total timing signals detected: 38
+- Total timing signals detected: 35
 
 ## Top Timing Signals
 
@@ -32,10 +32,8 @@ Generated: 2026-12-27 02:18:15
 - Entitlement / Permitting in California: No explicit timing reference, score 73, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Los Angeles / California: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Los Angeles / California: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
-- Entitlement / Permitting in Los Angeles / California: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Santa Monica / California: No explicit timing reference, score 65, Biweekly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Atlanta / Georgia: No explicit timing reference, score 60, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
-- Entitlement / Permitting in Other / Unknown: No explicit timing reference, score 60, Monthly monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 - Entitlement / Permitting in Los Angeles / California: No explicit timing reference, score 48, Monitor Only monitoring. Track entitlement, zoning, permitting, and public-agency milestones.
 
 ## Acquisition / Capital Re-entry Timing Watch
@@ -63,8 +61,8 @@ Generated: 2026-12-27 02:18:15
 
 ## Recommended Monitoring Cadence
 
-- Monthly: 22 timing signal(s)
-- Biweekly: 12 timing signal(s)
+- Monthly: 20 timing signal(s)
+- Biweekly: 11 timing signal(s)
 - Weekly: 2 timing signal(s)
 - Monitor Only: 2 timing signal(s)
 
@@ -78,9 +76,9 @@ Generated: 2026-12-27 02:18:15
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 84
+- Lifecycle records: 81
 - LA lifecycle watch items: 42
-- Stage mix: Unknown Stage: 57, Site Acquisition / Site Control: 14, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 4, Early Site Signal: 3
+- Stage mix: Unknown Stage: 58, Site Acquisition / Site Control: 12, Refinancing / Recapitalization: 3, Early Site Signal: 5, Distressed / Stalled: 1
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -88,7 +86,7 @@ Generated: 2026-12-27 02:18:15
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 84
+- Lifecycle transitions analyzed: 81
 - Newly detected projects: 7
 - Forward progression projects: 0
 - Possible stalled projects: 1

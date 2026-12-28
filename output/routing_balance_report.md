@@ -1,14 +1,14 @@
 # Routing Balance Report
 
 - Market Intelligence count: 15
-- Development Activity count: 62
-- GP / Capital Activity count: 2
+- Development Activity count: 61
+- GP / Capital Activity count: 1
 - Excluded count: 2
 - Rent/Demand candidate count: 6
-- Project anchor article count: 58
-- Development-excluded transaction article count: 3
+- Project anchor article count: 57
+- Development-excluded transaction article count: 2
 - Low-value promotional excluded count: 2
-- Site / Parcel positive candidates count: 8
+- Site / Parcel positive candidates count: 6
 - Site / Parcel excluded transaction count: 0
 - Source missing count: 0
 - Market missing count: 0
@@ -29,9 +29,7 @@
 ## Site / Parcel Included Examples
 - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte | Development Activity | site/parcel signal with project anchor: city-owned site
 - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park | Development Activity | site/parcel signal with project anchor: former site
-- 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills | Development Activity | site/parcel signal with project anchor: parcel
 - Doral JV Eyeing Nearly 900 Apartment Units | Development Activity | site/parcel signal with project anchor: plans to build
-- Goldman Sachs Provides $27M Construction Loan for Brooklyn Affordable Housing Project | Development Activity | site/parcel signal with project anchor: to build
 - 240-Unit Apartment Project Set To Break Ground: The Chicago Deal Sheet | Development Activity | site/parcel signal with project anchor: acres + development/site signal
 - High Street Greenlit for 350 Atlanta Apartment Units | Development Activity | site/parcel signal with project anchor: acres + development/site signal
 - Google plans 268,000sf development at 5905 Campus Center Dr. in Playa Vista | Development Activity | site/parcel signal with project anchor: acres + development/site signal
@@ -48,5 +46,5 @@
 - 66 apartments in the works at 324 Douglas St. in Echo Park | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (unit/site count: 66 apartments; address/street: 324 douglas st; execution milestone: proposed; project/asset term: project)
 - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (unit/site count: 166 apartments; address/street: 1911 sunset blvd; site/parcel signal: site; project/asset term: project)
 - Eight-story, 137-unit apartment building planned at 1637 Stanford St. in Santa Monica | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (unit/site count: 137-unit; address/street: 1637 stanford st; project/asset term: project)
-- 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (unit/site count: 44 apartments; address/street: 4529 don ricardo dr; site/parcel signal: parcel; project/asset term: development)
 - Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 149-unit; address/street: 922 w. washington blvd; project/asset term: community)
+- RXR Backs Cypress Hills Multifamily with $99M Bridge Loan | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 13-story; execution milestone: lease-up; project/asset term: apartments; project financing tied to anchor: construction financing)

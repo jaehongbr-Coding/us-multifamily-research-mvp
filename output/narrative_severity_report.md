@@ -1,6 +1,6 @@
 # Narrative Severity Report
 
-Generated: 2026-12-27 02:17:58
+Generated: 2026-12-28 02:42:22
 
 - Top severity regime: Selective Capital Re-entry (100)
 - Top conviction regime: Selective Capital Re-entry (100)
@@ -10,19 +10,19 @@ Generated: 2026-12-27 02:17:58
 | Regime | Severity | Conviction | Urgency | Risk / Opportunity |
 | --- | ---: | ---: | --- | --- |
 | Selective Capital Re-entry | 100 | 100 | Immediate Attention | Opportunity / Pricing Signal |
-| Financing Stress | 100 | 89 | Immediate Attention | Risk |
+| Financing Stress | 100 | 86 | Immediate Attention | Risk |
 | Supply Pressure | 100 | 86 | Immediate Attention | Risk |
 | Developer Strategy Shift | 91 | 92 | Immediate Attention | Opportunity / Capability Signal |
-| Policy / Entitlement Watch | 90 | 74 | Immediate Attention | Risk / Opportunity |
+| Policy / Entitlement Watch | 86 | 64 | Review This Week | Risk / Opportunity |
 | Construction Cost Pressure | 33 | 50 | Background | Risk |
 
 ## Key Evidence
 
-- Selective Capital Re-entry: supporting articles: 27; high-priority supporting articles: 24; supporting articles with extracted numbers: 22; momentum: Stable; Institutional Flow articles: 23; Deal Size Signal articles: 12; Institutional player mentions: 7
-- Financing Stress: supporting articles: 22; high-priority supporting articles: 19; supporting articles with extracted numbers: 20; momentum: Improving; Financing Risk articles: 19; Financing/cap-rate market signals: 4; Financing matched-keyword articles: 17
-- Supply Pressure: supporting articles: 9; high-priority supporting articles: 9; supporting articles with extracted numbers: 8; momentum: Stable; Supply Pressure articles: 6; Supply/vacancy/concession signals: 4; Supply matched-keyword articles: 6
-- Developer Strategy Shift: supporting articles: 28; high-priority supporting articles: 28; supporting articles with extracted numbers: 21; momentum: Stable; Developer Strategy articles: 28; Developer matched-keyword articles: 7; Must Read articles: 34
-- Policy / Entitlement Watch: supporting articles: 7; high-priority supporting articles: 7; supporting articles with extracted numbers: 5; momentum: Stable; Regulation Risk articles: 5; Policy matched-keyword articles: 7; California / Los Angeles focus count: 2
+- Selective Capital Re-entry: supporting articles: 26; high-priority supporting articles: 23; supporting articles with extracted numbers: 21; momentum: Stable; Institutional Flow articles: 22; Deal Size Signal articles: 12; Institutional player mentions: 6
+- Financing Stress: supporting articles: 21; high-priority supporting articles: 18; supporting articles with extracted numbers: 18; momentum: Stable; Financing Risk articles: 19; Financing/cap-rate market signals: 4; Financing matched-keyword articles: 14
+- Supply Pressure: supporting articles: 10; high-priority supporting articles: 9; supporting articles with extracted numbers: 9; momentum: Stable; Supply Pressure articles: 6; Supply/vacancy/concession signals: 5; Supply matched-keyword articles: 6
+- Developer Strategy Shift: supporting articles: 27; high-priority supporting articles: 26; supporting articles with extracted numbers: 18; momentum: Stable; Developer Strategy articles: 27; Developer matched-keyword articles: 8; Must Read articles: 33
+- Policy / Entitlement Watch: supporting articles: 5; high-priority supporting articles: 5; supporting articles with extracted numbers: 3; momentum: Stable; Regulation Risk articles: 4; Policy matched-keyword articles: 5; California / Los Angeles focus count: 3
 - Construction Cost Pressure: supporting articles: 3; high-priority supporting articles: 3; supporting articles with extracted numbers: 2; momentum: Stable; Cost Control articles: 1; Construction Cost Signal articles: 0; Cost matched-keyword articles: 3
 
 ## Implications for Woomi / Woomi Global
@@ -36,7 +36,10 @@ Generated: 2026-12-27 02:17:58
 ### Immediate Attention
 
 - Selective Capital Re-entry: severity 100, conviction 100.
-- Financing Stress: severity 100, conviction 89.
+- Financing Stress: severity 100, conviction 86.
 - Supply Pressure: severity 100, conviction 86.
 - Developer Strategy Shift: severity 91, conviction 92.
-- Policy / Entitlement Watch: severity 90, conviction 74.
+
+### Review This Week
+
+- Policy / Entitlement Watch: severity 86, conviction 64.

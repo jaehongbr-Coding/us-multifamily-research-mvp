@@ -1,6 +1,6 @@
 # Regime Momentum Report
 
-Generated: 2026-12-27 02:17:58
+Generated: 2026-12-28 02:42:22
 
 - Top regime by final_score: Selective Capital Re-entry (89)
 - Second regime by final_score: Financing Stress (87)
@@ -11,9 +11,9 @@ Generated: 2026-12-27 02:17:58
 | Regime | Previous Score | Latest Score | Change | Momentum |
 | --- | ---: | ---: | ---: | --- |
 | Selective Capital Re-entry | 89 | 89 | 0 | Stable |
-| Financing Stress | 81 | 87 | 6 | Improving |
+| Financing Stress | 87 | 87 | 0 | Stable |
 | Supply Pressure | 82 | 82 | 0 | Stable |
-| Policy / Entitlement Watch | 63 | 63 | 0 | Stable |
+| Policy / Entitlement Watch | 63 | 65 | 2 | Stable |
 | Developer Strategy Shift | 59 | 59 | 0 | Stable |
 | Construction Cost Pressure | 19 | 19 | 0 | Stable |
 | Stable Monitoring Environment | 0 | 0 | 0 | Stable |

@@ -1,10 +1,10 @@
 # GP / Capital Entity Quality Report
 
-Generated: 2026-12-27 02:17:59
+Generated: 2026-12-28 02:42:23
 
 ## Summary
 
-- Total GP/Capital articles: 42
+- Total GP/Capital articles: 40
 - Participant not identified: 13
 - Dictionary match: 14
 - Title fallback / headline extraction: 4

@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-27 02:18:17
+Generated: 2026-12-28 02:42:41
 
-- Total raw project references: 661
-- Total canonical projects: 175
-- Duplicate project clusters: 114
-- High-confidence project identities: 661
+- Total raw project references: 637
+- Total canonical projects: 165
+- Duplicate project clusters: 106
+- High-confidence project identities: 637
 - Low-confidence identities needing review: 0
-- LA / California project references: 404
+- LA / California project references: 394
 
 ## Top Repeated Projects
 
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 45 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 45 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 45 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 45 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 45 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 45 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 45 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 45 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 45 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 45 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 47 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 47 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 47 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 47 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 47 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 47 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 47 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 47 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 47 occurrence(s), confidence 80.
+- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 47 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

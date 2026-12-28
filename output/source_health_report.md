@@ -1,6 +1,6 @@
 # Source Health Report
 
-Generated: 2026-12-27 02:17:55
+Generated: 2026-12-28 02:42:17
 
 - Total sources attempted: 163
 - Working sources: 23
@@ -12,8 +12,8 @@ Generated: 2026-12-27 02:17:55
 
 - Multifamily Dive (Core Multifamily News): 3 saved article(s).
 - Multifamily Executive (Core Multifamily News): 3 saved article(s).
-- Yield PRO (Core Multifamily News): 10 saved article(s).
-- Commercial Observer (Core Multifamily News): 4 saved article(s).
+- Yield PRO (Core Multifamily News): 9 saved article(s).
+- Commercial Observer (Core Multifamily News): 3 saved article(s).
 - Connect CRE (Core Multifamily News): 3 saved article(s).
 - NAHB Eye on Housing - Multifamily (Public Agency / Housing Data): 14 saved article(s).
 - NMHC News (Institutional Real Estate / Capital Markets): 6 saved article(s).

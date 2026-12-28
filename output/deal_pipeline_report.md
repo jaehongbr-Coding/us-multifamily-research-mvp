@@ -1,8 +1,8 @@
 # Deal & Project Pipeline Report
 
-Generated: 2026-12-27 02:17:59
+Generated: 2026-12-28 02:42:23
 
-- Total deal/project signals found: 60
+- Total deal/project signals found: 58
 - High deal intelligence count: 2
 
 ## Top 10 Deal / Project Signals
@@ -23,12 +23,11 @@ Generated: 2026-12-27 02:17:59
 - JV / Partnership - Los Angeles / California - Fresh renderings for One San Pedro and Alveare affordable housing: JV / Partnership, Los Angeles / California, score 75. GP partnership reference.
 - Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange...: Disposition / Exit, Los Angeles / California, score 73. Capital market signal.
 - Office-to-Residential Conversion - California - San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion: Office-to-Residential Conversion, California, score 69. Capital market signal.
-- General Project Signal - Los Angeles / California - $6.8M Financing Arranged for LA-Area Affordable PSH Communities: General Project Signal, Los Angeles / California, score 67. Capital market signal.
-- Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
 - Entitlement / Permitting - Los Angeles / California - 66 apartments in the works at 324 Douglas St. in Echo Park: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
 - JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: JV / Partnership, Los Angeles / California, score 65. Pricing benchmark.
 - Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: Entitlement / Permitting, California, score 63. Entitlement / zoning watch.
 - Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Acquisition, California, score 58. Entitlement / zoning watch.
+- General Project Signal - Los Angeles / California - Four houses proposed at 1562 S. Fairfax Ave. in Mid-City: General Project Signal, Los Angeles / California, score 39. Underwriting benchmark.
 
 ## GP / Developer Activity
 
@@ -53,8 +52,8 @@ Generated: 2026-12-27 02:17:59
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Construction Financing, Atlanta / Georgia, score 73. Capital market signal.
 - Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange...: Disposition / Exit, Los Angeles / California, score 73. Capital market signal.
 - Office-to-Residential Conversion - California - San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion: Office-to-Residential Conversion, California, score 69. Capital market signal.
-- General Project Signal - Los Angeles / California - $6.8M Financing Arranged for LA-Area Affordable PSH Communities: General Project Signal, Los Angeles / California, score 67. Capital market signal.
 - Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments: Construction Financing, Miami / Florida, score 65. Capital market signal.
+- Construction Financing - Austin / Texas - River City Snags HUD Loan for Austin Mixed-Income Apartment Project: Construction Financing, Austin / Texas, score 65. Capital market signal.
 
 ## Project Pipeline / Supply Signals
 
@@ -65,9 +64,9 @@ Generated: 2026-12-27 02:17:59
 - Acquisition - Seattle - Stoneway Capital Acquires Apartment Community in Seattle for $25.2M: Acquisition, Seattle, score 74. Pricing benchmark.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
 - Acquisition - Seattle - Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington: Acquisition, Seattle, score 71. Pricing benchmark.
-- Entitlement / Permitting - Los Angeles / California - 44 apartments slated for 4529 Don Ricardo Dr. in Baldwin Hills: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
 - Entitlement / Permitting - Los Angeles / California - 66 apartments in the works at 324 Douglas St. in Echo Park: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
 - Entitlement / Permitting - Santa Monica / California - Eight-story, 137-unit apartment building planned at 1637 Stanford St. in Santa Monica: Entitlement / Permitting, Santa Monica / California, score 65. Entitlement / zoning watch.
+- Acquisition - Other / Unknown - Colliers Arranges $31M Sale of Luxury Apartment Complex in Tonka Bay, Minnesota: Acquisition, Other / Unknown, score 63. Pricing benchmark.
 
 ## BTR / Modular / Innovation Signals
 
@@ -88,12 +87,12 @@ Generated: 2026-12-27 02:17:59
 
 ## Deal / Project Signals By Residential Sector
 
-- Apartment: 36 deal/project signal(s)
-- Affordable Housing: 11 deal/project signal(s)
+- Apartment: 35 deal/project signal(s)
+- Affordable Housing: 9 deal/project signal(s)
 - Multifamily: 5 deal/project signal(s)
 - Mixed-Use Residential: 3 deal/project signal(s)
 - General Residential: 3 deal/project signal(s)
-- Senior Housing: 1 deal/project signal(s)
+- Senior Housing: 2 deal/project signal(s)
 - Office-to-Residential Conversion: 1 deal/project signal(s)
 
 ## Canonical Deal Summary
@@ -106,7 +105,7 @@ Use those reports to separate repeated coverage from genuinely separate events.
 
 Developer, lender, capital partner, market, and deal edges are available in `relationship_graph_report.md`.
 - CBRE -> cbre: Financing Relationship, score 93.
-- Freddie Mac -> freddie mac: Financing Relationship, score 93.
+- Freddie Mac -> freddie mac: Financing Relationship, score 92.
 - CBRE -> cbre: Financing Relationship, score 89.
 - Greystar -> JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: JV / Partnership, score 89.
 - Greystar -> Miami / Florida: JV / Partnership, score 89.

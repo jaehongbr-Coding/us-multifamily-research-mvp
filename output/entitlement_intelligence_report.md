@@ -1,19 +1,19 @@
 # Entitlement Intelligence Report
 
-Generated: 2026-12-27 02:18:15
+Generated: 2026-12-28 02:42:39
 
-- Total entitlement signals detected: 15
+- Total entitlement signals detected: 14
 
 ## Top Entitlement Opportunities
 
 - Entitlement Approval in Atlanta: Approved / Entitled, entitlement_opportunity_score 60. Track construction-ready pipeline and comparable sponsor execution.
 - Office-to-Residential Conversion in San Diego: Unknown Stage, entitlement_opportunity_score 57. Track local planning filings, approval body, sponsor, and entitlement precedent.
 - Zoning / Rezoning in Los Angeles: Approved / Entitled, entitlement_opportunity_score 55. Monitor entitlement status for repeated confirmation.
-- Building Permit / Construction Permit in Los Angeles: Permitted, entitlement_opportunity_score 55. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in California: Unknown Stage, entitlement_opportunity_score 45. Track local planning filings, approval body, sponsor, and entitlement precedent.
 - Office-to-Residential Conversion in Unknown: Unknown Stage, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
 - CEQA / Environmental Review in Los Angeles: Under Review, entitlement_opportunity_score 35. Monitor CEQA timeline, appeals, and environmental review milestones.
 - Entitlement Approval in Los Angeles / California: Unknown Stage, entitlement_opportunity_score 35. Track construction-ready pipeline and comparable sponsor execution.
+- Office-to-Residential Conversion in Unknown: Unknown Stage, entitlement_opportunity_score 32. Review office conversion feasibility, policy support, and local sponsor activity.
 - CEQA / Environmental Review in Los Angeles: Under Review, entitlement_opportunity_score 30. Monitor CEQA timeline, appeals, and environmental review milestones.
 - Entitlement Approval in Los Angeles: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 
@@ -23,20 +23,18 @@ Generated: 2026-12-27 02:18:15
 - CEQA / Environmental Review in Los Angeles: Under Review, entitlement_risk_score 65. Monitor CEQA timeline, appeals, and environmental review milestones.
 - Entitlement Approval in California: Unknown Stage, entitlement_risk_score 38. Track local planning filings, approval body, sponsor, and entitlement precedent.
 - Zoning / Rezoning in Los Angeles: Approved / Entitled, entitlement_risk_score 35. Monitor entitlement status for repeated confirmation.
-- Building Permit / Construction Permit in Los Angeles: Permitted, entitlement_risk_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Office-to-Residential Conversion in San Diego: Unknown Stage, entitlement_risk_score 28. Track local planning filings, approval body, sponsor, and entitlement precedent.
 - Office-to-Residential Conversion in Unknown: Unknown Stage, entitlement_risk_score 28. Review office conversion feasibility, policy support, and local sponsor activity.
 - Entitlement Approval in Los Angeles / California: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
+- Office-to-Residential Conversion in Unknown: Unknown Stage, entitlement_risk_score 28. Review office conversion feasibility, policy support, and local sponsor activity.
 - Entitlement Approval in Los Angeles: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in Los Angeles: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
+- Entitlement Approval in Unknown: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
 
 ## Planning / Approval Signals
 
 - Entitlement Approval in Atlanta: Approved / Entitled, entitlement_opportunity_score 60. Track construction-ready pipeline and comparable sponsor execution.
-- Building Permit / Construction Permit in Los Angeles: Permitted, entitlement_opportunity_score 55. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in California: Unknown Stage, entitlement_opportunity_score 45. Track local planning filings, approval body, sponsor, and entitlement precedent.
 - Entitlement Approval in Los Angeles / California: Unknown Stage, entitlement_opportunity_score 35. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in Los Angeles: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Los Angeles: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Unknown: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in San Francisco: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
@@ -54,13 +52,13 @@ Generated: 2026-12-27 02:18:15
 
 ## Affordable Housing Requirement Signals
 
-- Building Permit / Construction Permit in Los Angeles: Permitted, entitlement_opportunity_score 55. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in California: Unknown Stage, entitlement_opportunity_score 45. Track local planning filings, approval body, sponsor, and entitlement precedent.
 
 ## Office-to-Residential Conversion Signals
 
 - Office-to-Residential Conversion in San Diego: Unknown Stage, entitlement_opportunity_score 57. Track local planning filings, approval body, sponsor, and entitlement precedent.
 - Office-to-Residential Conversion in Unknown: Unknown Stage, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
+- Office-to-Residential Conversion in Unknown: Unknown Stage, entitlement_opportunity_score 32. Review office conversion feasibility, policy support, and local sponsor activity.
 
 ## Implications for Woomi / Woomi Global
 
@@ -75,16 +73,16 @@ Generated: 2026-12-27 02:18:15
 - Track construction-ready pipeline and comparable sponsor execution: Entitlement Approval in Atlanta.
 - Track local planning filings, approval body, sponsor, and entitlement precedent: Office-to-Residential Conversion in San Diego.
 - Monitor entitlement status for repeated confirmation: Zoning / Rezoning in Los Angeles.
-- Track construction-ready pipeline and comparable sponsor execution: Building Permit / Construction Permit in Los Angeles.
 - Track local planning filings, approval body, sponsor, and entitlement precedent: Entitlement Approval in California.
 - Review office conversion feasibility, policy support, and local sponsor activity: Office-to-Residential Conversion in Unknown.
+- Track construction-ready pipeline and comparable sponsor execution: Entitlement Approval in Los Angeles / California.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 84
+- Lifecycle records: 81
 - LA lifecycle watch items: 42
-- Stage mix: Unknown Stage: 57, Site Acquisition / Site Control: 14, Building Permit / Construction Permit: 2, Refinancing / Recapitalization: 4, Early Site Signal: 3
+- Stage mix: Unknown Stage: 58, Site Acquisition / Site Control: 12, Refinancing / Recapitalization: 3, Early Site Signal: 5, Distressed / Stalled: 1
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

@@ -1,19 +1,19 @@
 # Signal Tuning Report
 
-Generated: 2026-12-28 02:42:16
+Generated: 2026-12-29 04:34:40
 
 ## Top Strategic Relevance Articles
 
-- 88 / richness 85: Atlanta-Based Investment Firm Targets Well-Located Asset for Strategic Improvements and Long-Term Value Creation in Midtown (Yield PRO, Atlanta / Georgia) - sponsor expansion; institutional acquisition behavior
 - 86 / richness 85: Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal (Connect CRE California, Los Angeles / California) - JV or partnership activity; institutional acquisition behavior
 - 83 / richness 70: DSC Partners, Marchetti Purchase 549,157 SF Office Portfolio in Metro Richmond (REBusiness Online, Virginia) - JV or partnership activity; institutional acquisition behavior
 - 79 / richness 90: RXR Backs Cypress Hills Multifamily with $99M Bridge Loan (Connect CRE Apartments, New York City / New York) - lease-up or absorption behavior; large-scale refinance tied to strategy
+- 74 / richness 100: Berkadia Arranges Acquisition and Finance of Luxury Apartment Site in Ybor City (Yield PRO, Tampa / Florida) - institutional acquisition behavior
+- 73 / richness 90: Origin Investments Joint Venture Announce Phase Two of Luxury Multifamily in Phoenix Arizona (Yield PRO, Phoenix / Arizona) - JV or partnership activity
 - 72 / richness 85: Doral JV Eyeing Nearly 900 Apartment Units (Connect CRE South Florida, Miami / Florida) - JV or partnership activity
-- 70 / richness 85: Work Underway on 208-Unit Aventura Rental Community (Connect CRE South Florida, Miami / Florida) - institutional acquisition behavior
+- 70 / richness 85: Work Underway on 208-Unit Aventura Rental Community (Connect CRE Apartments, Miami / Florida) - institutional acquisition behavior
 - 70 / richness 85: ORIX Inks $83M Loan to Buy Buckhead Apartment Property (Connect CRE Atlanta, Atlanta / Georgia) - institutional acquisition behavior
 - 70 / richness 85: Stoneway Capital Acquires Apartment Community in Seattle for $25.2M (REBusiness Online, Seattle) - institutional acquisition behavior
-- 70 / richness 85: Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M (Connect CRE Phoenix, Phoenix / Arizona) - institutional acquisition behavior
-- 70 / richness 85: HudsonPoint Group Buys Lower East Side Apartments for $29M (Commercial Observer, New York City / New York) - institutional acquisition behavior
+- 70 / richness 85: Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington (REBusiness Online, Seattle) - institutional acquisition behavior
 
 ## Low Quality Evidence Candidates
 
@@ -41,8 +41,8 @@ Generated: 2026-12-28 02:42:16
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 24
-- Development / sponsor behavior articles: 38
+- Financing-oriented articles: 22
+- Development / sponsor behavior articles: 42
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

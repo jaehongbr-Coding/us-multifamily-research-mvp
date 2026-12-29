@@ -1,72 +1,73 @@
 # Deal & Project Pipeline Report
 
-Generated: 2026-12-28 02:42:23
+Generated: 2026-12-29 04:34:51
 
 - Total deal/project signals found: 58
-- High deal intelligence count: 2
+- High deal intelligence count: 5
 
 ## Top 10 Deal / Project Signals
 
+- Disposition / Exit - California - Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fai...: Disposition / Exit, California, score 89. Capital market signal.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
+- Construction Financing - Tampa / Florida - Berkadia Arranges Acquisition and Finance of Luxury Apartment Site in Ybor City: Construction Financing, Tampa / Florida, score 85. Pricing benchmark.
 - Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Acquisition, Phoenix / Arizona, score 84. Pricing benchmark.
+- Disposition / Exit - California - Marcus & Millichap Arranges All-Cash Sale of Multifamily Apartments in San Diego Californi...: Disposition / Exit, California, score 80. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
 - Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan: Construction Financing, New York City / New York, score 77. Capital market signal.
-- Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Entitlement / Permitting, Los Angeles / California, score 77. Entitlement / zoning watch.
 - JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: JV / Partnership, Miami / Florida, score 77. GP partnership reference.
 - Acquisition - Other / Unknown - Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop: Acquisition, Other / Unknown, score 75. Pricing benchmark.
 - Construction Financing - Miami / Florida - Work Underway on 208-Unit Aventura Rental Community: Construction Financing, Miami / Florida, score 75. Capital market signal.
-- JV / Partnership - Los Angeles / California - Fresh renderings for One San Pedro and Alveare affordable housing: JV / Partnership, Los Angeles / California, score 75. GP partnership reference.
-- Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Acquisition, Atlanta / Georgia, score 74. Monitor only.
 
 ## California / LA Deal Watch
 
+- Disposition / Exit - California - Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fai...: Disposition / Exit, California, score 89. Capital market signal.
+- Disposition / Exit - California - Marcus & Millichap Arranges All-Cash Sale of Multifamily Apartments in San Diego Californi...: Disposition / Exit, California, score 80. Capital market signal.
 - JV / Partnership - Los Angeles / California - Fresh renderings for One San Pedro and Alveare affordable housing: JV / Partnership, Los Angeles / California, score 75. GP partnership reference.
-- Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange...: Disposition / Exit, Los Angeles / California, score 73. Capital market signal.
-- Office-to-Residential Conversion - California - San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion: Office-to-Residential Conversion, California, score 69. Capital market signal.
 - Entitlement / Permitting - Los Angeles / California - 66 apartments in the works at 324 Douglas St. in Echo Park: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
 - JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: JV / Partnership, Los Angeles / California, score 65. Pricing benchmark.
 - Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: Entitlement / Permitting, California, score 63. Entitlement / zoning watch.
+- Disposition / Exit - California - LIHTC Property with a Four-Year Waiting List Trades at Approximately $109,439 Per Unit in...: Disposition / Exit, California, score 60. Capital market signal.
 - Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park: Acquisition, California, score 58. Entitlement / zoning watch.
 - General Project Signal - Los Angeles / California - Four houses proposed at 1562 S. Fairfax Ave. in Mid-City: General Project Signal, Los Angeles / California, score 39. Underwriting benchmark.
 
 ## GP / Developer Activity
 
+- Disposition / Exit - California - Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fai...: Disposition / Exit, California, score 89. Capital market signal.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
+- Construction Financing - Tampa / Florida - Berkadia Arranges Acquisition and Finance of Luxury Apartment Site in Ybor City: Construction Financing, Tampa / Florida, score 85. Pricing benchmark.
 - Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Acquisition, Phoenix / Arizona, score 84. Pricing benchmark.
+- Disposition / Exit - California - Marcus & Millichap Arranges All-Cash Sale of Multifamily Apartments in San Diego Californi...: Disposition / Exit, California, score 80. Capital market signal.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
 - Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan: Construction Financing, New York City / New York, score 77. Capital market signal.
-- Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Entitlement / Permitting, Los Angeles / California, score 77. Entitlement / zoning watch.
 - JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: JV / Partnership, Miami / Florida, score 77. GP partnership reference.
 - Acquisition - Other / Unknown - Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop: Acquisition, Other / Unknown, score 75. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Acquisition, Atlanta / Georgia, score 74. Monitor only.
-- Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange...: Disposition / Exit, Los Angeles / California, score 73. Capital market signal.
-- Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
 
 ## Financing / Refinancing Signals
 
+- Disposition / Exit - California - Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fai...: Disposition / Exit, California, score 89. Capital market signal.
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
+- Construction Financing - Tampa / Florida - Berkadia Arranges Acquisition and Finance of Luxury Apartment Site in Ybor City: Construction Financing, Tampa / Florida, score 85. Pricing benchmark.
 - Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Acquisition, Phoenix / Arizona, score 84. Pricing benchmark.
+- Disposition / Exit - California - Marcus & Millichap Arranges All-Cash Sale of Multifamily Apartments in San Diego Californi...: Disposition / Exit, California, score 80. Capital market signal.
 - Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan: Construction Financing, New York City / New York, score 77. Capital market signal.
 - Construction Financing - Miami / Florida - Work Underway on 208-Unit Aventura Rental Community: Construction Financing, Miami / Florida, score 75. Capital market signal.
 - Acquisition - Seattle - Stoneway Capital Acquires Apartment Community in Seattle for $25.2M: Acquisition, Seattle, score 74. Pricing benchmark.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Construction Financing, Atlanta / Georgia, score 73. Capital market signal.
-- Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange...: Disposition / Exit, Los Angeles / California, score 73. Capital market signal.
-- Office-to-Residential Conversion - California - San Diego Secures $209M Financing for Downtown Office-to-Housing Conversion: Office-to-Residential Conversion, California, score 69. Capital market signal.
-- Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments: Construction Financing, Miami / Florida, score 65. Capital market signal.
-- Construction Financing - Austin / Texas - River City Snags HUD Loan for Austin Mixed-Income Apartment Project: Construction Financing, Austin / Texas, score 65. Capital market signal.
+- Disposition / Exit - Tampa / Florida - Marcus & Millichap Tampa Office Brokers Sale of Vintage Multifamily Property in Florida: Disposition / Exit, Tampa / Florida, score 71. Capital market signal.
 
 ## Project Pipeline / Supply Signals
 
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
-- Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park: Entitlement / Permitting, Los Angeles / California, score 77. Entitlement / zoning watch.
 - Construction Financing - Miami / Florida - Work Underway on 208-Unit Aventura Rental Community: Construction Financing, Miami / Florida, score 75. Capital market signal.
 - JV / Partnership - Los Angeles / California - Fresh renderings for One San Pedro and Alveare affordable housing: JV / Partnership, Los Angeles / California, score 75. GP partnership reference.
 - Acquisition - Seattle - Stoneway Capital Acquires Apartment Community in Seattle for $25.2M: Acquisition, Seattle, score 74. Pricing benchmark.
 - Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement / Permitting, Atlanta / Georgia, score 73. Entitlement / zoning watch.
 - Acquisition - Seattle - Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington: Acquisition, Seattle, score 71. Pricing benchmark.
 - Entitlement / Permitting - Los Angeles / California - 66 apartments in the works at 324 Douglas St. in Echo Park: Entitlement / Permitting, Los Angeles / California, score 65. Entitlement / zoning watch.
-- Entitlement / Permitting - Santa Monica / California - Eight-story, 137-unit apartment building planned at 1637 Stanford St. in Santa Monica: Entitlement / Permitting, Santa Monica / California, score 65. Entitlement / zoning watch.
 - Acquisition - Other / Unknown - Colliers Arranges $31M Sale of Luxury Apartment Complex in Tonka Bay, Minnesota: Acquisition, Other / Unknown, score 63. Pricing benchmark.
+- Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: Entitlement / Permitting, California, score 63. Entitlement / zoning watch.
+- General Project Signal - Phoenix / Arizona - Phoenix's Apartment Market Eyes Recovery As Demand Outpaces New Supply: General Project Signal, Phoenix / Arizona, score 63. Underwriting benchmark.
 
 ## BTR / Modular / Innovation Signals
 
@@ -75,6 +76,7 @@ Generated: 2026-12-28 02:42:23
 ## Pricing / Cap Rate / Valuation Signals
 
 - Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Acquisition, Atlanta / Georgia, score 85. Pricing benchmark.
+- Construction Financing - Tampa / Florida - Berkadia Arranges Acquisition and Finance of Luxury Apartment Site in Ybor City: Construction Financing, Tampa / Florida, score 85. Pricing benchmark.
 - Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M: Acquisition, Phoenix / Arizona, score 84. Pricing benchmark.
 - Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio: Acquisition, Atlanta / Georgia, score 78. Pricing benchmark.
 - Acquisition - Other / Unknown - Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop: Acquisition, Other / Unknown, score 75. Pricing benchmark.
@@ -82,15 +84,14 @@ Generated: 2026-12-28 02:42:23
 - Acquisition - Seattle - Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington: Acquisition, Seattle, score 71. Pricing benchmark.
 - JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: JV / Partnership, Los Angeles / California, score 65. Pricing benchmark.
 - Acquisition - Other / Unknown - Colliers Arranges $31M Sale of Luxury Apartment Complex in Tonka Bay, Minnesota: Acquisition, Other / Unknown, score 63. Pricing benchmark.
-- Acquisition - New York City / New York - HudsonPoint Group Buys Lower East Side Apartments for $29M: Acquisition, New York City / New York, score 62. Pricing benchmark.
 - Acquisition - Seattle - Stoneway Capital Buys Seattle Waterfront Apartments and Marina for $25.2M: Acquisition, Seattle, score 58. Pricing benchmark.
 
 ## Deal / Project Signals By Residential Sector
 
-- Apartment: 35 deal/project signal(s)
-- Affordable Housing: 9 deal/project signal(s)
-- Multifamily: 5 deal/project signal(s)
-- Mixed-Use Residential: 3 deal/project signal(s)
+- Apartment: 36 deal/project signal(s)
+- Affordable Housing: 8 deal/project signal(s)
+- Mixed-Use Residential: 4 deal/project signal(s)
+- Multifamily: 4 deal/project signal(s)
 - General Residential: 3 deal/project signal(s)
 - Senior Housing: 2 deal/project signal(s)
 - Office-to-Residential Conversion: 1 deal/project signal(s)
@@ -104,11 +105,11 @@ Use those reports to separate repeated coverage from genuinely separate events.
 ## Relationship Graph Intelligence
 
 Developer, lender, capital partner, market, and deal edges are available in `relationship_graph_report.md`.
+- Marcus & Millichap -> fannie mae: Financing Relationship, score 100.
+- Berkadia -> ares: Financing Relationship, score 93.
+- Berkadia -> berkadia: Financing Relationship, score 93.
 - CBRE -> cbre: Financing Relationship, score 93.
 - Freddie Mac -> freddie mac: Financing Relationship, score 92.
-- CBRE -> cbre: Financing Relationship, score 89.
-- Greystar -> JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units: JV / Partnership, score 89.
-- Greystar -> Miami / Florida: JV / Partnership, score 89.
 
 ## Implications for Woomi / Woomi Global
 
@@ -119,11 +120,11 @@ Developer, lender, capital partner, market, and deal edges are available in `rel
 
 ## Recommended Follow-up Actions
 
+- Capital market signal: read `Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fair Oaks California` from Yield PRO. Canonical market: California.
 - Pricing benchmark: read `ORIX Inks $83M Loan to Buy Buckhead Apartment Property` from Connect CRE Atlanta. Canonical market: Los Angeles.
+- Pricing benchmark: read `Berkadia Arranges Acquisition and Finance of Luxury Apartment Site in Ybor City` from Yield PRO. Canonical market: Sun Belt.
 - Pricing benchmark: read `Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M` from Connect CRE Phoenix. Canonical market: Sun Belt.
+- Capital market signal: read `Marcus & Millichap Arranges All-Cash Sale of Multifamily Apartments in San Diego California` from Yield PRO. Canonical market: California.
 - Pricing benchmark: read `Greystar Adds 317 Units to Atlanta-Area Portfolio` from Connect CRE Atlanta. Canonical market: Los Angeles.
 - Capital market signal: read `RXR Backs Cypress Hills Multifamily with $99M Bridge Loan` from Connect CRE Apartments. Canonical market: New York.
-- Entitlement / zoning watch: read `Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park` from Urbanize LA. Canonical market: Los Angeles.
 - GP partnership reference: read `Doral JV Eyeing Nearly 900 Apartment Units` from Connect CRE South Florida. Canonical market: Sun Belt.
-- Pricing benchmark: read `Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop` from REBusiness Online. Canonical market: Other / Unknown.
-- Capital market signal: read `Work Underway on 208-Unit Aventura Rental Community` from Connect CRE South Florida. Canonical market: Sun Belt.

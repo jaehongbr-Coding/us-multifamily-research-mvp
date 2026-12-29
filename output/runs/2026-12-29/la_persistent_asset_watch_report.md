@@ -1,0 +1,58 @@
+# LA Persistent Asset Watch Report
+
+Generated: 2026-12-29 04:35:13
+
+- Total LA persistent asset watch items: 104
+
+## Priority LA Asset Watch Items
+
+- Disposition / Exit - California - Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fai...: California, Unknown Stage, Track repeat project updates.
+- Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Los Angeles, Unknown Stage, Track repeat project updates.
+- Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Los Angeles, Unknown Stage, Track repeat project updates.
+- Disposition / Exit - Dallas / Texas - Marcus & Millichap Arranges Sale and Financing of Multifamily Apartments in Dallas: Los Angeles, Unknown Stage, Track repeat project updates.
+- General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...: Los Angeles, Unknown Stage, Track repeat project updates.
+- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
+- Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
+- Entitlement / Permitting - San Francisco / California - SFYIMBY Year in Review: June 2026: California, Unknown Stage, Track repeat project updates.
+- Acquisition - Seattle - Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington: Los Angeles, Unknown Stage, Track repeat project updates.
+- Disposition / Exit - California - LIHTC Property with a Four-Year Waiting List Trades at Approximately $109,439 Per Unit in...: California, Site Acquisition / Site Control, Track repeat project updates.
+
+## Koreatown / Wilshire Persistent Assets
+
+- None detected.
+
+## DTLA Persistent Assets
+
+- None detected.
+
+## Hollywood Persistent Assets
+
+- None detected.
+
+## Pasadena Persistent Assets
+
+- None detected.
+
+## Orange County Persistent Assets
+
+- None detected.
+
+## Stalled / Delayed LA Asset Watch
+
+- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
+- Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
+
+## Construction / Delivery Transition Watch
+
+- None detected.
+
+## Recommended Local Follow-up Actions
+
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - California - Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fai....
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property.
+- Monitor for repeated project updates: Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
+- Monitor for repeated project updates: Entitlement / Permitting - Los Angeles / California - 66 apartments in the works at 324 Douglas St. in Echo Park.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Disposition / Exit - Dallas / Texas - Marcus & Millichap Arranges Sale and Financing of Multifamily Apartments in Dallas.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise....
+- Monitor for repeated project updates: Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fair Oaks California.

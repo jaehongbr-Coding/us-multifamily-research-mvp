@@ -1,15 +1,17 @@
 # LA Development Lifecycle Watch Report
 
-Generated: 2026-12-28 02:42:41
+Generated: 2026-12-29 04:35:13
 
-- Total LA lifecycle watch items: 42
+- Total LA lifecycle watch items: 47
 
 ## LA Lifecycle Stage Distribution
 
-- Unknown Stage: 26
-- Site Acquisition / Site Control: 7
-- Early Site Signal: 5
+- Unknown Stage: 31
+- Site Acquisition / Site Control: 6
+- Early Site Signal: 3
+- Entitled / Approved: 2
 - Refinancing / Recapitalization: 2
+- Stabilized / Operating: 1
 - Distressed / Stalled: 1
 - Entitlement Under Review: 1
 
@@ -51,24 +53,24 @@ Generated: 2026-12-28 02:42:41
 
 ## Recommended LA Lifecycle Follow-up Actions
 
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - California - Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fai....
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - California - Marcus & Millichap Arranges All-Cash Sale of Multifamily Apartments in San Diego Californi....
 - Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property.
-- Monitor lifecycle status for repeated confirmation: Entitlement / Permitting - Los Angeles / California - Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park.
+- Monitor lifecycle status for repeated confirmation: Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fair Oaks California.
 - Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa.
-- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Orange County Office Brokers Sale of Multifamily Apartments in Los Ange....
-- Monitor lifecycle status for repeated confirmation: Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
-- Monitor lifecycle status for repeated confirmation: Taix redevelopment starts to take shape at 1911 Sunset Blvd. in Echo Park.
 - Monitor lifecycle status for repeated confirmation: Disposition / Exit - Dallas / Texas - Marcus & Millichap Arranges Sale and Financing of Multifamily Apartments in Dallas.
+- Monitor lifecycle status for repeated confirmation: Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
 - Monitor lifecycle status for repeated confirmation: General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise....
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 81
-- Newly detected projects: 7
+- Lifecycle transitions analyzed: 84
+- Newly detected projects: 21
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 41
+- LA lifecycle transition watch items: 45
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -76,10 +78,10 @@ Generated: 2026-12-28 02:42:41
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 637
-- Canonical projects: 165
-- Duplicate project clusters: 106
-- Persistent assets tracked: 165
-- LA persistent asset watch items: 105
+- Raw project references: 664
+- Canonical projects: 163
+- Duplicate project clusters: 102
+- Persistent assets tracked: 163
+- LA persistent asset watch items: 104
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

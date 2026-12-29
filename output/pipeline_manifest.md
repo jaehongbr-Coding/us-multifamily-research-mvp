@@ -1,6 +1,6 @@
 # Pipeline Manifest
 
-Generated: 2026-12-28 02:42:16
+Generated: 2026-12-29 04:34:40
 
 This file is the output index for the single-file MVP. It helps you see what was generated, who should read it, and where each output fits in the research workflow.
 
@@ -15,10 +15,10 @@ This file is the output index for the single-file MVP. It helps you see what was
 
 | File | Type | Category | Status | Rows / Sections | Reader |
 |---|---|---|---|---:|---|
-| `articles.csv` | CSV | Raw Collection | Generated | 82 | Strategy Team |
-| `high_priority_articles.csv` | CSV | Strategy Briefing | Generated | 45 | Executive |
+| `articles.csv` | CSV | Raw Collection | Generated | 81 | Strategy Team |
+| `high_priority_articles.csv` | CSV | Strategy Briefing | Generated | 46 | Executive |
 | `market_signals.csv` | CSV | Strategy Briefing | Generated | 32 | Strategy Team |
-| `strategy_briefing.csv` | CSV | Strategy Briefing | Generated | 49 | Executive |
+| `strategy_briefing.csv` | CSV | Strategy Briefing | Generated | 47 | Executive |
 | `daily_strategy_briefing.md` | Markdown | Strategy Briefing | Generated | 8 | Executive |
 | `weekly_strategy_memo.md` | Markdown | Strategy Briefing | Generated | 39 | Executive |
 | `executive_dashboard_brief.md` | Markdown | Executive Dashboard | Generated | 11 | Executive |
@@ -35,9 +35,9 @@ This file is the output index for the single-file MVP. It helps you see what was
 | `korean_reporting_index.md` | Markdown | Strategy Briefing | Generated | 4 | Executive |
 | `dashboard_summary.csv` | CSV | Executive Dashboard | Generated | 1 | Technical / Maintenance |
 | `dashboard_cards.csv` | CSV | Executive Dashboard | Generated | 38 | Technical / Maintenance |
-| `dashboard_watchlists.csv` | CSV | Executive Dashboard | Generated | 95 | Technical / Maintenance |
-| `high_confidence_watchlist.csv` | CSV | Quality Control | Generated | 38 | Executive |
-| `signal_quality.csv` | CSV | Quality Control | Generated | 165 | Strategy Team |
+| `dashboard_watchlists.csv` | CSV | Executive Dashboard | Generated | 96 | Technical / Maintenance |
+| `high_confidence_watchlist.csv` | CSV | Quality Control | Generated | 43 | Executive |
+| `signal_quality.csv` | CSV | Quality Control | Generated | 163 | Strategy Team |
 | `source_health.csv` | CSV | Source Management | Generated | 163 | Technical / Maintenance |
 | `source_coverage_report.csv` | CSV | Source Management | Generated | 25 | Technical / Maintenance |
 | `costar_intake_report.csv` | CSV | Source Management | Generated | 1 | Technical / Maintenance |
@@ -47,31 +47,31 @@ This file is the output index for the single-file MVP. It helps you see what was
 | `costar_intake_report.md` | Markdown | Source Management | Generated | 4 | Technical / Maintenance |
 | `source_activation_report.md` | Markdown | Source Management | Generated | 11 | Technical / Maintenance |
 | `opportunity_radar.csv` | CSV | Opportunity / Distress | Generated | 54 | Investment Team |
-| `distress_watchlist.csv` | CSV | Opportunity / Distress | Generated | 7 | Investment Team |
+| `distress_watchlist.csv` | CSV | Opportunity / Distress | Generated | 8 | Investment Team |
 | `deal_pipeline.csv` | CSV | Deal / Asset Intelligence | Generated | 58 | Investment Team |
-| `asset_parcel_intelligence.csv` | CSV | Deal / Asset Intelligence | Generated | 81 | Development Team |
-| `la_asset_watch.csv` | CSV | Deal / Asset Intelligence | Generated | 43 | US Local Team |
-| `project_identity.csv` | CSV | Deal / Asset Intelligence | Generated | 637 | Technical / Maintenance |
-| `persistent_asset_memory.csv` | CSV | Historical Memory | Generated | 165 | Development Team |
-| `la_persistent_asset_watch.csv` | CSV | Historical Memory | Generated | 105 | US Local Team |
+| `asset_parcel_intelligence.csv` | CSV | Deal / Asset Intelligence | Generated | 85 | Development Team |
+| `la_asset_watch.csv` | CSV | Deal / Asset Intelligence | Generated | 50 | US Local Team |
+| `project_identity.csv` | CSV | Deal / Asset Intelligence | Generated | 664 | Technical / Maintenance |
+| `persistent_asset_memory.csv` | CSV | Historical Memory | Generated | 163 | Development Team |
+| `la_persistent_asset_watch.csv` | CSV | Historical Memory | Generated | 104 | US Local Team |
 | `entitlement_intelligence.csv` | CSV | Entitlement / Lifecycle Intelligence | Generated | 14 | Development Team |
-| `la_entitlement_watch.csv` | CSV | Entitlement / Lifecycle Intelligence | Generated | 12 | US Local Team |
-| `development_lifecycle.csv` | CSV | Entitlement / Lifecycle Intelligence | Generated | 81 | Development Team |
-| `lifecycle_transition.csv` | CSV | Entitlement / Lifecycle Intelligence | Generated | 81 | Development Team |
-| `timing_intelligence.csv` | CSV | Entitlement / Lifecycle Intelligence | Generated | 35 | Strategy Team |
+| `la_entitlement_watch.csv` | CSV | Entitlement / Lifecycle Intelligence | Generated | 11 | US Local Team |
+| `development_lifecycle.csv` | CSV | Entitlement / Lifecycle Intelligence | Generated | 84 | Development Team |
+| `lifecycle_transition.csv` | CSV | Entitlement / Lifecycle Intelligence | Generated | 84 | Development Team |
+| `timing_intelligence.csv` | CSV | Entitlement / Lifecycle Intelligence | Generated | 34 | Strategy Team |
 | `market_entry_window.csv` | CSV | Strategy Briefing | Generated | 8 | Investment Team |
 | `gp_watchlist.csv` | CSV | GP / Institutional Intelligence | Generated | 23 | Strategy Team |
 | `gp_intelligence.csv` | CSV | GP / Institutional Intelligence | Generated | 23 | Strategy Team |
 | `institutional_relationships.csv` | CSV | GP / Institutional Intelligence | Generated | 23 | Strategy Team |
-| `relationship_graph.csv` | CSV | GP / Institutional Intelligence | Generated | 107 | Strategy Team |
+| `relationship_graph.csv` | CSV | GP / Institutional Intelligence | Generated | 113 | Strategy Team |
 | `regional_intelligence.csv` | CSV | Strategy Briefing | Generated | 13 | US Local Team |
 | `residential_sector_intelligence.csv` | CSV | Strategy Briefing | Generated | 11 | Strategy Team |
-| `historical_memory.csv` | CSV | Historical Memory | Generated | 15749 | Strategy Team |
-| `capital_flow_memory.csv` | CSV | Historical Memory | Generated | 3158 | Finance / Treasury |
-| `relationship_persistence.csv` | CSV | Historical Memory | Generated | 4040 | Strategy Team |
+| `historical_memory.csv` | CSV | Historical Memory | Generated | 15773 | Strategy Team |
+| `capital_flow_memory.csv` | CSV | Historical Memory | Generated | 3162 | Finance / Treasury |
+| `relationship_persistence.csv` | CSV | Historical Memory | Generated | 4043 | Strategy Team |
 | `pipeline_manifest.csv` | CSV | Quality Control | Generated | 60 | Technical / Maintenance |
 | `pipeline_manifest.md` | Markdown | Quality Control | Generated | 3 | Technical / Maintenance |
 | `pipeline_health.csv` | CSV | Quality Control | Generated | 141 | Technical / Maintenance |
 | `pipeline_health_report.md` | Markdown | Quality Control | Generated | 6 | Technical / Maintenance |
-| `error_log.csv` | CSV | Quality Control | Generated | 4780 | Technical / Maintenance |
+| `error_log.csv` | CSV | Quality Control | Generated | 4795 | Technical / Maintenance |
 | `run_summary.md` | Markdown | Quality Control | Generated | 5 | Executive |

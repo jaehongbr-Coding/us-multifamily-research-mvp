@@ -1,0 +1,219 @@
+﻿run_date,run_id,raw_entity,canonical_entity,entity_type,alias_matched,confidence_score,source_file,occurrence_count,notes
+2026-12-29,20261229-043440-253d24c1,"Acquisition - Other / Unknown - Colliers Arranges $31M Sale of Luxury Apartment Complex in Tonka Bay, Minnesota","Acquisition - Other / Unknown - Colliers Arranges $31M Sale of Luxury Apartment Complex in Tonka Bay, Minnesota",Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Acquisition - Other / Unknown - Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop,Acquisition - Other / Unknown - Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop,Project / Deal,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Acquisition - Seattle - Stoneway Capital Buys Seattle Waterfront Apartments and Marina for $25.2M,Acquisition - Seattle - Stoneway Capital Buys Seattle Waterfront Apartments and Marina for $25.2M,Project / Deal,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Arizona,Arizona,Market / Region,,40,regional_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Austin Mixed-Income Apartment Project Dwight Capital,Austin Mixed-Income Apartment Project Dwight Capital,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Austin Mixed-Income Apartment Project Dwight Capital,Austin Mixed-Income Apartment Project Dwight Capital,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Bell Partners,Bell Partners,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Bell Partners,Bell Partners,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Berkadia,Berkadia,Developer / GP,Berkadia,100,deal_pipeline.csv,2,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Berkadia,Berkadia,Developer / GP,Berkadia,100,gp_intelligence.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Berkadia,Berkadia,Developer / GP,Berkadia,100,institutional_relationships.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Berkadia,Berkadia,Developer / GP,Berkadia,100,relationship_graph.csv,9,exact canonical match
+2026-12-29,20261229-043440-253d24c1,berkadia,Berkadia,Lender / Debt Provider,Berkadia,75,deal_pipeline.csv,2,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,berkadia,Berkadia,Lender / Debt Provider,Berkadia,75,relationship_graph.csv,2,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Construction Financing - Tampa / Florida - Berkadia Arranges Acquisition and Finance of Luxury Apartment Site in Ybor City,Berkadia,Project / Deal,Berkadia,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,CBRE,CBRE,Developer / GP,CBRE,100,deal_pipeline.csv,2,exact canonical match
+2026-12-29,20261229-043440-253d24c1,CBRE,CBRE,Developer / GP,CBRE,100,gp_intelligence.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,CBRE,CBRE,Developer / GP,CBRE,100,institutional_relationships.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,CBRE,CBRE,Developer / GP,CBRE,100,relationship_graph.csv,6,exact canonical match
+2026-12-29,20261229-043440-253d24c1,cbre,CBRE,Lender / Debt Provider,CBRE,75,deal_pipeline.csv,2,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,cbre,CBRE,Lender / Debt Provider,CBRE,75,relationship_graph.csv,2,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,California,California,Market / Region,California,100,articles.csv,6,exact canonical match
+2026-12-29,20261229-043440-253d24c1,California,California,Market / Region,California,100,deal_pipeline.csv,10,exact canonical match
+2026-12-29,20261229-043440-253d24c1,California,California,Market / Region,California,100,regional_intelligence.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,California,California,Market / Region,California,100,relationship_graph.csv,5,exact canonical match
+2026-12-29,20261229-043440-253d24c1,San Francisco / California,California,Market / Region,California,60,articles.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,San Francisco / California,California,Market / Region,California,60,deal_pipeline.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,San Francisco / California,California,Market / Region,California,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Acquisition - California - PEF Advisors Acquires 59-Unit Affordable Senior Housing Community in Buena Park,California,Project / Deal,California,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,"Disposition / Exit - California - LIHTC Property with a Four-Year Waiting List Trades at Approximately $109,439 Per Unit in...",California,Project / Deal,California,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Disposition / Exit - California - Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fai...,California,Project / Deal,California,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Disposition / Exit - California - Marcus & Millichap Arranges All-Cash Sale of Multifamily Apartments in San Diego Californi...,California,Project / Deal,California,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Disposition / Exit - San Francisco / California - SFYIMBY Year in Review: September 2026,California,Project / Deal,California,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte,California,Project / Deal,California,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Entitlement / Permitting - San Francisco / California - SFYIMBY Year in Review: June 2026,California,Project / Deal,California,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,DSC,DSC,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,DSC,DSC,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Development Start - Other / Unknown - Multifamily Built-for-Rent Share Rises,Development Start - Other / Unknown - Multifamily Built-for-Rent Share Rises,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Disposition / Exit - Other / Unknown - 240-Unit Apartment Project Set To Break Ground: The Chicago Deal Sheet,Disposition / Exit - Other / Unknown - 240-Unit Apartment Project Set To Break Ground: The Chicago Deal Sheet,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...,Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Disposition / Exit - Seattle - Institutional Property Advisors Closes Multifamily Asset Sale for $17.5M in Washington,Disposition / Exit - Seattle - Institutional Property Advisors Closes Multifamily Asset Sale for $17.5M in Washington,Project / Deal,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,EBSCO Real Estate,EBSCO Real Estate,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,EBSCO Real Estate,EBSCO Real Estate,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,"Entitlement / Permitting - Other / Unknown - Permits Filed For 525 Hamilton Avenue, Palo Alto","Entitlement / Permitting - Other / Unknown - Permits Filed For 525 Hamilton Avenue, Palo Alto",Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Entitlement / Permitting - Other / Unknown - Shorter Apartment Construction Time in 2025,Entitlement / Permitting - Other / Unknown - Shorter Apartment Construction Time in 2025,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Fannie Mae,Fannie Mae,Developer / GP,Fannie Mae,100,gp_intelligence.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Fannie Mae,Fannie Mae,Developer / GP,Fannie Mae,100,institutional_relationships.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,fannie mae,Fannie Mae,Lender / Debt Provider,Fannie Mae,75,deal_pipeline.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,fannie mae,Fannie Mae,Lender / Debt Provider,Fannie Mae,75,relationship_graph.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Florida,Florida,Market / Region,,40,regional_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Freddie Mac,Freddie Mac,Developer / GP,Freddie Mac,100,deal_pipeline.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Freddie Mac,Freddie Mac,Developer / GP,Freddie Mac,100,gp_intelligence.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Freddie Mac,Freddie Mac,Developer / GP,Freddie Mac,100,institutional_relationships.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Freddie Mac,Freddie Mac,Developer / GP,Freddie Mac,100,relationship_graph.csv,4,exact canonical match
+2026-12-29,20261229-043440-253d24c1,freddie mac,Freddie Mac,Lender / Debt Provider,Freddie Mac,75,deal_pipeline.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,freddie mac,Freddie Mac,Lender / Debt Provider,Freddie Mac,75,relationship_graph.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,General Project Signal - Other / Unknown - Avanath Breaks Ground on Mixed-Income Development in Detroit’s North End,General Project Signal - Other / Unknown - Avanath Breaks Ground on Mixed-Income Development in Detroit’s North End,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,General Project Signal - Other / Unknown - Multifamily Absorption Rate Jumps to Three-Year High,General Project Signal - Other / Unknown - Multifamily Absorption Rate Jumps to Three-Year High,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,General Project Signal - Other / Unknown - Multifamily Absorption Rate Remains Below 50%,General Project Signal - Other / Unknown - Multifamily Absorption Rate Remains Below 50%,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,General Project Signal - Other / Unknown - Multifamily transactions nose-dived 47% YOY in November,General Project Signal - Other / Unknown - Multifamily transactions nose-dived 47% YOY in November,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,General Project Signal - Other / Unknown - Rendering vs. Reality: 43 apartments at 3527 S. Hughes Ave. in Palms,General Project Signal - Other / Unknown - Rendering vs. Reality: 43 apartments at 3527 S. Hughes Ave. in Palms,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,General Project Signal - Other / Unknown - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025,General Project Signal - Other / Unknown - Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Greystar,Greystar,Developer / GP,Greystar,100,deal_pipeline.csv,2,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Greystar,Greystar,Developer / GP,Greystar,100,gp_intelligence.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Greystar,Greystar,Developer / GP,Greystar,100,institutional_relationships.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Greystar,Greystar,Developer / GP,Greystar,100,relationship_graph.csv,6,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Acquisition - Atlanta / Georgia - Greystar Adds 317 Units to Atlanta-Area Portfolio,Greystar,Project / Deal,Greystar,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,High Street Residential,High Street Residential,Developer / GP,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,High Street Residential,High Street Residential,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,High Street Residential,High Street Residential,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,High Street Residential,High Street Residential,Developer / GP,,40,relationship_graph.csv,3,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Higher Interest Rates Make Capital,Higher Interest Rates Make Capital,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Higher Interest Rates Make Capital,Higher Interest Rates Make Capital,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Hotel Northwind Group,Hotel Northwind Group,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Hotel Northwind Group,Hotel Northwind Group,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,IPA,IPA,Developer / GP,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,IPA,IPA,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,IPA,IPA,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,IPA,IPA,Developer / GP,,40,relationship_graph.csv,3,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,"JV / Partnership - Virginia - DSC Partners, Marchetti Purchase 549,157 SF Office Portfolio in Metro Richmond","JV / Partnership - Virginia - DSC Partners, Marchetti Purchase 549,157 SF Office Portfolio in Metro Richmond",Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Atlanta / Georgia,Los Angeles,Market / Region,LA,60,articles.csv,5,partial match
+2026-12-29,20261229-043440-253d24c1,Atlanta / Georgia,Los Angeles,Market / Region,LA,60,deal_pipeline.csv,5,partial match
+2026-12-29,20261229-043440-253d24c1,Atlanta / Georgia,Los Angeles,Market / Region,LA,60,relationship_graph.csv,5,partial match
+2026-12-29,20261229-043440-253d24c1,Dallas / Texas,Los Angeles,Market / Region,LA,60,articles.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Dallas / Texas,Los Angeles,Market / Region,LA,60,deal_pipeline.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Dallas / Texas,Los Angeles,Market / Region,LA,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Los Angeles,Los Angeles,Market / Region,Los Angeles,100,deal_pipeline.csv,4,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Los Angeles,Los Angeles,Market / Region,Los Angeles,100,regional_intelligence.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Los Angeles,Los Angeles,Market / Region,Los Angeles,100,relationship_graph.csv,4,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Los Angeles / California,Los Angeles,Market / Region,Los Angeles,60,articles.csv,9,partial match
+2026-12-29,20261229-043440-253d24c1,Los Angeles / California,Los Angeles,Market / Region,Los Angeles,60,deal_pipeline.csv,11,partial match
+2026-12-29,20261229-043440-253d24c1,Los Angeles / California,Los Angeles,Market / Region,Los Angeles,60,relationship_graph.csv,8,partial match
+2026-12-29,20261229-043440-253d24c1,Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,"Acquisition - Seattle - Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington",Los Angeles,Project / Deal,LA,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Acquisition - Seattle - Stoneway Capital Acquires Apartment Community in Seattle for $25.2M,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,3,partial match
+2026-12-29,20261229-043440-253d24c1,Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Disposition / Exit - Dallas / Texas - Marcus & Millichap Arranges Sale and Financing of Multifamily Apartments in Dallas,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Disposition / Exit - Los Angeles / California - Affordable housing pitched for site at 2836 W. Pico Blvd. in Harvard Heights,Los Angeles,Project / Deal,Los Angeles,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Disposition / Exit - Other / Unknown - Interra Realty Brokers $42M Lakeview Multifamily Transaction,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Entitlement / Permitting - Atlanta / Georgia - High Street Greenlit for 350 Atlanta Apartment Units,Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Entitlement / Permitting - Los Angeles / California - 66 apartments in the works at 324 Douglas St. in Echo Park,Los Angeles,Project / Deal,Los Angeles,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Entitlement / Permitting - Los Angeles / California - Exterior takes shape at 8500 Santa Monica Blvd. in West Hollywood,Los Angeles,Project / Deal,Los Angeles,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,"Entitlement / Permitting - Los Angeles / California - Google plans 268,000sf development at 5905 Campus Center Dr. in Playa Vista",Los Angeles,Project / Deal,Los Angeles,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Entitlement / Permitting - Los Angeles / California - Residential tower approved at 6409 Sunset Blvd. in Hollywood,Los Angeles,Project / Deal,Los Angeles,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,General Project Signal - Los Angeles / California - Four houses proposed at 1562 S. Fairfax Ave. in Mid-City,Los Angeles,Project / Deal,Los Angeles,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,"General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise...",Los Angeles,Project / Deal,LA,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,JV / Partnership - Los Angeles / California - Fresh renderings for One San Pedro and Alveare affordable housing,Los Angeles,Project / Deal,Los Angeles,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal,Los Angeles,Project / Deal,Los Angeles,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Marcus & Millichap,Marcus & Millichap,Developer / GP,,40,deal_pipeline.csv,4,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Marcus & Millichap,Marcus & Millichap,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Marcus & Millichap,Marcus & Millichap,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Marcus & Millichap,Marcus & Millichap,Developer / GP,,40,relationship_graph.csv,11,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Mill Creek Residential,Mill Creek Residential,Developer / GP,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Mill Creek Residential,Mill Creek Residential,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Mill Creek Residential,Mill Creek Residential,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Mill Creek Residential,Mill Creek Residential,Developer / GP,,40,relationship_graph.csv,3,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,National,National,Market / Region,,40,articles.csv,8,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,National / Other,National / Other,Market / Region,,40,regional_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Brooklyn,New York,Market / Region,Brooklyn,75,deal_pipeline.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Brooklyn,New York,Market / Region,Brooklyn,75,relationship_graph.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,New York,New York,Market / Region,New York,100,regional_intelligence.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,New York City / New York,New York,Market / Region,New York,60,articles.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,New York City / New York,New York,Market / Region,New York,60,deal_pipeline.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,New York City / New York,New York,Market / Region,New York,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan,New York,Project / Deal,New York,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...,Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Office-to-Residential Conversion - Other / Unknown - GreenMars Will Expand Adaptive Reuse of Former Nasson College Campus,Office-to-Residential Conversion - Other / Unknown - GreenMars Will Expand Adaptive Reuse of Former Nasson College Campus,Project / Deal,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,"Operational / Property Management Tech - Other / Unknown - AI, Automation & the Future of Multifamily Finance","Operational / Property Management Tech - Other / Unknown - AI, Automation & the Future of Multifamily Finance",Project / Deal,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Origin Investments,Origin Investments,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Origin Investments,Origin Investments,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Other / Unknown,Other / Unknown,Market / Region,,40,articles.csv,25,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Other / Unknown,Other / Unknown,Market / Region,,40,deal_pipeline.csv,17,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,PEF Advisors,PEF Advisors,Developer / GP,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,PEF Advisors,PEF Advisors,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,PEF Advisors,PEF Advisors,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,PEF Advisors,PEF Advisors,Developer / GP,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Palm Beach County Apartments Paxton Development Group,Palm Beach County Apartments Paxton Development Group,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Palm Beach County Apartments Paxton Development Group,Palm Beach County Apartments Paxton Development Group,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Phoenix Realty Group,Phoenix Realty Group,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Phoenix Realty Group,Phoenix Realty Group,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,RPM Living Investments,RPM Living Investments,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,RPM Living Investments,RPM Living Investments,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,RXR,RXR,Developer / GP,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,RXR,RXR,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,RXR,RXR,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,RXR,RXR,Developer / GP,,40,relationship_graph.csv,3,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,San Francisco,San Francisco,Market / Region,,40,deal_pipeline.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,San Francisco,San Francisco,Market / Region,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Santa Monica,Santa Monica,Market / Region,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Santa Monica,Santa Monica,Market / Region,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Seattle,Seattle,Market / Region,,40,articles.csv,4,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Seattle,Seattle,Market / Region,,40,deal_pipeline.csv,6,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Seattle,Seattle,Market / Region,,40,regional_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Seattle,Seattle,Market / Region,,40,relationship_graph.csv,4,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,South Florida,South Florida,Market / Region,,40,deal_pipeline.csv,6,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,South Florida,South Florida,Market / Region,,40,relationship_graph.csv,6,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Southeast,Southeast,Market / Region,,40,regional_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Stoneway Capital,Stoneway Capital,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Stoneway Capital,Stoneway Capital,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Atlanta,Sun Belt,Market / Region,Atlanta,75,deal_pipeline.csv,5,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Atlanta,Sun Belt,Market / Region,Atlanta,75,relationship_graph.csv,5,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Austin,Sun Belt,Market / Region,Austin,75,deal_pipeline.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Austin,Sun Belt,Market / Region,Austin,75,regional_intelligence.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Austin,Sun Belt,Market / Region,Austin,75,relationship_graph.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Austin / Texas,Sun Belt,Market / Region,Austin,60,articles.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Austin / Texas,Sun Belt,Market / Region,Austin,60,deal_pipeline.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Austin / Texas,Sun Belt,Market / Region,Austin,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Dallas,Sun Belt,Market / Region,Dallas,75,deal_pipeline.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Dallas,Sun Belt,Market / Region,Dallas,75,regional_intelligence.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Dallas,Sun Belt,Market / Region,Dallas,75,relationship_graph.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Miami / Florida,Sun Belt,Market / Region,Miami,60,articles.csv,8,partial match
+2026-12-29,20261229-043440-253d24c1,Miami / Florida,Sun Belt,Market / Region,Miami,60,deal_pipeline.csv,6,partial match
+2026-12-29,20261229-043440-253d24c1,Miami / Florida,Sun Belt,Market / Region,Miami,60,relationship_graph.csv,6,partial match
+2026-12-29,20261229-043440-253d24c1,Phoenix,Sun Belt,Market / Region,Phoenix,75,deal_pipeline.csv,5,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Phoenix,Sun Belt,Market / Region,Phoenix,75,regional_intelligence.csv,1,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Phoenix,Sun Belt,Market / Region,Phoenix,75,relationship_graph.csv,5,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Phoenix / Arizona,Sun Belt,Market / Region,Phoenix,60,articles.csv,6,partial match
+2026-12-29,20261229-043440-253d24c1,Phoenix / Arizona,Sun Belt,Market / Region,Phoenix,60,deal_pipeline.csv,5,partial match
+2026-12-29,20261229-043440-253d24c1,Phoenix / Arizona,Sun Belt,Market / Region,Phoenix,60,relationship_graph.csv,5,partial match
+2026-12-29,20261229-043440-253d24c1,Sun Belt,Sun Belt,Market / Region,Sun Belt,100,regional_intelligence.csv,1,exact canonical match
+2026-12-29,20261229-043440-253d24c1,Tampa,Sun Belt,Market / Region,Tampa,75,deal_pipeline.csv,2,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Tampa,Sun Belt,Market / Region,Tampa,75,relationship_graph.csv,2,case or punctuation normalized match
+2026-12-29,20261229-043440-253d24c1,Tampa / Florida,Sun Belt,Market / Region,Tampa,60,articles.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Tampa / Florida,Sun Belt,Market / Region,Tampa,60,deal_pipeline.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Tampa / Florida,Sun Belt,Market / Region,Tampa,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Acquisition - Miami / Florida - Pembroke Pines Apartments Trade for $107M,Sun Belt,Project / Deal,Miami,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,"Acquisition - Phoenix / Arizona - Florida People & Companies, January 4, 2027",Sun Belt,Project / Deal,Phoenix,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Acquisition - Phoenix / Arizona - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M,Sun Belt,Project / Deal,Phoenix,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,Construction Financing - Austin / Texas - River City Snags HUD Loan for Austin Mixed-Income Apartment Project,Sun Belt,Project / Deal,Austin,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Construction Financing - Miami / Florida - Nora District Developer Starts Work on West Palm Beach Apartments,Sun Belt,Project / Deal,Miami,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Construction Financing - Miami / Florida - Work Underway on 208-Unit Aventura Rental Community,Sun Belt,Project / Deal,Miami,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Disposition / Exit - Tampa / Florida - Marcus & Millichap Tampa Office Brokers Sale of Vintage Multifamily Property in Florida,Sun Belt,Project / Deal,Tampa,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,General Project Signal - Miami / Florida - Northwind Closes $77.5M Financing for Biscayne Bay Condos/Hotel,Sun Belt,Project / Deal,Miami,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,General Project Signal - Phoenix / Arizona - Phoenix's Apartment Market Eyes Recovery As Demand Outpaces New Supply,Sun Belt,Project / Deal,Phoenix,60,relationship_graph.csv,3,partial match
+2026-12-29,20261229-043440-253d24c1,JV / Partnership - Miami / Florida - Doral JV Eyeing Nearly 900 Apartment Units,Sun Belt,Project / Deal,Miami,60,relationship_graph.csv,1,partial match
+2026-12-29,20261229-043440-253d24c1,JV / Partnership - Phoenix / Arizona - Origin Investments Joint Venture Announce Phase Two of Luxury Multifamily in Phoenix Arizo...,Sun Belt,Project / Deal,Phoenix,60,relationship_graph.csv,2,partial match
+2026-12-29,20261229-043440-253d24c1,Tacoma,Tacoma,Market / Region,,40,deal_pipeline.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Tacoma,Tacoma,Market / Region,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Tennessee,Tennessee,Market / Region,,40,articles.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Texas,Texas,Market / Region,,40,regional_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Twitter LinkedIn Pinterest Email The Mogharebi Group,Twitter LinkedIn Pinterest Email The Mogharebi Group,Developer / GP,,40,gp_intelligence.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Twitter LinkedIn Pinterest Email The Mogharebi Group,Twitter LinkedIn Pinterest Email The Mogharebi Group,Developer / GP,,40,institutional_relationships.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Unknown,Unknown,Developer / GP,,40,deal_pipeline.csv,42,unknown entity needs review
+2026-12-29,20261229-043440-253d24c1,Unknown,Unknown,Institutional Capital,,40,deal_pipeline.csv,56,unknown entity needs review
+2026-12-29,20261229-043440-253d24c1,Unknown,Unknown,Lender / Debt Provider,,40,deal_pipeline.csv,49,unknown entity needs review
+2026-12-29,20261229-043440-253d24c1,Unknown,Unknown,Market / Region,,40,deal_pipeline.csv,17,unknown entity needs review
+2026-12-29,20261229-043440-253d24c1,Virginia,Virginia,Market / Region,,40,articles.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Virginia,Virginia,Market / Region,,40,deal_pipeline.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Virginia,Virginia,Market / Region,,40,relationship_graph.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,Washington DC,Washington DC,Market / Region,,40,articles.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,ares,ares,Institutional Capital,,40,deal_pipeline.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,ares,ares,Institutional Capital,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,cushman,cushman,Lender / Debt Provider,,40,deal_pipeline.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,cushman,cushman,Lender / Debt Provider,,40,relationship_graph.csv,2,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,northmarq,northmarq,Lender / Debt Provider,,40,deal_pipeline.csv,1,weak match / needs review
+2026-12-29,20261229-043440-253d24c1,northmarq,northmarq,Lender / Debt Provider,,40,relationship_graph.csv,1,weak match / needs review

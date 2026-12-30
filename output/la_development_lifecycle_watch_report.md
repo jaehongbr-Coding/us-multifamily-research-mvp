@@ -1,17 +1,16 @@
 # LA Development Lifecycle Watch Report
 
-Generated: 2026-12-29 04:35:13
+Generated: 2026-12-30 03:16:58
 
-- Total LA lifecycle watch items: 47
+- Total LA lifecycle watch items: 51
 
 ## LA Lifecycle Stage Distribution
 
-- Unknown Stage: 31
-- Site Acquisition / Site Control: 6
-- Early Site Signal: 3
+- Unknown Stage: 34
+- Site Acquisition / Site Control: 9
 - Entitled / Approved: 2
 - Refinancing / Recapitalization: 2
-- Stabilized / Operating: 1
+- Early Site Signal: 2
 - Distressed / Stalled: 1
 - Entitlement Under Review: 1
 
@@ -37,7 +36,7 @@ Generated: 2026-12-29 04:35:13
 
 ## Orange County Lifecycle Watch
 
-- None detected.
+- Marcus & Millichap Capital Corporation Arranges $16.65M Financing for Southern California Multifamily Property: Unknown Stage, Monitor only, opportunity 80.
 
 ## Inland Empire Lifecycle Watch
 
@@ -53,24 +52,24 @@ Generated: 2026-12-29 04:35:13
 
 ## Recommended LA Lifecycle Follow-up Actions
 
-- Monitor lifecycle status for repeated confirmation: Disposition / Exit - California - Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fai....
-- Monitor lifecycle status for repeated confirmation: Disposition / Exit - California - Marcus & Millichap Arranges All-Cash Sale of Multifamily Apartments in San Diego Californi....
 - Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property.
-- Monitor lifecycle status for repeated confirmation: Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fair Oaks California.
+- Monitor lifecycle status for repeated confirmation: Acquisition - Seattle - Marcus & Millichap Facilitates $6.7M Sale and $4.3M Financing of Lincoln Heights Apartment....
+- Monitor lifecycle status for repeated confirmation: General Project Signal - California - Marcus & Millichap Capital Corporation Arranges $16.65M Financing for Southern California....
 - Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa.
-- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Dallas / Texas - Marcus & Millichap Arranges Sale and Financing of Multifamily Apartments in Dallas.
-- Monitor lifecycle status for repeated confirmation: Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
-- Monitor lifecycle status for repeated confirmation: General Project Signal - Phoenix / Arizona - Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise....
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Arranges $8.63M Sale of 30-Unit Multifamily Property in Los Angeles Aft....
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Multifamily Asset Sale in Los Angeles California for $23M.
+- Monitor lifecycle status for repeated confirmation: Acquisition - Dallas / Texas - IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Proper....
+- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Fort Lauderdale Office Closes Sale of 25-Unit Multifamily Property in H....
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 84
-- Newly detected projects: 21
+- Lifecycle transitions analyzed: 89
+- Newly detected projects: 26
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 45
+- LA lifecycle transition watch items: 49
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -78,10 +77,10 @@ Generated: 2026-12-29 04:35:13
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 664
-- Canonical projects: 163
-- Duplicate project clusters: 102
-- Persistent assets tracked: 163
-- LA persistent asset watch items: 104
+- Raw project references: 703
+- Canonical projects: 178
+- Duplicate project clusters: 113
+- Persistent assets tracked: 178
+- LA persistent asset watch items: 114
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

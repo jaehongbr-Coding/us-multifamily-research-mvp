@@ -1,8 +1,8 @@
 # LA Lifecycle Transition Watch Report
 
-Generated: 2026-12-29 04:35:13
+Generated: 2026-12-30 03:16:58
 
-- Total LA lifecycle transition watch items: 45
+- Total LA lifecycle transition watch items: 49
 
 ## LA Projects Moving Forward
 
@@ -23,27 +23,27 @@ Generated: 2026-12-29 04:35:13
 
 ## LA Delivery / Lease-Up Benchmarks
 
-- Marcus & Millichap Arranges All-Cash Sale of Multifamily Apartments in San Diego California: No Previous Record -> Stabilized / Operating, Delivery / lease-up benchmark.
+- None detected.
 
 ## Recommended LA Transition Follow-up Actions
 
-- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments.
-- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community.
 - Monitor for another run to confirm lifecycle direction: Residential tower approved at 6409 Sunset Blvd. in Hollywood.
+- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments.
 - Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - Los Angeles / California - Residential tower approved at 6409 Sunset Blvd. in Hollywood.
-- Use as delivery, lease-up, and underwriting benchmark: Marcus & Millichap Arranges All-Cash Sale of Multifamily Apartments in San Diego California.
-- Monitor for another run to confirm lifecycle direction: Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa.
+- Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community.
 - Monitor for another run to confirm lifecycle direction: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property.
-- Monitor for another run to confirm lifecycle direction: Disposition / Exit - Dallas / Texas - Marcus & Millichap Arranges Sale and Financing of Multifamily Apartments in Dallas.
+- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
+- Monitor for another run to confirm lifecycle direction: Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa.
+- Check entitlement, financing, sponsor, and construction delay causes: JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal.
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 664
-- Canonical projects: 163
-- Duplicate project clusters: 102
-- Persistent assets tracked: 163
-- LA persistent asset watch items: 104
+- Raw project references: 703
+- Canonical projects: 178
+- Duplicate project clusters: 113
+- Persistent assets tracked: 178
+- LA persistent asset watch items: 114
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

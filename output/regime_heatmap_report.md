@@ -1,23 +1,23 @@
 # Regime Heatmap Report
 
-Generated: 2026-12-29 04:34:50
+Generated: 2026-12-30 03:16:40
 
 Scores are calibrated with capped weighted components, so final_score is less likely to saturate at 100 unless the supporting signals are very strong.
 
 - Top regime by final_score: Selective Capital Re-entry (89)
-- Second regime by final_score: Financing Stress (81)
+- Second regime by final_score: Financing Stress (87)
 
 ## Full Regime Score Table
 
 | Regime | Raw Score | Normalized Score | Final Score | Strength | Supporting Signals |
 | --- | ---: | ---: | ---: | --- | --- |
-| Selective Capital Re-entry | 134 | 89 | 89 | Very Strong | Institutional Flow articles: 22; Deal Size Signal articles: 14; Institutional player mentions: 6 |
-| Financing Stress | 121 | 81 | 81 | Very Strong | Financing Risk articles: 17; Financing/cap-rate market signals: 3; Financing matched-keyword articles: 13 |
+| Selective Capital Re-entry | 134 | 89 | 89 | Very Strong | Institutional Flow articles: 24; Deal Size Signal articles: 15; Institutional player mentions: 5 |
+| Financing Stress | 130 | 87 | 87 | Very Strong | Financing Risk articles: 23; Financing/cap-rate market signals: 5; Financing matched-keyword articles: 18 |
 | Supply Pressure | 120 | 80 | 80 | Very Strong | Supply Pressure articles: 5; Supply/vacancy/concession signals: 4; Supply matched-keyword articles: 5 |
-| Policy / Entitlement Watch | 100 | 67 | 67 | Strong | Regulation Risk articles: 5; Policy matched-keyword articles: 7; California / Los Angeles focus count: 5 |
-| Developer Strategy Shift | 88 | 59 | 59 | Moderate | Developer Strategy articles: 27; Developer matched-keyword articles: 9; Must Read articles: 35 |
-| Construction Cost Pressure | 29 | 19 | 19 | Not Detected | Cost Control articles: 1; Construction Cost Signal articles: 0; Cost matched-keyword articles: 3 |
-| Stable Monitoring Environment | 0 | 0 | 0 | Not Detected | Highest active regime score before stable adjustment: 134; Monitor articles: 1 |
+| Policy / Entitlement Watch | 100 | 67 | 67 | Strong | Regulation Risk articles: 4; Policy matched-keyword articles: 6; California / Los Angeles focus count: 5 |
+| Developer Strategy Shift | 88 | 59 | 59 | Moderate | Developer Strategy articles: 29; Developer matched-keyword articles: 12; Must Read articles: 36 |
+| Construction Cost Pressure | 37 | 25 | 25 | Weak | Cost Control articles: 1; Construction Cost Signal articles: 0; Cost matched-keyword articles: 5 |
+| Stable Monitoring Environment | 0 | 0 | 0 | Not Detected | Highest active regime score before stable adjustment: 134; Monitor articles: 4 |
 
 ## Regime Interpretations
 
@@ -26,7 +26,7 @@ Scores are calibrated with capped weighted components, so final_score is less li
 - Supply Pressure (Very Strong): Supply, starts, deliveries, lease-up, vacancy, or concession signals are visible.
 - Policy / Entitlement Watch (Strong): Policy, zoning, permitting, entitlement, rent-control, or housing-production signals require monitoring.
 - Developer Strategy Shift (Moderate): Developer behavior, product strategy, adaptive reuse, BTR, modular, or operating-model signals are visible.
-- Construction Cost Pressure (Not Detected): Construction Cost Pressure is not a meaningful signal in this run.
+- Construction Cost Pressure (Weak): Cost-control, labor, materials, or construction pricing signals may affect project feasibility.
 - Stable Monitoring Environment (Not Detected): Stable Monitoring Environment is not a meaningful signal in this run.
 
 ## Implications for Woomi / Woomi Global

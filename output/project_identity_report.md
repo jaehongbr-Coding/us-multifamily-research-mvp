@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2026-12-29 04:35:13
+Generated: 2026-12-30 03:16:58
 
-- Total raw project references: 664
-- Total canonical projects: 163
-- Duplicate project clusters: 102
-- High-confidence project identities: 664
+- Total raw project references: 703
+- Total canonical projects: 178
+- Duplicate project clusters: 113
+- High-confidence project identities: 703
 - Low-confidence identities needing review: 0
-- LA / California project references: 412
+- LA / California project references: 433
 
 ## Top Repeated Projects
 
-- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 57 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 57 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 57 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 57 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 57 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 57 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 57 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 57 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 57 occurrence(s), confidence 80.
-- Office-to-Residential Conversion - Other / Unknown - Adaptive Reuse of Former Brookdale Senior Living Property to Deliver Modern Rental Residen...: 57 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 50 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 50 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 50 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 50 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 50 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 50 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 50 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 50 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 50 occurrence(s), confidence 80.
+- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 50 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

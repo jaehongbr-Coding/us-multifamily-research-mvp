@@ -1,19 +1,19 @@
 # GP / Capital Entity Quality Report
 
-Generated: 2026-12-29 04:34:51
+Generated: 2026-12-30 03:16:41
 
 ## Summary
 
-- Total GP/Capital articles: 39
+- Total GP/Capital articles: 45
 - Participant not identified: 13
-- Dictionary match: 13
-- Title fallback / headline extraction: 3
+- Dictionary match: 17
+- Title fallback / headline extraction: 4
 - Low confidence or unresolved: 13
 
 ## Representative Resolved Samples
 
-- Marcus & Millichap: Marcus & Millichap Arranges $13.68M Sale of 73-Unit Gardens at Fair Oaks Apartments in Fair Oaks California (dictionary_match, high)
-- Berkadia: Berkadia Arranges Acquisition and Finance of Luxury Apartment Site in Ybor City (dictionary_match, high)
+- IPA: IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Property in Dallas (dictionary_match, high)
+- Courtesy Meridian Capital Khosla Capital: New York Life Originates $86M Refi for N.J. Luxury Apartment Complex (capital_event_sentence, medium)
 - Palm Beach County Apartments Paxton Development Group: Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments (capital_event_sentence, medium)
 - CBRE: Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop (dictionary_match, high)
 - RXR: RXR Backs Cypress Hills Multifamily with $99M Bridge Loan (dictionary_match, high)
@@ -25,7 +25,7 @@ Generated: 2026-12-29 04:34:51
 
 ## Unresolved Examples
 
-- Fresh renderings for One San Pedro and Alveare affordable housing | Urbanize LA | No institution name detected in dictionary, title, summary, or source text.
+- City reverses course, clearing 398 homes for Woodland Hills Country Club | Urbanize LA | No institution name detected in dictionary, title, summary, or source text.
 - SFYIMBY Year in Review: September 2026 | SF YIMBY | No institution name detected in dictionary, title, summary, or source text.
 - Work Underway on 208-Unit Aventura Rental Community | Connect CRE Apartments | No institution name detected in dictionary, title, summary, or source text.
 - Nora District Developer Starts Work on West Palm Beach Apartments | Connect CRE South Florida | No institution name detected in dictionary, title, summary, or source text.

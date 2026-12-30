@@ -1,20 +1,21 @@
 # LA / Southern California Submarket Watch Report
 
-Generated: 2026-12-29 04:35:10
+Generated: 2026-12-30 03:16:55
 
-- Total LA / Southern California submarkets detected: 9
+- Total LA / Southern California submarkets detected: 11
 
 ## Top LA / Southern California Submarkets
 
+- Los Angeles: opportunity 100, risk 55, Monitor only.
 - Hollywood: opportunity 100, risk 40, Hollywood / transit-oriented housing watch.
-- Santa Monica: opportunity 96, risk 49, Monitor only.
-- California: opportunity 78, risk 42, LA affordable / density bonus watch.
-- Echo Park: opportunity 68, risk 40, Monitor only.
+- Santa Monica: opportunity 96, risk 50, Monitor only.
+- Lincoln Heights: opportunity 69, risk 30, Monitor only.
 - West Hollywood: opportunity 67, risk 40, Hollywood / transit-oriented housing watch.
-- Los Angeles: opportunity 46, risk 44, Monitor only.
+- California: opportunity 62, risk 42, Monitor only.
+- Inglewood: opportunity 12, risk 30, DTLA adaptive reuse watch.
 - Irvine: opportunity 12, risk 30, Orange County suburban apartment watch.
+- Long Beach: opportunity 12, risk 30, DTLA adaptive reuse watch.
 - Orange County: opportunity 12, risk 30, Orange County suburban apartment watch.
-- Santa Ana: opportunity 12, risk 30, Orange County suburban apartment watch.
 
 ## Koreatown / Wilshire Watch
 
@@ -22,7 +23,8 @@ Generated: 2026-12-29 04:35:10
 
 ## DTLA / Adaptive Reuse Watch
 
-- None detected.
+- Inglewood: opportunity 12, risk 30, DTLA adaptive reuse watch.
+- Long Beach: opportunity 12, risk 30, DTLA adaptive reuse watch.
 
 ## Hollywood / Transit-Oriented Watch
 
@@ -35,13 +37,12 @@ Generated: 2026-12-29 04:35:10
 
 ## Long Beach / Mixed-Use Watch
 
-- None detected.
+- Long Beach: opportunity 12, risk 30, DTLA adaptive reuse watch.
 
 ## Orange County / Suburban Apartment Watch
 
 - Irvine: opportunity 12, risk 30, Orange County suburban apartment watch.
 - Orange County: opportunity 12, risk 30, Orange County suburban apartment watch.
-- Santa Ana: opportunity 12, risk 30, Orange County suburban apartment watch.
 
 ## Inland Empire / BTR Watch
 
@@ -49,22 +50,22 @@ Generated: 2026-12-29 04:35:10
 
 ## LA Density Bonus / TOC Watch
 
-- California: opportunity 78, risk 42, LA affordable / density bonus watch.
+- None detected.
 
 ## LA CEQA / Entitlement Risk Watch
 
-- None detected.
+- Los Angeles: opportunity 100, risk 55, Monitor only.
 
 ## Recommended Local Follow-up Actions
 
+- Track local planning docket and entitlement precedent: Los Angeles / Monitor only.
 - Track local planning docket and entitlement precedent: Hollywood / Hollywood / transit-oriented housing watch.
 - Track local planning docket and entitlement precedent: Santa Monica / Monitor only.
-- Track local planning docket and entitlement precedent: California / LA affordable / density bonus watch.
-- Track local planning docket and entitlement precedent: Echo Park / Monitor only.
+- Review potential acquisition pipeline: Lincoln Heights / Monitor only.
 - Track local planning docket and entitlement precedent: West Hollywood / Hollywood / transit-oriented housing watch.
-- Track local planning docket and entitlement precedent: Los Angeles / Monitor only.
+- Track local planning docket and entitlement precedent: California / Monitor only.
+- Watch office-to-residential feasibility: Inglewood / DTLA adaptive reuse watch.
 - Monitor only: Irvine / Orange County suburban apartment watch.
-- Monitor only: Orange County / Orange County suburban apartment watch.
 
 ## Asset / Parcel Intelligence Reference
 
@@ -74,8 +75,8 @@ Asset / parcel-level site clues are available in `asset_parcel_intelligence_repo
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 84
-- LA lifecycle watch items: 47
-- Stage mix: Site Acquisition / Site Control: 11, Unknown Stage: 61, Refinancing / Recapitalization: 3, Entitled / Approved: 2, Stabilized / Operating: 1
+- Lifecycle records: 89
+- LA lifecycle watch items: 51
+- Stage mix: Unknown Stage: 64, Site Acquisition / Site Control: 13, Refinancing / Recapitalization: 5, Entitled / Approved: 2, Distressed / Stalled: 1
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

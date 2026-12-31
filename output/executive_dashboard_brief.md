@@ -1,15 +1,15 @@
 # Executive Dashboard Brief
 
-Generated: 2026-12-30 03:16:35
+Generated: 2026-12-31 03:26:48
 
 ## Executive Snapshot
 
-- Total articles reviewed: 87
-- High-confidence signals: 47
-- Institutional-grade signals: 17
-- Opportunities: 59
-- Distress signals: 11
-- Recommended executive focus: Review Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property and related high-confidence project signals.
+- Total articles reviewed: 84
+- High-confidence signals: 43
+- Institutional-grade signals: 16
+- Opportunities: 58
+- Distress signals: 13
+- Recommended executive focus: Review Refinancing - Tampa / Florida - EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan and related high-confidence project signals.
 
 ## Top 5 Things to Review Today
 
@@ -45,11 +45,11 @@ Generated: 2026-12-30 03:16:35
 
 ## Opportunity / Distress Watch
 
-- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
+- Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in Miami / Florida. Action: Add to executive opportunity review.
+- Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in Other / Unknown. Action: Add to executive opportunity review.
 - Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
 - Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Phoenix / Arizona. Action: Add to executive opportunity review.
-- LA / California Entitlement Opportunity: LA / California Entitlement Opportunity may create a pricing, capital, partnership, or pipeline opening in California. Action: Add to executive opportunity review.
-- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Other / Unknown. Action: Add to executive opportunity review.
+- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
 
 ## Development Lifecycle Watch
 

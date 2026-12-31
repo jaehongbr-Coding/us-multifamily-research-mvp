@@ -1,32 +1,32 @@
 # LLM Prompt Quality Report
 
-Generated: 2026-12-30 03:16:40
+Generated: 2026-12-31 03:26:55
 
-- Total prompts reviewed: 52
-- Average prompt quality score: 92.3
-- Excellent prompts: 41
-- Good prompts: 11
+- Total prompts reviewed: 48
+- Average prompt quality score: 93.0
+- Excellent prompts: 39
+- Good prompts: 9
 - Needs Improvement prompts: 0
 - Poor prompts: 0
 
 ## Top 5 Strongest Prompts
 
-- 98 (Excellent): IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Property in Dallas
-- 98 (Excellent): Marcus & Millichap Facilitates $6.7M Sale and $4.3M Financing of Lincoln Heights Apartments in Tacoma Washington
-- 98 (Excellent): Florida People & Companies, January 4, 2027
-- 98 (Excellent): Zom Affiliate Lands $84M for Second Miami-Dade Rental Near Ludlam Trail
-- 98 (Excellent): New York Life Originates $86M Refi for N.J. Luxury Apartment Complex
+- 98 (Excellent): Public-Private Partnership Advances Critical Campus Infrastructure to Meet the Needs of Florida Poly’s Rapidly Growing Student Population
+- 98 (Excellent): Northmarq Arranges Multifamily Property Sale and Acquisition Financing in Phoenix
+- 98 (Excellent): Marcus & Millichap Brokers Sale and Financing of 14-Unit Multifamily Property in Hollywood Florida
+- 98 (Excellent): EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan
+- 98 (Excellent): Kidder Mathews Simon | Anderson Multifamily Team Arranges Sale of Multifamily Apartment Complex in University Place Washington
 
 ## Top 5 Weakest Prompts
 
-- 74 (Good): McShane Construction Company Completes Luxury Multifamily Community in Wisconsin - Missing: missing extracted numbers; missing market focus; missing market signal
-- 82 (Good): 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa - Missing: missing extracted numbers; missing market signal
-- 82 (Good): Bronx Multifamily Project Advances Comprehensive Redevelopment to Create New Affordable Units - Missing: missing extracted numbers; missing market signal
+- 82 (Good): Residential tower approved at 6409 Sunset Blvd. in Hollywood - Missing: missing extracted numbers; missing market signal
 - 82 (Good): Exterior takes shape at 8500 Santa Monica Blvd. in West Hollywood - Missing: missing extracted numbers; missing market signal
-- 82 (Good): SFYIMBY Year in Review: August 2026 - Missing: missing extracted numbers; missing market signal
+- 82 (Good): JLL Capital Markets Announces the Sale of The Halden in Westchester County - Missing: missing extracted numbers; missing market signal
+- 82 (Good): GreenMars Will Expand Adaptive Reuse of Former Nasson College Campus - Missing: missing market focus; missing market signal
+- 82 (Good): 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa - Missing: missing extracted numbers; missing market signal
 
 ## Common Missing Context Issues
 
-- missing market signal: 16
-- missing market focus: 11
-- missing extracted numbers: 10
+- missing market signal: 14
+- missing market focus: 8
+- missing extracted numbers: 8

@@ -1,19 +1,18 @@
 # GP / Capital Entity Quality Report
 
-Generated: 2026-12-30 03:16:41
+Generated: 2026-12-31 03:26:56
 
 ## Summary
 
 - Total GP/Capital articles: 45
-- Participant not identified: 13
-- Dictionary match: 17
-- Title fallback / headline extraction: 4
-- Low confidence or unresolved: 13
+- Participant not identified: 16
+- Dictionary match: 14
+- Title fallback / headline extraction: 5
+- Low confidence or unresolved: 16
 
 ## Representative Resolved Samples
 
-- IPA: IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Property in Dallas (dictionary_match, high)
-- Courtesy Meridian Capital Khosla Capital: New York Life Originates $86M Refi for N.J. Luxury Apartment Complex (capital_event_sentence, medium)
+- JLL: JLL Arranges Refinancing for Upper East Miami Multifamily Property (dictionary_match, high)
 - Palm Beach County Apartments Paxton Development Group: Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments (capital_event_sentence, medium)
 - CBRE: Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop (dictionary_match, high)
 - RXR: RXR Backs Cypress Hills Multifamily with $99M Bridge Loan (dictionary_match, high)
@@ -22,9 +21,11 @@ Generated: 2026-12-30 03:16:41
 - Greystar: Doral JV Eyeing Nearly 900 Apartment Units (dictionary_match, high)
 - CBRE: ORIX Inks $83M Loan to Buy Buckhead Apartment Property (dictionary_match, high)
 - EBSCO Real Estate: Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community (capital_event_sentence, medium)
+- RPM Living Investments: Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal (capital_event_sentence, medium)
 
 ## Unresolved Examples
 
+- Northmarq Arranges Multifamily Property Sale and Acquisition Financing in Phoenix | Yield PRO | No institution name detected in dictionary, title, summary, or source text.
 - City reverses course, clearing 398 homes for Woodland Hills Country Club | Urbanize LA | No institution name detected in dictionary, title, summary, or source text.
 - SFYIMBY Year in Review: September 2026 | SF YIMBY | No institution name detected in dictionary, title, summary, or source text.
 - Work Underway on 208-Unit Aventura Rental Community | Connect CRE Apartments | No institution name detected in dictionary, title, summary, or source text.
@@ -34,4 +35,3 @@ Generated: 2026-12-30 03:16:41
 - 240-Unit Apartment Project Set To Break Ground: The Chicago Deal Sheet | Bisnow | No institution name detected in dictionary, title, summary, or source text.
 - Softer Markets, Slower Starts: Rates, Supply and the Road Ahead | NMHC News | No institution name detected in dictionary, title, summary, or source text.
 - Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington | REBusiness Online | No institution name detected in dictionary, title, summary, or source text.
-- Multifamily transactions nose-dived 47% YOY in November | Multifamily Dive | No institution name detected in dictionary, title, summary, or source text.

@@ -1,15 +1,15 @@
 # LA / Southern California Submarket Watch Report
 
-Generated: 2026-12-30 03:16:55
+Generated: 2026-12-31 03:27:12
 
-- Total LA / Southern California submarkets detected: 11
+- Total LA / Southern California submarkets detected: 10
 
 ## Top LA / Southern California Submarkets
 
 - Los Angeles: opportunity 100, risk 55, Monitor only.
 - Hollywood: opportunity 100, risk 40, Hollywood / transit-oriented housing watch.
 - Santa Monica: opportunity 96, risk 50, Monitor only.
-- Lincoln Heights: opportunity 69, risk 30, Monitor only.
+- Chinatown: opportunity 67, risk 40, Monitor only.
 - West Hollywood: opportunity 67, risk 40, Hollywood / transit-oriented housing watch.
 - California: opportunity 62, risk 42, Monitor only.
 - Inglewood: opportunity 12, risk 30, DTLA adaptive reuse watch.
@@ -61,7 +61,7 @@ Generated: 2026-12-30 03:16:55
 - Track local planning docket and entitlement precedent: Los Angeles / Monitor only.
 - Track local planning docket and entitlement precedent: Hollywood / Hollywood / transit-oriented housing watch.
 - Track local planning docket and entitlement precedent: Santa Monica / Monitor only.
-- Review potential acquisition pipeline: Lincoln Heights / Monitor only.
+- Track local planning docket and entitlement precedent: Chinatown / Monitor only.
 - Track local planning docket and entitlement precedent: West Hollywood / Hollywood / transit-oriented housing watch.
 - Track local planning docket and entitlement precedent: California / Monitor only.
 - Watch office-to-residential feasibility: Inglewood / DTLA adaptive reuse watch.
@@ -75,8 +75,8 @@ Asset / parcel-level site clues are available in `asset_parcel_intelligence_repo
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 89
-- LA lifecycle watch items: 51
-- Stage mix: Unknown Stage: 64, Site Acquisition / Site Control: 13, Refinancing / Recapitalization: 5, Entitled / Approved: 2, Distressed / Stalled: 1
+- Lifecycle records: 86
+- LA lifecycle watch items: 47
+- Stage mix: Delivery / Opening: 3, Unknown Stage: 58, Site Acquisition / Site Control: 13, Refinancing / Recapitalization: 6, Entitled / Approved: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

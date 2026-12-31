@@ -1,20 +1,20 @@
 # US Multifamily Weekly Strategy Memo
 
-Generated: 2026-12-30 03:16:36
+Generated: 2026-12-31 03:26:50
 
-- Total articles reviewed: 87
-- High-priority article count: 48
-- Market-signal article count: 37
-- Strategy-briefing article count: 52
+- Total articles reviewed: 84
+- High-priority article count: 46
+- Market-signal article count: 35
+- Strategy-briefing article count: 48
 - LLM prompt pack: llm_prompt_pack.md
 
 ## Executive Takeaways
 
 - The most common strategic theme is Developer Strategy, suggesting this should be the first weekly review lens.
-- The most common market focus is Other / Unknown, based on the current strategy-briefing article set.
-- The memo includes 36 Must Read article(s) and 44 high-Woomi-relevance article(s).
-- The most common numeric market signal is Deal Size Signal, based on market-signal articles.
-- Repeated decision-use labels include Track Developer Strategy, Track Institutional Capital Flow, Track Financing Conditions.
+- The most common market focus is Los Angeles / California, based on the current strategy-briefing article set.
+- The memo includes 38 Must Read article(s) and 44 high-Woomi-relevance article(s).
+- The most common numeric market signal is Rent Growth Signal, based on market-signal articles.
+- Repeated decision-use labels include Track Developer Strategy, Track Financing Conditions, Track Institutional Capital Flow.
 
 ## Trend Alert Summary
 
@@ -143,72 +143,73 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Key Themes This Week
 
-- Developer Strategy: 29 article(s). Top example: 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa.
-- Institutional Flow: 24 article(s). Top example: IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Property in Dallas.
-- Financing Risk: 23 article(s). Top example: IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Property in Dallas.
-- Supply Pressure: 5 article(s). Top example: RXR Backs Cypress Hills Multifamily with $99M Bridge Loan.
-- Rent Growth / Demand: 4 article(s). Top example: IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Property in Dallas.
-- Regulation Risk: 4 article(s). Top example: City reverses course, clearing 398 homes for Woodland Hills Country Club.
+- Developer Strategy: 28 article(s). Top example: Public-Private Partnership Advances Critical Campus Infrastructure to Meet the Needs of Florida Poly’s Rapidly Growing Student Population.
+- Financing Risk: 21 article(s). Top example: Northmarq Arranges Multifamily Property Sale and Acquisition Financing in Phoenix.
+- Institutional Flow: 21 article(s). Top example: Northmarq Arranges Multifamily Property Sale and Acquisition Financing in Phoenix.
+- Supply Pressure: 6 article(s). Top example: Urbanize LA: 2026 in Review.
+- Regulation Risk: 5 article(s). Top example: Residential tower approved at 6409 Sunset Blvd. in Hollywood.
+- Rent Growth / Demand: 2 article(s). Top example: Phoenix's Apartment Market Eyes Recovery As Demand Outpaces New Supply.
 - Cost Control: 1 article(s). Top example: Multifamily Starts Pull Back as Construction Costs Ease, but Optimism Persists Over Longer Term.
 
 ## Financing & Capital Markets
 
-- IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Property in Dallas (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, effective rent, financing and 95%, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/2588-houston-street/)
-- Benefit Street Partners Closes $47M Acquisition Loan for S.C. Apartments Purchase (Commercial Observer, Core Multifamily News, score 98, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $47m, $47.25 million, $67 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/benefit-street-partners-south-carolina-apartments-2/)
-- Marcus & Millichap Facilitates $6.7M Sale and $4.3M Financing of Lincoln Heights Apartments in Tacoma Washington (Yield PRO, Core Multifamily News, score 99, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $6.7m, $4.3m, $6.7 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/lincoln-heights-apartments/)
-- Florida People & Companies, January 4, 2027 (Connect CRE, Core Multifamily News, score 75, Review): Monitor financing conditions because the article includes acquisition, loan, multifamily and $41.9 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/florida-people-companies-january-4-2027/)
+- Northmarq Arranges Multifamily Property Sale and Acquisition Financing in Phoenix (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, debt and $26.85 million, $16.6 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/20003-n-23rd-ave/)
+- Marcus & Millichap Brokers Sale and Financing of 14-Unit Multifamily Property in Hollywood Florida (Yield PRO, Core Multifamily News, score 90, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $3,050,000, $1,982,500, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/funston-street-apartments/)
+- EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan (Commercial Observer, Core Multifamily News, score 71, Review): Monitor financing conditions because the article includes berkadia, debt, development and $40m, $40 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/everbank-st-petersburg-florida-hotel/)
+- Greystone Provides $106M Refi for Indiana Multifamily Complex (Commercial Observer, Core Multifamily News, score 99, Must Read): Monitor financing conditions because the article includes apartment, apartments, debt and $106m, $105.7 million, 1,300 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/greystone-provides-106m-refi-indiana-park-west-apartments/)
 - Zom Affiliate Lands $84M for Second Miami-Dade Rental Near Ludlam Trail (Commercial Observer, Core Multifamily News, score 99, Must Read): Monitor financing conditions because the article includes construction, developer, development and $84m, $84 million, $309 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/zom-living-miline-ii-ludlam-trail-miami/)
-- New York Life Originates $86M Refi for N.J. Luxury Apartment Complex (Commercial Observer, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, debt, financing and $86m, $85.5 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/new-york-life-originates-86m-refi-sheffield-englewood/)
 - Madison Realty Capital Leads $139M Construction Loan for Miami Student Housing Project (Commercial Observer, Core Multifamily News, score 96, Must Read): Monitor financing conditions because the article includes construction, debt, development and $139m, $139.2 million, $120 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/madison-realty-capital-university-of-miami-student-housing/)
+- JLL Arranges Refinancing for Upper East Miami Multifamily Property (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, capital markets, financing and $66 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/mimo-district/)
+- Marcus & Millichap Brokers Sale of Multifamily Property in Hollywood California (Yield PRO, Core Multifamily News, score 92, Must Read): Monitor financing conditions because the article includes cap rate, financing, multifamily and $16.09 million, $214,533, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/franklin-park-apartments/)
 - Bank OZK Provides $93M Loan for Boca Raton Rental (Commercial Observer, Core Multifamily News, score 78, Review): Monitor financing conditions because the article includes construction, development, financing and $93m, $93 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/beztak-wexford-bocora-bank-ozk/)
-- Marcus & Millichap Arranges Sale of Multifamily Property in Downtown Richfield Minnesota (Yield PRO, Core Multifamily News, score 62, Monitor): Monitor financing conditions because the article includes financing, multifamily, sale and $4.4 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/rae-drive-apartments/)
-- Marcus & Millichap Closes Multifamily Asset Sale in Los Angeles California for $23M (Yield PRO, Core Multifamily News, score 81, Review): Monitor financing conditions because the article includes financing, multifamily, sale and $23m, $23 million, $280,488, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/nvonoho/)
+- Urbanize LA: 2026 in Review (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor financing conditions because the article includes adaptive reuse, affordable housing, apartment and $10, $1, $400, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://la.urbanize.city/post/urbanize-la-2026-review)
 
 ## Supply / Demand Signals
 
-- IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Property in Dallas (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, effective rent, financing and 95%, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/2588-houston-street/)
 - Zom Affiliate Lands $84M for Second Miami-Dade Rental Near Ludlam Trail (Commercial Observer, Core Multifamily News, score 99, Must Read): Monitor financing conditions because the article includes construction, developer, development and $84m, $84 million, $309 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/zom-living-miline-ii-ludlam-trail-miami/)
 - Bank OZK Provides $93M Loan for Boca Raton Rental (Commercial Observer, Core Multifamily News, score 78, Review): Monitor financing conditions because the article includes construction, development, financing and $93m, $93 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/beztak-wexford-bocora-bank-ozk/)
-- Marcus & Millichap Arranges Sale of Multifamily Property in Downtown Richfield Minnesota (Yield PRO, Core Multifamily News, score 62, Monitor): Monitor financing conditions because the article includes financing, multifamily, sale and $4.4 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/rae-drive-apartments/)
 - City reverses course, clearing 398 homes for Woodland Hills Country Club (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Los Angeles / California. [Link](https://la.urbanize.city/post/city-reverses-course-clearing-398-homes-woodland-hills-country-club)
 - Here are Urbanize LA's top 10 most read posts of 2026 (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Los Angeles / California. [Link](https://la.urbanize.city/post/here-are-urbanize-las-top-10-most-read-posts-2026)
-- Four houses proposed at 1562 S. Fairfax Ave. in Mid-City (Urbanize LA, Regional / California / LA Sources, score 55, Monitor): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Los Angeles / California. [Link](https://la.urbanize.city/post/four-houses-proposed-1562-s-fairfax-ave-mid-city)
+- Urbanize LA: 2026 in Review (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor financing conditions because the article includes adaptive reuse, affordable housing, apartment and $10, $1, $400, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://la.urbanize.city/post/urbanize-la-2026-review)
 - Doral JV Eyeing Nearly 900 Apartment Units (Connect CRE South Florida, Site / Parcel Source Expansion, score 100, Must Read): Review this as a supply risk signal because it references new deliveries, starts, pipeline, or permits in Miami / Florida. [Link](https://www.connectcre.com/stories/doral-jv-eyeing-nearly-900-apartment-units/)
 - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan (Connect CRE Apartments, Site / Parcel Source Expansion, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, bridge loan and $99m, $99, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/rxr-backs-cypress-hills-multifamily-with-99m-bridge-loan/)
 - Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington (REBusiness Online, Site / Parcel Source Expansion, score 88, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Seattle. [Link](https://rebusinessonline.com/kidder-mathews-arranges-17-9m-sale-of-apartment-community-in-university-place-washington/)
+- Colliers Arranges $31M Sale of Luxury Apartment Complex in Tonka Bay, Minnesota (REBusiness Online, Site / Parcel Source Expansion, score 94, Must Read): Monitor financing conditions because the article includes acquisition, apartment, financing and $31m, $31 million, 86 units, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://rebusinessonline.com/colliers-arranges-31m-sale-of-luxury-apartment-complex-in-tonka-bay-minnesota/)
+- Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop (REBusiness Online, Site / Parcel Source Expansion, score 100, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Other / Unknown. [Link](https://rebusinessonline.com/draper-and-kramer-buys-149-unit-apartment-community-in-chicagos-west-loop/)
 
 ## Policy & Regulation Watch
 
+- Residential tower approved at 6409 Sunset Blvd. in Hollywood (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor regulation risk because the article may affect entitlement, zoning, rent rules, affordability requirements, or permitting strategy. [Link](https://la.urbanize.city/post/residential-tower-approved-6409-sunset-blvd-hollywood)
 - City reverses course, clearing 398 homes for Woodland Hills Country Club (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Los Angeles / California. [Link](https://la.urbanize.city/post/city-reverses-course-clearing-398-homes-woodland-hills-country-club)
 - Exterior takes shape at 8500 Santa Monica Blvd. in West Hollywood (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor regulation risk because the article may affect entitlement, zoning, rent rules, affordability requirements, or permitting strategy. [Link](https://la.urbanize.city/post/exterior-takes-shape-8500-santa-monica-blvd-west-hollywood)
-- Residential tower approved at 6409 Sunset Blvd. in Hollywood (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor regulation risk because the article may affect entitlement, zoning, rent rules, affordability requirements, or permitting strategy. [Link](https://la.urbanize.city/post/residential-tower-approved-6409-sunset-blvd-hollywood)
+- Urbanize LA: 2026 in Review (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor financing conditions because the article includes adaptive reuse, affordable housing, apartment and $10, $1, $400, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://la.urbanize.city/post/urbanize-la-2026-review)
 - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor regulation risk because the article may affect entitlement, zoning, rent rules, affordability requirements, or permitting strategy. [Link](https://la.urbanize.city/post/jamboree-housing-build-affordable-housing-2400-huntington-dr-duarte)
 
 ## Institutional Flow / Deals
 
-- IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Property in Dallas (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, effective rent, financing and 95%, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/2588-houston-street/)
-- Benefit Street Partners Closes $47M Acquisition Loan for S.C. Apartments Purchase (Commercial Observer, Core Multifamily News, score 98, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $47m, $47.25 million, $67 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/benefit-street-partners-south-carolina-apartments-2/)
-- Marcus & Millichap Facilitates $6.7M Sale and $4.3M Financing of Lincoln Heights Apartments in Tacoma Washington (Yield PRO, Core Multifamily News, score 99, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $6.7m, $4.3m, $6.7 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/lincoln-heights-apartments/)
-- Florida People & Companies, January 4, 2027 (Connect CRE, Core Multifamily News, score 75, Review): Monitor financing conditions because the article includes acquisition, loan, multifamily and $41.9 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/florida-people-companies-january-4-2027/)
+- Public-Private Partnership Advances Critical Campus Infrastructure to Meet the Needs of Florida Poly’s Rapidly Growing Student Population (Yield PRO, Core Multifamily News, score 61, Monitor): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://yieldpro.com/2026/12/polytechnic-university/)
+- Northmarq Arranges Multifamily Property Sale and Acquisition Financing in Phoenix (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes acquisition, apartment, debt and $26.85 million, $16.6 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/20003-n-23rd-ave/)
+- Marcus & Millichap Brokers Sale and Financing of 14-Unit Multifamily Property in Hollywood Florida (Yield PRO, Core Multifamily News, score 90, Must Read): Monitor financing conditions because the article includes acquisition, apartment, apartments and $3,050,000, $1,982,500, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/funston-street-apartments/)
+- Kidder Mathews Simon | Anderson Multifamily Team Arranges Sale of Multifamily Apartment Complex in University Place Washington (Yield PRO, Core Multifamily News, score 82, Review): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://yieldpro.com/2026/12/7515-44th-street/)
 - Zom Affiliate Lands $84M for Second Miami-Dade Rental Near Ludlam Trail (Commercial Observer, Core Multifamily News, score 99, Must Read): Monitor financing conditions because the article includes construction, developer, development and $84m, $84 million, $309 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/zom-living-miline-ii-ludlam-trail-miami/)
-- Marcus & Millichap Arranges Sale of Multifamily Property in Downtown Richfield Minnesota (Yield PRO, Core Multifamily News, score 62, Monitor): Monitor financing conditions because the article includes financing, multifamily, sale and $4.4 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/rae-drive-apartments/)
-- Institutional Property Advisors Closes Multifamily Asset Sale in Central Phoenix (Yield PRO, Core Multifamily News, score 64, Monitor): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://yieldpro.com/2026/12/monterra/)
+- JLL Arranges Refinancing for Upper East Miami Multifamily Property (Yield PRO, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, capital markets, financing and $66 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/mimo-district/)
+- Marcus & Millichap Brokers Sale of Multifamily Property in Hollywood California (Yield PRO, Core Multifamily News, score 92, Must Read): Monitor financing conditions because the article includes cap rate, financing, multifamily and $16.09 million, $214,533, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/franklin-park-apartments/)
 - City reverses course, clearing 398 homes for Woodland Hills Country Club (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Los Angeles / California. [Link](https://la.urbanize.city/post/city-reverses-course-clearing-398-homes-woodland-hills-country-club)
-- Marcus & Millichap Closes Multifamily Asset Sale in Los Angeles California for $23M (Yield PRO, Core Multifamily News, score 81, Review): Monitor financing conditions because the article includes financing, multifamily, sale and $23m, $23 million, $280,488, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/nvonoho/)
-- Marcus & Millichap Arranges $8.63M Sale of 30-Unit Multifamily Property in Los Angeles After Decades of Family Ownership (Yield PRO, Core Multifamily News, score 81, Review): Monitor financing conditions because the article includes financing, multifamily, sale and $8.63m, $8.63 million, $287,667, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://yieldpro.com/2026/12/1633-laurel-ave/)
+- SFYIMBY Year in Review: September 2026 (SF YIMBY, Regional / California / LA Sources, score 100, Must Read): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://sfyimby.com/2026/12/sfyimby-year-in-review-september-2026.html)
+- JLL Capital Markets Announces the Sale of The Halden in Westchester County (Yield PRO, Core Multifamily News, score 92, Must Read): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://yieldpro.com/2026/12/the-halden/)
 
 ## Developer Strategy / Innovation
 
-- 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa (Connect CRE Apartments, Site / Parcel Source Expansion, score 97, Must Read): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://www.connectcre.com/stories/143-unit-myrtle-beach-townhome-community-trades-to-black-mesa/)
+- Public-Private Partnership Advances Critical Campus Infrastructure to Meet the Needs of Florida Poly’s Rapidly Growing Student Population (Yield PRO, Core Multifamily News, score 61, Monitor): Track this as institutional capital flow because it mentions major capital players, portfolio transactions, deal size, or cap-rate signals. [Link](https://yieldpro.com/2026/12/polytechnic-university/)
+- EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan (Commercial Observer, Core Multifamily News, score 71, Review): Monitor financing conditions because the article includes berkadia, debt, development and $40m, $40 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/everbank-st-petersburg-florida-hotel/)
+- Residential tower approved at 6409 Sunset Blvd. in Hollywood (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor regulation risk because the article may affect entitlement, zoning, rent rules, affordability requirements, or permitting strategy. [Link](https://la.urbanize.city/post/residential-tower-approved-6409-sunset-blvd-hollywood)
 - Zom Affiliate Lands $84M for Second Miami-Dade Rental Near Ludlam Trail (Commercial Observer, Core Multifamily News, score 99, Must Read): Monitor financing conditions because the article includes construction, developer, development and $84m, $84 million, $309 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/zom-living-miline-ii-ludlam-trail-miami/)
 - Madison Realty Capital Leads $139M Construction Loan for Miami Student Housing Project (Commercial Observer, Core Multifamily News, score 96, Must Read): Monitor financing conditions because the article includes construction, debt, development and $139m, $139.2 million, $120 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/madison-realty-capital-university-of-miami-student-housing/)
-- Bronx Multifamily Project Advances Comprehensive Redevelopment to Create New Affordable Units (Yield PRO, Core Multifamily News, score 76, Review): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://yieldpro.com/2026/12/310-east-161st/)
 - Bank OZK Provides $93M Loan for Boca Raton Rental (Commercial Observer, Core Multifamily News, score 78, Review): Monitor financing conditions because the article includes construction, development, financing and $93m, $93 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://commercialobserver.com/2026/12/beztak-wexford-bocora-bank-ozk/)
 - City reverses course, clearing 398 homes for Woodland Hills Country Club (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Los Angeles / California. [Link](https://la.urbanize.city/post/city-reverses-course-clearing-398-homes-woodland-hills-country-club)
-- Formal Application For 414 California Avenue, Palo Alto (SF YIMBY, Regional / California / LA Sources, score 100, Must Read): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://sfyimby.com/2026/12/formal-application-for-414-california-avenue-palo-alto.html)
-- McShane Construction Company Completes Luxury Multifamily Community in Wisconsin (Yield PRO, Core Multifamily News, score 77, Review): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://yieldpro.com/2026/12/1070-s-70th-street/)
-- Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments (Connect CRE, Core Multifamily News, score 100, Must Read): Monitor financing conditions because the article includes apartment, apartments, construction and $70.3m, $70.3 million, which may affect construction loans, refinancing risk, and exit cap rates. [Link](https://www.connectcre.com/stories/paxton-lands-70-3m-construction-loan-for-149-unit-palm-beach-county-apartments/)
 - Exterior takes shape at 8500 Santa Monica Blvd. in West Hollywood (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Monitor regulation risk because the article may affect entitlement, zoning, rent rules, affordability requirements, or permitting strategy. [Link](https://la.urbanize.city/post/exterior-takes-shape-8500-santa-monica-blvd-west-hollywood)
+- Formal Application For 414 California Avenue, Palo Alto (SF YIMBY, Regional / California / LA Sources, score 100, Must Read): Review for developer strategy because the article may inform site selection, product type, adaptive reuse, build-to-rent, or market entry. [Link](https://sfyimby.com/2026/12/formal-application-for-414-california-avenue-palo-alto.html)
+- Here are Urbanize LA's top 10 most read posts of 2026 (Urbanize LA, Regional / California / LA Sources, score 100, Must Read): Track rent and vacancy conditions because the article points to demand, occupancy, rent, vacancy, or concession signals in Los Angeles / California. [Link](https://la.urbanize.city/post/here-are-urbanize-las-top-10-most-read-posts-2026)
 
 ## Implications for Woomi / US Residential Developer Strategy
 
@@ -220,47 +221,43 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Recommended Follow-up Actions
 
-- Read full article: IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Property in Dallas (Yield PRO)
-- Read full article: Benefit Street Partners Closes $47M Acquisition Loan for S.C. Apartments Purchase (Commercial Observer)
-- Read full article: Marcus & Millichap Facilitates $6.7M Sale and $4.3M Financing of Lincoln Heights Apartments in Tacoma Washington (Yield PRO)
-- Add to weekly strategy memo: Florida People & Companies, January 4, 2027 (Connect CRE)
-- Read full article: 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa (Connect CRE Apartments)
+- Add to weekly strategy memo: Public-Private Partnership Advances Critical Campus Infrastructure to Meet the Needs of Florida Poly’s Rapidly Growing Student Population (Yield PRO)
+- Read full article: Northmarq Arranges Multifamily Property Sale and Acquisition Financing in Phoenix (Yield PRO)
+- Read full article: Marcus & Millichap Brokers Sale and Financing of 14-Unit Multifamily Property in Hollywood Florida (Yield PRO)
+- Add to weekly strategy memo: EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan (Commercial Observer)
+- Read full article: Greystone Provides $106M Refi for Indiana Multifamily Complex (Commercial Observer)
+- Read full article: Residential tower approved at 6409 Sunset Blvd. in Hollywood (Urbanize LA)
+- Add to weekly strategy memo: Kidder Mathews Simon | Anderson Multifamily Team Arranges Sale of Multifamily Apartment Complex in University Place Washington (Yield PRO)
 - Read full article: Zom Affiliate Lands $84M for Second Miami-Dade Rental Near Ludlam Trail (Commercial Observer)
-- Read full article: New York Life Originates $86M Refi for N.J. Luxury Apartment Complex (Commercial Observer)
 - Read full article: Madison Realty Capital Leads $139M Construction Loan for Miami Student Housing Project (Commercial Observer)
-- Track source for follow-up: Bronx Multifamily Project Advances Comprehensive Redevelopment to Create New Affordable Units (Yield PRO)
+- Read full article: JLL Arranges Refinancing for Upper East Miami Multifamily Property (Yield PRO)
+- Read full article: Marcus & Millichap Brokers Sale of Multifamily Property in Hollywood California (Yield PRO)
 - Track source for follow-up: Bank OZK Provides $93M Loan for Boca Raton Rental (Commercial Observer)
-- Add to weekly strategy memo: Marcus & Millichap Arranges Sale of Multifamily Property in Downtown Richfield Minnesota (Yield PRO)
-- Add to weekly strategy memo: Institutional Property Advisors Closes Multifamily Asset Sale in Central Phoenix (Yield PRO)
 - Read full article: City reverses course, clearing 398 homes for Woodland Hills Country Club (Urbanize LA)
-- Read full article: Formal Application For 414 California Avenue, Palo Alto (SF YIMBY)
-- Track source for follow-up: McShane Construction Company Completes Luxury Multifamily Community in Wisconsin (Yield PRO)
-- Add to weekly strategy memo: Marcus & Millichap Closes Multifamily Asset Sale in Los Angeles California for $23M (Yield PRO)
-- Add to weekly strategy memo: Marcus & Millichap Arranges $8.63M Sale of 30-Unit Multifamily Property in Los Angeles After Decades of Family Ownership (Yield PRO)
-- Add to weekly strategy memo: Marcus & Millichap Fort Lauderdale Office Closes Sale of 25-Unit Multifamily Property in Hollywood Florida (Yield PRO)
-- Read full article: Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments (Connect CRE)
-- Track source for follow-up: Marcus & Millichap Capital Corporation Arranges $16.65M Financing for Southern California Multifamily Property (Yield PRO)
 - Read full article: Exterior takes shape at 8500 Santa Monica Blvd. in West Hollywood (Urbanize LA)
+- Read full article: Formal Application For 414 California Avenue, Palo Alto (SF YIMBY)
 - Read full article: SFYIMBY Year in Review: September 2026 (SF YIMBY)
+- Read full article: JLL Capital Markets Announces the Sale of The Halden in Westchester County (Yield PRO)
 - Read full article: Here are Urbanize LA's top 10 most read posts of 2026 (Urbanize LA)
 - Read full article: Supportive housing takes shape at 728 Lagoon Ave. in Wilmington (Urbanize LA)
-- Track source for follow-up: SFYIMBY Year in Review: August 2026 (SF YIMBY)
-- Add to weekly strategy memo: Four houses proposed at 1562 S. Fairfax Ave. in Mid-City (Urbanize LA)
+- Read full article: Urbanize LA: 2026 in Review (Urbanize LA)
 - Read full article: Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal (Connect CRE California)
 - Read full article: Doral JV Eyeing Nearly 900 Apartment Units (Connect CRE South Florida)
 - Read full article: RXR Backs Cypress Hills Multifamily with $99M Bridge Loan (Connect CRE Apartments)
 - Read full article: ORIX Inks $83M Loan to Buy Buckhead Apartment Property (Connect CRE Atlanta)
 - Read full article: Stoneway Capital Acquires Apartment Community in Seattle for $25.2M (REBusiness Online)
 - Read full article: Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington (REBusiness Online)
+- Add to weekly strategy memo: Florida People & Companies, January 4, 2027 (Connect CRE)
 - Track source for follow-up: GreenMars Will Expand Adaptive Reuse of Former Nasson College Campus (Connect CRE Apartments)
+- Read full article: 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa (Connect CRE Apartments)
 - Read full article: Colliers Arranges $31M Sale of Luxury Apartment Complex in Tonka Bay, Minnesota (REBusiness Online)
-- Read full article: Residential tower approved at 6409 Sunset Blvd. in Hollywood (Urbanize LA)
 - Read full article: Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop (REBusiness Online)
 - Read full article: Work Underway on 208-Unit Aventura Rental Community (Connect CRE Apartments)
 - Read full article: River City Snags HUD Loan for Austin Mixed-Income Apartment Project (Connect CRE Texas)
 - Add to weekly strategy memo: Stoneway Capital Buys Seattle Waterfront Apartments and Marina for $25.2M (Connect CRE Apartments)
 - Track source for follow-up: Avanath Breaks Ground on Mixed-Income Development in Detroit’s North End (REBusiness Online)
 - Read full article: Northwind Closes $77.5M Financing for Biscayne Bay Condos/Hotel (Connect CRE South Florida)
+- Read full article: Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments (Connect CRE)
 - Read full article: Nora District Developer Starts Work on West Palm Beach Apartments (Connect CRE South Florida)
 - Read full article: Phoenix's Apartment Market Eyes Recovery As Demand Outpaces New Supply (Bisnow)
 - Read full article: Interra Realty Brokers $42M Lakeview Multifamily Transaction (Connect CRE Apartments)
@@ -270,16 +267,16 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 - Read full article: Multifamily Starts Pull Back as Construction Costs Ease, but Optimism Persists Over Longer Term (NMHC News)
 - Read full article: 3 multifamily projects start in Seattle, Chicago, Tennessee (Multifamily Dive)
 - Read full article: Multifamily transactions nose-dived 47% YOY in November (Multifamily Dive)
+- Add to weekly strategy memo: Four houses proposed at 1562 S. Fairfax Ave. in Mid-City (Urbanize LA)
 - Read full article: 240-Unit Apartment Project Set To Break Ground: The Chicago Deal Sheet (Bisnow)
-- Read full article: Rendering vs. Reality: 43 apartments at 3527 S. Hughes Ave. in Palms (Urbanize LA)
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 89
-- LA lifecycle watch items: 51
-- Stage mix: Unknown Stage: 64, Site Acquisition / Site Control: 13, Refinancing / Recapitalization: 5, Entitled / Approved: 2, Distressed / Stalled: 1
+- Lifecycle records: 86
+- LA lifecycle watch items: 47
+- Stage mix: Delivery / Opening: 3, Unknown Stage: 58, Site Acquisition / Site Control: 13, Refinancing / Recapitalization: 6, Entitled / Approved: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -287,11 +284,11 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 89
-- Newly detected projects: 26
+- Lifecycle transitions analyzed: 86
+- Newly detected projects: 15
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 49
+- LA lifecycle transition watch items: 46
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -299,11 +296,11 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 703
-- Canonical projects: 178
+- Raw project references: 692
+- Canonical projects: 171
 - Duplicate project clusters: 113
-- Persistent assets tracked: 178
-- LA persistent asset watch items: 114
+- Persistent assets tracked: 171
+- LA persistent asset watch items: 105
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -311,11 +308,11 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 178
-- Institutional-grade signals: 17
-- High-confidence signals: 47
-- Weak/noisy signals: 109
-- High-confidence watchlist items: 47
+- Signals evaluated: 171
+- Institutional-grade signals: 16
+- High-confidence signals: 43
+- Weak/noisy signals: 107
+- High-confidence watchlist items: 43
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 
 
@@ -325,6 +322,6 @@ Use that report to see which institutional, GP, brokerage, public-agency, and re
 
 - Dashboard cards: 38
 - Dashboard watchlist items: 98
-- Recommended focus: Review Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property and related high-confidence project signals.
+- Recommended focus: Review Refinancing - Tampa / Florida - EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan and related high-confidence project signals.
 - Start with `executive_dashboard_brief.md`, then review `dashboard_cards.csv` and `dashboard_watchlists.csv` for future dashboard inputs.
 

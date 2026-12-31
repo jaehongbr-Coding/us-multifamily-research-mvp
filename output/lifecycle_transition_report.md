@@ -1,51 +1,51 @@
 # Lifecycle Transition Report
 
-Generated: 2026-12-30 03:16:58
+Generated: 2026-12-31 03:27:15
 
-- Total lifecycle transitions analyzed: 89
-- Newly detected projects: 26
+- Total lifecycle transitions analyzed: 86
+- Newly detected projects: 15
 - Forward progression projects: 0
 - Possible stalled projects: 1
 - Reappearing projects: 0
 
 ## Strongest Progression Signals
 
+- Refinancing - Tampa / Florida - EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 75.
+- Acquisition - New York - JLL Capital Markets Announces the Sale of The Halden in Westchester County: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 66.
 - Residential tower approved at 6409 Sunset Blvd. in Hollywood: Entitled / Approved -> Entitled / Approved, Same Stage Persistence, progression_score 64.
 - 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment: Delivery / Opening -> Delivery / Opening, Mature / Operating, progression_score 64.
 - Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 63.
 - Entitlement / Permitting - Los Angeles / California - Residential tower approved at 6409 Sunset Blvd. in Hollywood: Entitled / Approved -> Entitled / Approved, Same Stage Persistence, progression_score 63.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 61.
 - Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 56.
-- Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property: Unknown Stage -> Unknown Stage, Unknown Transition, progression_score 50.
-- Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, progression_score 49.
-- Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Unknown Stage -> Unknown Stage, Unknown Transition, progression_score 49.
-- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Distressed / Stalled -> Distressed / Stalled, Possible Stall, progression_score 48.
+- Construction Financing - Miami / Florida - Madison Realty Capital Leads $139M Construction Loan for Miami Student Housing Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, progression_score 53.
+- Refinancing - Miami / Florida - JLL Arranges Refinancing for Upper East Miami Multifamily Property: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 52.
 
 ## Highest Stall Risk Signals
 
 - JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Distressed / Stalled -> Distressed / Stalled, Possible Stall, stall_risk_score 83.
+- Construction Financing - Miami / Florida - Zom Affiliate Lands $84M for Second Miami-Dade Rental Near Ludlam Trail: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 41.
+- City reverses course, clearing 398 homes for Woodland Hills Country Club: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 39.
 - Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 38.
+- Disposition / Exit - Los Angeles / California - City reverses course, clearing 398 homes for Woodland Hills Country Club: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 38.
 - General Project Signal - Los Angeles / California - Four houses proposed at 1562 S. Fairfax Ave. in Mid-City: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 38.
 - Disposition / Exit - Los Angeles / California - Affordable housing pitched for site at 2836 W. Pico Blvd. in Harvard Heights: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 37.
 - High Street Greenlit for 350 Atlanta Apartment Units: Entitlement Under Review -> Entitlement Under Review, Same Stage Persistence, stall_risk_score 37.
 - Affordable housing pitched for site at 2836 W. Pico Blvd. in Harvard Heights: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 37.
 - 240-Unit Apartment Project Set To Break Ground: The Chicago Deal Sheet: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 37.
-- Four houses proposed at 1562 S. Fairfax Ave. in Mid-City: Early Site Signal -> Early Site Signal, Same Stage Persistence, stall_risk_score 36.
-- Doral JV Eyeing Nearly 900 Apartment Units: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
-- Draper and Kramer Buys 149-Unit Apartment Community in Chicago’s West Loop: Site Acquisition / Site Control -> Site Acquisition / Site Control, Same Stage Persistence, stall_risk_score 36.
 
 ## Newly Detected Projects
 
-- Construction Financing - Miami / Florida - Madison Realty Capital Leads $139M Construction Loan for Miami Student Housing Project: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 48.
-- Refinancing - New York - New York Life Originates $86M Refi for N.J. Luxury Apartment Complex: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 48.
-- Acquisition - Seattle - Marcus & Millichap Facilitates $6.7M Sale and $4.3M Financing of Lincoln Heights Apartment...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 45.
-- General Project Signal - California - Marcus & Millichap Capital Corporation Arranges $16.65M Financing for Southern California...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 45.
-- Acquisition - Dallas / Texas - IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Proper...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
-- Disposition / Exit - Los Angeles / California - Marcus & Millichap Arranges $8.63M Sale of 30-Unit Multifamily Property in Los Angeles Aft...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
-- Disposition / Exit - Los Angeles / California - Marcus & Millichap Closes Multifamily Asset Sale in Los Angeles California for $23M: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
-- Disposition / Exit - Los Angeles / California - Marcus & Millichap Fort Lauderdale Office Closes Sale of 25-Unit Multifamily Property in H...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
-- Marcus & Millichap Arranges $8.63M Sale of 30-Unit Multifamily Property in Los Angeles After Decades of Family Ownership: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
-- Marcus & Millichap Closes Multifamily Asset Sale in Los Angeles California for $23M: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
+- Refinancing - Tampa / Florida - EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 75.
+- Acquisition - New York - JLL Capital Markets Announces the Sale of The Halden in Westchester County: No Previous Record -> Delivery / Opening, Newly Detected Project, progression_score 66.
+- Refinancing - Miami / Florida - JLL Arranges Refinancing for Upper East Miami Multifamily Property: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 52.
+- Refinancing - Other / Unknown - Greystone Provides $106M Refi for Indiana Multifamily Complex: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, progression_score 50.
+- Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers Sale of Multifamily Property in Hollywood California: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
+- Marcus & Millichap Brokers Sale of Multifamily Property in Hollywood California: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
+- Acquisition - Los Angeles / California - Marcus & Millichap Brokers Sale and Financing of 14-Unit Multifamily Property in Hollywood...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 44.
+- Office-to-Residential Conversion - Los Angeles / California - Urbanize LA: 2026 in Review: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 42.
+- Acquisition - Seattle - Kidder Mathews Simon | Anderson Multifamily Team Arranges Sale of Multifamily Apartment Co...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 41.
+- JV / Partnership - Florida - Public-Private Partnership Advances Critical Campus Infrastructure to Meet the Needs of Fl...: No Previous Record -> Unknown Stage, Newly Detected Project, progression_score 41.
 
 ## Forward Progression Projects
 
@@ -62,9 +62,10 @@ Generated: 2026-12-30 03:16:58
 ## Refinancing / Recap Timing Transitions
 
 - Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
-- Construction Financing - Miami / Florida - Madison Realty Capital Leads $139M Construction Loan for Miami Student Housing Project: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
-- Refinancing - New York - New York Life Originates $86M Refi for N.J. Luxury Apartment Complex: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 30.
+- Construction Financing - Miami / Florida - Madison Realty Capital Leads $139M Construction Loan for Miami Student Housing Project: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 30.
 - Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 29.
+- Refinancing - Miami / Florida - JLL Arranges Refinancing for Upper East Miami Multifamily Property: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
+- Refinancing - Other / Unknown - Greystone Provides $106M Refi for Indiana Multifamily Complex: No Previous Record -> Refinancing / Recapitalization, Newly Detected Project, stall_risk_score 29.
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Refinancing / Recapitalization -> Refinancing / Recapitalization, Same Stage Persistence, stall_risk_score 28.
 
 ## Construction Start Transitions
@@ -79,24 +80,24 @@ Generated: 2026-12-30 03:16:58
 
 ## Recommended Transition Follow-up Actions
 
+- Use as delivery, lease-up, and underwriting benchmark: Refinancing - Tampa / Florida - EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan.
+- Use as delivery, lease-up, and underwriting benchmark: Acquisition - New York - JLL Capital Markets Announces the Sale of The Halden in Westchester County.
 - Monitor for another run to confirm lifecycle direction: Residential tower approved at 6409 Sunset Blvd. in Hollywood.
 - Use as delivery, lease-up, and underwriting benchmark: 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment.
 - Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments.
 - Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - Los Angeles / California - Residential tower approved at 6409 Sunset Blvd. in Hollywood.
 - Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community.
 - Track maturity, lender, recapitalization need, and potential JV angle: Construction Financing - New York City / New York - RXR Backs Cypress Hills Multifamily with $99M Bridge Loan.
-- Monitor for another run to confirm lifecycle direction: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property.
-- Monitor for another run to confirm lifecycle direction: Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
 
 
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 703
-- Canonical projects: 178
+- Raw project references: 692
+- Canonical projects: 171
 - Duplicate project clusters: 113
-- Persistent assets tracked: 178
-- LA persistent asset watch items: 114
+- Persistent assets tracked: 171
+- LA persistent asset watch items: 105
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 
 
@@ -104,10 +105,10 @@ Generated: 2026-12-30 03:16:58
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 178
-- Institutional-grade signals: 17
-- High-confidence signals: 47
-- Weak/noisy signals: 109
-- High-confidence watchlist items: 47
+- Signals evaluated: 171
+- Institutional-grade signals: 16
+- High-confidence signals: 43
+- Weak/noisy signals: 107
+- High-confidence watchlist items: 43
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

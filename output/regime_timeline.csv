@@ -1,7 +1,7 @@
 ﻿run_id,run_date,cluster_title,persistence_label,trend_direction,consecutive_run_count,7d_presence,30d_presence,average_article_count,average_confidence,article_count,retained_count,source_diversity,lender_diversity,dominant_market,confidence_label,regime_shift_signal,synthesis_participation
-20261230-031635-86813811,2026-12-30,Construction financing still selective,Building,accelerating,65,8,31,6.9,3.87,9,9,6,1,Miami / Florida,Broadly Confirmed,Construction financing still selective signal is accelerating versus prior runs.,
-20261230-031635-86813811,2026-12-30,Institutional recap over expansion,Building,re-emerging,1,2,22,2.0,2.1,1,1,1,0,New York,Source-Concentrated,Institutional recap over expansion signals have re-emerged after a quiet period.,
-20261230-031635-86813811,2026-12-30,JV / partnership activity observed,Weakening,weakening,246,8,31,7.1,3.74,5,5,5,0,Miami / Florida,Broadly Confirmed,JV / partnership activity observed visibility is weakening versus prior runs.,
-20261230-031635-86813811,2026-12-30,LA entitlement precedent accumulation,Building,stable,246,8,31,8.97,3.35,10,10,4,0,Los Angeles / California,Broadly Confirmed,steady visibility,
-20261230-031635-86813811,2026-12-30,Refinancing pressure unresolved,Building,stable,8,8,28,2.42,2.32,2,2,2,1,New York,Early Signal,steady visibility,
-20261230-031635-86813811,2026-12-30,Sun Belt lease-up pressure watch,Persistent,stable,246,8,31,4.45,2.71,6,6,3,1,Phoenix / Arizona,Broadly Confirmed,steady visibility,
+20261231-032648-2f77e4d5,2026-12-31,Construction financing still selective,Building,accelerating,66,8,31,6.94,3.87,10,10,6,1,Miami / Florida,Broadly Confirmed,Construction financing still selective signal is accelerating versus prior runs.,
+20261231-032648-2f77e4d5,2026-12-31,Institutional recap over expansion,Peaking,stable,2,3,22,1.94,2.06,1,1,1,1,Miami / Florida,Source-Concentrated,"Signal visibility remains elevated, but confirmation breadth is narrowing.",
+20261231-032648-2f77e4d5,2026-12-31,JV / partnership activity observed,Persistent,stable,247,8,31,7.06,3.74,6,6,6,0,Miami / Florida,Broadly Confirmed,steady visibility,
+20261231-032648-2f77e4d5,2026-12-31,LA entitlement precedent accumulation,Persistent,stable,247,8,31,9.1,3.39,10,10,4,0,Los Angeles / California,Broadly Confirmed,steady visibility,
+20261231-032648-2f77e4d5,2026-12-31,Refinancing pressure unresolved,Building,stable,9,8,28,2.35,2.29,2,2,2,2,Miami / Florida,Early Signal,steady visibility,
+20261231-032648-2f77e4d5,2026-12-31,Sun Belt lease-up pressure watch,Persistent,stable,247,8,31,4.55,2.74,6,6,3,1,Phoenix / Arizona,Broadly Confirmed,steady visibility,

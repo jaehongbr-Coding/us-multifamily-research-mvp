@@ -1,18 +1,18 @@
 # Routing Balance Report
 
 - Market Intelligence count: 15
-- Development Activity count: 67
+- Development Activity count: 64
 - GP / Capital Activity count: 1
 - Excluded count: 2
 - Rent/Demand candidate count: 6
-- Project anchor article count: 63
+- Project anchor article count: 59
 - Development-excluded transaction article count: 2
 - Low-value promotional excluded count: 2
 - Site / Parcel positive candidates count: 6
 - Site / Parcel excluded transaction count: 0
 - Source missing count: 0
 - Market missing count: 0
-- Stage missing count: 70
+- Stage missing count: 66
 
 ## Rent/Demand Titles
 - Multifamily Absorption Rate Jumps to Three-Year High
@@ -38,13 +38,13 @@
 - None
 
 ## Sample Validation
-- IPA Closes Sale and Arranges Acquisition Financing for Luxury High-Rise Multifamily Property in Dallas | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 302-unit; project/asset term: multifamily property; project financing tied to anchor: acquisition financing)
+- JLL Arranges Refinancing for Upper East Miami Multifamily Property | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 282-unit; project/asset term: community)
+- Northmarq Arranges Multifamily Property Sale and Acquisition Financing in Phoenix | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 226-unit; address/street: 20003 n. 23rd ave; project/asset term: multifamily property; project financing tied to anchor: acquisition financing)
 - Phoenix's Apartment Market Eyes Recovery As Demand Outpaces New Supply | Development Activity | rent_demand=No | development_project_anchor: Delivery / Opening (unit/site count: 000 units; execution milestone: delivered)
-- New York Life Originates $86M Refi for N.J. Luxury Apartment Complex | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 252-unit)
 - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments | Development Activity | rent_demand=No | development_project_anchor: project financing/capital event tied to project (unit/site count: 149-unit; project/asset term: development; project financing tied to anchor: construction loan)
+- Urbanize LA: 2026 in Review | Development Activity | rent_demand=No | development_project_anchor: Construction Start (execution milestone: groundbreaking; project/asset term: development)
 - City reverses course, clearing 398 homes for Woodland Hills Country Club | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (unit/site count: 398 homes; address/street: 4868 canoga avenue; execution milestone: to build; site/parcel signal: site; project/asset term: development)
 - Here are Urbanize LA's top 10 most read posts of 2026 | Development Activity | rent_demand=No | development_project_anchor: Construction Start (unit/site count: 24-story; address/street: 111 w. ocean boulevard google street; execution milestone: groundbreaking; project/asset term: project)
 - Supportive housing takes shape at 728 Lagoon Ave. in Wilmington | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (unit/site count: 40 apartments; address/street: 728 lagoon ave; project/asset term: development)
 - Residential tower approved at 6409 Sunset Blvd. in Hollywood | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (unit/site count: 34-story; address/street: 6409 sunset blvd; execution milestone: proposed; project/asset term: project)
 - Exterior takes shape at 8500 Santa Monica Blvd. in West Hollywood | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (address/street: 8500 santa monica blvd; project/asset term: project)
-- Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte | Development Activity | rent_demand=No | development_project_anchor: Approval / Entitlement (address/street: 2400 huntington dr; execution milestone: to build; site/parcel signal: site; project/asset term: project)

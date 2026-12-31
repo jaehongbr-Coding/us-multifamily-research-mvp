@@ -1,34 +1,34 @@
 # Entitlement Intelligence Report
 
-Generated: 2026-12-30 03:16:55
+Generated: 2026-12-31 03:27:12
 
-- Total entitlement signals detected: 12
+- Total entitlement signals detected: 14
 
 ## Top Entitlement Opportunities
 
 - Entitlement Approval in Atlanta: Approved / Entitled, entitlement_opportunity_score 60. Track construction-ready pipeline and comparable sponsor execution.
 - Zoning / Rezoning in Los Angeles: Approved / Entitled, entitlement_opportunity_score 55. Monitor entitlement status for repeated confirmation.
 - Entitlement Approval in Los Angeles / California: Approved / Entitled, entitlement_opportunity_score 55. Track construction-ready pipeline and comparable sponsor execution.
+- Density Bonus / TOC in Other / Unknown: Unknown Stage, entitlement_opportunity_score 53. Benchmark density bonus / TOC use and project economics.
+- Office-to-Residential Conversion in Other / Unknown: Unknown Stage, entitlement_opportunity_score 47. Review office conversion feasibility, policy support, and local sponsor activity.
 - Entitlement Approval in California: Early Planning, entitlement_opportunity_score 45. Track local planning filings, approval body, sponsor, and entitlement precedent.
 - Entitlement Approval in California: Unknown Stage, entitlement_opportunity_score 45. Track local planning filings, approval body, sponsor, and entitlement precedent.
 - Office-to-Residential Conversion in Los Angeles / California: Unknown Stage, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
+- Office-to-Residential Conversion in Los Angeles: Unknown Stage, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
 - Office-to-Residential Conversion in Unknown: Unknown Stage, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
-- CEQA / Environmental Review in Los Angeles: Under Review, entitlement_opportunity_score 30. Monitor CEQA timeline, appeals, and environmental review milestones.
-- Entitlement Approval in Los Angeles / California: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in Santa Monica: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 
 ## Top Entitlement Risks
 
 - CEQA / Environmental Review in Los Angeles: Under Review, entitlement_risk_score 65. Monitor CEQA timeline, appeals, and environmental review milestones.
 - Entitlement Approval in California: Unknown Stage, entitlement_risk_score 38. Track local planning filings, approval body, sponsor, and entitlement precedent.
 - Zoning / Rezoning in Los Angeles: Approved / Entitled, entitlement_risk_score 35. Monitor entitlement status for repeated confirmation.
+- Density Bonus / TOC in Other / Unknown: Unknown Stage, entitlement_risk_score 28. Benchmark density bonus / TOC use and project economics.
+- Office-to-Residential Conversion in Other / Unknown: Unknown Stage, entitlement_risk_score 28. Review office conversion feasibility, policy support, and local sponsor activity.
 - Office-to-Residential Conversion in Los Angeles / California: Unknown Stage, entitlement_risk_score 28. Review office conversion feasibility, policy support, and local sponsor activity.
+- Office-to-Residential Conversion in Los Angeles: Unknown Stage, entitlement_risk_score 28. Review office conversion feasibility, policy support, and local sponsor activity.
 - Office-to-Residential Conversion in Unknown: Unknown Stage, entitlement_risk_score 28. Review office conversion feasibility, policy support, and local sponsor activity.
 - Entitlement Approval in Los Angeles / California: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Santa Monica: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in Unknown: Unknown Stage, entitlement_risk_score 28. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in Atlanta: Approved / Entitled, entitlement_risk_score 20. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in Los Angeles / California: Approved / Entitled, entitlement_risk_score 20. Track construction-ready pipeline and comparable sponsor execution.
 
 ## Planning / Approval Signals
 
@@ -39,11 +39,10 @@ Generated: 2026-12-30 03:16:55
 - Entitlement Approval in Los Angeles / California: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Santa Monica: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 - Entitlement Approval in Unknown: Unknown Stage, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
-- Entitlement Approval in Unknown: Early Planning, entitlement_opportunity_score 30. Track construction-ready pipeline and comparable sponsor execution.
 
 ## Density Bonus / TOC Signals
 
-- None detected.
+- Density Bonus / TOC in Other / Unknown: Unknown Stage, entitlement_opportunity_score 53. Benchmark density bonus / TOC use and project economics.
 
 ## CEQA / Environmental Review Signals
 
@@ -55,7 +54,9 @@ Generated: 2026-12-30 03:16:55
 
 ## Office-to-Residential Conversion Signals
 
+- Office-to-Residential Conversion in Other / Unknown: Unknown Stage, entitlement_opportunity_score 47. Review office conversion feasibility, policy support, and local sponsor activity.
 - Office-to-Residential Conversion in Los Angeles / California: Unknown Stage, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
+- Office-to-Residential Conversion in Los Angeles: Unknown Stage, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
 - Office-to-Residential Conversion in Unknown: Unknown Stage, entitlement_opportunity_score 42. Review office conversion feasibility, policy support, and local sponsor activity.
 
 ## Implications for Woomi / Woomi Global
@@ -70,17 +71,17 @@ Generated: 2026-12-30 03:16:55
 - Track construction-ready pipeline and comparable sponsor execution: Entitlement Approval in Atlanta.
 - Monitor entitlement status for repeated confirmation: Zoning / Rezoning in Los Angeles.
 - Track construction-ready pipeline and comparable sponsor execution: Entitlement Approval in Los Angeles / California.
+- Benchmark density bonus / TOC use and project economics: Density Bonus / TOC in Other / Unknown.
+- Review office conversion feasibility, policy support, and local sponsor activity: Office-to-Residential Conversion in Other / Unknown.
 - Track local planning filings, approval body, sponsor, and entitlement precedent: Entitlement Approval in California.
 - Track local planning filings, approval body, sponsor, and entitlement precedent: Entitlement Approval in California.
-- Review office conversion feasibility, policy support, and local sponsor activity: Office-to-Residential Conversion in Los Angeles / California.
-- Review office conversion feasibility, policy support, and local sponsor activity: Office-to-Residential Conversion in Unknown.
 
 
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 89
-- LA lifecycle watch items: 51
-- Stage mix: Unknown Stage: 64, Site Acquisition / Site Control: 13, Refinancing / Recapitalization: 5, Entitled / Approved: 2, Distressed / Stalled: 1
+- Lifecycle records: 86
+- LA lifecycle watch items: 47
+- Stage mix: Delivery / Opening: 3, Unknown Stage: 58, Site Acquisition / Site Control: 13, Refinancing / Recapitalization: 6, Entitled / Approved: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

@@ -1,6 +1,6 @@
 # Strategy Scenario Report
 
-Generated: 2026-12-30 03:16:41
+Generated: 2026-12-31 03:26:56
 
 ## Scenario Overview
 
@@ -9,12 +9,12 @@ This report converts the current executive priorities into Base, Bull, and Bear 
 ## Base Case
 
 - Probability label: Most Likely
-- Key assumptions: Current dominant priorities remain in place: Financing Stress, Selective Capital Re-entry, Supply Pressure. Financing Stress score 87, Selective Capital Re-entry score 89, Supply Pressure score 80.
-- Expected market environment: The market remains mixed: Financing Stress and Selective Capital Re-entry stay important, with 36 strategy-briefing articles containing numeric market signals.
+- Key assumptions: Current dominant priorities remain in place: Financing Stress, Selective Capital Re-entry, Supply Pressure. Financing Stress score 93, Selective Capital Re-entry score 89, Supply Pressure score 82.
+- Expected market environment: The market remains mixed: Financing Stress and Selective Capital Re-entry stay important, with 34 strategy-briefing articles containing numeric market signals.
 - Implication for Woomi: Woomi should treat US residential strategy as attractive but underwriting-sensitive, with capital partner tracking and disciplined project screening.
 - Recommended strategy response: Underwriting: conservative, with explicit debt and exit-cap sensitivity; Capital partners: active monitoring of institutional capital and pricing discovery; LA / California: targeted monitoring if local signals appear; GP / developer partnerships: prioritize proven partners with financing and execution discipline; Development timing: selective starts only where lease-up and financing assumptions are resilient; Cost focus: maintain value engineering review on new opportunities.
 - Key risks to monitor: Debt cost, refinancing assumptions, exit cap rates, lease-up pace, concessions, and capital partner behavior.
-- Trigger events to watch: Financing momentum turning Accelerating, capital momentum turning Fading, supply score rising above 60, or LA / California signal count rising above 5.
+- Trigger events to watch: Financing momentum turning Accelerating, capital momentum turning Fading, supply score rising above 60, or LA / California signal count rising above 3.
 
 ## Bull Case
 
@@ -40,13 +40,13 @@ This report converts the current executive priorities into Base, Bull, and Bear 
 
 | Scenario | Probability | Expected Environment | Recommended Response |
 | --- | --- | --- | --- |
-| Base Case | Most Likely | The market remains mixed: Financing Stress and Selective Capital Re-entry stay important, with 36 strategy-briefing articles containing numeric market signals. | Underwriting: conservative, with explicit debt and exit-cap sensitivity; Capital partners: active monitoring of institutional capital and pricing discovery; LA / California: targeted monitoring if local signals appear; GP / developer partnerships: prioritize proven partners with financing and execution discipline; Development timing: selective starts only where lease-up and financing assumptions are resilient; Cost focus: maintain value engineering review on new opportunities. |
+| Base Case | Most Likely | The market remains mixed: Financing Stress and Selective Capital Re-entry stay important, with 34 strategy-briefing articles containing numeric market signals. | Underwriting: conservative, with explicit debt and exit-cap sensitivity; Capital partners: active monitoring of institutional capital and pricing discovery; LA / California: targeted monitoring if local signals appear; GP / developer partnerships: prioritize proven partners with financing and execution discipline; Development timing: selective starts only where lease-up and financing assumptions are resilient; Cost focus: maintain value engineering review on new opportunities. |
 | Bull Case | Plausible Upside | Debt markets become less restrictive, institutional buyers and partners become more active, and supply concerns are absorbed through stronger demand or slower new starts. | Underwriting: moderately constructive but still sensitivity-tested; Capital partners: increase outreach to capital partners and GP candidates; LA / California: screen LA / California opportunities where entitlement path is credible; GP / developer partnerships: expand partner tracking for acquisition and development opportunities; Development timing: prepare to move faster on high-conviction opportunities; Cost focus: keep cost discipline but avoid over-defensive assumptions. |
 | Bear Case | Plausible Downside | Debt availability remains constrained, lease-up and vacancy pressure increase, and institutional capital becomes more selective or pauses. | Underwriting: defensive, with tighter debt, cap-rate, rent-growth, and absorption assumptions; Capital partners: watch for capital pullback and distressed pricing signals; LA / California: avoid policy-complex deals unless entitlement upside is clear; GP / developer partnerships: favor partners with balance-sheet strength and local operating depth; Development timing: delay marginal starts and prioritize downside-protected pipeline decisions; Cost focus: raise contingency, procurement, and value engineering scrutiny. |
 
 ## Key Triggers to Watch
 
-- Base Case: Financing momentum turning Accelerating, capital momentum turning Fading, supply score rising above 60, or LA / California signal count rising above 5.
+- Base Case: Financing momentum turning Accelerating, capital momentum turning Fading, supply score rising above 60, or LA / California signal count rising above 3.
 - Bull Case: Financing Stress momentum Improving or Weakening, Selective Capital Re-entry Accelerating, deal-size signals increasing, and concession/vacancy signals staying stable.
 - Bear Case: Financing Stress momentum Improving turning Accelerating, Supply Pressure momentum Stable turning Accelerating, or Selective Capital Re-entry momentum Stable turning Fading.
 
@@ -54,10 +54,10 @@ This report converts the current executive priorities into Base, Bull, and Bear 
 
 Detailed GP intelligence is available in `gp_intelligence_report.md`.
 - Greystar: operational efficiency push may be relevant to potential JV partnership signal.
-- IPA: operational efficiency push may be relevant to competitive pressure indicator.
-- Marcus & Millichap: operational efficiency push may be relevant to competitive pressure indicator.
+- Berkadia: operational efficiency push may be relevant to potential JV partnership signal.
 - CBRE: operational efficiency push may be relevant to competitive pressure indicator.
-- Millichap Capital: operational efficiency push may be relevant to competitive pressure indicator.
+- Freddie Mac: operational efficiency push may be relevant to potential JV partnership signal.
+- JLL: operational efficiency push may be relevant to competitive pressure indicator.
 
 ## Institutional Relationship Context
 
@@ -65,28 +65,28 @@ Capital-flow and relationship signals are available in `institutional_relationsh
 Use that report to identify whether scenario assumptions are supported by firm-level capital deployment, partnership, or pricing-discovery signals.
 - Greystar: Map potential GP / JV relationship and monitor partnership activity (Potential JV / Partnership Signal).
 - Marcus & Millichap: Review California / LA capital and developer activity (GP Capability Benchmark Signal).
-- Millichap Capital: Review California / LA capital and developer activity (GP Capability Benchmark Signal).
+- RPM Living Investments: Map potential GP / JV relationship and monitor partnership activity (Potential JV / Partnership Signal).
 
 ## Deal / Project Scenario Context
 
 Deal and project-level signals are available in `deal_pipeline_report.md`.
 - Acquisition: Pricing benchmark in Atlanta / Georgia.
-- Acquisition: Pricing benchmark in Phoenix / Arizona.
-- Acquisition: Pricing benchmark in Atlanta / Georgia.
+- Refinancing: Capital market signal in Other / Unknown.
+- Refinancing: Capital market signal in Miami / Florida.
 
 ## Relationship Graph Scenario Context
 
 Network relationship signals are available in `relationship_graph_report.md`.
 - Financing Relationship: CBRE to cbre in Atlanta / Georgia.
 - Financing Relationship: Freddie Mac to freddie mac in Phoenix / Arizona.
-- Financing Relationship: CBRE to cbre in Other / Unknown.
+- Financing Relationship: JLL to jll in Miami / Florida.
 
 ## Residential Sector Scenario Implications
 
 Broader residential sector coverage is available in `residential_sector_report.md`.
 - Apartment: Core Strategy Sector; Keep in weekly developer strategy review.
-- Multifamily: Core Strategy Sector; Keep in weekly developer strategy review.
 - Affordable Housing: Strategic Expansion Sector; Add to sector watchlist.
+- Multifamily: Core Strategy Sector; Keep in weekly developer strategy review.
 - Student Housing: Strategic Expansion Sector; Monitor university-market demand and partnership signals.
 - Office-to-Residential Conversion: Strategic Expansion Sector; Track conversion feasibility, policy support, and construction cost assumptions.
 

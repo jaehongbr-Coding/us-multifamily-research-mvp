@@ -1,6 +1,6 @@
 # 한국어 경영진 우선순위 브리프
 
-- 생성 시각: 2026-12-30 03:16:35
+- 생성 시각: 2026-12-31 03:26:48
 - 참고 원문 파일: `executive_priority_brief.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
@@ -10,8 +10,8 @@
 - Selective Capital Re-entry: 기타 / 미확인, 아파트, 점수 100 (Tier 1 Executive Attention; This Week)
 - Supply Pressure: 기타 / 미확인, 아파트, 점수 100 (Tier 2 Strategic Review; This Week)
 - Developer Strategy Shift: 기타 / 미확인, 아파트, 점수 98 (Tier 2 Strategic Review; This Week)
-- Policy / Entitlement Watch: 기타 / 미확인, 아파트, 점수 94 (Tier 3 Monitoring; This Week)
-- Construction Cost Pressure: 기타 / 미확인, 아파트, 점수 64 (Tier 3 Monitoring; Next IC / Strategy Meeting)
+- Policy / Entitlement Watch: 기타 / 미확인, 아파트, 점수 95 (Tier 3 Monitoring; This Week)
+- Construction Cost Pressure: 기타 / 미확인, 아파트, 점수 62 (Tier 3 Monitoring; Next IC / Strategy Meeting)
 
 ## Tier 1 / Tier 2 안건
 

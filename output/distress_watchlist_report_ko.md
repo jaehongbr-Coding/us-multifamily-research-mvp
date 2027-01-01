@@ -1,12 +1,11 @@
 # 한국어 스트레스 / 부실 Watchlist
 
-- 생성 시각: 2026-12-31 03:26:48
+- 생성 시각: 2027-01-01 03:33:00
 - 참고 원문 파일: `distress_watchlist_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 리파이낸싱 압박
 
-- refinancing stress: Miami / Florida, 아파트, 점수 67 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
 - refinancing stress: 기타 / 미확인, 아파트, 점수 67 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
 - refinancing stress: Tampa / Florida, 주거복합, 점수 64 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
 
@@ -16,11 +15,10 @@
 - construction loan gap: Atlanta / Georgia, 아파트, 점수 63 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
 - construction loan gap: Miami / Florida, 아파트, 점수 60 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
 - construction loan gap: Miami / Florida, 아파트, 점수 60 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
-- construction loan gap: Miami / Florida, 학생주택, 점수 60 (Track debt maturity, lender exposure, sponsor stress, and recapitalization options)
+- construction loan gap: Miami / Florida, 아파트, 점수 57 (Monitor for repeated distress signals)
 
 ## 부실 / 지연 프로젝트
 
-- refinancing stress: Miami / Florida, 아파트, 점수 67 (High Distress Watch)
 - refinancing stress: 기타 / 미확인, 아파트, 점수 67 (High Distress Watch)
 - construction loan gap: New York City / New York, 아파트, 점수 64 (High Distress Watch)
 - refinancing stress: Tampa / Florida, 주거복합, 점수 64 (High Distress Watch)
@@ -28,8 +26,9 @@
 - distressed sale: Los Angeles / California, 아파트, 점수 63 (High Distress Watch)
 - construction loan gap: Miami / Florida, 아파트, 점수 60 (High Distress Watch)
 - construction loan gap: Miami / Florida, 아파트, 점수 60 (High Distress Watch)
-- construction loan gap: Miami / Florida, 학생주택, 점수 60 (High Distress Watch)
 - construction loan gap: Miami / Florida, 아파트, 점수 57 (Monitor)
+- construction loan gap: Austin / Texas, 어포더블 하우징, 점수 56 (Monitor)
+- construction loan gap: New York, 어포더블 하우징, 점수 54 (Monitor)
 
 ## 우미 관점 기회 가능성
 

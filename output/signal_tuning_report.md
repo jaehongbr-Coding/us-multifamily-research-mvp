@@ -1,23 +1,24 @@
 # Signal Tuning Report
 
-Generated: 2026-12-31 03:26:48
+Generated: 2027-01-01 03:33:00
 
 ## Top Strategic Relevance Articles
 
 - 86 / richness 85: Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal (Connect CRE California, Los Angeles / California) - JV or partnership activity; institutional acquisition behavior
+- 86 / richness 85: Joint Venture Acquires Mixed-Income Multifamily Community in Ohio (Yield PRO, Other / Unknown) - JV or partnership activity; institutional acquisition behavior
 - 83 / richness 70: DSC Partners, Marchetti Purchase 549,157 SF Office Portfolio in Metro Richmond (REBusiness Online, Virginia) - JV or partnership activity; institutional acquisition behavior
 - 79 / richness 90: RXR Backs Cypress Hills Multifamily with $99M Bridge Loan (Connect CRE Apartments, New York City / New York) - lease-up or absorption behavior; large-scale refinance tied to strategy
-- 72 / richness 85: Doral JV Eyeing Nearly 900 Apartment Units (Connect CRE South Florida, Miami / Florida) - JV or partnership activity
-- 72 / richness 85: Public-Private Partnership Advances Critical Campus Infrastructure to Meet the Needs of Florida Poly’s Rapidly Growing Student Population (Yield PRO, Florida) - JV or partnership activity
+- 74 / richness 100: Bascom Fund Sells Bay Area Multifamily Property for $63M (Yield PRO, California) - institutional acquisition behavior
 - 70 / richness 100: EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan (Commercial Observer, Tampa / Florida) - large-scale refinance tied to strategy
-- 70 / richness 85: Northmarq Arranges Multifamily Property Sale and Acquisition Financing in Phoenix (Yield PRO, Phoenix / Arizona) - institutional acquisition behavior
-- 70 / richness 85: Work Underway on 208-Unit Aventura Rental Community (Connect CRE Apartments, Miami / Florida) - institutional acquisition behavior
-- 70 / richness 85: ORIX Inks $83M Loan to Buy Buckhead Apartment Property (Connect CRE Atlanta, Atlanta / Georgia) - institutional acquisition behavior
+- 70 / richness 85: Kingsbarn Secures Loan for Development of 210-Unit Residential Multifamily Community in Carson City Nevada (Yield PRO, Nevada) - institutional acquisition behavior
+- 70 / richness 85: Work Underway on 208-Unit Aventura Rental Community (Connect CRE South Florida, Miami / Florida) - institutional acquisition behavior
 - 70 / richness 85: Stoneway Capital Acquires Apartment Community in Seattle for $25.2M (REBusiness Online, Seattle) - institutional acquisition behavior
+- 70 / richness 85: Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington (REBusiness Online, Seattle) - institutional acquisition behavior
 
 ## Low Quality Evidence Candidates
 
 - 0: Urbanize LA: 2026 in Review (Urbanize LA) - confidence unknown; integrity valid
+- 0: 3 multifamily projects start in Seattle, Chicago, Tennessee (Multifamily Dive) - confidence unknown; integrity valid
 - 0: High Street Greenlit for 350 Atlanta Apartment Units (Connect CRE Atlanta) - confidence low; integrity valid
 - 0: Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
 - 0: Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise Valley Mall (Connect CRE Phoenix) - confidence unknown; integrity valid
@@ -31,7 +32,6 @@ Generated: 2026-12-31 03:26:48
 - 0: Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to Obtain (NMHC News) - confidence unknown; integrity valid
 - 0: Multifamily Developer Confidence Weakens in Third Quarter (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
 - 0: Multifamily Developer Confidence Weakens in Second Quarter (NAHB Eye on Housing - Multifamily) - confidence low; integrity valid
-- 0: HBGI Q1 2026: Single-Family Construction Slips Across All Geographies (NAHB Eye on Housing - Multifamily) - confidence unknown; integrity valid
 
 ## Potential Parsing Integrity Issues
 
@@ -40,8 +40,8 @@ Generated: 2026-12-31 03:26:48
 
 ## Financing Bias Observations
 
-- Financing-oriented articles: 27
-- Development / sponsor behavior articles: 44
+- Financing-oriented articles: 24
+- Development / sponsor behavior articles: 46
 - Financing coverage does not dominate the current representative evidence pool.
 
 ## Source Contamination Observations

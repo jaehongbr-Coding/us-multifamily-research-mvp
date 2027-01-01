@@ -1,6 +1,6 @@
 # LA / Southern California Submarket Watch Report
 
-Generated: 2026-12-31 03:27:12
+Generated: 2027-01-01 03:33:33
 
 - Total LA / Southern California submarkets detected: 10
 
@@ -11,7 +11,7 @@ Generated: 2026-12-31 03:27:12
 - Santa Monica: opportunity 96, risk 50, Monitor only.
 - Chinatown: opportunity 67, risk 40, Monitor only.
 - West Hollywood: opportunity 67, risk 40, Hollywood / transit-oriented housing watch.
-- California: opportunity 62, risk 42, Monitor only.
+- California: opportunity 47, risk 42, Monitor only.
 - Inglewood: opportunity 12, risk 30, DTLA adaptive reuse watch.
 - Irvine: opportunity 12, risk 30, Orange County suburban apartment watch.
 - Long Beach: opportunity 12, risk 30, DTLA adaptive reuse watch.
@@ -75,8 +75,8 @@ Asset / parcel-level site clues are available in `asset_parcel_intelligence_repo
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 86
-- LA lifecycle watch items: 47
-- Stage mix: Delivery / Opening: 3, Unknown Stage: 58, Site Acquisition / Site Control: 13, Refinancing / Recapitalization: 6, Entitled / Approved: 2
+- Lifecycle records: 84
+- LA lifecycle watch items: 41
+- Stage mix: Delivery / Opening: 4, Site Acquisition / Site Control: 15, Unknown Stage: 54, Refinancing / Recapitalization: 4, Entitled / Approved: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

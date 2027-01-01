@@ -1,32 +1,32 @@
 # Market Entry Window Report
 
-Generated: 2026-12-31 03:27:12
+Generated: 2027-01-01 03:33:33
 
 ## Top Market Entry Windows
 
-- National / Other: score 69, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
-- California: score 62, Early Signal / Prepare, posture: Track entitlement / permitting pipeline.
-- New York: score 61, Early Signal / Prepare, posture: Prepare GP conversations.
+- National / Other: score 71, Selective Entry Window, posture: Monitor refinancing and distress pipeline.
+- California: score 64, Early Signal / Prepare, posture: Track entitlement / permitting pipeline.
+- New York: score 63, Early Signal / Prepare, posture: Monitor refinancing and distress pipeline.
 - Seattle: score 56, Early Signal / Prepare, posture: Prepare GP conversations.
-- Florida: score 43, Monitor Only, posture: Prepare GP conversations.
 - Los Angeles: score 34, Monitor Only, posture: Prepare GP conversations.
+- Florida: score 32, Monitor Only, posture: Monitor only.
 - Texas: score 32, Monitor Only, posture: Prepare GP conversations.
 - Sun Belt: score 29, Not Attractive Now, posture: Monitor only.
 
 ## LA / California Entry Window
 
-- California: score 62, Early Signal / Prepare, posture: Track entitlement / permitting pipeline.
+- California: score 64, Early Signal / Prepare, posture: Track entitlement / permitting pipeline.
 - Los Angeles: score 34, Monitor Only, posture: Prepare GP conversations.
 
 ## Sun Belt Entry Window
 
-- Florida: score 43, Monitor Only, posture: Prepare GP conversations.
+- Florida: score 32, Monitor Only, posture: Monitor only.
 - Texas: score 32, Monitor Only, posture: Prepare GP conversations.
 - Sun Belt: score 29, Not Attractive Now, posture: Monitor only.
 
 ## New York / Refinancing Stress Window
 
-- New York: score 61, Early Signal / Prepare, posture: Prepare GP conversations.
+- New York: score 63, Early Signal / Prepare, posture: Monitor refinancing and distress pipeline.
 
 ## Entitlement / LA Watch Summary
 
@@ -42,10 +42,10 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 - National / Other: Monitor refinancing and distress pipeline (Selective Entry Window).
 - California: Track entitlement / permitting pipeline (Early Signal / Prepare).
-- New York: Prepare GP conversations (Early Signal / Prepare).
+- New York: Monitor refinancing and distress pipeline (Early Signal / Prepare).
 - Seattle: Prepare GP conversations (Early Signal / Prepare).
-- Florida: Prepare GP conversations (Monitor Only).
 - Los Angeles: Prepare GP conversations (Monitor Only).
+- Florida: Monitor only (Monitor Only).
 - Texas: Prepare GP conversations (Monitor Only).
 - Sun Belt: Monitor only (Not Attractive Now).
 
@@ -53,9 +53,9 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 - National / Other: risks: financing stress and refinancing pressure; supply, delivery, lease-up, or concession pressure; opportunities: active opportunity radar signals; possible distress or recapitalization watch.
 - California: risks: entitlement, zoning, permitting, and policy uncertainty; opportunities: active opportunity radar signals; capital-flow or institutional activity signal; core Woomi California / LA strategic relevance.
-- New York: risks: supply, delivery, lease-up, or concession pressure; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
+- New York: risks: limited timing evidence; opportunities: active opportunity radar signals; possible distress or recapitalization watch; capital-flow or institutional activity signal.
 - Seattle: risks: limited timing evidence; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
-- Florida: risks: limited timing evidence; opportunities: active opportunity radar signals; capital-flow or institutional activity signal.
+- Los Angeles: risks: entitlement, zoning, permitting, and policy uncertainty; opportunities: capital-flow or institutional activity signal; core Woomi California / LA strategic relevance.
 
 ## Executive Summary for Woomi
 
@@ -65,9 +65,9 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 86
-- LA lifecycle watch items: 47
-- Stage mix: Delivery / Opening: 3, Unknown Stage: 58, Site Acquisition / Site Control: 13, Refinancing / Recapitalization: 6, Entitled / Approved: 2
+- Lifecycle records: 84
+- LA lifecycle watch items: 41
+- Stage mix: Delivery / Opening: 4, Site Acquisition / Site Control: 15, Unknown Stage: 54, Refinancing / Recapitalization: 4, Entitled / Approved: 2
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 
 
@@ -75,10 +75,10 @@ LA / California entitlement watch is available in `la_entitlement_watch_report.m
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 86
-- Newly detected projects: 15
+- Lifecycle transitions analyzed: 84
+- Newly detected projects: 17
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 46
+- LA lifecycle transition watch items: 40
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 

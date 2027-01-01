@@ -1,28 +1,28 @@
 # US Multifamily Daily Strategy Briefing
 
-Generated: 2026-12-31 03:26:50
+Generated: 2027-01-01 03:33:02
 
 ## Hero Market View
 
-오늘 시장은 Miami / Florida 관찰을 중심으로 financing / refinancing 부담이 반복 관찰되는 모습입니다. 동시에 기관 자본 흐름도 보조 신호로 확인됩니다. 오늘 새 evidence에서는 JV / partnership 신호 · platform 또는 sponsor 확장 · 인허가 / entitlement 흐름이 함께 관찰됩니다. 투자 결론보다는 source 다양성, 실제 거래/개발 evidence, 반복 노출 여부를 함께 확인해야 합니다.
+오늘 시장은 Los Angeles / California 관찰을 중심으로 financing / refinancing 부담이 다소 약화되는 모습입니다. 동시에 기관 자본 흐름도 보조 신호로 확인됩니다. 오늘 새 evidence에서는 JV / partnership 신호 · platform 또는 sponsor 확장 · 인허가 / entitlement 흐름이 함께 관찰됩니다. 투자 결론보다는 source 다양성, 실제 거래/개발 evidence, 반복 노출 여부를 함께 확인해야 합니다.
 
 ## Why It Matters
 
-- financing / refinancing 부담 관련 기사가 41건 포착됐고, source 다양성은 16개로 측정됩니다.
-- Daily Mentioned Market은 Miami / Florida이지만, 단순 기사 수보다 source 다양성, 반복 여부, duplicate risk를 함께 봐야 합니다.
+- financing / refinancing 부담 관련 기사가 37건 포착됐고, source 다양성은 14개로 측정됩니다.
+- Daily Mentioned Market은 Los Angeles / California이지만, 단순 기사 수보다 source 다양성, 반복 여부, duplicate risk를 함께 봐야 합니다.
 - 다만 보수적으로 해석해도 해당 signal은 오늘 briefing에서 우선 확인할 만합니다.
 
 ## Key Market Signals
 
-- financing / refinancing 부담: 41 article(s), 16 source(s), 14 market(s), stable, confidence: moderate confidence.
-- 기관 자본 흐름: 31 article(s), 16 source(s), 12 market(s), stable, confidence: moderate confidence.
-- 개발 / 인허가 activity: 12 article(s), 5 source(s), 4 market(s), stable, confidence: moderate confidence.
+- financing / refinancing 부담: 37 article(s), 14 source(s), 13 market(s), weakening, confidence: moderate confidence.
+- 기관 자본 흐름: 30 article(s), 13 source(s), 12 market(s), stable, confidence: moderate confidence.
+- 개발 / 인허가 activity: 10 article(s), 5 source(s), 4 market(s), stable, confidence: moderate confidence.
 
 ## Market Interpretation
 
-- Capital flow: 31건의 자본 흐름 signal이 포착됐고 16개 source가 확인됩니다.
+- Capital flow: 30건의 자본 흐름 signal이 포착됐고 13개 source가 확인됩니다.
 - Development: 개발 / 인허가 signal이 Los Angeles / California 중심으로 반복 관찰됩니다.
-- Financing: refinancing 및 debt 관련 signal이 stable 상태로 관찰됩니다.
+- Financing: refinancing 및 debt 관련 signal이 weakening 상태로 관찰됩니다.
 - Supply / demand: lease-up, concession, absorption 관련 signal이 underwriting 확인 사항으로 남아 있습니다.
 
 ## Woomi Checkpoints
@@ -33,17 +33,17 @@ Generated: 2026-12-31 03:26:50
 
 ## Market Coverage Diagnostics
 
-- Daily Mentioned Market: Miami / Florida
-- Weekly Momentum Market: Miami / Florida
-- Weekly Momentum Driver: financing / refinancing 부담, 기관 자본 흐름, 공급 / 임대시장 압력
-- Total saved articles: 84
-- Market-signal article count: 35
-- Strategy-briefing article count: 48
+- Daily Mentioned Market: National
+- Weekly Momentum Market: Los Angeles / California
+- Weekly Momentum Driver: financing / refinancing 부담, 개발 / 인허가 activity, 공급 / 임대시장 압력
+- Total saved articles: 82
+- Market-signal article count: 29
+- Strategy-briefing article count: 43
 
 ## Representative Evidence
 
-- Public-Private Partnership Advances Critical Campus Infrastructure to Meet the Needs of Florida Poly’s Rapidly Growing Student Population (Yield PRO, Florida): JV or partnership activity
-- Northmarq Arranges Multifamily Property Sale and Acquisition Financing in Phoenix (Yield PRO, Phoenix / Arizona): institutional acquisition behavior
-- Marcus & Millichap Brokers Sale and Financing of 14-Unit Multifamily Property in Hollywood Florida (Yield PRO, Los Angeles / California): institutional acquisition behavior
-- EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan (Commercial Observer, Tampa / Florida): large-scale refinance tied to strategy
-- Greystone Provides $106M Refi for Indiana Multifamily Complex (Commercial Observer, Other / Unknown): large-scale refinance tied to strategy
+- Joint Venture Acquires Mixed-Income Multifamily Community in Ohio (Yield PRO, Other / Unknown): JV or partnership activity; institutional acquisition behavior
+- Bascom Fund Sells Bay Area Multifamily Property for $63M (Yield PRO, California): institutional acquisition behavior
+- Kingsbarn Secures Loan for Development of 210-Unit Residential Multifamily Community in Carson City Nevada (Yield PRO, Nevada): institutional acquisition behavior
+- Phoenix Realty Group Sells Luxury Multifamily in Orlando (Yield PRO, Phoenix / Arizona): institutional acquisition behavior
+- UBS Realty Advisors Acquires Luxury Resort-Style Multifamily Property in Frisco Texas (Yield PRO, Dallas / Texas): institutional acquisition behavior

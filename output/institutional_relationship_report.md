@@ -1,19 +1,19 @@
 # Institutional Relationship & Capital Flow Report
 
-Generated: 2026-12-31 03:26:56
+Generated: 2027-01-01 03:33:08
 
 ## Top Institutional Relationship Signals
 
 - Greystar: score 100, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Marcus & Millichap: score 100, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
+- Freddie Mac: score 99, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - RPM Living Investments: score 99, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Stoneway Capital: score 99, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 - CBRE: score 98, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
-- Freddie Mac: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- JLL: score 97, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
-- Berkadia: score 94, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- Berkadia: score 97, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- Mill Creek Residential: score 97, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 - Austin Mixed-Income Apartment Project Dwight Capital: score 91, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - EBSCO Real Estate: score 91, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- Twitter LinkedIn Pinterest Email Kingsbarn Realty Capital: score 91, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 
 ## Tier 1 Firm Watch
 
@@ -21,49 +21,49 @@ Generated: 2026-12-31 03:26:56
 
 ## California / LA Capital and Developer Watch
 
-- Marcus & Millichap: score 100, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - RPM Living Investments: score 99, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- Bascom Group: score 88, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - High Street Residential: score 86, Development Capital Deployment, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - PEF Advisors: score 74, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 
 ## Capital Inflow / Outflow Signals
 
 - Greystar: score 100, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Marcus & Millichap: score 100, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
+- Freddie Mac: score 99, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - RPM Living Investments: score 99, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Stoneway Capital: score 99, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 - CBRE: score 98, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
-- Freddie Mac: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- JLL: score 97, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
-- Berkadia: score 94, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- Berkadia: score 97, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- Mill Creek Residential: score 97, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
+- Twitter LinkedIn Pinterest Email Kingsbarn Realty Capital: score 91, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
+- Bascom Group: score 88, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - Bell Partners: score 86, Development Capital Deployment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- High Street Residential: score 86, Development Capital Deployment, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 
 ## JV / Partnership Signals
 
 - Greystar: score 100, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- Freddie Mac: score 99, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - RPM Living Investments: score 99, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Freddie Mac: score 98, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Berkadia: score 94, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- Berkadia: score 97, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Austin Mixed-Income Apartment Project Dwight Capital: score 91, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - EBSCO Real Estate: score 91, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- Second Miami-Dade Rental Near Ludlam Trail Residential: score 91, Operational / Platform Investment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - Bell Partners: score 86, Development Capital Deployment, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- SAA Canopy Group: score 83, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 - EverBank: score 80, Refinancing / Recapitalization, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
-- DSC: score 66, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
+- DSC: score 75, Capital Inflow, Potential JV / Partnership Signal. Map potential GP / JV relationship and monitor partnership activity.
 
 ## Competitive Benchmark Signals
 
-- Marcus & Millichap: score 100, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - Stoneway Capital: score 99, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 - CBRE: score 98, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
-- JLL: score 97, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
+- Mill Creek Residential: score 97, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
+- Twitter LinkedIn Pinterest Email Kingsbarn Realty Capital: score 91, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
+- Bascom Group: score 88, Capital Inflow, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
 - High Street Residential: score 86, Development Capital Deployment, GP Capability Benchmark Signal. Review California / LA capital and developer activity.
+- Essex Realty Group: score 85, Capital Outflow / Exit, GP Capability Benchmark Signal. Monitor only.
 - Hotel Northwind Group: score 83, Refinancing / Recapitalization, GP Capability Benchmark Signal. Track refinancing or recapitalization pipeline.
-- Palm Beach County Apartments Paxton Development Group: score 83, Refinancing / Recapitalization, GP Capability Benchmark Signal. Track refinancing or recapitalization pipeline.
-- RXR: score 83, Refinancing / Recapitalization, GP Capability Benchmark Signal. Track refinancing or recapitalization pipeline.
-- Mill Creek Residential: score 82, Operational / Platform Investment, GP Capability Benchmark Signal. Monitor only.
-- Phoenix Realty Group: score 81, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
+- IPA: score 83, Capital Outflow / Exit, GP Capability Benchmark Signal. Monitor only.
+- Phoenix Realty Group: score 83, Capital Inflow, GP Capability Benchmark Signal. Track capital deployment and pricing signals.
 
 ## Pricing Discovery Signals
 
@@ -73,24 +73,24 @@ Generated: 2026-12-31 03:26:56
 
 | Firm | Market | Source Category | Activity Type | Capital Flow | Relationship Signal | Woomi Implication |
 | --- | --- | --- | --- | --- | --- | --- |
-| Greystar | Atlanta / Georgia; Miami / Florida | Site / Parcel Source Expansion | acquisition; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
-| Marcus & Millichap | Los Angeles / California | Core Multifamily News | acquisition; disposition / exit; operational technology / AI adoption | Capital Inflow | GP Capability Benchmark Signal | competitive pressure indicator |
+| Greystar | Atlanta / Georgia; Miami / Florida; Phoenix / Arizona | Core Multifamily News; Site / Parcel Source Expansion | acquisition; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
+| Freddie Mac | Other / Unknown; Phoenix / Arizona | Core Multifamily News; Site / Parcel Source Expansion | acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
 | RPM Living Investments | Los Angeles / California | Regional / California / LA Sources | acquisition; refinancing; JV / partnership; distressed opportunity; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
 | Stoneway Capital | Seattle | Site / Parcel Source Expansion | acquisition; disposition / exit; refinancing; operational technology / AI adoption | Capital Inflow | GP Capability Benchmark Signal | competitive pressure indicator |
 | CBRE | Atlanta / Georgia; Other / Unknown | Site / Parcel Source Expansion | acquisition; disposition / exit; refinancing; operational technology / AI adoption | Capital Inflow | GP Capability Benchmark Signal | competitive pressure indicator |
-| Freddie Mac | Other / Unknown; Phoenix / Arizona | Core Multifamily News; Site / Parcel Source Expansion | acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
-| JLL | Miami / Florida; New York | Core Multifamily News | acquisition; disposition / exit; refinancing; operational technology / AI adoption | Capital Inflow | GP Capability Benchmark Signal | competitive pressure indicator |
-| Berkadia | Atlanta / Georgia; Tampa / Florida | Core Multifamily News; Site / Parcel Source Expansion | acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
+| Berkadia | Atlanta / Georgia; Other / Unknown; Tampa / Florida | Core Multifamily News; Site / Parcel Source Expansion | acquisition; disposition / exit; refinancing; JV / partnership; operational technology / AI adoption | Capital Inflow | Potential JV / Partnership Signal | potential JV partnership signal |
+| Mill Creek Residential | Dallas / Texas; Phoenix / Arizona | Core Multifamily News; Site / Parcel Source Expansion | acquisition; refinancing; operational technology / AI adoption | Capital Inflow | GP Capability Benchmark Signal | competitive pressure indicator |
 | Austin Mixed-Income Apartment Project Dwight Capital | Austin / Texas | Site / Parcel Source Expansion | refinancing; JV / partnership; operational technology / AI adoption | Refinancing / Recapitalization | Potential JV / Partnership Signal | potential JV partnership signal |
 | EBSCO Real Estate | Atlanta / Georgia | Site / Parcel Source Expansion | refinancing; JV / partnership; operational technology / AI adoption | Refinancing / Recapitalization | Potential JV / Partnership Signal | potential JV partnership signal |
+| Twitter LinkedIn Pinterest Email Kingsbarn Realty Capital | Nevada | Core Multifamily News | acquisition; refinancing; operational technology / AI adoption | Capital Inflow | GP Capability Benchmark Signal | competitive pressure indicator |
 
 ## Deal / Project Intelligence
 
 Deal and project-level extraction is available in `deal_pipeline_report.md`.
 - Acquisition in Atlanta / Georgia: Unknown / Unknown / cbre.
 - Refinancing in Other / Unknown: Unknown / Unknown / fannie mae.
-- Refinancing in Miami / Florida: Unknown / Unknown / jll.
 - Acquisition in Phoenix / Arizona: Unknown / Unknown / freddie mac.
+- Acquisition in California: camden / camden / Unknown.
 - Acquisition in Other / Unknown: Unknown / Unknown / cbre.
 
 ## Relationship Graph Intelligence
@@ -98,18 +98,18 @@ Deal and project-level extraction is available in `deal_pipeline_report.md`.
 Capital partner, lender, GP, and market edges are available in `relationship_graph_report.md`.
 - CBRE -> cbre: Financing Relationship.
 - Freddie Mac -> freddie mac: Financing Relationship.
-- JLL -> jll: Financing Relationship.
+- Bascom Group -> camden: Acquisition / Buyer.
 - Greystone -> fannie mae: Financing Relationship.
 - CBRE -> cbre: Financing Relationship.
 
 ## High-Scoring GP Watchlist Reference
 
 Emerging GP watchlist rankings are available in `gp_watchlist_report.md`.
+- Greystar: 77 (Tier 2 High Potential GP), Strong partnership signal.
 - RPM Living Investments: 76 (Tier 2 High Potential GP), Strong partnership signal.
-- Greystar: 75 (Tier 2 High Potential GP), Strong partnership signal.
-- Berkadia: 74 (Tier 2 High Potential GP), Strong partnership signal.
+- Berkadia: 75 (Tier 2 High Potential GP), Strong partnership signal.
+- Bascom Group: 74 (Tier 2 High Potential GP), Moderate partnership signal.
 - CBRE: 68 (Tier 3 Monitoring GP), Moderate partnership signal.
-- Freddie Mac: 64 (Tier 3 Monitoring GP), Strong partnership signal.
 
 ## GP Source Expansion Summary
 
@@ -145,22 +145,22 @@ Market entry window scoring is available in `market_entry_window_report.md`.
 ## Recommended Executive Follow-Up
 
 - Greystar: Map potential GP / JV relationship and monitor partnership activity
-- Marcus & Millichap: Review California / LA capital and developer activity
+- Freddie Mac: Map potential GP / JV relationship and monitor partnership activity
 - RPM Living Investments: Map potential GP / JV relationship and monitor partnership activity
 - Stoneway Capital: Track capital deployment and pricing signals
 - CBRE: Track capital deployment and pricing signals
-- Freddie Mac: Map potential GP / JV relationship and monitor partnership activity
-- JLL: Track capital deployment and pricing signals
 - Berkadia: Map potential GP / JV relationship and monitor partnership activity
+- Mill Creek Residential: Track capital deployment and pricing signals
+- Austin Mixed-Income Apartment Project Dwight Capital: Map potential GP / JV relationship and monitor partnership activity
 
 
 
 ## Signal Quality / Confidence Summary
 
-- Signals evaluated: 171
-- Institutional-grade signals: 16
-- High-confidence signals: 43
-- Weak/noisy signals: 107
-- High-confidence watchlist items: 43
+- Signals evaluated: 170
+- Institutional-grade signals: 17
+- High-confidence signals: 45
+- Weak/noisy signals: 102
+- High-confidence watchlist items: 45
 - See `signal_quality_report.md` and `high_confidence_watchlist_report.md` before using signals for executive decisions.
 

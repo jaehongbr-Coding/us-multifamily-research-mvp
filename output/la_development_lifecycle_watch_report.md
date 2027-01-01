@@ -1,13 +1,13 @@
 # LA Development Lifecycle Watch Report
 
-Generated: 2026-12-31 03:27:15
+Generated: 2027-01-01 03:33:37
 
-- Total LA lifecycle watch items: 47
+- Total LA lifecycle watch items: 41
 
 ## LA Lifecycle Stage Distribution
 
-- Unknown Stage: 29
-- Site Acquisition / Site Control: 9
+- Unknown Stage: 22
+- Site Acquisition / Site Control: 10
 - Entitled / Approved: 2
 - Refinancing / Recapitalization: 2
 - Early Site Signal: 2
@@ -54,23 +54,23 @@ Generated: 2026-12-31 03:27:15
 ## Recommended LA Lifecycle Follow-up Actions
 
 - Monitor lifecycle status for repeated confirmation: Refinancing - Tampa / Florida - EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan.
-- Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - ORIX Inks $83M Loan to Buy Buckhead Apartment Property.
+- Monitor lifecycle status for repeated confirmation: UBS Realty Advisors Acquires Luxury Resort-Style Multifamily Property in Frisco Texas.
+- Monitor lifecycle status for repeated confirmation: Acquisition - California - Bascom Fund Sells Bay Area Multifamily Property for $63M.
 - Monitor lifecycle status for repeated confirmation: Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa.
-- Monitor lifecycle status for repeated confirmation: Disposition / Exit - Los Angeles / California - Marcus & Millichap Brokers Sale of Multifamily Property in Hollywood California.
-- Monitor lifecycle status for repeated confirmation: Acquisition - Los Angeles / California - Marcus & Millichap Brokers Sale and Financing of 14-Unit Multifamily Property in Hollywood....
+- Monitor lifecycle status for repeated confirmation: Acquisition - Dallas / Texas - UBS Realty Advisors Acquires Luxury Resort-Style Multifamily Property in Frisco Texas.
 - Monitor lifecycle status for repeated confirmation: Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
-- Monitor lifecycle status for repeated confirmation: Marcus & Millichap Brokers Sale of Multifamily Property in Hollywood California.
 - Monitor permit status, financing, and construction-start readiness: Residential tower approved at 6409 Sunset Blvd. in Hollywood.
+- Monitor lifecycle status for repeated confirmation: Bascom Fund Sells Bay Area Multifamily Property for $63M.
 
 
 
 ## Lifecycle Transition Summary
 
-- Lifecycle transitions analyzed: 86
-- Newly detected projects: 15
+- Lifecycle transitions analyzed: 84
+- Newly detected projects: 17
 - Forward progression projects: 0
 - Possible stalled projects: 1
-- LA lifecycle transition watch items: 46
+- LA lifecycle transition watch items: 40
 - See `lifecycle_transition_report.md` and `la_lifecycle_transition_watch_report.md` for multi-run project movement and timing signals.
 
 
@@ -78,10 +78,10 @@ Generated: 2026-12-31 03:27:15
 
 ## Persistent Asset Memory Summary
 
-- Raw project references: 692
-- Canonical projects: 171
-- Duplicate project clusters: 113
-- Persistent assets tracked: 171
-- LA persistent asset watch items: 105
+- Raw project references: 660
+- Canonical projects: 170
+- Duplicate project clusters: 111
+- Persistent assets tracked: 170
+- LA persistent asset watch items: 101
 - See `project_identity_report.md`, `persistent_asset_memory_report.md`, and `la_persistent_asset_watch_report.md` for canonical project tracking.
 

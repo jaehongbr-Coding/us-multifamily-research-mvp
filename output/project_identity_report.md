@@ -1,26 +1,26 @@
 # Project Identity Resolution Report
 
-Generated: 2027-01-01 03:33:37
+Generated: 2027-01-02 03:07:10
 
-- Total raw project references: 660
-- Total canonical projects: 170
-- Duplicate project clusters: 111
-- High-confidence project identities: 660
+- Total raw project references: 620
+- Total canonical projects: 153
+- Duplicate project clusters: 97
+- High-confidence project identities: 620
 - Low-confidence identities needing review: 0
-- LA / California project references: 395
+- LA / California project references: 365
 
 ## Top Repeated Projects
 
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 42 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 42 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 42 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 42 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 42 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 42 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 42 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 42 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 42 occurrence(s), confidence 80.
-- Disposition / Exit - Other / Unknown - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to...: 42 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: 42 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: 42 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: 42 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: 42 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: 42 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: 42 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: 42 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: 42 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: 42 occurrence(s), confidence 80.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: 42 occurrence(s), confidence 80.
 
 ## Low-Confidence Identities Needing Review
 

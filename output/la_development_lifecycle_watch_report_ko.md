@@ -1,21 +1,21 @@
 # 한국어 LA 개발 단계 Watch
 
-- 생성 시각: 2027-01-01 03:33:00
+- 생성 시각: 2027-01-02 03:06:43
 - 참고 원문 파일: `la_development_lifecycle_watch_report.md`
 - 번역 방식: 규칙 기반 한국어 요약. OpenAI/GPT API는 호출하지 않음.
 
 ## 개발 단계별 프로젝트 현황
 
 - Refinancing - Tampa / Florida - EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan: Los Angeles, 주거복합, 점수 100 (Delivery / Opening; Monitor lifecycle status for repeated confirmation)
-- UBS Realty Advisors Acquires Luxury Resort-Style Multifamily Property in Frisco Texas: Los Angeles, 멀티패밀리, 점수 100 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
-- Acquisition - California - Bascom Fund Sells Bay Area Multifamily Property for $63M: California, 아파트, 점수 98 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
-- Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Los Angeles, 아파트, 점수 95 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
-- Acquisition - Dallas / Texas - UBS Realty Advisors Acquires Luxury Resort-Style Multifamily Property in Frisco Texas: Los Angeles, 멀티패밀리, 점수 93 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
+- Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Los Angeles, 아파트, 점수 96 (Unknown Stage; Monitor lifecycle status for repeated confirmation)
+- New Building Permits Filed For 5617 Elvas Avenue, Sacramento: California, 주거복합, 점수 93 (Building Permit / Construction Permit; Monitor permit status, financing, and construction-start readiness)
 - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: Los Angeles, 어포더블 하우징, 점수 92 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
 - Residential tower approved at 6409 Sunset Blvd. in Hollywood: Los Angeles, 아파트, 점수 91 (Entitled / Approved; Monitor permit status, financing, and construction-start readiness)
-- Bascom Fund Sells Bay Area Multifamily Property for $63M: California, 아파트, 점수 90 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
+- Entitlement / Permitting - California - New Building Permits Filed For 5617 Elvas Avenue, Sacramento: California, 주거복합, 점수 89 (Building Permit / Construction Permit; Monitor permit status, financing, and construction-start readiness)
 - Supportive housing takes shape at 728 Lagoon Ave. in Wilmington: Los Angeles, 어포더블 하우징, 점수 89 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
 - Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: California, 어포더블 하우징, 점수 88 (Site Acquisition / Site Control; Monitor lifecycle status for repeated confirmation)
+- Entitlement / Permitting - Los Angeles / California - Residential tower approved at 6409 Sunset Blvd. in Hollywood: Los Angeles, 아파트, 점수 87 (Entitled / Approved; Monitor permit status, financing, and construction-start readiness)
+- Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments: Los Angeles, 아파트, 점수 84 (Refinancing / Recapitalization; Review lender exposure, sponsor stress, and possible JV or rescue-capital angle)
 
 ## 진행 / 정체 / 재등장 신호
 
@@ -24,11 +24,11 @@
 - Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments: Los Angeles, 아파트, 점수 63 (Same Stage Persistence; Stable)
 - Entitlement / Permitting - Los Angeles / California - Residential tower approved at 6409 Sunset Blvd. in Hollywood: Los Angeles, 아파트, 점수 63 (Same Stage Persistence; Stable)
 - Construction Financing - Atlanta / Georgia - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community: Los Angeles, 아파트, 점수 61 (Same Stage Persistence; Stable)
+- Entitlement / Permitting - California - New Building Permits Filed For 5617 Elvas Avenue, Sacramento: California, 주거복합, 점수 59 (Newly Detected Project; Unknown)
+- New Building Permits Filed For 5617 Elvas Avenue, Sacramento: California, 주거복합, 점수 51 (Newly Detected Project; Unknown)
+- Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Los Angeles, 아파트, 점수 50 (Unknown Transition; Unknown)
 - Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: California, 어포더블 하우징, 점수 49 (Same Stage Persistence; Stable)
 - Supportive housing takes shape at 728 Lagoon Ave. in Wilmington: Los Angeles, 어포더블 하우징, 점수 49 (Same Stage Persistence; Stable)
-- Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Los Angeles, 아파트, 점수 49 (Unknown Transition; Unknown)
-- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Los Angeles, 아파트, 점수 48 (Possible Stall; Stalled Risk)
-- City reverses course, clearing 398 homes for Woodland Hills Country Club: Los Angeles, 어포더블 하우징, 점수 48 (Same Stage Persistence; Stable)
 
 ## 인허가 / 착공 / 리스업 타이밍
 

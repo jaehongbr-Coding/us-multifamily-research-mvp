@@ -1,22 +1,22 @@
 # GP / Capital Coverage Diagnostics
 
-Generated: 2027-01-01 03:33:00
+Generated: 2027-01-02 03:06:43
 
 ## Summary
 
-- GP / Capital candidate articles: 41
-- Selected GP / Capital articles: 16
-- Excluded by repeat penalty: 19
+- GP / Capital candidate articles: 40
+- Selected GP / Capital articles: 13
+- Excluded by repeat penalty: 20
 - Excluded by integrity issue: 1
 
 ## Top Candidate Sources
 
-- Yield PRO: 9 candidate(s), 6 selected, activities: disposition_exit:3; acquisition_financing:2; joint_venture:2; acquisition:1; construction_financing:1.
+- Yield PRO: 9 candidate(s), 4 selected, activities: disposition_exit:5; joint_venture:1; debt_financing:1; refinancing:1; recapitalization:1.
 - REBusiness Online: 5 candidate(s), 2 selected, activities: disposition_exit:3; acquisition:1; joint_venture:1.
 - Connect CRE South Florida: 5 candidate(s), 1 selected, activities: construction_financing:2; debt_financing:1; joint_venture:1; acquisition:1.
 - Connect CRE Apartments: 4 candidate(s), 2 selected, activities: construction_financing:2; acquisition:1; disposition_exit:1.
-- Commercial Observer: 3 candidate(s), 3 selected, activities: refinancing:2; construction_financing:1.
 - Connect CRE Atlanta: 3 candidate(s), 0 selected, activities: acquisition:2; construction_financing:1.
+- Commercial Observer: 2 candidate(s), 2 selected, activities: refinancing:1; construction_financing:1.
 - NMHC News: 2 candidate(s), 0 selected, activities: debt_financing:1; disposition_exit:1.
 - Urbanize LA: 2 candidate(s), 0 selected, activities: debt_financing:2.
 - Connect CRE California: 1 candidate(s), 1 selected, activities: joint_venture:1.
@@ -24,7 +24,7 @@ Generated: 2027-01-01 03:33:00
 
 ## Focus Source Coverage
 
-- Commercial Observer: status OK, articles 3, candidates 3, selected 3.
+- Commercial Observer: status OK, articles 2, candidates 2, selected 2.
 - Bisnow: status OK, articles 2, candidates 1, selected 0.
 - Connect CRE: status OK, articles 2, candidates 0, selected 0.
 - Connect CRE Apartments: status OK, articles 6, candidates 4, selected 2.

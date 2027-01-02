@@ -1,18 +1,18 @@
 # Routing Balance Report
 
 - Market Intelligence count: 15
-- Development Activity count: 62
-- GP / Capital Activity count: 1
+- Development Activity count: 58
+- GP / Capital Activity count: 2
 - Excluded count: 2
 - Rent/Demand candidate count: 6
-- Project anchor article count: 58
-- Development-excluded transaction article count: 2
+- Project anchor article count: 54
+- Development-excluded transaction article count: 3
 - Low-value promotional excluded count: 2
-- Site / Parcel positive candidates count: 5
+- Site / Parcel positive candidates count: 6
 - Site / Parcel excluded transaction count: 0
 - Source missing count: 0
 - Market missing count: 0
-- Stage missing count: 60
+- Stage missing count: 63
 
 ## Rent/Demand Titles
 - Multifamily Absorption Rate Jumps to Three-Year High
@@ -32,12 +32,13 @@
 - Doral JV Eyeing Nearly 900 Apartment Units | Development Activity | site/parcel signal with project anchor: plans to build
 - 240-Unit Apartment Project Set To Break Ground: The Chicago Deal Sheet | Development Activity | site/parcel signal with project anchor: acres + development/site signal
 - High Street Greenlit for 350 Atlanta Apartment Units | Development Activity | site/parcel signal with project anchor: acres + development/site signal
+- New Building Permits Filed For 5617 Elvas Avenue, Sacramento | Development Activity | site/parcel signal with project anchor: parcel
 
 ## Site / Parcel Excluded Transaction Examples
 - None
 
 ## Sample Validation
-- Kingsbarn Secures Loan for Development of 210-Unit Residential Multifamily Community in Carson City Nevada | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 210-unit; address/street: 222 e. washington st; project/asset term: project)
+- Berkadia Arranges $59M Sale of 230-Unit Virginia Luxury Multifamily Community | Development Activity | rent_demand=No | development_project_anchor: capital event with identifiable project/asset (unit/site count: 230-unit; project/asset term: community)
 - Phoenix's Apartment Market Eyes Recovery As Demand Outpaces New Supply | Development Activity | rent_demand=No | development_project_anchor: Delivery / Opening (unit/site count: 000 units; execution milestone: delivered)
 - Greystar and Whitman Peterson Break Ground on 227-Unit North Las Vegas Development | Development Activity | rent_demand=No | development_project_anchor: Project / Asset (unit/site count: 227-unit; project/asset term: development)
 - Urbanize LA: 2026 in Review | Development Activity | rent_demand=No | development_project_anchor: Construction Start (execution milestone: groundbreaking; project/asset term: development)

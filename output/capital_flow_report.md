@@ -1,19 +1,19 @@
 # Capital Flow Memory Report
 
-Generated: 2027-01-01 03:33:09
+Generated: 2027-01-02 03:06:52
 
 ## Debt-Market Stress Summary
 
 - Arizona (Market-Level Capital Concentration): Capital flow fading, 21 observation(s), importance 100.
 - Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 13 observation(s), importance 100.
-- Atlanta / Georgia (Market-Level Capital Concentration): Stable capital pattern, 750 observation(s), importance 100.
 - Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 127 observation(s), importance 100.
+- Atlanta / Georgia (Market-Level Capital Concentration): Stable capital pattern, 754 observation(s), importance 100.
 - Austin / Texas (Market-Level Capital Concentration): Capital flow fading, 10 observation(s), importance 100.
 - Austin / Texas (Market-Level Capital Concentration): Capital flow fading, 75 observation(s), importance 100.
-- Berkadia (Recurring Lender): Capital flow fading, 10 observation(s), importance 100.
+- Berkadia (Recurring Lender): Capital flow fading, 30 observation(s), importance 100.
 - Berkadia (Recurring Lender): Capital flow fading, 26 observation(s), importance 100.
 - Berkadia (Recurring Lender): Capital flow fading, 7 observation(s), importance 100.
-- Berkadia (Recurring Lender): Capital flow fading, 7 observation(s), importance 100.
+- Berkadia (Recurring Lender): Capital flow fading, 25 observation(s), importance 100.
 
 ## Capital Migration Patterns
 
@@ -22,63 +22,63 @@ Generated: 2027-01-01 03:33:09
 - Alliance Residential (Institutional Capital Flow): Capital flow fading, 9 observation(s), importance 100.
 - Arcus Real Estate Capital (Institutional Capital Flow): Capital flow fading, 15 observation(s), importance 100.
 - Atlanta Student Housing Project Radnor Property Group (Institutional Capital Flow): Capital flow fading, 28 observation(s), importance 100.
-- Austin Mixed-Income Apartment Project Dwight Capital (Institutional Capital Flow): Stable capital pattern, 9 observation(s), importance 100.
+- Austin Mixed-Income Apartment Project Dwight Capital (Institutional Capital Flow): Stable capital pattern, 10 observation(s), importance 100.
 - AvalonBay (Institutional Capital Flow): Capital flow fading, 15 observation(s), importance 100.
-- Bascom Group (Institutional Capital Flow): Capital concentration increasing, 46 observation(s), importance 100.
-- Bell Partners (Institutional Capital Flow): Stable capital pattern, 25 observation(s), importance 100.
-- Berkadia (Institutional Capital Flow): Capital flow fading, 10 observation(s), importance 100.
+- Bascom Group (Institutional Capital Flow): Capital flow fading, 46 observation(s), importance 100.
+- Bell Partners (Institutional Capital Flow): Stable capital pattern, 26 observation(s), importance 100.
+- Berkadia (Institutional Capital Flow): Capital flow fading, 41 observation(s), importance 100.
 
 ## Recurring Construction Lending Activity
 
 - Arizona (Market-Level Capital Concentration): Capital flow fading, 21 observation(s), importance 100.
 - Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 13 observation(s), importance 100.
-- Atlanta / Georgia (Market-Level Capital Concentration): Stable capital pattern, 750 observation(s), importance 100.
-- Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 38 observation(s), importance 100.
 - Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 127 observation(s), importance 100.
+- Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 38 observation(s), importance 100.
+- Atlanta / Georgia (Market-Level Capital Concentration): Stable capital pattern, 754 observation(s), importance 100.
 - Austin / Texas (Market-Level Capital Concentration): Capital flow fading, 10 observation(s), importance 100.
-- Austin / Texas (Market-Level Capital Concentration): Capital flow fading, 75 observation(s), importance 100.
-- Austin / Texas (Market-Level Capital Concentration): Stable capital pattern, 14 observation(s), importance 100.
 - Austin / Texas (Market-Level Capital Concentration): Capital flow fading, 8 observation(s), importance 100.
-- Berkadia (Recurring Lender): Capital flow fading, 14 observation(s), importance 100.
+- Austin / Texas (Market-Level Capital Concentration): Stable capital pattern, 15 observation(s), importance 100.
+- Austin / Texas (Market-Level Capital Concentration): Capital flow fading, 75 observation(s), importance 100.
+- Berkadia (Recurring Lender): Capital flow fading, 30 observation(s), importance 100.
 
 ## Agency Financing Patterns
 
-- Fannie Mae (Institutional Capital Flow): Stable capital pattern, 13 observation(s), importance 100.
 - Fannie Mae (Institutional Capital Flow): Capital flow fading, 31 observation(s), importance 100.
+- Fannie Mae (Recurring Lender): Capital flow fading, 29 observation(s), importance 100.
+- Fannie Mae (Recurring Lender): Capital flow fading, 10 observation(s), importance 100.
 - Fannie Mae (Recurring Lender): Capital flow fading, 5 observation(s), importance 100.
-- Fannie Mae (Recurring Lender): Stable capital pattern, 29 observation(s), importance 100.
+- Fannie Mae (Recurring Lender): Capital flow fading, 18 observation(s), importance 100.
+- Fannie Mae (Institutional Capital Flow): Capital flow fading, 13 observation(s), importance 100.
 - Fannie Mae (Recurring Lender): Capital flow fading, 50 observation(s), importance 100.
 - Fannie Mae (Recurring Lender): Capital flow fading, 7 observation(s), importance 100.
-- Fannie Mae (Recurring Lender): Capital flow fading, 10 observation(s), importance 100.
-- Fannie Mae (Recurring Lender): Capital flow fading, 18 observation(s), importance 100.
-- Freddie Mac (Institutional Capital Flow): Capital flow fading, 19 observation(s), importance 100.
-- Freddie Mac (Recurring Lender): Capital flow fading, 41 observation(s), importance 100.
+- Freddie Mac (Recurring Lender): Capital flow fading, 6 observation(s), importance 100.
+- Freddie Mac (Recurring Lender): Stable capital pattern, 19 observation(s), importance 100.
 
 ## Refinancing Hotspots
 
 - Arizona (Market-Level Capital Concentration): Capital flow fading, 21 observation(s), importance 100.
 - Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 13 observation(s), importance 100.
-- Atlanta / Georgia (Market-Level Capital Concentration): Stable capital pattern, 750 observation(s), importance 100.
 - Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 127 observation(s), importance 100.
+- Atlanta / Georgia (Market-Level Capital Concentration): Stable capital pattern, 754 observation(s), importance 100.
 - Austin / Texas (Market-Level Capital Concentration): Capital flow fading, 10 observation(s), importance 100.
 - Austin / Texas (Market-Level Capital Concentration): Capital flow fading, 75 observation(s), importance 100.
-- Berkadia (Recurring Lender): Capital flow fading, 10 observation(s), importance 100.
+- Berkadia (Recurring Lender): Capital flow fading, 30 observation(s), importance 100.
 - Berkadia (Recurring Lender): Capital flow fading, 26 observation(s), importance 100.
 - Berkadia (Recurring Lender): Capital flow fading, 7 observation(s), importance 100.
-- Berkadia (Recurring Lender): Capital flow fading, 7 observation(s), importance 100.
+- Berkadia (Recurring Lender): Capital flow fading, 25 observation(s), importance 100.
 
 ## Institutional Capital Concentration
 
 - Arizona (Market-Level Capital Concentration): Capital flow fading, 21 observation(s), importance 100.
 - Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 13 observation(s), importance 100.
-- Atlanta / Georgia (Market-Level Capital Concentration): Stable capital pattern, 108 observation(s), importance 100.
-- Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 21 observation(s), importance 100.
-- Atlanta / Georgia (Market-Level Capital Concentration): Stable capital pattern, 750 observation(s), importance 100.
-- Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 38 observation(s), importance 100.
 - Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 127 observation(s), importance 100.
+- Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 38 observation(s), importance 100.
+- Atlanta / Georgia (Market-Level Capital Concentration): Stable capital pattern, 109 observation(s), importance 100.
+- Atlanta / Georgia (Market-Level Capital Concentration): Capital flow fading, 21 observation(s), importance 100.
+- Atlanta / Georgia (Market-Level Capital Concentration): Stable capital pattern, 754 observation(s), importance 100.
 - Austin / Texas (Market-Level Capital Concentration): Capital flow fading, 10 observation(s), importance 100.
-- Austin / Texas (Market-Level Capital Concentration): Capital flow fading, 9 observation(s), importance 100.
-- Austin / Texas (Market-Level Capital Concentration): Capital flow fading, 75 observation(s), importance 100.
+- Austin / Texas (Market-Level Capital Concentration): Capital flow fading, 8 observation(s), importance 100.
+- Austin / Texas (Market-Level Capital Concentration): Stable capital pattern, 15 observation(s), importance 100.
 
 ## Opportunity / Distress Radar
 

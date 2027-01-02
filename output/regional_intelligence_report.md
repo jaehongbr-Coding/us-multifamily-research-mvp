@@ -1,55 +1,54 @@
 # Regional Intelligence Report
 
-Generated: 2027-01-01 03:33:08
+Generated: 2027-01-02 03:06:52
 
 ## Top 5 Markets By Relevance
 
-- California: Core Watch Market, 14 article(s), average relevance 85.2.
-- Los Angeles: Core Watch Market, 10 article(s), average relevance 91.5.
-- National / Other: General Monitoring, 37 article(s), average relevance 74.0.
-- Florida: Strategic Watch Market, 10 article(s), average relevance 84.6.
-- Arizona: Strategic Watch Market, 6 article(s), average relevance 91.0.
+- California: Core Watch Market, 14 article(s), average relevance 86.1.
+- Los Angeles: Core Watch Market, 11 article(s), average relevance 90.9.
+- National / Other: General Monitoring, 33 article(s), average relevance 72.3.
+- Florida: Strategic Watch Market, 9 article(s), average relevance 85.0.
+- Southeast: Strategic Watch Market, 8 article(s), average relevance 84.1.
 
 ## LA / California Focus
 
-- California: 14 article(s), 7 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
-- Los Angeles: 10 article(s), 6 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
+- California: 14 article(s), 9 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
+- Los Angeles: 11 article(s), 7 market signal(s), Core Watch Market. Track LA / California entitlement and zoning updates.
 
 ## Sun Belt / Texas / Southeast
 
-- Florida: 10 article(s), 5 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
-- Arizona: 6 article(s), 2 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
-- Phoenix: 6 article(s), 2 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
-- Southeast: 7 article(s), 0 market signal(s), Strategic Watch Market. Watch GP / developer partnership opportunities.
-- Texas: 2 article(s), 1 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
+- Florida: 9 article(s), 3 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
+- Southeast: 8 article(s), 0 market signal(s), Strategic Watch Market. Watch GP / developer partnership opportunities.
+- Arizona: 6 article(s), 1 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
+- Phoenix: 6 article(s), 1 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
 - Austin: 2 article(s), 0 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
-- Dallas: 1 article(s), 1 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
+- Texas: 1 article(s), 0 market signal(s), Strategic Watch Market. Review development underwriting assumptions.
 
 ## Coastal Markets
 
 - Seattle: 4 article(s), 3 market signal(s), Strategic Watch Market. Track institutional capital activity.
-- New York: 4 article(s), 2 market signal(s), General Monitoring. Review development underwriting assumptions.
+- New York: 4 article(s), 1 market signal(s), General Monitoring. Review development underwriting assumptions.
 
 ## National Market Signals
 
-- National / Other: 37 article(s), 10 market signal(s), General Monitoring. Track institutional capital activity.
+- National / Other: 33 article(s), 9 market signal(s), General Monitoring. Track institutional capital activity.
 
 ## Deal / Project Intelligence
 
 Market-level deal and project signals are available in `deal_pipeline_report.md`.
-- California: Acquisition, Pricing benchmark.
 - California: Entitlement / Permitting, Entitlement / zoning watch.
 - California: General Project Signal, Entitlement / zoning watch.
 - California: Acquisition, Entitlement / zoning watch.
+- California: Entitlement / Permitting, Entitlement / zoning watch.
 
 ## Relationship Graph Intelligence
 
 Market-level relationship edges are available in `relationship_graph_report.md`.
 - Miami / Florida: Greystar -> Miami / Florida (JV / Partnership).
 - Miami / Florida: Greystar -> South Florida (JV / Partnership).
-- California: Bascom Group -> Bay Area (Acquisition / Buyer).
-- California: Bascom Group -> California (Acquisition / Buyer).
 - Atlanta / Georgia: CBRE -> Atlanta (Acquisition / Buyer).
+- Atlanta / Georgia: CBRE -> Atlanta / Georgia (Acquisition / Buyer).
+- Phoenix / Arizona: Freddie Mac -> Phoenix (Acquisition / Buyer).
 
 ## Canonical Deal Summary
 
@@ -74,8 +73,8 @@ Opportunity deduplication is available in `opportunity_deduplication_report.md`.
 - California: Track LA / California entitlement and zoning updates
 - Los Angeles: Track LA / California entitlement and zoning updates
 - Florida: Review development underwriting assumptions
+- Southeast: Watch GP / developer partnership opportunities
 - Arizona: Review development underwriting assumptions
 - Phoenix: Review development underwriting assumptions
-- Southeast: Watch GP / developer partnership opportunities
 - Seattle: Track institutional capital activity
-- Texas: Review development underwriting assumptions
+- Austin: Review development underwriting assumptions

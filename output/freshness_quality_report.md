@@ -1,36 +1,37 @@
 # Freshness Quality Report
 
-Generated: 2027-01-01 03:33:02
+Generated: 2027-01-02 03:06:44
 
 ## Freshness Summary
 
-- Total articles reviewed: 82
-- fresh_0_3d: 24
-- recent_4_14d: 26
+- Total articles reviewed: 79
+- fresh_0_3d: 21
+- recent_4_14d: 23
 - stale_15_30d: 0
-- old_31d_plus: 32
+- old_31d_plus: 35
 - unknown_date: 0
 
 ## Old Articles Excluded From Representative Evidence
 
-- Doral JV Eyeing Nearly 900 Apartment Units (Connect CRE South Florida, 2026-12-17): published date parsed; article age 15 day(s)
-- ORIX Inks $83M Loan to Buy Buckhead Apartment Property (Connect CRE Atlanta, 2026-12-17): published date parsed; article age 15 day(s)
-- Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community (Connect CRE Atlanta, 2026-12-11): published date parsed; article age 21 day(s)
-- Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M (Connect CRE Phoenix, 2026-12-14): published date parsed; article age 18 day(s)
-- Softer Markets, Slower Starts: Rates, Supply and the Road Ahead (NMHC News, 2026-10-28): published date parsed; article age 65 day(s)
-- 3 multifamily projects start in Seattle, Chicago, Tennessee (Multifamily Dive, 2026-12-17): published date parsed; article age 15 day(s)
-- High Street Greenlit for 350 Atlanta Apartment Units (Connect CRE Atlanta, 2026-12-09): published date parsed; article age 23 day(s)
-- 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment (Connect CRE Phoenix, 2026-12-11): published date parsed; article age 21 day(s)
-- Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily, 2026-07-27): published date parsed; article age 158 day(s)
-- Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise Valley Mall (Connect CRE Phoenix, 2026-12-15): published date parsed; article age 17 day(s)
-- Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 38 day(s)
-- Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily, 2026-08-26): published date parsed; article age 128 day(s)
-- Multifamily Absorption Rate Jumps to Three-Year High (NAHB Eye on Housing - Multifamily, 2026-11-30): published date parsed; article age 32 day(s)
-- Multifamily Absorption Rate Remains Below 50% (NAHB Eye on Housing - Multifamily, 2026-08-28): published date parsed; article age 126 day(s)
-- Shorter Apartment Construction Time in 2025 (NAHB Eye on Housing - Multifamily, 2026-09-07): published date parsed; article age 116 day(s)
+- Nora District Developer Starts Work on West Palm Beach Apartments (Connect CRE South Florida, 2026-12-18): published date parsed; article age 15 day(s)
+- Doral JV Eyeing Nearly 900 Apartment Units (Connect CRE South Florida, 2026-12-17): published date parsed; article age 16 day(s)
+- ORIX Inks $83M Loan to Buy Buckhead Apartment Property (Connect CRE Atlanta, 2026-12-17): published date parsed; article age 16 day(s)
+- Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community (Connect CRE Atlanta, 2026-12-11): published date parsed; article age 22 day(s)
+- Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M (Connect CRE Phoenix, 2026-12-14): published date parsed; article age 19 day(s)
+- Softer Markets, Slower Starts: Rates, Supply and the Road Ahead (NMHC News, 2026-10-28): published date parsed; article age 66 day(s)
+- 3 multifamily projects start in Seattle, Chicago, Tennessee (Multifamily Dive, 2026-12-17): published date parsed; article age 16 day(s)
+- High Street Greenlit for 350 Atlanta Apartment Units (Connect CRE Atlanta, 2026-12-09): published date parsed; article age 24 day(s)
+- Multifamily transactions nose-dived 47% YOY in November (Multifamily Dive, 2026-12-18): published date parsed; article age 15 day(s)
+- 334-Unit Luxury Apartment Community Opens at Phoenix Mall Redevelopment (Connect CRE Phoenix, 2026-12-11): published date parsed; article age 22 day(s)
+- Share of Apartments Built in Buildings with 50+ Units Moves Higher in 2025 (NAHB Eye on Housing - Multifamily, 2026-07-27): published date parsed; article age 159 day(s)
+- Mill Creek Residential, Origin Investments Plan 380-Unit Development at Phoenix’s Paradise Valley Mall (Connect CRE Phoenix, 2026-12-15): published date parsed; article age 18 day(s)
+- Declining Conditions for Multifamily Missing Middle (NAHB Eye on Housing - Multifamily, 2026-11-24): published date parsed; article age 39 day(s)
+- Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily, 2026-08-26): published date parsed; article age 129 day(s)
+- Multifamily Absorption Rate Jumps to Three-Year High (NAHB Eye on Housing - Multifamily, 2026-11-30): published date parsed; article age 33 day(s)
 
 ## Old Articles Excluded From Development Activity Top Exposure
 
+- Nora District Developer Starts Work on West Palm Beach Apartments (Connect CRE South Florida): marked historical/background.
 - Doral JV Eyeing Nearly 900 Apartment Units (Connect CRE South Florida): marked historical/background.
 - ORIX Inks $83M Loan to Buy Buckhead Apartment Property (Connect CRE Atlanta): marked historical/background.
 - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community (Connect CRE Atlanta): marked historical/background.
@@ -45,15 +46,16 @@ Generated: 2027-01-01 03:33:02
 - Multifamily Missing Middle Falls Back (NAHB Eye on Housing - Multifamily): marked historical/background.
 - Greystar Adds 317 Units to Atlanta-Area Portfolio (Connect CRE Atlanta): marked historical/background.
 - Multifamily Built-for-Rent Share Rises (NAHB Eye on Housing - Multifamily): marked historical/background.
-- Second Quarter 2026 Multifamily Construction Data (NAHB Eye on Housing - Multifamily): marked historical/background.
 
 ## Old Articles Excluded From GP / Capital Activity
 
+- Nora District Developer Starts Work on West Palm Beach Apartments (Connect CRE South Florida): repeat exposure penalty; historical article over 30 days old
 - Doral JV Eyeing Nearly 900 Apartment Units (Connect CRE South Florida): repeat exposure penalty; historical article over 30 days old
 - ORIX Inks $83M Loan to Buy Buckhead Apartment Property (Connect CRE Atlanta): repeat exposure penalty; historical article over 30 days old
 - Portman-Led Team Procures $97.1M Construction Loan for Alpharetta Rental Community (Connect CRE Atlanta): repeat exposure penalty; historical article over 30 days old
 - Oak Residential Partners Affiliate Buys Phoenix Apartment Community for $26.9M (Connect CRE Phoenix): repeat exposure penalty; historical article over 30 days old
 - Softer Markets, Slower Starts: Rates, Supply and the Road Ahead (NMHC News): repeat exposure penalty; historical article over 30 days old; development article without confirmed capital event
+- Multifamily transactions nose-dived 47% YOY in November (Multifamily Dive): repeat exposure penalty; historical article over 30 days old
 - Greystar Adds 317 Units to Atlanta-Area Portfolio (Connect CRE Atlanta): repeat exposure penalty; historical article over 30 days old
 - Building Workforce Readiness for Multifamily Properties (Multifamily Executive): repeat exposure penalty; article integrity issue; historical article over 30 days old
 - Apartment Market Conditions Weaken as Higher Interest Rates Make Capital More Difficult to Obtain (NMHC News): repeat exposure penalty; historical article over 30 days old
@@ -70,10 +72,10 @@ Generated: 2027-01-01 03:33:02
 - NAHB Eye on Housing - Multifamily: 14 stale/old/unknown-date article(s)
 - NMHC News: 5 stale/old/unknown-date article(s)
 - Connect CRE Atlanta: 4 stale/old/unknown-date article(s)
+- Connect CRE South Florida: 3 stale/old/unknown-date article(s)
 - Connect CRE Phoenix: 3 stale/old/unknown-date article(s)
-- Connect CRE South Florida: 2 stale/old/unknown-date article(s)
+- Multifamily Dive: 3 stale/old/unknown-date article(s)
 - Multifamily Executive: 2 stale/old/unknown-date article(s)
-- Multifamily Dive: 1 stale/old/unknown-date article(s)
 - Connect CRE Orange County: 1 stale/old/unknown-date article(s)
 
 ## Recommended Source / Date Parsing Fixes

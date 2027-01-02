@@ -1,21 +1,21 @@
 # LA Persistent Asset Watch Report
 
-Generated: 2027-01-01 03:33:37
+Generated: 2027-01-02 03:07:10
 
-- Total LA persistent asset watch items: 101
+- Total LA persistent asset watch items: 90
 
 ## Priority LA Asset Watch Items
 
-- Acquisition - California - Bascom Fund Sells Bay Area Multifamily Property for $63M: California, Unknown Stage, Track repeat project updates.
 - Refinancing - Tampa / Florida - EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan: Los Angeles, Delivery / Opening, Track repeat project updates.
 - Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa: Los Angeles, Unknown Stage, Track repeat project updates.
-- Acquisition - Dallas / Texas - UBS Realty Advisors Acquires Luxury Resort-Style Multifamily Property in Frisco Texas: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
-- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
 - Disposition / Exit - Los Angeles / California - Affordable housing pitched for site at 2836 W. Pico Blvd. in Harvard Heights: Los Angeles, Entitled / Approved, Track repeat project updates.
 - Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
 - Acquisition - Seattle - Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington: Los Angeles, Unknown Stage, Track repeat project updates.
 - Acquisition - Seattle - Kidder Mathews Arranges $17.9M Sale of Apartment Community in University Place, Washington: Los Angeles, Unknown Stage, Track repeat project updates.
-- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Los Angeles, Unknown Stage, Track repeat project updates.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: Los Angeles, Unknown Stage, Track repeat project updates.
+- Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte: California, Building Permit / Construction Permit, Track repeat project updates.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
 
 ## Koreatown / Wilshire Persistent Assets
 
@@ -39,7 +39,7 @@ Generated: 2027-01-01 03:33:37
 
 ## Stalled / Delayed LA Asset Watch
 
-- JV / Partnership - Los Angeles / California - Santa Monica Luxury Apartment Development Changes Hands in $245M Distressed Debt Deal: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
+- JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B...: Los Angeles, Site Acquisition / Site Control, Track repeat project updates.
 - Construction Financing - Miami / Florida - Paxton Lands $70.3M Construction Loan for 149-Unit Palm Beach County Apartments: Los Angeles, Refinancing / Recapitalization, Track repeat project updates.
 
 ## Construction / Delivery Transition Watch
@@ -50,9 +50,9 @@ Generated: 2027-01-01 03:33:37
 
 - Monitor for repeated project updates: Entitlement / Permitting - California - Jamboree Housing to build affordable housing at 2400 Huntington Dr. in Duarte.
 - Monitor for repeated project updates: General Project Signal - California - Supportive housing takes shape at 728 Lagoon Ave. in Wilmington.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - California - Bascom Fund Sells Bay Area Multifamily Property for $63M.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Refinancing - Tampa / Florida - EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan.
 - Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Atlanta / Georgia - 143-Unit Myrtle Beach Townhome Community Trades to Black Mesa.
-- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: Acquisition - Dallas / Texas - UBS Realty Advisors Acquires Luxury Resort-Style Multifamily Property in Frisco Texas.
 - Monitor for repeated project updates: Entitlement / Permitting - Los Angeles / California - Residential tower approved at 6409 Sunset Blvd. in Hollywood.
 - Monitor for repeated project updates: City reverses course, clearing 398 homes for Woodland Hills Country Club.
+- Monitor for repeated project updates: Entitlement / Permitting - Los Angeles / California - Exterior takes shape at 8500 Santa Monica Blvd. in West Hollywood.
+- Create or refresh a project watch file with sponsor, site, entitlement, financing, and timing notes: JV / Partnership - Los Angeles / California - Cityview Forms Joint Venture to Acquire Luxury Multifamily Assets Across Los Angeles and B....

@@ -1,23 +1,23 @@
 # Classification Quality Report
 
-Generated: 2027-01-01 03:33:00
+Generated: 2027-01-02 03:06:43
 
 ## Classification Summary
 
-- Total articles classified: 82
-- Topic distribution: transaction_market: 17; development_pipeline: 14; supply_demand: 13; capital_markets: 10; gp_activity: 10; macro_financing: 6; other: 6; institutional_capital: 5
+- Total articles classified: 79
+- Topic distribution: transaction_market: 16; development_pipeline: 13; supply_demand: 13; capital_markets: 10; gp_activity: 10; macro_financing: 7; other: 5; institutional_capital: 4
 - Classification is rule-based and conservative. Low or unknown labels should be treated as review queues, not failures.
 
 ## Topic Distribution
 
-- transaction_market: 17 article(s), high 5, medium 8, low 4, unknown 0. Top markets: Other / Unknown (4); Atlanta / Georgia (3); Seattle (3); Phoenix / Arizona (2); California (2).
-- development_pipeline: 14 article(s), high 0, medium 5, low 9, unknown 0. Top markets: Other / Unknown (9); Phoenix / Arizona (2); Los Angeles / California (1); Miami / Florida (1); Atlanta / Georgia (1).
+- transaction_market: 16 article(s), high 2, medium 10, low 4, unknown 0. Top markets: Other / Unknown (4); Atlanta / Georgia (3); Seattle (3); Connecticut (2); Virginia (1).
+- development_pipeline: 13 article(s), high 0, medium 4, low 9, unknown 0. Top markets: Other / Unknown (7); Phoenix / Arizona (2); Los Angeles / California (1); Miami / Florida (1); Atlanta / Georgia (1).
 - supply_demand: 13 article(s), high 0, medium 0, low 13, unknown 0. Top markets: National (7); Other / Unknown (4); Phoenix / Arizona (1); Washington DC (1).
-- capital_markets: 10 article(s), high 6, medium 4, low 0, unknown 0. Top markets: Miami / Florida (3); New York City / New York (2); Austin / Texas (1); Atlanta / Georgia (1); Other / Unknown (1).
+- capital_markets: 10 article(s), high 6, medium 4, low 0, unknown 0. Top markets: Miami / Florida (3); New York City / New York (2); Austin / Texas (1); Atlanta / Georgia (1); New York (1).
 - gp_activity: 10 article(s), high 0, medium 0, low 0, unknown 10. Top markets: Other / Unknown (4); Miami / Florida (2); National (2); Tennessee (1); Phoenix / Arizona (1).
-- macro_financing: 6 article(s), high 0, medium 0, low 0, unknown 6. Top markets: Other / Unknown (4); Los Angeles / California (2).
-- other: 6 article(s), high 0, medium 0, low 0, unknown 6. Top markets: Los Angeles / California (4); California (1); San Francisco / California (1).
-- institutional_capital: 5 article(s), high 2, medium 3, low 0, unknown 0. Top markets: Other / Unknown (2); Miami / Florida (1); Los Angeles / California (1); Virginia (1).
+- macro_financing: 7 article(s), high 0, medium 0, low 0, unknown 7. Top markets: Other / Unknown (4); Los Angeles / California (2); Phoenix / Arizona (1).
+- other: 5 article(s), high 0, medium 0, low 0, unknown 5. Top markets: Los Angeles / California (4); California (1).
+- institutional_capital: 4 article(s), high 1, medium 3, low 0, unknown 0. Top markets: Los Angeles / California (2); Miami / Florida (1); Virginia (1).
 - research_data: 1 article(s), high 0, medium 0, low 0, unknown 1. Top markets: California (1).
 
 ## Low Confidence / Unknown Articles

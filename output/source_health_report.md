@@ -1,6 +1,6 @@
 # Source Health Report
 
-Generated: 2027-01-01 03:33:02
+Generated: 2027-01-02 03:06:44
 
 - Total sources attempted: 163
 - Working sources: 23
@@ -12,8 +12,7 @@ Generated: 2027-01-01 03:33:02
 
 - Multifamily Dive (Core Multifamily News): 3 saved article(s).
 - Multifamily Executive (Core Multifamily News): 3 saved article(s).
-- Yield PRO (Core Multifamily News): 10 saved article(s).
-- Commercial Observer (Core Multifamily News): 3 saved article(s).
+- Yield PRO (Core Multifamily News): 9 saved article(s).
 - NAHB Eye on Housing - Multifamily (Public Agency / Housing Data): 14 saved article(s).
 - NMHC News (Institutional Real Estate / Capital Markets): 6 saved article(s).
 - Urbanize LA (Regional / California / LA Sources): 9 saved article(s).
@@ -26,8 +25,9 @@ Generated: 2027-01-01 03:33:02
 ## Useful Sources
 
 - Bisnow (Core Multifamily News): 2 saved article(s).
+- Commercial Observer (Core Multifamily News): 2 saved article(s).
 - Connect CRE (Core Multifamily News): 2 saved article(s).
-- SF YIMBY (Regional / California / LA Sources): 2 saved article(s).
+- SF YIMBY (Regional / California / LA Sources): 1 saved article(s).
 - Connect CRE Texas (Site / Parcel Source Expansion): 1 saved article(s).
 - Connect CRE Orange County (Site / Parcel Source Expansion): 1 saved article(s).
 - Connect CRE California (Regional / California / LA Sources): 1 saved article(s).
@@ -73,7 +73,7 @@ Developer / GP source coverage is available in `gp_source_coverage_report.md`.
 Validated source activation scoring is available in `source_activation_report.md`.
 - Working activated sources: 22
 - Failed critical sources: 10
-- Highest quality source this run: Yield PRO (94).
+- Highest quality source this run: Yield PRO (90).
 
 ## Recommended Source Improvement Actions
 

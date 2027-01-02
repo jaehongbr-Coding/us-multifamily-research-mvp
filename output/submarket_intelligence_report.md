@@ -1,8 +1,8 @@
 # Submarket Intelligence Report
 
-Generated: 2027-01-01 03:33:33
+Generated: 2027-01-02 03:07:07
 
-- Total submarkets detected: 27
+- Total submarkets detected: 24
 
 ## Top Submarkets By Opportunity Score
 
@@ -40,8 +40,8 @@ Generated: 2027-01-01 03:33:33
 - West Hollywood (Los Angeles): execution_complexity_score 40, Monitor entitlement precedent.
 - New York (New York): execution_complexity_score 30, Monitor entitlement precedent.
 - Los Angeles / California (National / Other): execution_complexity_score 30, Monitor entitlement precedent.
-- Other / Unknown (National / Other): execution_complexity_score 30, Monitor entitlement precedent.
 - Inglewood (Los Angeles): execution_complexity_score 30, Watch office-to-residential feasibility.
+- Irvine (Orange County): execution_complexity_score 30, Track local GP / sponsor activity.
 
 ## Sector Themes By Submarket
 
@@ -56,7 +56,7 @@ Generated: 2027-01-01 03:33:33
 - Chinatown: Office-to-Residential Conversion, Office conversion corridor.
 - West Hollywood: Mixed-Use Residential, Mixed-use corridor.
 - Tampa: Mixed-Use Residential, Hospital-adjacent; Downtown infill.
-- Dallas: Multifamily, Downtown infill.
+- Austin: Affordable Housing, General submarket monitoring.
 
 ## Timing and Entitlement Signals By Submarket
 
@@ -65,13 +65,13 @@ Generated: 2027-01-01 03:33:33
 - Atlanta: 5 timing signal(s), 2 entitlement signal(s).
 - Los Angeles: 3 timing signal(s), 5 entitlement signal(s).
 - Hollywood: 2 timing signal(s), 2 entitlement signal(s).
-- Phoenix: 3 timing signal(s), 0 entitlement signal(s).
+- Phoenix: 2 timing signal(s), 0 entitlement signal(s).
 - Seattle: 3 timing signal(s), 0 entitlement signal(s).
 - Santa Monica: 2 timing signal(s), 1 entitlement signal(s).
 - Chinatown: 1 timing signal(s), 1 entitlement signal(s).
 - West Hollywood: 1 timing signal(s), 1 entitlement signal(s).
 - Tampa: 2 timing signal(s), 0 entitlement signal(s).
-- Dallas: 1 timing signal(s), 0 entitlement signal(s).
+- Austin: 1 timing signal(s), 0 entitlement signal(s).
 
 ## Implications for Woomi / Woomi Global
 
@@ -94,8 +94,8 @@ Generated: 2027-01-01 03:33:33
 
 ## Development Lifecycle Intelligence Summary
 
-- Lifecycle records: 84
-- LA lifecycle watch items: 41
-- Stage mix: Delivery / Opening: 4, Site Acquisition / Site Control: 15, Unknown Stage: 54, Refinancing / Recapitalization: 4, Entitled / Approved: 2
+- Lifecycle records: 79
+- LA lifecycle watch items: 37
+- Stage mix: Delivery / Opening: 2, Unknown Stage: 52, Refinancing / Recapitalization: 6, Building Permit / Construction Permit: 2, Site Acquisition / Site Control: 11
 - See `development_lifecycle_report.md` and `la_development_lifecycle_watch_report.md` for project timing, entitlement, permit, construction, delivery, and refinancing stages.
 

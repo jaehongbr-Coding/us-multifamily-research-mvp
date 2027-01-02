@@ -1,13 +1,13 @@
 # Executive Dashboard Brief
 
-Generated: 2027-01-01 03:33:00
+Generated: 2027-01-02 03:06:43
 
 ## Executive Snapshot
 
-- Total articles reviewed: 82
-- High-confidence signals: 45
-- Institutional-grade signals: 17
-- Opportunities: 56
+- Total articles reviewed: 79
+- High-confidence signals: 42
+- Institutional-grade signals: 14
+- Opportunities: 54
 - Distress signals: 10
 - Recommended executive focus: Review Refinancing - Tampa / Florida - EverBank Refis St. Petersburg, Fla., Hotel With $40M Loan and related high-confidence project signals.
 
@@ -45,11 +45,11 @@ Generated: 2027-01-01 03:33:00
 
 ## Opportunity / Distress Watch
 
-- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in California. Action: Add to executive opportunity review.
-- Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in Other / Unknown. Action: Add to executive opportunity review.
+- Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
+- Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in Tampa / Florida. Action: Add to executive opportunity review.
 - Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Atlanta / Georgia. Action: Add to executive opportunity review.
 - Acquisition Opportunity: Acquisition Opportunity may create a pricing, capital, partnership, or pipeline opening in Phoenix / Arizona. Action: Add to executive opportunity review.
-- Refinancing Gap: Refinancing Gap may create a pricing, capital, partnership, or pipeline opening in Tampa / Florida. Action: Add to executive opportunity review.
+- Construction Financing Gap: Construction Financing Gap may create a pricing, capital, partnership, or pipeline opening in New York City / New York. Action: Add to executive opportunity review.
 
 ## Development Lifecycle Watch
 
